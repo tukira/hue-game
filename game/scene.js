@@ -26,19 +26,42 @@ import {nodes,edges,waters,places,distance,profiles,footAccess} from './map.js'
 
 const models=import.meta.glob('./models/*.glb',{query:'?url',import:'default',eager:true})
 
-export async function createScene(canvas){
+async function loadModels(status){
  const custom=new Map()
- if(Object.keys(models).length){
+ const entries=Object.entries(models)
+ if(!entries.length||new URLSearchParams(location.search).has('lite'))return custom
+ const controller=new AbortController()
+ let finished=0
+ const progress=()=>status.textContent='Đang tải công trình · '+finished+' / '+entries.length
+ progress()
+ let timer
+ const timeout=new Promise(resolve=>{
+   timer=setTimeout(()=>{controller.abort();resolve()},15000)
+ })
+ async function download(){
    const {GLTFLoader}=await import('three/addons/loaders/GLTFLoader.js')
+   if(controller.signal.aborted)return
    const loader=new GLTFLoader()
-   await Promise.all(Object.entries(models).map(async ([file,url])=>{
+   await Promise.all(entries.map(async ([file,url])=>{
      try{
-       const {scene:model}=await loader.loadAsync(url)
-       custom.set(file.split('/').pop().slice(0,-4),model)
+       const response=await fetch(url,{signal:controller.signal})
+       if(!response.ok)throw Error(String(response.status))
+       const {scene:model}=await loader.parseAsync(await response.arrayBuffer(),'')
+       if(!controller.signal.aborted)custom.set(file.split('/').pop().slice(0,-4),model)
      }catch(error){console.warn('Không tải được mô hình',file,error)}
+     if(!controller.signal.aborted){finished++;progress()}
    }))
  }
+ try{await Promise.race([download(),timeout])}
+ catch(error){console.warn('Dùng công trình đơn giản',error)}
+ finally{clearTimeout(timer)}
+ return custom
+}
+
+export async function createScene(canvas,status){
  const renderer=new T.WebGLRenderer({canvas,antialias:true})
+ const custom=await loadModels(status)
+ status.textContent='Đang dựng cảnh Huế…'
  renderer.setPixelRatio(Math.min(devicePixelRatio,2))
  renderer.shadowMap.enabled=true
  renderer.shadowMap.type=T.PCFShadowMap

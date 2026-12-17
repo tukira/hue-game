@@ -30,11 +30,11 @@ export function createMinimap(button,houses){
  const arrow=new Path2D('M0 -10 L7 7 L0 4 L-7 7 Z')
  const axisSites=new Set(['ngomon','kydai','phuvanlau','nghenhluongdinh'])
  const ordered=[...places].sort((a,b)=>Number(axisSites.has(b.id))-Number(axisSites.has(a.id))||Number(pieces.includes(b.id))-Number(pieces.includes(a.id)))
- function paint(canvas,pos,yaw,route,visited,center,selected){
+ function paint(canvas,pos,yaw,route,visited,center,selected,worldScale){
    const small=canvas===mini
    const ctx=canvas.getContext('2d')
    const w=canvas.width/2,h=canvas.height/2
-   const scale=small?12:Math.min((w-38)/61,(h-38)/60)
+   const scale=worldScale??(small?12:Math.min((w-38)/61,(h-38)/60))
    const xy=([x,z])=>[w/2+(x-center[0])*scale,h/2+(z-center[1])*scale]
    function dot(x,y,r,color){
      ctx.fillStyle=color
@@ -92,7 +92,7 @@ export function createMinimap(button,houses){
      const [a,b]=xy(axisSites.has(place.id)?place.center:nodes[place.arrival])
      if(a<0||b<0||a>w||b>h)continue
      let x=a,y=b
-     if(small){
+     if(small||worldScale){
        if(Math.hypot(a-px,b-py)<11||pins.some(p=>Math.hypot(x-p.x,y-p.y)<9))continue
      }else{
        // Keep a leader from displaced pins to their original anchors.
@@ -134,6 +134,7 @@ export function createMinimap(button,houses){
    stroke(arrow,'#412913',5);stroke(arrow,'#fff',3)
    ctx.fillStyle='#b7311f';ctx.fill(arrow)
    ctx.restore()
+   if(worldScale)return pins
    dot(13,13,10,'#1d4037')
    ctx.font='bold 12px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle'
    ctx.fillStyle='#ffdc7f';ctx.fillText('B',13,13)
@@ -146,6 +147,7 @@ export function createMinimap(button,houses){
    previous=state
    paint(mini,pos,yaw,queue,visited,pos)
  }
+ draw.paintWorld=(canvas,pos,yaw,route,visited,scale)=>paint(canvas,pos,yaw,route,visited,pos,null,scale)
  draw.open=({modal,pos,current,visited,queue,yaw,choose})=>{
    modal(`<div class="atlas"><small>Huế du ký · Đã ghé ${visited.size}/${places.length}</small>
    <h2>Bản đồ Huế</h2>

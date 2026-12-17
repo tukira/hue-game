@@ -4,6 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="/game/non.svg">
 <title>Huế du ký · Huế dưới vành nón</title>
+<div id="startup" style="position:fixed;z-index:100;top:50%;left:50%;transform:translate(-50%,-50%);background:#193f38;color:#faebc9;padding:20px;border:2px solid #dcb572;border-radius:16px;text-align:center;width:min(90vw,340px)">
+ <div role="status">Đang mở bản đồ Huế…</div>
+ <p><a href="?lite" style="color:#ffdc95">Chơi bản 3D nhẹ</a> · <a href="?2d" style="color:#ffdc95">Bản đồ 2D</a></p>
+ <a href="./" style="color:inherit">Tải lại</a>
+</div>
+<script>
+ function startupError(){
+   const status=document.querySelector('#startup [role=status]')
+   if(status)status.textContent='Không mở được game. Hãy tải lại trang hoặc thử bản 2D.'
+ }
+ window.addEventListener('error',startupError)
+ window.addEventListener('unhandledrejection',startupError)
+</script>
 <canvas id="world" aria-label="Thế giới Huế 3D"></canvas>
 <div id="labels"></div>
 <header>
@@ -22,5 +35,5 @@
 </div>
 <div id="status"></div>
 <dialog><button id="close" aria-label="Đóng">×</button><section></section></dialog>
-<script type="module" src="/game/main.js"></script>
+<script type="module" src="/game/main.js" onerror="startupError()"></script>
 </html>

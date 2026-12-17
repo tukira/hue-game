@@ -14,7 +14,23 @@ const realPoint=p=>{
    return coords.lat+','+coords.lon
  return (p.search||p.name)+', Huế, Việt Nam'
 }
-const scene=await createScene($('#world'))
+const startup=$('#startup')
+const flat=new URLSearchParams(location.search).has('2d')
+let scene
+if(!flat){
+ try{
+   scene=await createScene($('#world'),startup.querySelector('[role=status]'))
+   $('#world').addEventListener('webglcontextlost',()=>location.replace('?2d'),{once:true})
+ }catch(error){console.warn('Chuyển sang bản đồ 2D',error)}
+}
+if(!scene){
+ const {createFlatScene}=await import('./flat.js')
+ scene=createFlatScene($('#world'),$('#minimap'))
+ $('#daylight').style.display='none'
+ $('#angle').textContent='3D'
+ $('#angle').title=flat?'Mở bản 3D':'Không khởi tạo được 3D · Thử lại'
+ $('#angle').setAttribute('aria-label',$('#angle').title)
+}
 const key='hue-v0-journey'
 let saved={}
 try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
@@ -170,6 +186,7 @@ const labels=[...places].sort((a,b)=>Number(pieces.includes(b.id))-Number(pieces
 const angle=$('#angle')
 let tipTimer
 angle.onclick=()=>{
+ if(!scene.cycle){location.assign('./');return}
  const name=scene.cycle()
  angle.title='Đổi góc nhìn (V) · '+name
  angle.setAttribute('aria-label',angle.title)
@@ -321,7 +338,9 @@ function frame(now){
  updateTransport(surface)
  const cameraChanged=scene.draw(pos,walking||queue.length,following,dt,manual,following?focus:undefined,surface==='water'?3:transport)
  focus=undefined
+ scene.paint?.(pos,queue,visited)
  drawMinimap(pos,scene.yaw,queue,visited)
+ if(startup.isConnected)startup.remove()
  const view=[...scene.screen(pos,.15),...scene.screen([pos[0]+.05,pos[1]+.05],.15),...pos,queue.length,visited.size,innerWidth,innerHeight].join()
  if(!cameraChanged&&view===previousView&&!goal)return
  previousView=view
