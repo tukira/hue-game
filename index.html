@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="vi">
-<script type="module" crossorigin src="/hue-game/assets/index-B4k9skNw.js"></script>
+<script type="module" crossorigin src="/hue-game/assets/index-hlzTnUrc.js"></script>
 <link rel="modulepreload" crossorigin href="/hue-game/assets/three.core-B2bq0Pdr.js">
-<link rel="modulepreload" crossorigin href="/hue-game/assets/terrain-DktpCXGg.js">
+<link rel="modulepreload" crossorigin href="/hue-game/assets/minimap-CfqW8-GR.js">
 <link rel="modulepreload" crossorigin href="/hue-game/assets/BufferGeometryUtils-BoD9Vw-0.js">
-<link rel="stylesheet" crossorigin href="/hue-game/assets/index-CfjDfTXd.css">
+<link rel="stylesheet" crossorigin href="/hue-game/assets/index-CINqHy03.css">
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -40,5 +40,10 @@
  <button data-dir="right" aria-label="Quay phải" aria-keyshortcuts="D ArrowRight" title="Quay phải (D / →)">→</button>
 </div>
 <div id="status"></div>
+<div id="arrival" hidden role="region" aria-labelledby="arrival-name" aria-live="polite">
+ <div id="arrival-name"></div>
+ <button id="arrival-open" aria-haspopup="dialog">Tìm hiểu địa danh <span aria-hidden="true">→</span></button>
+ <button id="arrival-close" aria-label="Ẩn bảng địa danh">×</button>
+</div>
 <dialog><button id="close" aria-label="Đóng">×</button><section></section></dialog>
 </html>
