@@ -1,0 +1,166 @@
+{
+  "id": "cua-sap-quang-duc",
+  "name": {
+    "vi": "Cửa Sập (Cửa Quảng Đức)",
+    "en": "Cua Sap (Quang Duc Gate)",
+    "fr": "Porte Sap (Porte Quang Duc)"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa thành phía Nam của Kinh thành Huế, từng bị sập do lũ năm 1953",
+    "en": "Southern gate of the Hue Citadel, collapsed due to the 1953 flood",
+    "fr": "Porte sud de la Citadelle de Hue, effondrée lors de l'inondation de 1953"
+  },
+  "body": {
+    "vi": "Cửa Sập, còn gọi là Cửa Quảng Đức, nằm ở mặt Nam của Kinh Thành Huế, phía bên phải di tích Kỳ Đài. Cửa này chỉ lưu thông một chiều từ hướng đường Lê Duẩn vào đường 23/8. Phần cửa vòm được xây dựng vào năm 1809 dưới thời vua Gia Long, vọng lâu được xây dựng vào năm 1829 thời Minh Mạng. Trận lụt năm 1953 đã quét sập đổ hoàn toàn bộ phận vòm cửa và vọng lâu, vì thế dân chúng quen gọi là cửa Sập. Trong chiến sự năm 1968, cửa bị phá hoại nặng nề và cấm không cho ra vào. Năm 1998, cửa được phục chế lại. Trước 1945, cửa này cũng dành cho vua và hoàng gia đi, còn gọi là cửa Ngăn Trên.",
+    "en": "Cua Sap, also known as Quang Duc Gate, is located on the south face of the Hue Citadel, to the right of the Ky Dai relic. This gate allows one-way traffic from Le Duan Street into 23/8 Street. The archway was built in 1809 under King Gia Long, and the watchtower was built in 1829 during the reign of King Minh Mang. The 1953 flood completely swept away the archway and watchtower, leading locals to call it Cua Sap (Collapsed Gate). During the 1968 war, the gate was heavily damaged and closed to traffic. It was restored in 1998. Before 1945, this gate was also used by the king and the royal family, also known as the Upper Ngan Gate.",
+    "fr": "La Porte Sap, également connue sous le nom de Porte Quang Duc, est située sur la façade sud de la Citadelle de Hue, à droite du site historique Ky Dai. Cette porte permet un trafic à sens unique de la rue Le Duan vers la rue 23/8. L'arche a été construite en 1809 sous le roi Gia Long, et la tour de guet a été construite en 1829 sous le règne du roi Minh Mang. L'inondation de 1953 a complètement emporté l'arche et la tour de guet, ce qui a conduit les habitants à l'appeler Porte Sap (Porte Effondrée). Pendant la guerre de 1968, la porte a été lourdement endommagée et fermée à la circulation. Elle a été restaurée en 1998. Avant 1945, cette porte était également utilisée par le roi et la famille royale, connue sous le nom de Porte Ngan Supérieure."
+  },
+  "wow": {
+    "vi": "Cửa Quảng Đức từng là lối ra vào trang trọng dành riêng cho vua và hoàng gia, nay là chứng nhân lịch sử của thiên tai và chiến tranh.",
+    "en": "Quang Duc Gate was once a solemn entrance reserved for the king and the royal family, now a historical witness to natural disasters and war.",
+    "fr": "La Porte Quang Duc était autrefois une entrée solennelle réservée au roi et à la famille royale, témoin historique des catastrophes naturelles et de la guerre."
+  },
+  "claims": [
+    {
+      "id": "cua-sap-quang-duc-1",
+      "text_en": "Cua Sap is also known as Quang Duc Gate.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Còn gọi là cửa Quảng Đức, cửa này bị sập năm 1953 do lụt.",
+          "matchTerms": [
+            "Cửa Sập",
+            "Cửa Quảng Đức"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-sap-quang-duc-2",
+      "text_en": "The gate was built in 1809 under King Gia Long and the watchtower was built in 1829 under King Minh Mang.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phần cửa vòm được xây dựng vào năm 1809, dưới thời vua Gia Long, vọng lâu được xây dựng vào năm 1829, thời Minh Mạng.",
+          "matchTerms": [
+            "1809",
+            "Gia Long",
+            "1829",
+            "Minh Mạng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-sap-quang-duc-3",
+      "text_en": "The gate collapsed in the 1953 flood.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Trận lụt năm 1953, đã quét sập đổ hoàn toàn bộ phận vòm cửa và vọng lâu, vì thế dân chúng vẫn quen gọi là cửa Sập.",
+          "matchTerms": [
+            "1953",
+            "sập",
+            "lụt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-sap-quang-duc-4",
+      "text_en": "The gate was restored in 1998.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Năm 1998, cửa được phục chế lại.",
+          "matchTerms": [
+            "1998",
+            "phục chế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa Sập (Cửa Quảng Đức) được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu xây năm 1829 thời Minh Mạng. Năm 1953, cửa bị sập do lũ. Năm 1968, cửa bị phá hoại nặng nề trong chiến tranh. Năm 1998, cửa được phục chế lại.",
+    "en": "Cua Sap (Quang Duc Gate) was built in 1809 under King Gia Long, with the watchtower built in 1829 under King Minh Mang. In 1953, the gate collapsed due to flooding. In 1968, the gate was heavily damaged during the war. In 1998, the gate was restored.",
+    "fr": "La Porte Sap (Porte Quang Duc) a été construite en 1809 sous le roi Gia Long, avec la tour de guet construite en 1829 sous le roi Minh Mang. En 1953, la porte s'est effondrée en raison des inondations. En 1968, la porte a été lourdement endommagée pendant la guerre. En 1998, la porte a été restaurée."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Xây dựng phần cửa vòm dưới thời vua Gia Long",
+      "en": "Construction of the archway under King Gia Long",
+      "fr": "Construction de l'arche sous le roi Gia Long",
+      "claim": "cua-sap-quang-duc-2"
+    },
+    {
+      "date": "1829",
+      "vi": "Xây dựng vọng lâu dưới thời vua Minh Mạng",
+      "en": "Construction of the watchtower under King Minh Mang",
+      "fr": "Construction de la tour de guet sous le roi Minh Mang",
+      "claim": "cua-sap-quang-duc-2"
+    },
+    {
+      "date": "1953",
+      "vi": "Cửa bị sập do trận lụt lớn",
+      "en": "Gate collapsed due to a major flood",
+      "fr": "La porte s'est effondrée en raison d'une grande inondation",
+      "claim": "cua-sap-quang-duc-3"
+    },
+    {
+      "date": "1968",
+      "vi": "Cửa bị phá hoại nặng nề trong chiến sự",
+      "en": "Gate heavily damaged during the war",
+      "fr": "La porte lourdement endommagée pendant la guerre",
+      "claim": "cua-sap-quang-duc-3"
+    },
+    {
+      "date": "1998",
+      "vi": "Cửa được phục chế lại",
+      "en": "Gate restored",
+      "fr": "La porte restaurée",
+      "claim": "cua-sap-quang-duc-4"
+    }
+  ],
+  "background": {
+    "vi": "Cửa Sập là một trong 13 cửa ra vào của Kinh thành Huế. Tên gọi dân gian 'Cửa Sập' bắt nguồn từ sự kiện cửa bị sập đổ hoàn toàn do trận lụt năm 1953. Tên chính thức là Cửa Quảng Đức. Trước 1945, cửa này dành cho vua và hoàng gia, còn gọi là cửa Ngăn Trên.",
+    "en": "Cua Sap is one of the 13 gates of the Hue Citadel. The folk name 'Cua Sap' originates from the event where the gate completely collapsed due to the 1953 flood. The official name is Quang Duc Gate. Before 1945, this gate was for the king and the royal family, also known as the Upper Ngan Gate.",
+    "fr": "La Porte Sap est l'une des 13 portes de la Citadelle de Hue. Le nom populaire 'Porte Sap' provient de l'événement où la porte s'est complètement effondrée en raison de l'inondation de 1953. Le nom officiel est Porte Quang Duc. Avant 1945, cette porte était destinée au roi et à la famille royale, également connue sous le nom de Porte Ngan Supérieure."
+  }
+}

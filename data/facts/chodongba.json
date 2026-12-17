@@ -1,0 +1,118 @@
+{
+  "id": "cho-dong-ba",
+  "name": {
+    "vi": "Chợ Đông Ba",
+    "en": "Dong Ba Market",
+    "fr": "Marché Dong Ba"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Biểu tượng của đất cố đô, nơi tấp nập người mua kẻ bán quanh năm.",
+    "en": "A symbol of the ancient capital, bustling with buyers and sellers year-round.",
+    "fr": "Un symbole de l'ancienne capitale, animé d'acheteurs et de vendeurs toute l'année."
+  },
+  "body": {
+    "vi": "Hình thành từ năm 1899, chợ Đông Ba là một trong những biểu tượng của đất cố đô, vốn quanh năm tấp nập người mua kẻ bán. Chợ kéo dài từ cầu Gia Hội tới cầu Trường Tiền với hàng ngàn gian hàng. Bước vào chợ, bạn sẽ thấy không khí đầy màu sắc của một khu chợ Huế. Du khách tới đây thỏa sức tìm ăn món ngon, hoặc dạo quanh các hàng quần áo, vải, mũ nón, các loại mắm, bánh trái chỉ có ở Huế để mua đem về. Chợ bán từ 7h sáng tới chiều muộn nên du khách có thể ghé lúc nào tùy thích. Tuy nhiên sau 16h có nhiều hàng ăn vặt mở cửa hơn. Khi mua hàng có thể mặc cả.",
+    "en": "Formed in 1899, Dong Ba Market is one of the symbols of the ancient capital, bustling with buyers and sellers year-round. The market stretches from Gia Hoi Bridge to Truong Tien Bridge with thousands of stalls. Entering the market, you will see the colorful atmosphere of a Hue market. Tourists can enjoy delicious food or browse through clothing, fabric, hats, various types of fish sauce, and cakes unique to Hue to buy as souvenirs. The market operates from 7 am to late afternoon, so visitors can visit at their convenience. However, after 4 pm, more snack stalls open. Bargaining is possible when shopping.",
+    "fr": "Formé en 1899, le marché Dong Ba est l'un des symboles de l'ancienne capitale, animé d'acheteurs et de vendeurs toute l'année. Le marché s'étend du pont Gia Hoi au pont Truong Tien avec des milliers de stands. En entrant dans le marché, vous verrez l'atmosphère colorée d'un marché de Hue. Les touristes peuvent déguster des plats délicieux ou parcourir les stands de vêtements, de tissus, de chapeaux, de différentes sauces de poisson et de gâteaux uniques à Hue pour acheter des souvenirs. Le marché fonctionne de 7 heures du matin jusqu'en fin d'après-midi, les visiteurs peuvent donc venir à leur convenance. Cependant, après 16 heures, plus de stands de collations ouvrent. Le marchandage est possible lors des achats."
+  },
+  "wow": {
+    "vi": "Không khí đầy màu sắc của khu chợ Huế với hàng ngàn gian hàng, đặc sản mắm, bánh trái chỉ có ở Huế.",
+    "en": "The colorful atmosphere of the Hue market with thousands of stalls, featuring unique Hue specialties like fish sauce and cakes.",
+    "fr": "L'atmosphère colorée du marché de Hue avec des milliers de stands, proposant des spécialités uniques de Hue comme la sauce de poisson et les gâteaux."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Formed in 1899, Dong Ba Market is one of the symbols of the ancient capital.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/desktopmodules/DNNTinBai/PrintTinBai.aspx?newsid=60775095-228B-481A-BB3E-A8F200A7C809"
+      ],
+      "sources": [
+        {
+          "publisher": "khamphahue.com.vn",
+          "title": "Cẩm nang Du lịch Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Hình thành từ năm 1899, chợ Đông Ba là một trong những biểu tượng của đất cố đô",
+          "matchTerms": [
+            "1899",
+            "biểu tượng",
+            "cố đô"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The market stretches from Gia Hoi Bridge to Truong Tien Bridge with thousands of stalls.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/desktopmodules/DNNTinBai/PrintTinBai.aspx?newsid=60775095-228B-481A-BB3E-A8F200A7C809"
+      ],
+      "sources": [
+        {
+          "publisher": "khamphahue.com.vn",
+          "title": "Cẩm nang Du lịch Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Chợ kéo dài từ cầu Gia Hội tới cầu Trường Tiền với hàng ngàn gian hàng.",
+          "matchTerms": [
+            "cầu Gia Hội",
+            "cầu Trường Tiền",
+            "hàng ngàn gian hàng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "The market operates from 7 am to late afternoon, with more snack stalls opening after 4 pm.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/desktopmodules/DNNTinBai/PrintTinBai.aspx?newsid=60775095-228B-481A-BB3E-A8F200A7C809"
+      ],
+      "sources": [
+        {
+          "publisher": "khamphahue.com.vn",
+          "title": "Cẩm nang Du lịch Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Chợ bán từ 7h sáng tới chiều muộn nên du khách có thể ghé lúc nào tùy thích. Tuy nhiên sau 16h có nhiều hàng ăn vặt mở cửa hơn.",
+          "matchTerms": [
+            "7h sáng",
+            "chiều muộn",
+            "sau 16h",
+            "ăn vặt"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Hình thành từ năm 1899, chợ Đông Ba là một trong những biểu tượng của đất cố đô.",
+    "en": "Formed in 1899, Dong Ba Market is one of the symbols of the ancient capital.",
+    "fr": "Formé en 1899, le marché Dong Ba est l'un des symboles de l'ancienne capitale."
+  },
+  "milestones": [
+    {
+      "date": "1899",
+      "vi": "Chợ Đông Ba được hình thành.",
+      "en": "Dong Ba Market was formed.",
+      "fr": "Le marché Dong Ba a été formé.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Chợ Đông Ba là một trong những biểu tượng của đất cố đô Huế, vốn quanh năm tấp nập người mua kẻ bán. Chợ kéo dài từ cầu Gia Hội tới cầu Trường Tiền với hàng ngàn gian hàng, mang không khí đầy màu sắc của một khu chợ Huế truyền thống.",
+    "en": "Dong Ba Market is one of the symbols of the ancient capital of Hue, bustling with buyers and sellers year-round. The market stretches from Gia Hoi Bridge to Truong Tien Bridge with thousands of stalls, carrying the colorful atmosphere of a traditional Hue market.",
+    "fr": "Le marché Dong Ba est l'un des symboles de l'ancienne capitale de Hue, animé d'acheteurs et de vendeurs toute l'année. Le marché s'étend du pont Gia Hoi au pont Truong Tien avec des milliers de stands, portant l'atmosphère colorée d'un marché traditionnel de Hue."
+  }
+}

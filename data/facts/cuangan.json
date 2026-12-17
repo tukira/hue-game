@@ -1,0 +1,163 @@
+{
+  "id": "cua-ngan",
+  "name": {
+    "vi": "Cửa Ngăn",
+    "en": "Cua Ngan Gate",
+    "fr": "Porte Cua Ngan"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa Ngăn còn gọi là Thể Nhân Môn, dành cho vua và hoàng gia ra vào, mỗi lần vua và hoàng gia ra vào kinh thành thì triều đình cho lính ra ngăn con đường trước mặt kinh thành, không cho ai đi qua lại nên gọi là Cửa Ngăn.",
+    "en": "Cua Ngan Gate, also known as The Nhan Mon, was reserved for the king and royal family. Each time the king and royal family entered or exited the citadel, the court ordered soldiers to block the road in front of the citadel, preventing anyone from passing, hence the name Cua Ngan (Blocking Gate).",
+    "fr": "La porte Cua Ngan, également appelée The Nhan Mon, était réservée au roi et à la famille royale. Chaque fois que le roi et la famille royale entraient ou sortaient de la citadelle, la cour ordonnait aux soldats de bloquer la route devant la citadelle, empêchant quiconque de passer, d'où le nom Cua Ngan (Porte de Blocage)."
+  },
+  "body": {
+    "vi": "Cửa Ngăn còn gọi là Thể Nhân Môn, nằm phía Nam, bên trái Kỳ Đài của Kinh Thành, lưu thông một chiều từ đường 23/8 ra đường Lê Duẩn. Phần vòm cửa được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu bên trên được xây dựng vào năm 1829 dưới thời vua Minh Mạng. Lúc đầu có tên là Thể Nguyên, sau khi xây vọng lâu thì cải thành Thể Nhân. Nhân dân quen gọi là cửa Ngăn Dưới để phân biệt với cửa thành Quảng Đức là cửa Ngăn Trên.",
+    "en": "Cua Ngan Gate, also known as The Nhan Mon, is located in the south, to the left of Ky Dai of the Citadel, with one-way traffic from 23/8 Street to Le Duan Street. The archway was built in 1809 during the reign of King Gia Long, and the watchtower above was built in 1829 during the reign of King Minh Mang. Initially named The Nguyen, it was renamed The Nhan after the watchtower was built. Locals commonly call it Cua Ngan Duoi (Lower Blocking Gate) to distinguish it from Quang Duc Gate, which is called Cua Ngan Tren (Upper Blocking Gate).",
+    "fr": "La porte Cua Ngan, également appelée The Nhan Mon, est située au sud, à gauche de Ky Dai de la Citadelle, avec un trafic à sens unique de la rue 23/8 à la rue Le Duan. L'arche a été construite en 1809 sous le règne du roi Gia Long, et la tour de guet au-dessus a été construite en 1829 sous le règne du roi Minh Mang. Initialement nommée The Nguyen, elle a été renommée The Nhan après la construction de la tour de guet. Les habitants l'appellent couramment Cua Ngan Duoi (Porte de Blocage Inférieure) pour la distinguer de la porte Quang Duc, appelée Cua Ngan Tren (Porte de Blocage Supérieure)."
+  },
+  "wow": {
+    "vi": "Cửa Ngăn là một trong những cửa thành đẹp nhất ở Huế, mang đậm dấu ấn kiến trúc quân sự Vauban kết hợp với triết lý phương Đông.",
+    "en": "Cua Ngan Gate is one of the most beautiful citadel gates in Hue, bearing the strong imprint of Vauban military architecture combined with Eastern philosophy.",
+    "fr": "La porte Cua Ngan est l'une des plus belles portes de la citadelle à Hue, portant la forte empreinte de l'architecture militaire Vauban combinée à la philosophie orientale."
+  },
+  "claims": [
+    {
+      "id": "cua-ngan-1",
+      "text_en": "Cua Ngan Gate is also known as The Nhan Mon.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cửa Ngăn còn gọi là Thể Nhân Môn, dành cho vua và hoàng gia ra vào...",
+          "matchTerms": [
+            "Cửa Ngăn",
+            "Thể Nhân Môn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-ngan-2",
+      "text_en": "The archway of Cua Ngan Gate was built in 1809 during the reign of King Gia Long.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phần vòm cửa được xây dựng năm 1809 dưới thời vua Gia Long...",
+          "matchTerms": [
+            "1809",
+            "Gia Long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-ngan-3",
+      "text_en": "The watchtower above Cua Ngan Gate was built in 1829 during the reign of King Minh Mang.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "vọng lâu bên trên được xây dựng vào năm 1829 dưới thời vua Minh Mạng.",
+          "matchTerms": [
+            "1829",
+            "Minh Mạng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-ngan-4",
+      "text_en": "Cua Ngan Gate was initially named The Nguyen before being renamed The Nhan.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Lúc đầu có tên là Thể Nguyên, sau khi xây vọng lâu thì cải thành Thể Nhân.",
+          "matchTerms": [
+            "Thể Nguyên",
+            "Thể Nhân"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-ngan-5",
+      "text_en": "Locals call Cua Ngan Gate 'Cua Ngan Duoi' to distinguish it from Quang Duc Gate, known as 'Cua Ngan Tren'.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Nhân dân quen gọi là cửa Ngăn Dưới để phân biệt với cửa thành Quảng Đức là cửa Ngăn Trên.",
+          "matchTerms": [
+            "cửa Ngăn Dưới",
+            "cửa Ngăn Trên"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa Ngăn còn gọi là Thể Nhân Môn, dành cho vua và hoàng gia ra vào, mỗi lần vua và hoàng gia ra vào kinh thành thì triều đình cho lính ra ngăn con đường trước mặt kinh thành, không cho ai đi qua lại nên gọi là Cửa Ngăn. Phần vòm cửa được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu bên trên được xây dựng vào năm 1829 dưới thời vua Minh Mạng. Lúc đầu có tên là Thể Nguyên, sau khi xây vọng lâu thì cải thành Thể Nhân. Nhân dân quen gọi là cửa Ngăn Dưới để phân biệt với cửa thành Quảng Đức là cửa Ngăn Trên.",
+    "en": "Cua Ngan Gate, also known as The Nhan Mon, was reserved for the king and royal family. Each time the king and royal family entered or exited the citadel, the court ordered soldiers to block the road in front of the citadel, preventing anyone from passing, hence the name Cua Ngan (Blocking Gate). The archway was built in 1809 during the reign of King Gia Long, and the watchtower above was built in 1829 during the reign of King Minh Mang. Initially named The Nguyen, it was renamed The Nhan after the watchtower was built. Locals commonly call it Cua Ngan Duoi (Lower Blocking Gate) to distinguish it from Quang Duc Gate, which is called Cua Ngan Tren (Upper Blocking Gate).",
+    "fr": "La porte Cua Ngan, également appelée The Nhan Mon, était réservée au roi et à la famille royale. Chaque fois que le roi et la famille royale entraient ou sortaient de la citadelle, la cour ordonnait aux soldats de bloquer la route devant la citadelle, empêchant quiconque de passer, d'où le nom Cua Ngan (Porte de Blocage). L'arche a été construite en 1809 sous le règne du roi Gia Long, et la tour de guet au-dessus a été construite en 1829 sous le règne du roi Minh Mang. Initialement nommée The Nguyen, elle a été renommée The Nhan après la construction de la tour de guet. Les habitants l'appellent couramment Cua Ngan Duoi (Porte de Blocage Inférieure) pour la distinguer de la porte Quang Duc, appelée Cua Ngan Tren (Porte de Blocage Supérieure)."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Phần vòm cửa được xây dựng dưới thời vua Gia Long.",
+      "en": "The archway was built during the reign of King Gia Long.",
+      "fr": "L'arche a été construite sous le règne du roi Gia Long.",
+      "claim": "cua-ngan-2"
+    },
+    {
+      "date": "1829",
+      "vi": "Vọng lâu bên trên được xây dựng dưới thời vua Minh Mạng.",
+      "en": "The watchtower above was built during the reign of King Minh Mang.",
+      "fr": "La tour de guet au-dessus a été construite sous le règne du roi Minh Mang.",
+      "claim": "cua-ngan-3"
+    }
+  ],
+  "background": {
+    "vi": "Cửa Ngăn là một trong 13 cửa ra vào của Kinh thành Huế, nằm phía Nam, bên trái Kỳ Đài. Đây là cửa dành riêng cho vua và hoàng gia, mang ý nghĩa phòng vệ và nghi lễ cao.",
+    "en": "Cua Ngan Gate is one of the 13 gates of the Hue Citadel, located in the south, to the left of Ky Dai. This gate was reserved for the king and royal family, carrying high defensive and ceremonial significance.",
+    "fr": "La porte Cua Ngan est l'une des 13 portes de la Citadelle de Hue, située au sud, à gauche de Ky Dai. Cette porte était réservée au roi et à la famille royale, portant une grande signification défensive et cérémonielle."
+  }
+}

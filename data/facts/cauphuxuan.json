@@ -1,0 +1,163 @@
+{
+  "id": "cauphuxuan",
+  "name": {
+    "vi": "Cầu Phú Xuân",
+    "en": "Phu Xuan Bridge",
+    "fr": "Pont Phu Xuan"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5908,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cây cầu bê tông cốt thép bắc qua sông Hương, nối liền trung tâm thành phố Huế với quốc lộ 1A.",
+    "en": "A reinforced concrete bridge crossing the Huong River, connecting the center of Hue city with National Highway 1A.",
+    "fr": "Un pont en béton armé traversant la rivière Huong, reliant le centre de la ville de Hué à la route nationale 1A."
+  },
+  "body": {
+    "vi": "Cầu Phú Xuân, còn được gọi là cầu Mới, là một cây cầu bê tông cốt thép bắc qua sông Hương thuộc tuyến đường Quốc lộ 1 cũ, nối phường Phú Xuân với phường Thuận Hóa, thành phố Huế. Cầu được xây dựng từ năm 1968 (ban đầu là cầu phao) và hoàn thành cầu kiên cố vào năm 1971, ban đầu mang tên cầu Sông Hương, sau đổi thành cầu Phú Xuân năm 1975. Cầu dài 374,65 mét, rộng 17 mét, lòng cầu rộng 12 mét, tải trọng 18 tấn. Cầu có vai trò huyết mạch trong giao thông vận tải đường bộ của thành phố Huế.",
+    "en": "Phu Xuan Bridge, also known as the New Bridge, is a reinforced concrete bridge crossing the Huong River on the old National Highway 1 route, connecting Phu Xuan Ward with Thuan Hoa Ward in Hue City. Construction began in 1968 (initially as a pontoon bridge) and the permanent bridge was completed in 1971. Originally named Song Huong Bridge, it was renamed Phu Xuan Bridge in 1975. The bridge is 374.65 meters long, 17 meters wide, with a 12-meter roadway and an 18-ton load capacity. It plays a vital role in the road transport of Hue City.",
+    "fr": "Le pont Phu Xuan, également appelé le Nouveau Pont, est un pont en béton armé traversant la rivière Huong sur l'ancienne route nationale 1, reliant le quartier Phu Xuan au quartier Thuan Hoa dans la ville de Hué. La construction a commencé en 1968 (initialement comme un ponton) et le pont permanent a été achevé en 1971. Initialement nommé pont Song Huong, il a été renommé pont Phu Xuan en 1975. Le pont mesure 374,65 mètres de long, 17 mètres de large, avec une chaussée de 12 mètres et une capacité de charge de 18 tonnes. Il joue un rôle vital dans le transport routier de la ville de Hué."
+  },
+  "wow": {
+    "vi": "Cầu Phú Xuân là chứng nhân lịch sử của sự phát triển giao thông Huế sau năm 1975, từng là cầu phao phục vụ chiến tranh trước khi trở thành cầu kiên cố huyết mạch.",
+    "en": "Phu Xuan Bridge is a historical witness to Hue's transport development after 1975, serving as a pontoon bridge during the war before becoming a vital permanent bridge.",
+    "fr": "Le pont Phu Xuan est un témoin historique du développement des transports de Hué après 1975, ayant servi de ponton pendant la guerre avant de devenir un pont permanent vital."
+  },
+  "claims": [
+    {
+      "id": "cauphuxuan_claim_1",
+      "text_en": "Phu Xuan Bridge is a reinforced concrete bridge crossing the Huong River in Hue, Vietnam.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Ph%C3%BA_Xu%C3%A2n"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Cầu Phú Xuân",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu Phú Xuân hay cầu Mới là một cây cầu bắc qua sông Hương thuộc tuyến đường Quốc lộ 1 cũ nối phường Phú Xuân với phường Thuận Hóa thuộc thành phố Huế, Việt Nam. Cầu được xây dựng bằng bê tông cốt thép.",
+          "matchTerms": [
+            "Cầu Phú Xuân",
+            "bê tông cốt thép",
+            "sông Hương",
+            "Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cauphuxuan_claim_2",
+      "text_en": "The bridge was originally a pontoon bridge established in 1968 after the destruction of Truong Tien Bridge, and the permanent bridge was completed in 1971.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Ph%C3%BA_Xu%C3%A2n"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Cầu Phú Xuân",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Vào năm Mậu Thân (1968), sau khi cầu Trường Tiền bị đặt mìn đánh sập, người ta đã thiết lập một cầu phao ở vị trí cầu Phú Xuân hiện nay... Từ 1971 đến nay, cầu Phú Xuân được tu bổ nhiều lần.",
+          "matchTerms": [
+            "1968",
+            "cầu phao",
+            "1971",
+            "cầu Trường Tiền"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cauphuxuan_claim_3",
+      "text_en": "Phu Xuan Bridge is 374.65 meters long, 17 meters wide, with a 12-meter roadway and an 18-ton load capacity.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Ph%C3%BA_Xu%C3%A2n"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Cầu Phú Xuân",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu dài 374,65 mét, rộng 17 mét, riêng lòng cầu rộng 12 mét; tải trọng của cầu là 18 tấn.",
+          "matchTerms": [
+            "374,65 mét",
+            "17 mét",
+            "12 mét",
+            "18 tấn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cauphuxuan_claim_4",
+      "text_en": "The bridge was originally named Song Huong Bridge and was renamed Phu Xuan Bridge in 1975.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Ph%C3%BA_Xu%C3%A2n"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Cầu Phú Xuân",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Lúc mới xây xong (1971), cầu được đặt tên theo tên dòng sông mà nó bắc qua, cầu Sông Hương. Sau năm 1975, nó được chính quyền Cộng hoà xã hội chủ nghĩa Việt Nam đổi tên là cầu Phú Xuân.",
+          "matchTerms": [
+            "cầu Sông Hương",
+            "1975",
+            "cầu Phú Xuân"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-09",
+    "vi": "Trích xuất thông tin từ Wikipedia tiếng Việt về Cầu Phú Xuân.",
+    "en": "Extracted information from Vietnamese Wikipedia about Phu Xuan Bridge.",
+    "fr": "Informations extraites de Wikipédia vietnamienne sur le pont Phu Xuan."
+  },
+  "milestones": [
+    {
+      "date": "1968",
+      "vi": "Thiết lập cầu phao tại vị trí cầu Phú Xuân hiện nay sau khi cầu Trường Tiền bị đánh sập.",
+      "en": "Pontoon bridge established at the current Phu Xuan Bridge location after Truong Tien Bridge was destroyed.",
+      "fr": "Ponton établi à l'emplacement actuel du pont Phu Xuan après la destruction du pont Truong Tien.",
+      "claim": "cauphuxuan_claim_2"
+    },
+    {
+      "date": "1971",
+      "vi": "Hoàn thành xây dựng cầu kiên cố bê tông cốt thép, ban đầu đặt tên là cầu Sông Hương.",
+      "en": "Completion of the permanent reinforced concrete bridge, initially named Song Huong Bridge.",
+      "fr": "Achèvement du pont permanent en béton armé, initialement nommé pont Song Huong.",
+      "claim": "cauphuxuan_claim_2"
+    },
+    {
+      "date": "1975",
+      "vi": "Đổi tên cầu từ cầu Sông Hương thành cầu Phú Xuân.",
+      "en": "Bridge renamed from Song Huong Bridge to Phu Xuan Bridge.",
+      "fr": "Le pont a été renommé du pont Song Huong au pont Phu Xuan.",
+      "claim": "cauphuxuan_claim_4"
+    },
+    {
+      "date": "1998",
+      "vi": "Lần tu bổ lớn gần đây nhất được ghi nhận.",
+      "en": "The most recent major renovation recorded.",
+      "fr": "La dernière grande rénovation enregistrée.",
+      "claim": "cauphuxuan_claim_2"
+    }
+  ],
+  "background": {
+    "vi": "Cầu Phú Xuân nằm trên tuyến Quốc lộ 1 cũ, nối liền hai bờ sông Hương, đóng vai trò huyết mạch trong giao thông vận tải của thành phố Huế. Cầu được xây dựng để thay thế cầu phao tạm thời sau chiến tranh và phục vụ nhu cầu phát triển đô thị.",
+    "en": "Phu Xuan Bridge is located on the old National Highway 1, connecting the two banks of the Huong River, playing a vital role in the transport of Hue City. The bridge was built to replace a temporary pontoon bridge after the war and to serve urban development needs.",
+    "fr": "Le pont Phu Xuan est situé sur l'ancienne route nationale 1, reliant les deux rives de la rivière Huong, jouant un rôle vital dans le transport de la ville de Hué. Le pont a été construit pour remplacer un ponton temporaire après la guerre et pour répondre aux besoins de développement urbain."
+  }
+}

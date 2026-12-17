@@ -1,0 +1,137 @@
+{
+  "id": "cuu-vi-than-cong",
+  "name": {
+    "vi": "Cửu vị thần công",
+    "en": "Nine Divine Cannons",
+    "fr": "Neuf Canons Divins"
+  },
+  "coords": {
+    "lat": 16.4686,
+    "lon": 107.5858,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "9 khẩu thần công lớn nhất Việt Nam, Bảo vật Quốc gia",
+    "en": "Largest cannons in Vietnam, National Treasure",
+    "fr": "Les plus grands canons du Vietnam, Trésor National"
+  },
+  "body": {
+    "vi": "Cửu vị thần công là tên gọi của 9 khẩu thần công thời nhà Nguyễn, được các nghệ nhân Huế đúc năm 1803 (năm Gia Long thứ 2). Đây là những khẩu súng lớn nhất của Việt Nam và là một trong những tác phẩm nghệ thuật bằng đồng có giá trị cao. Ban đầu, chúng được đặt dưới chân Hoàng Thành, trước cửa Ngọ Môn. Năm 1917, dưới thời vua Khải Định, chúng được chuyển đến vị trí hiện nay tại Kỳ Đài. Năm 2012, Cửu vị thần công được công nhận là Bảo vật quốc gia của Việt Nam. Các khẩu súng được đặt tên theo bốn mùa (Xuân, Hạ, Thu, Đông) và ngũ hành (Kim, Mộc, Thủy, Hỏa, Thổ). Chúng chưa bao giờ được dùng trong trận mạc mà chỉ dùng để bắn súng lệnh trong các nghi lễ cung đình.",
+    "en": "The Nine Divine Cannons are nine cannons from the Nguyen Dynasty, cast by artisans in Hue in 1803 (the 2nd year of Gia Long). They are the largest cannons in Vietnam and one of the most valuable bronze artworks. Initially placed at the foot of the Imperial City, in front of the Ngo Mon Gate, they were moved to their current location at the Ky Dai (Flag Tower) in 1917 during the reign of Emperor Khai Dinh. In 2012, they were recognized as a National Treasure of Vietnam. The cannons are named after the four seasons (Spring, Summer, Autumn, Winter) and the five elements (Metal, Wood, Water, Fire, Earth). They were never used in battle but only for ceremonial shots during court rituals.",
+    "fr": "Les Neuf Canons Divins sont neuf canons de la dynastie Nguyen, fondus par des artisans à Hué en 1803 (2e année de Gia Long). Ce sont les plus grands canons du Vietnam et l'une des œuvres d'art en bronze les plus précieuses. Initialement placés au pied de la Cité Impériale, devant la porte Ngo Mon, ils ont été déplacés vers leur emplacement actuel au Ky Dai (Tour drapeau) en 1917 sous le règne de l'empereur Khai Dinh. En 2012, ils ont été reconnus comme Trésor National du Vietnam. Les canons sont nommés d'après les quatre saisons (Printemps, Été, Automne, Hiver) et les cinq éléments (Métal, Bois, Eau, Feu, Terre). Ils n'ont jamais été utilisés au combat mais uniquement pour des tirs cérémoniels lors des rituels de la cour."
+  },
+  "wow": {
+    "vi": "9 khẩu súng đồng lớn nhất Việt Nam, nặng hơn 10 tấn mỗi khẩu, được đúc từ đồng thu thập sau khi đánh bại nhà Tây Sơn.",
+    "en": "9 largest bronze cannons in Vietnam, weighing over 10 tons each, cast from bronze collected after defeating the Tay Son dynasty.",
+    "fr": "9 plus grands canons en bronze du Vietnam, pesant plus de 10 tonnes chacun, fondus à partir du bronze collecté après la défaite de la dynastie Tay Son."
+  },
+  "claims": [
+    {
+      "id": "1",
+      "text_en": "Cast in 1803 by Nguyen Dynasty artisans.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Cuu-Vi-Than-cong.html/pid/13265/cid/324"
+      ],
+      "sources": [
+        {
+          "publisher": "KhamphaHue",
+          "title": "Cửu vị thần công",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cửu vị thần công là tên gọi 9 khẩu thần công thời nhà Nguyễn được các nghệ nhân Huế đúc năm Gia Long thứ hai (1803).",
+          "matchTerms": [
+            "Cửu vị thần công",
+            "1803",
+            "Gia Long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "text_en": "Recognized as a National Treasure of Vietnam in 2012.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Cuu-Vi-Than-cong.html/pid/13265/cid/324"
+      ],
+      "sources": [
+        {
+          "publisher": "KhamphaHue",
+          "title": "Cửu vị thần công",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Năm 2012, Cửu vị thần công được công nhận là Bảo vật quốc gia của Việt Nam.",
+          "matchTerms": [
+            "2012",
+            "Bảo vật quốc gia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "text_en": "Moved to Ky Dai in 1917 during the reign of Emperor Khai Dinh.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Cuu-Vi-Than-cong.html/pid/13265/cid/324"
+      ],
+      "sources": [
+        {
+          "publisher": "KhamphaHue",
+          "title": "Cửu vị thần công",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Đến năm 1917 đời vua Khải Định, các cỗ súng này được chuyển ra vị trí Kỳ đài như ngày nay.",
+          "matchTerms": [
+            "1917",
+            "Khải Định",
+            "Kỳ đài"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất từ trang web KhamphaHue về Cửu vị thần công.",
+    "en": "Extracted from KhamphaHue website about Nine Divine Cannons.",
+    "fr": "Extrait du site web KhamphaHue sur les Neuf Canons Divins."
+  },
+  "milestones": [
+    {
+      "date": "1803",
+      "vi": "Bắt đầu đúc 9 khẩu thần công.",
+      "en": "Started casting 9 cannons.",
+      "fr": "Début de la fonte des 9 canons.",
+      "claim": "1"
+    },
+    {
+      "date": "1804",
+      "vi": "Hoàn thành đúc 9 khẩu thần công.",
+      "en": "Completed casting 9 cannons.",
+      "fr": "Fin de la fonte des 9 canons.",
+      "claim": "1"
+    },
+    {
+      "date": "1917",
+      "vi": "Chuyển đến Kỳ Đài.",
+      "en": "Moved to Ky Dai.",
+      "fr": "Déplacés au Ky Dai.",
+      "claim": "3"
+    },
+    {
+      "date": "2012",
+      "vi": "Được công nhận là Bảo vật Quốc gia.",
+      "en": "Recognized as National Treasure.",
+      "fr": "Reconnu comme Trésor National.",
+      "claim": "2"
+    }
+  ],
+  "background": {
+    "vi": "Sau khi đánh bại nhà Tây Sơn, vua Gia Long ra lệnh thu thập tất cả các binh khí và vật dụng bằng đồng để đúc thành 9 khẩu thần công làm vật chứng cho chiến thắng. Chúng được đặt tên theo bốn mùa và ngũ hành.",
+    "en": "After defeating the Tay Son dynasty, King Gia Long ordered the collection of all bronze weapons and utensils to cast 9 cannons as evidence of victory. They were named after the four seasons and five elements.",
+    "fr": "Après avoir vaincu la dynastie Tay Son, le roi Gia Long a ordonné la collecte de toutes les armes et ustensiles en bronze pour fondre 9 canons comme preuve de victoire. Ils ont été nommés d'après les quatre saisons et les cinq éléments."
+  }
+}

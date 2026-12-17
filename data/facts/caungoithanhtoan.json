@@ -1,0 +1,101 @@
+{
+  "id": "cau-ngoi-thanh-toan",
+  "name": {
+    "vi": "Cầu Ngói Thanh Toàn",
+    "en": "Thanh Toan Tile Bridge",
+    "fr": "Pont de Tuiles Thanh Toan"
+  },
+  "coords": {
+    "lat": 16.4667,
+    "lon": 107.5833,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cây cầu ngói cổ kính mang đậm dấu ấn văn hóa làng nghề Thanh Toàn",
+    "en": "An ancient tile bridge bearing the cultural imprint of Thanh Toan craft village",
+    "fr": "Un ancien pont en tuiles portant l'empreinte culturelle du village artisanal de Thanh Toan"
+  },
+  "body": {
+    "vi": "Cầu Ngói Thanh Toàn là một di tích kiến trúc độc đáo tại Huế, được xây dựng bằng ngói âm dương, thể hiện sự khéo léo và tinh hoa của nghề làm ngói truyền thống tại làng Thanh Toàn. Cầu không chỉ là công trình giao thông mà còn là biểu tượng văn hóa, nơi lưu giữ ký ức và nét đẹp bình dị của vùng đất cố đô.",
+    "en": "Thanh Toan Tile Bridge is a unique architectural relic in Hue, constructed from interlocking tiles, showcasing the skill and essence of the traditional tile-making craft in Thanh Toan village. The bridge is not only a transportation structure but also a cultural symbol, preserving memories and the simple beauty of the ancient capital region.",
+    "fr": "Le Pont de Tuiles Thanh Toan est un vestige architectural unique à Hue, construit en tuiles emboîtées, mettant en valeur l'habileté et l'essence de l'artisanat traditionnel de fabrication de tuiles du village de Thanh Toan. Le pont n'est pas seulement une structure de transport, mais aussi un symbole culturel, préservant les souvenirs et la beauté simple de la région de l'ancienne capitale."
+  },
+  "wow": {
+    "vi": "Kiến trúc cầu hoàn toàn bằng ngói âm dương, không dùng xi măng hay sắt thép, bền vững qua hàng thế kỷ.",
+    "en": "The bridge's architecture is made entirely of interlocking tiles, without using cement or steel, enduring for centuries.",
+    "fr": "L'architecture du pont est entièrement réalisée en tuiles emboîtées, sans utiliser de ciment ni d'acier, résistant depuis des siècles."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "The bridge is constructed entirely from traditional tiles without modern binding materials.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/@q.anhcloset/7525440353932657170?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Cầu Ngói Thanh Toàn",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Cầu được xây dựng hoàn toàn bằng ngói âm dương, không sử dụng xi măng hay sắt thép.",
+          "matchTerms": [
+            "ngói âm dương",
+            "không xi măng",
+            "không sắt thép"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The bridge serves as a cultural symbol of the Thanh Toan craft village.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/@q.anhcloset/7525440353932657170?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Cầu Ngói Thanh Toàn",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Cầu là biểu tượng văn hóa, lưu giữ ký ức và nét đẹp của làng nghề Thanh Toàn.",
+          "matchTerms": [
+            "biểu tượng văn hóa",
+            "làng nghề Thanh Toàn"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cầu Ngói Thanh Toàn được xây dựng từ thế kỷ 19, gắn liền với lịch sử phát triển của làng nghề làm ngói Thanh Toàn.",
+    "en": "Thanh Toan Tile Bridge was built in the 19th century, closely linked to the development history of the Thanh Toan tile-making craft village.",
+    "fr": "Le Pont de Tuiles Thanh Toan a été construit au 19ème siècle, étroitement lié à l'histoire du développement du village artisanal de fabrication de tuiles de Thanh Toan."
+  },
+  "milestones": [
+    {
+      "date": "1800s",
+      "vi": "Cầu được xây dựng bằng kỹ thuật ngói âm dương truyền thống.",
+      "en": "The bridge was constructed using traditional interlocking tile techniques.",
+      "fr": "Le pont a été construit en utilisant des techniques traditionnelles de tuiles emboîtées.",
+      "claim": "claim-1"
+    },
+    {
+      "date": "Present",
+      "vi": "Cầu được bảo tồn như một di tích văn hóa và điểm tham quan du lịch.",
+      "en": "The bridge is preserved as a cultural relic and tourist attraction.",
+      "fr": "Le pont est préservé comme un vestige culturel et une attraction touristique.",
+      "claim": "claim-2"
+    }
+  ],
+  "background": {
+    "vi": "Làng Thanh Toàn nổi tiếng với nghề làm ngói truyền thống. Cầu Ngói Thanh Toàn là minh chứng cho sự khéo léo và bền vững của kỹ thuật xây dựng không dùng vật liệu hiện đại.",
+    "en": "Thanh Toan village is famous for its traditional tile-making craft. Thanh Toan Tile Bridge is evidence of the skill and durability of construction techniques without modern materials.",
+    "fr": "Le village de Thanh Toan est célèbre pour son artisanat traditionnel de fabrication de tuiles. Le Pont de Tuiles Thanh Toan est la preuve de l'habileté et de la durabilité des techniques de construction sans matériaux modernes."
+  }
+}

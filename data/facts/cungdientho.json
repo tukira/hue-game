@@ -1,0 +1,170 @@
+{
+  "id": "cung-dien-tho",
+  "name": {
+    "vi": "Cung Diên Thọ",
+    "en": "Dien Tho Palace",
+    "fr": "Palais Dien Tho"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cung điện dành cho Hoàng Thái hậu",
+    "en": "Palace for the Empress Dowager",
+    "fr": "Palais pour l'Impératrice douairière"
+  },
+  "body": {
+    "vi": "Cung Diên Thọ là một hệ thống kiến trúc cung điện quy mô nhất còn lại tại cố đô Huế. Cung Diên Thọ gồm có hơn 10 tòa nhà được bố trí trong khuôn viên tường thành bao bọc hình chữ nhật rộng khoảng 100m, dài gần 150m. Tòa nhà chính nằm giữa dành làm nơi mẹ vua nghỉ và tiếp khách. Ở đây chỉ còn cung Diên Thọ, Điện Thọ Ninh, Tạ Trường Du, Am Phước Thọ và lầu Tịnh Minh. Cung Diên Thọ được xây từ năm 1804 và qua nhiều lần đổi tên.",
+    "en": "Dien Tho Palace is the largest remaining palace architectural system in the ancient capital of Hue. Dien Tho Palace consists of more than 10 buildings arranged in a rectangular walled compound about 100m wide and nearly 150m long. The main building in the center is used as a place for the king's mother to rest and receive guests. Here only Dien Tho Palace, Thoi Ninh Palace, Ta Truong Du, Phuoc Tho Am and Tinh Minh Tower remain. Dien Tho Palace was built from 1804 and has been renamed many times.",
+    "fr": "Le palais Dien Tho est le plus grand système architectural de palais encore existant dans l'ancienne capitale de Hue. Le palais Dien Tho comprend plus de 10 bâtiments disposés dans une enceinte rectangulaire d'environ 100 m de large et près de 150 m de long. Le bâtiment principal au centre sert de lieu de repos et de réception pour la mère du roi. Il ne reste ici que le palais Dien Tho, le palais Thoi Ninh, Ta Truong Du, Am Phuoc Tho et la tour Tinh Minh. Le palais Dien Tho a été construit à partir de 1804 et a été renommé à plusieurs reprises."
+  },
+  "wow": {
+    "vi": "Cung Diên Thọ là nơi ở của Hoàng Thái hậu, mẹ của vua. Đây là một trong những công trình kiến trúc quan trọng nhất trong Hoàng thành Huế.",
+    "en": "Dien Tho Palace is the residence of the Empress Dowager, the king's mother. It is one of the most important architectural works in the Hue Imperial City.",
+    "fr": "Le palais Dien Tho est la résidence de l'Impératrice douairière, la mère du roi. C'est l'une des œuvres architecturales les plus importantes de la Cité impériale de Hue."
+  },
+  "claims": [
+    {
+      "id": "cung-dien-tho-1",
+      "text_en": "Dien Tho Palace is the largest remaining palace architectural system in the ancient capital of Hue.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cung Diên Thọ là một hệ thống kiến trúc cung điện quy mô nhất còn lại tại cố đô.",
+          "matchTerms": [
+            "Cung Diên Thọ",
+            "quy mô nhất",
+            "cố đô"
+          ]
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cung Diên Thọ gồm có hơn 10 tòa nhà được bố trí trong khuôn viên tường thành bao bọc hình chữ nhật rộng khoảng 100m, dài gần 150m.",
+          "matchTerms": [
+            "Cung Diên Thọ",
+            "10 tòa nhà",
+            "100m",
+            "150m"
+          ]
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Tòa nhà chính nằm giữa dành làm nơi mẹ vua nghỉ và tiếp khách.",
+          "matchTerms": [
+            "Tòa nhà chính",
+            "mẹ vua",
+            "tiếp khách"
+          ]
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ở đây chỉ còn cung Diên Thọ, Điện Thọ Ninh, Tạ Trường Du, Am Phước Thọ và lầu Tịnh Minh.",
+          "matchTerms": [
+            "Điện Thọ Ninh",
+            "Tạ Trường Du",
+            "Am Phước Thọ",
+            "lầu Tịnh Minh"
+          ]
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cung Diên Thọ được xây từ năm 1804 và qua nhiều lần đổi tên.",
+          "matchTerms": [
+            "1804",
+            "đổi tên"
+          ]
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cung Diên Thọ và cung Trường Sanh là nơi ở của Hoàng Thái Hậu và Thái Hoàng Thái hậu.",
+          "matchTerms": [
+            "Hoàng Thái Hậu",
+            "Thái Hoàng Thái hậu"
+          ]
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Khu vực dành cho bà nội và mẹ vua (phía sau, bên phải), gồm hệ thống Trường Sanh cung (dành cho các Thái hoàng thái hậu) và Diên Thọ cung (dành cho các Hoàng thái hậu).",
+          "matchTerms": [
+            "bà nội",
+            "mẹ vua",
+            "Hoàng thái hậu"
+          ]
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Trung tâm đã phối hợp với nhiều tổ chức quốc tế, cũng như các nhà nghiên cứu, khảo cổ học tiến hành nghiên cứu và trùng tu một số công trình kiến trúc quy mô, có tính chất phức tạp cao như: Thế Tổ Miếu, Hiển Lâm các, cung Diên Thọ, cung Trường Sanh, Ngọ môn, Kỳ đài...",
+          "matchTerms": [
+            "trùng tu",
+            "cung Diên Thọ"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cung Diên Thọ được xây từ năm 1804 và qua nhiều lần đổi tên. Cung Diên Thọ là nơi ở của Hoàng Thái hậu, mẹ của vua. Đây là một trong những công trình kiến trúc quan trọng nhất trong Hoàng thành Huế.",
+    "en": "Dien Tho Palace was built from 1804 and has been renamed many times. Dien Tho Palace is the residence of the Empress Dowager, the king's mother. It is one of the most important architectural works in the Hue Imperial City.",
+    "fr": "Le palais Dien Tho a été construit à partir de 1804 et a été renommé à plusieurs reprises. Le palais Dien Tho est la résidence de l'Impératrice douairière, la mère du roi. C'est l'une des œuvres architecturales les plus importantes de la Cité impériale de Hue."
+  },
+  "milestones": [
+    {
+      "date": "1804",
+      "vi": "Cung Diên Thọ được xây dựng.",
+      "en": "Dien Tho Palace was built.",
+      "fr": "Le palais Dien Tho a été construit.",
+      "claim": "Cung Diên Thọ được xây từ năm 1804 và qua nhiều lần đổi tên."
+    },
+    {
+      "date": "2026-12-06",
+      "vi": "Cung Diên Thọ được trùng tu.",
+      "en": "Dien Tho Palace was restored.",
+      "fr": "Le palais Dien Tho a été restauré.",
+      "claim": "Trung tâm đã phối hợp với nhiều tổ chức quốc tế, cũng như các nhà nghiên cứu, khảo cổ học tiến hành nghiên cứu và trùng tu một số công trình kiến trúc quy mô, có tính chất phức tạp cao như: Thế Tổ Miếu, Hiển Lâm các, cung Diên Thọ, cung Trường Sanh, Ngọ môn, Kỳ đài..."
+    }
+  ],
+  "background": {
+    "vi": "Cung Diên Thọ là một hệ thống kiến trúc cung điện quy mô nhất còn lại tại cố đô Huế. Cung Diên Thọ gồm có hơn 10 tòa nhà được bố trí trong khuôn viên tường thành bao bọc hình chữ nhật rộng khoảng 100m, dài gần 150m. Tòa nhà chính nằm giữa dành làm nơi mẹ vua nghỉ và tiếp khách. Ở đây chỉ còn cung Diên Thọ, Điện Thọ Ninh, Tạ Trường Du, Am Phước Thọ và lầu Tịnh Minh. Cung Diên Thọ được xây từ năm 1804 và qua nhiều lần đổi tên.",
+    "en": "Dien Tho Palace is the largest remaining palace architectural system in the ancient capital of Hue. Dien Tho Palace consists of more than 10 buildings arranged in a rectangular walled compound about 100m wide and nearly 150m long. The main building in the center is used as a place for the king's mother to rest and receive guests. Here only Dien Tho Palace, Thoi Ninh Palace, Ta Truong Du, Phuoc Tho Am and Tinh Minh Tower remain. Dien Tho Palace was built from 1804 and has been renamed many times.",
+    "fr": "Le palais Dien Tho est le plus grand système architectural de palais encore existant dans l'ancienne capitale de Hue. Le palais Dien Tho comprend plus de 10 bâtiments disposés dans une enceinte rectangulaire d'environ 100 m de large et près de 150 m de long. Le bâtiment principal au centre sert de lieu de repos et de réception pour la mère du roi. Il ne reste ici que le palais Dien Tho, le palais Thoi Ninh, Ta Truong Du, Am Phuoc Tho et la tour Tinh Minh. Le palais Dien Tho a été construit à partir de 1804 et a été renommé à plusieurs reprises."
+  }
+}

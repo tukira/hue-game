@@ -1,0 +1,126 @@
+{
+  "id": "cau-truong-tien",
+  "name": {
+    "vi": "Cầu Trường Tiền",
+    "en": "Truong Tien Bridge",
+    "fr": "Pont Truong Tien"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Tuyệt tác văn học của thành phố Huế",
+    "en": "A literary masterpiece of Hue City",
+    "fr": "Un chef-d'œuvre littéraire de la ville de Huế"
+  },
+  "body": {
+    "vi": "Cầu Trường Tiền (còn gọi là Tràng Tiền) dài 402,6 m, rộng 5,40 m bắc qua sông Hương. Đầu cầu phía bắc thuộc phường Phú Hòa, phía nam thuộc phường Phú Hội (Huế). Năm 1897, cầu được khâm sứ Trung Kỳ Levécque giao cho hãng Eiffel của Pháp thiết kế và hoàn thành vào năm 1899. Với tuổi đời 116 năm, cây cầu như nhân chứng sống, chứng kiến nhiều thăng trầm, biến cố lịch sử. Thiết kế của cầu Trường Tiền theo kiến trúc Gothic với kết cấu 6 nhịp dầm thép hình vành lược. Nhìn từ trên cao như đường sóng khổng lồ uốn lượn trên nền nước sông Hương xanh màu lục biếc. Cùng với núi Ngự Bình, sông Hương, cầu Trường Tiền được coi là một trong những biểu tượng mang tính đặc trưng nhất của Huế.",
+    "en": "Truong Tien Bridge (also known as Trang Tien) is 402.6 m long and 5.40 m wide, spanning the Huong River. The northern end of the bridge belongs to Phu Hoa ward, and the southern end to Phu Hoi ward (Hue). In 1897, the bridge was designed by the French Eiffel company, commissioned by the Resident Superior of Annam, Levecque, and completed in 1899. With an age of 116 years, the bridge is like a living witness, witnessing many ups and downs and historical events. The design of Truong Tien Bridge follows Gothic architecture with a structure of 6 steel truss spans shaped like a comb. Viewed from above, it looks like a giant wave undulating on the emerald green water of the Huong River. Along with Nguy Binh Mountain and the Huong River, Truong Tien Bridge is considered one of the most characteristic symbols of Hue.",
+    "fr": "Le pont Truong Tien (également appelé Trang Tien) mesure 402,6 m de long et 5,40 m de large, enjambant la rivière Huong. L'extrémité nord du pont appartient au quartier Phu Hoa, et l'extrémité sud au quartier Phu Hoi (Hue). En 1897, le pont a été conçu par la société française Eiffel, commandé par le Résident Supérieur d'Annam, Levecque, et achevé en 1899. Avec un âge de 116 ans, le pont est comme un témoin vivant, ayant vu de nombreux hauts et bas et événements historiques. La conception du pont Truong Tien suit l'architecture gothique avec une structure de 6 travées en acier en forme de peigne. Vu d'en haut, il ressemble à une vague géante ondulante sur l'eau émeraude de la rivière Huong. Avec la montagne Nguy Binh et la rivière Huong, le pont Truong Tien est considéré comme l'un des symboles les plus caractéristiques de Hue."
+  },
+  "wow": {
+    "vi": "Cầu Trường Tiền từng được gọi với nhiều tên khác nhau. Có thời điểm mang tên Vua Thành Thái, cầu Clémenceau (tên một thủ tướng Pháp thời chiến tranh thế giới thứ nhất), cầu Nguyễn Hoàng (tên vị chúa Nguyễn đã có công khai phá, mở mang vùng đất Thuận Hóa giữa thế kỷ 16 đến đầu thế kỷ 17) và cái tên Trường Tiền (Tràng Tiền) là do vị trí cầu qua sông Hương gần xưởng đúc tiền xưa kia của triều Nguyễn.",
+    "en": "Truong Tien Bridge has been known by many different names. At one point, it was named after King Thanh Thai, Clemenceau Bridge (named after a French Prime Minister during World War I), Nguyen Hoang Bridge (named after the Nguyen lord who had the merit of pioneering and developing the Thua Hoa region from the 16th to the early 17th century), and the name Truong Tien (Trang Tien) is due to the bridge's location across the Huong River near the former mint of the Nguyen dynasty.",
+    "fr": "Le pont Truong Tien a été connu sous de nombreux noms différents. À un moment donné, il a été nommé d'après le roi Thanh Thai, le pont Clemenceau (nommé d'après un Premier ministre français pendant la Première Guerre mondiale), le pont Nguyen Hoang (nommé d'après le seigneur Nguyen qui avait le mérite d'ouvrir et de développer la région de Thua Hoa du 16e au début du 17e siècle), et le nom Truong Tien (Trang Tien) est dû à l'emplacement du pont traversant la rivière Huong près de l'ancienne monnaie de la dynastie Nguyen."
+  },
+  "claims": [
+    {
+      "id": "cau-truong-tien",
+      "text_en": "Truong Tien Bridge is 402.6 m long and 5.40 m wide, spanning the Huong River.",
+      "appearsIn": [
+        "https://peacetour.com.vn/tin-tuc/tuyen-diem-du-lich/cau-truong-tien-tuyet-tac-van-hoc-cua-thanh-pho-hue"
+      ],
+      "sources": [
+        {
+          "publisher": "Zing.vn",
+          "title": "Cầu Trường Tiền tuyệt tác văn học của thành phố Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cầu Trường Tiền (còn gọi là Tràng Tiền) dài 402,6 m, rộng 5,40 m bắc qua sông Hương.",
+          "matchTerms": [
+            "Cầu Trường Tiền",
+            "402,6 m",
+            "5,40 m",
+            "sông Hương"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cau-truong-tien",
+      "text_en": "The bridge was designed by the French Eiffel company and completed in 1899.",
+      "appearsIn": [
+        "https://peacetour.com.vn/tin-tuc/tuyen-diem-du-lich/cau-truong-tien-tuyet-tac-van-hoc-cua-thanh-pho-hue"
+      ],
+      "sources": [
+        {
+          "publisher": "Zing.vn",
+          "title": "Cầu Trường Tiền tuyệt tác văn học của thành phố Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Năm 1897, cầu được khâm sứ Trung Kỳ Levécque giao cho hãng Eiffel của Pháp (nổi danh với công trình tháp Eiffel ở Paris) thiết kế và hoàn thành vào năm 1899.",
+          "matchTerms": [
+            "hãng Eiffel",
+            "1899",
+            "thiết kế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cau-truong-tien",
+      "text_en": "Truong Tien Bridge is considered one of the most characteristic symbols of Hue along with Nguy Binh Mountain and the Huong River.",
+      "appearsIn": [
+        "https://peacetour.com.vn/tin-tuc/tuyen-diem-du-lich/cau-truong-tien-tuyet-tac-van-hoc-cua-thanh-pho-hue"
+      ],
+      "sources": [
+        {
+          "publisher": "Zing.vn",
+          "title": "Cầu Trường Tiền tuyệt tác văn học của thành phố Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cùng với núi Ngự Bình, sông Hương, cầu Trường Tiền được coi là một trong những biểu tượng mang tính đặc trưng nhất của Huế.",
+          "matchTerms": [
+            "biểu tượng",
+            "Huế",
+            "núi Ngự Bình",
+            "sông Hương"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cầu Trường Tiền từng được gọi với nhiều tên khác nhau. Có thời điểm mang tên Vua Thành Thái, cầu Clémenceau (tên một thủ tướng Pháp thời chiến tranh thế giới thứ nhất), cầu Nguyễn Hoàng (tên vị chúa Nguyễn đã có công khai phá, mở mang vùng đất Thuận Hóa giữa thế kỷ 16 đến đầu thế kỷ 17) và cái tên Trường Tiền (Tràng Tiền) là do vị trí cầu qua sông Hương gần xưởng đúc tiền xưa kia của triều Nguyễn.",
+    "en": "Truong Tien Bridge has been known by many different names. At one point, it was named after King Thanh Thai, Clemenceau Bridge (named after a French Prime Minister during World War I), Nguyen Hoang Bridge (named after the Nguyen lord who had the merit of pioneering and developing the Thua Hoa region from the 16th to the early 17th century), and the name Truong Tien (Trang Tien) is due to the bridge's location across the Huong River near the former mint of the Nguyen dynasty.",
+    "fr": "Le pont Truong Tien a été connu sous de nombreux noms différents. À un moment donné, il a été nommé d'après le roi Thanh Thai, le pont Clemenceau (nommé d'après un Premier ministre français pendant la Première Guerre mondiale), le pont Nguyen Hoang (nommé d'après le seigneur Nguyen qui avait le mérite d'ouvrir et de développer la région de Thua Hoa du 16e au début du 17e siècle), et le nom Truong Tien (Trang Tien) est dû à l'emplacement du pont traversant la rivière Huong près de l'ancienne monnaie de la dynastie Nguyen."
+  },
+  "milestones": [
+    {
+      "date": "1897",
+      "vi": "Khâm sứ Trung Kỳ Levécque giao cho hãng Eiffel của Pháp thiết kế cầu.",
+      "en": "Resident Superior of Annam Levecque commissioned the French Eiffel company to design the bridge.",
+      "fr": "Le Résident Supérieur d'Annam Levecque a commandé à la société française Eiffel la conception du pont.",
+      "claim": "cau-truong-tien"
+    },
+    {
+      "date": "1899",
+      "vi": "Cầu được hoàn thành.",
+      "en": "The bridge was completed.",
+      "fr": "Le pont a été achevé.",
+      "claim": "cau-truong-tien"
+    }
+  ],
+  "background": {
+    "vi": "Cầu Trường Tiền như một dải lụa bắc ngang sông Hương, soi bóng xuống mặt nước xanh biếc. Du khách đến thành phố mộng mơ nếu không bước chân lên được gọi là chưa đến Huế.",
+    "en": "Truong Tien Bridge is like a silk ribbon spanning the Huong River, reflecting its shadow on the emerald green water. Tourists visiting the dreamy city are said not to have been to Hue if they have not stepped onto the bridge.",
+    "fr": "Le pont Truong Tien est comme un ruban de soie enjambant la rivière Huong, reflétant son ombre sur l'eau émeraude. Les touristes visitant la ville de rêve sont censés ne pas être allés à Hue s'ils n'ont pas marché sur le pont."
+  }
+}

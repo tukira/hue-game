@@ -1,0 +1,107 @@
+{
+  "id": "cung-truong-sanh",
+  "name": {
+    "vi": "Cung Trường Sanh",
+    "en": "Truong Sanh Palace",
+    "fr": "Palais Truong Sanh"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Nơi ở của các Thái hoàng thái hậu trong Hoàng thành Huế",
+    "en": "Residence of the Grand Empresses Dowager in the Hue Imperial City",
+    "fr": "Résidence des grandes impératrices douairières dans la Cité impériale de Hué"
+  },
+  "body": {
+    "vi": "Cung Trường Sanh là một hệ thống cung điện nằm trong Hoàng thành Huế, được xây dựng để dành cho các Thái hoàng thái hậu (bà nội của vua) sinh sống. Cung nằm ở phía sau, bên phải khu vực Hoàng thành, đối diện với Cung Diên Thọ (nơi ở của Hoàng thái hậu). Đây là một trong những công trình kiến trúc quan trọng thể hiện nguyên tắc 'tả nam hữu nữ' trong quy hoạch Đại Nội.",
+    "en": "Truong Sanh Palace is a palace complex located within the Hue Imperial City, built for the residence of the Grand Empresses Dowager (the emperor's grandmothers). The palace is situated in the rear right area of the Imperial City, opposite the Dien Tho Palace (residence of the Empress Dowager). It is one of the important architectural works reflecting the 'left male, right female' principle in the planning of the Dai Noi.",
+    "fr": "Le Palais Truong Sanh est un complexe de palais situé dans la Cité impériale de Hué, construit pour la résidence des grandes impératrices douairières (les grand-mères de l'empereur). Le palais est situé dans la zone arrière droite de la Cité impériale, en face du Palais Dien Tho (résidence de l'impératrice douairière). C'est l'une des œuvres architecturales importantes reflétant le principe 'gauche masculin, droite féminin' dans l'aménagement du Dai Noi."
+  },
+  "wow": {
+    "vi": "Cung Trường Sanh là nơi ở của các Thái hoàng thái hậu, thể hiện sự tôn kính và quy chế cao quý dành cho bà nội của vua trong hệ thống cung đình nhà Nguyễn.",
+    "en": "Truong Sanh Palace is the residence of the Grand Empresses Dowager, reflecting the respect and high status accorded to the emperor's grandmothers in the Nguyen dynasty court system.",
+    "fr": "Le Palais Truong Sanh est la résidence des grandes impératrices douairières, reflétant le respect et le statut élevé accordé aux grand-mères de l'empereur dans le système de cour de la dynastie Nguyen."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Truong Sanh Palace is located in the rear right area of the Imperial City.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Khu vực dành cho bà nội và mẹ vua (phía sau, bên phải), gồm hệ thống Trường Sanh cung (dành cho các Thái hoàng thái hậu) và Diên Thọ cung (dành cho các Hoàng thái hậu).",
+          "matchTerms": [
+            "Trường Sanh cung",
+            "Thái hoàng thái hậu",
+            "phía sau, bên phải"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "Truong Sanh Palace was built for the Grand Empresses Dowager.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Khu vực dành cho bà nội và mẹ vua (phía sau, bên phải), gồm hệ thống Trường Sanh cung (dành cho các Thái hoàng thái hậu) và Diên Thọ cung (dành cho các Hoàng thái hậu).",
+          "matchTerms": [
+            "Trường Sanh cung",
+            "Thái hoàng thái hậu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "Truong Sanh Palace is part of the Hue Imperial City complex.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Trong Hoàng thành... Cung Trường Sanh",
+          "matchTerms": [
+            "Hoàng thành",
+            "Cung Trường Sanh"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cung Trường Sanh được xây dựng trong hệ thống Hoàng thành Huế, dành cho các Thái hoàng thái hậu.",
+    "en": "Truong Sanh Palace was built within the Hue Imperial City system, for the Grand Empresses Dowager.",
+    "fr": "Le Palais Truong Sanh a été construit dans le système de la Cité impériale de Hué, pour les grandes impératrices douairières."
+  },
+  "milestones": [],
+  "background": {
+    "vi": "Cung Trường Sanh nằm trong khu vực Hoàng thành Huế, thuộc Quần thể di tích Cố đô Huế được UNESCO công nhận là Di sản thế giới. Cung được xây dựng theo nguyên tắc quy hoạch 'tả nam hữu nữ', nằm ở phía sau bên phải, đối diện với Cung Diên Thọ.",
+    "en": "Truong Sanh Palace is located in the Hue Imperial City area, part of the Complex of Hue Monuments recognized by UNESCO as a World Heritage Site. The palace was built according to the 'left male, right female' planning principle, located in the rear right, opposite the Dien Tho Palace.",
+    "fr": "Le Palais Truong Sanh est situé dans la zone de la Cité impériale de Hué, faisant partie du Complexe des monuments de Hué reconnu par l'UNESCO comme patrimoine mondial. Le palais a été construit selon le principe d'aménagement 'gauche masculin, droite féminin', situé dans l'arrière droite, en face du Palais Dien Tho."
+  }
+}

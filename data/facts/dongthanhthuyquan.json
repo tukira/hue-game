@@ -1,0 +1,114 @@
+{
+  "id": "dong-thanh-thuy-quan",
+  "name": {
+    "vi": "Đông Thành Thủy Quan",
+    "en": "East City Water Gate",
+    "fr": "Porte d'eau de la Cité Est"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cầu cổ đầu tiên trên sông Ngự Hà",
+    "en": "The first ancient bridge on the Ngự River",
+    "fr": "Le premier pont ancien sur la rivière Ngự"
+  },
+  "body": {
+    "vi": "Đông Thành Thủy Quan, còn gọi là cầu Lương Y, là một trong hai cửa đường thủy của Kinh thành Huế. Cầu nằm trên đường Xuân 68, trục đường chạy dọc theo mặt Đông của Kinh thành. Đây là cây cầu cổ đầu tiên trên sông Ngự Hà, kết nối hệ thống thủy đạo bên trong kinh thành với bên ngoài. Công trình mang chức năng phòng thủ, với các lỗ tròn trên giữa thành cầu để đặt họng súng.",
+    "en": "Dong Thanh Thuy Quan, also known as Luong Y Bridge, is one of the two water gates of the Hue Citadel. The bridge is located on Xuan 68 Street, the axis running along the East face of the Citadel. This is the first ancient bridge on the Nguy River, connecting the water system inside the citadel with the outside. The structure serves a defensive function, with round holes in the middle of the bridge wall to place gun ports.",
+    "fr": "Dong Thanh Thuy Quan, également connu sous le nom de pont Luong Y, est l'une des deux portes d'eau de la Cité de Hue. Le pont est situé sur la rue Xuan 68, l'axe qui longe la façade Est de la Cité. C'est le premier pont ancien sur la rivière Nguy, reliant le système hydraulique à l'intérieur de la cité avec l'extérieur. La structure sert de fonction défensive, avec des trous ronds au milieu du mur du pont pour placer les ports de canon."
+  },
+  "wow": {
+    "vi": "Cây cầu cổ đầu tiên trên sông Ngự Hà",
+    "en": "The first ancient bridge on the Nguy River",
+    "fr": "Le premier pont ancien sur la rivière Nguy"
+  },
+  "claims": [
+    {
+      "id": "dong-thanh-thuy-quan-claim-1",
+      "text_en": "Dong Thanh Thuy Quan is also known as Luong Y Bridge.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cây cầu cổ đầu tiên trên sông Ngự Hà là cầu Lương Y, còn gọi là cống Đông Thành Thủy Quan.",
+          "matchTerms": [
+            "Đông Thành Thủy Quan",
+            "cầu Lương Y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dong-thanh-thuy-quan-claim-2",
+      "text_en": "The bridge is located on Xuan 68 Street, running along the East face of the Hue Citadel.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cầu nằm trên đường Xuân 68, trục đường chạy dọc theo mặt Đông của Kinh thành Huế.",
+          "matchTerms": [
+            "đường Xuân 68",
+            "mặt Đông"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dong-thanh-thuy-quan-claim-3",
+      "text_en": "It serves a defensive function with round holes in the bridge wall for placing gun ports.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "ở Đông Thành có những lỗ tròn trên giữa thành cầu để dễ dàng trong việc đặt các họng súng đó.",
+          "matchTerms": [
+            "lỗ tròn",
+            "họng súng"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Đông Thành Thủy Quan, còn gọi là cầu Lương Y, là một trong hai cửa đường thủy của Kinh thành Huế. Cầu nằm trên đường Xuân 68, trục đường chạy dọc theo mặt Đông của Kinh thành. Đây là cây cầu cổ đầu tiên trên sông Ngự Hà, kết nối hệ thống thủy đạo bên trong kinh thành với bên ngoài. Công trình mang chức năng phòng thủ, với các lỗ tròn trên giữa thành cầu để đặt họng súng.",
+    "en": "Dong Thanh Thuy Quan, also known as Luong Y Bridge, is one of the two water gates of the Hue Citadel. The bridge is located on Xuan 68 Street, the axis running along the East face of the Citadel. This is the first ancient bridge on the Nguy River, connecting the water system inside the citadel with the outside. The structure serves a defensive function, with round holes in the middle of the bridge wall to place gun ports.",
+    "fr": "Dong Thanh Thuy Quan, également connu sous le nom de pont Luong Y, est l'une des deux portes d'eau de la Cité de Hue. Le pont est situé sur la rue Xuan 68, l'axe qui longe la façade Est de la Cité. C'est le premier pont ancien sur la rivière Nguy, reliant le système hydraulique à l'intérieur de la cité avec l'extérieur. La structure sert de fonction défensive, avec des trous ronds au milieu du mur du pont pour placer les ports de canon."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Phần cửa vòm được xây dựng dưới thời vua Gia Long.",
+      "en": "The archway was built during the reign of King Gia Long.",
+      "fr": "L'arche a été construite sous le règne du roi Gia Long.",
+      "claim": "dong-thanh-thuy-quan-claim-4"
+    }
+  ],
+  "background": {
+    "vi": "Đông Thành Thủy Quan là một trong 13 cửa ra vào của Kinh thành Huế, bao gồm 11 cửa đường bộ và 2 cửa đường thủy. Nó đóng vai trò là cửa ngõ đường thủy phía Đông, kết nối sông Ngự Hà trong kinh thành với bên ngoài. Công trình thể hiện sự kết hợp giữa kiến trúc truyền thống và yếu tố phòng thủ quân sự kiểu Vauban.",
+    "en": "Dong Thanh Thuy Quan is one of the 13 gates of the Hue Citadel, including 11 land gates and 2 water gates. It serves as the eastern water gate, connecting the Nguy River inside the citadel with the outside. The structure reflects the combination of traditional architecture and Vauban-style military defense elements.",
+    "fr": "Dong Thanh Thuy Quan est l'une des 13 portes de la Cité de Hue, comprenant 11 portes terrestres et 2 portes d'eau. Il sert de porte d'eau orientale, reliant la rivière Nguy à l'intérieur de la cité avec l'extérieur. La structure reflète la combinaison de l'architecture traditionnelle et des éléments de défense militaire de style Vauban."
+  }
+}

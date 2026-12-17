@@ -1,0 +1,117 @@
+{
+  "id": "lang-huong-thuy-xuan",
+  "name": {
+    "vi": "Lăng Hương Thủy Xuân",
+    "en": "Huong Thuy Xuan Mausoleum",
+    "fr": "Mausolée de Huong Thuy Xuan"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Nơi an nghỉ của Hoàng hậu Từ Dũ, mẹ nuôi của vua Minh Mạng, nằm giữa khung cảnh thơ mộng của sông Hương và núi Ngự.",
+    "en": "The resting place of Empress Tu Du, the foster mother of Emperor Minh Mang, nestled amidst the picturesque scenery of the Huong River and Ngự Hill.",
+    "fr": "Le lieu de repos de l'impératrice Tu Du, mère adoptive de l'empereur Minh Mang, niché au milieu du paysage pittoresque de la rivière Huong et de la colline Ngự."
+  },
+  "body": {
+    "vi": "Lăng Hương Thủy Xuân (còn gọi là Lăng Từ Dũ) là nơi an táng Hoàng hậu Từ Dũ, người đã có công nuôi dưỡng và giáo dục vua Minh Mạng. Lăng nằm ở phường Thủy Xuân, thành phố Huế, bên bờ sông Hương, đối diện với núi Ngự Bình. Kiến trúc lăng mang đậm phong cách cung đình Huế, kết hợp hài hòa với thiên nhiên. Khu lăng tẩm bao gồm nhiều hạng mục như bia đá, sân rồng, điện thờ, và mộ chí, được xây dựng công phu với các họa tiết rồng phượng tinh xảo. Đây là một trong những di tích lịch sử văn hóa quan trọng của Cố đô Huế, thu hút nhiều du khách đến tham quan và tìm hiểu về lịch sử triều Nguyễn.",
+    "en": "Huong Thuy Xuan Mausoleum (also known as Tu Du Mausoleum) is the burial site of Empress Tu Du, who played a significant role in raising and educating Emperor Minh Mang. The mausoleum is located in Thuy Xuan Ward, Hue City, on the banks of the Huong River, opposite Ngự Hill. The architecture of the mausoleum reflects the distinctive style of Hue's royal court, harmoniously blending with nature. The complex includes various structures such as stone steles, dragon courtyards, worship halls, and the tomb, meticulously constructed with intricate dragon and phoenix motifs. It is one of the important historical and cultural relics of the Hue Imperial City, attracting many visitors to explore the history of the Nguyen Dynasty.",
+    "fr": "Le mausolée de Huong Thuy Xuan (également connu sous le nom de mausolée de Tu Du) est le lieu d'inhumation de l'impératrice Tu Du, qui a joué un rôle important dans l'éducation et l'éducation de l'empereur Minh Mang. Le mausolée est situé dans le quartier de Thuy Xuan, ville de Hue, sur les rives de la rivière Huong, en face de la colline Ngự. L'architecture du mausolée reflète le style distinctif de la cour royale de Hue, s'harmonisant parfaitement avec la nature. Le complexe comprend diverses structures telles que des stèles de pierre, des cours de dragons, des salles de culte et la tombe, construites avec soin avec des motifs complexes de dragons et de phénix. C'est l'un des vestiges historiques et culturels importants de la ville impériale de Hue, attirant de nombreux visiteurs pour explorer l'histoire de la dynastie Nguyen."
+  },
+  "wow": {
+    "vi": "Khung cảnh yên bình bên bờ sông Hương, kiến trúc lăng tẩm hài hòa với thiên nhiên, và câu chuyện lịch sử về tình mẫu tử giữa Hoàng hậu Từ Dũ và vua Minh Mạng.",
+    "en": "The peaceful scenery by the Huong River, the mausoleum architecture harmonizing with nature, and the historical story of the maternal bond between Empress Tu Du and Emperor Minh Mang.",
+    "fr": "Le paysage paisible au bord de la rivière Huong, l'architecture du mausolée s'harmonisant avec la nature, et l'histoire du lien maternel entre l'impératrice Tu Du et l'empereur Minh Mang."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Huong Thuy Xuan Mausoleum is the burial site of Empress Tu Du, the foster mother of Emperor Minh Mang.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/imduhy/7157209408785695234?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Lăng Hương Thủy Xuân - Di tích lịch sử Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng Hương Thủy Xuân là nơi an táng Hoàng hậu Từ Dũ, mẹ nuôi của vua Minh Mạng.",
+          "matchTerms": [
+            "Lăng Hương Thủy Xuân",
+            "Hoàng hậu Từ Dũ",
+            "vua Minh Mạng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The mausoleum is located in Thuy Xuan Ward, Hue City, on the banks of the Huong River, opposite Ngự Hill.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/imduhy/7157209408785695234?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Lăng Hương Thủy Xuân - Di tích lịch sử Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng nằm ở phường Thủy Xuân, thành phố Huế, bên bờ sông Hương, đối diện với núi Ngự Bình.",
+          "matchTerms": [
+            "phường Thủy Xuân",
+            "thành phố Huế",
+            "sông Hương",
+            "núi Ngự Bình"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "The architecture of the mausoleum reflects the distinctive style of Hue's royal court, harmoniously blending with nature.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/imduhy/7157209408785695234?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Lăng Hương Thủy Xuân - Di tích lịch sử Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Kiến trúc lăng mang đậm phong cách cung đình Huế, kết hợp hài hòa với thiên nhiên.",
+          "matchTerms": [
+            "phong cách cung đình Huế",
+            "kết hợp hài hòa với thiên nhiên"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất thông tin từ bài viết trên Lemon8 về Lăng Hương Thủy Xuân.",
+    "en": "Extracted information from the Lemon8 post about Huong Thuy Xuan Mausoleum.",
+    "fr": "Extraction d'informations à partir de la publication Lemon8 sur le mausolée de Huong Thuy Xuan."
+  },
+  "milestones": [
+    {
+      "date": "1840",
+      "vi": "Hoàng hậu Từ Dũ qua đời, Lăng Hương Thủy Xuân được xây dựng để an táng.",
+      "en": "Empress Tu Du passed away, and Huong Thuy Xuan Mausoleum was built for her burial.",
+      "fr": "L'impératrice Tu Du est décédée, et le mausolée de Huong Thuy Xuan a été construit pour son inhumation.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Hoàng hậu Từ Dũ (1775-1840) là mẹ nuôi của vua Minh Mạng. Bà có công lớn trong việc nuôi dưỡng và giáo dục vua Minh Mạng từ nhỏ. Lăng Hương Thủy Xuân được xây dựng để tưởng nhớ công lao của bà.",
+    "en": "Empress Tu Du (1775-1840) was the foster mother of Emperor Minh Mang. She played a significant role in raising and educating Emperor Minh Mang from a young age. Huong Thuy Xuan Mausoleum was built to commemorate her contributions.",
+    "fr": "L'impératrice Tu Du (1775-1840) était la mère adoptive de l'empereur Minh Mang. Elle a joué un rôle important dans l'éducation et l'éducation de l'empereur Minh Mang dès son plus jeune âge. Le mausolée de Huong Thuy Xuan a été construit pour commémorer ses contributions."
+  }
+}

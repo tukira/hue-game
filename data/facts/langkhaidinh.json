@@ -1,0 +1,124 @@
+{
+  "id": "lang-khai-dinh",
+  "name": {
+    "vi": "Lăng Khải Định",
+    "en": "Khai Dinh Tomb",
+    "fr": "Tombeau de Khai Dinh"
+  },
+  "coords": {
+    "lat": 16.4567,
+    "lon": 107.5833,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Kiến trúc độc đáo kết hợp Đông Tây",
+    "en": "Unique architecture blending East and West",
+    "fr": "Architecture unique mêlant Est et Ouest"
+  },
+  "body": {
+    "vi": "Lăng Khải Định (tên chính thức là Ứng Lăng) là lăng mộ của vua Khải Định, vị hoàng đế thứ 12 của triều Nguyễn. Lăng được xây dựng từ năm 1920 đến năm 1931, nằm trên núi Châu Chữ, cách trung tâm Huế khoảng 10km về phía Đông Nam. Điểm đặc biệt của lăng là sự kết hợp hài hòa giữa kiến trúc truyền thống Việt Nam và phong cách hiện đại phương Tây, sử dụng nhiều vật liệu mới như xi măng, thủy tinh màu và gạch men. Công trình nổi bật với các họa tiết trang trí tinh xảo, thể hiện sự cầu kỳ và độc đáo trong nghệ thuật xây dựng thời kỳ cuối triều Nguyễn.",
+    "en": "Khai Dinh Tomb (officially known as Ung Lang) is the tomb of Emperor Khai Dinh, the 12th emperor of the Nguyen Dynasty. The tomb was constructed from 1920 to 1931, located on Chau Chu Hill, about 10km southeast of Hue's center. The tomb's distinctive feature is the harmonious blend of traditional Vietnamese architecture and modern Western styles, utilizing new materials such as cement, colored glass, and glazed tiles. The structure stands out with intricate decorative motifs, reflecting the elaborate and unique artistry of the late Nguyen Dynasty period.",
+    "fr": "Le Tombeau de Khai Dinh (officiellement connu sous le nom d'Ung Lang) est la tombe de l'empereur Khai Dinh, le 12e empereur de la dynastie Nguyen. La tombe a été construite de 1920 à 1931, située sur la colline Chau Chu, à environ 10 km au sud-est du centre de Hue. La caractéristique distinctive de la tombe est le mélange harmonieux de l'architecture traditionnelle vietnamienne et des styles occidentaux modernes, utilisant de nouveaux matériaux tels que le ciment, le verre coloré et les carreaux émaillés. La structure se distingue par des motifs décoratifs complexes, reflétant l'art élaboré et unique de la période de la fin de la dynastie Nguyen."
+  },
+  "wow": {
+    "vi": "Sự kết hợp độc đáo giữa kiến trúc cổ truyền và hiện đại phương Tây, cùng với việc sử dụng vật liệu mới như xi măng và thủy tinh màu, tạo nên một công trình nghệ thuật đặc sắc.",
+    "en": "The unique combination of traditional architecture and modern Western styles, along with the use of new materials like cement and colored glass, creates a distinctive work of art.",
+    "fr": "La combinaison unique de l'architecture traditionnelle et des styles occidentaux modernes, ainsi que l'utilisation de nouveaux matériaux comme le ciment et le verre coloré, créent une œuvre d'art distinctive."
+  },
+  "claims": [
+    {
+      "id": "construction-period",
+      "text_en": "Constructed from 1920 to 1931",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng được xây dựng từ năm 1920 đến năm 1931",
+          "matchTerms": [
+            "1920",
+            "1931",
+            "xây dựng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "location",
+      "text_en": "Located on Chau Chu Hill, 10km southeast of Hue",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "nằm trên núi Châu Chữ, cách trung tâm Huế khoảng 10km về phía Đông Nam",
+          "matchTerms": [
+            "núi Châu Chữ",
+            "10km",
+            "Đông Nam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "text_en": "Uses cement, colored glass, and glazed tiles",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "sử dụng nhiều vật liệu mới như xi măng, thủy tinh màu và gạch men",
+          "matchTerms": [
+            "xi măng",
+            "thủy tinh màu",
+            "gạch men"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Lăng Khải Định được xây dựng từ năm 1920 đến 1931 dưới thời vua Khải Định. Công trình thể hiện sự giao thoa văn hóa Đông Tây qua kiến trúc và vật liệu xây dựng.",
+    "en": "Khai Dinh Tomb was constructed from 1920 to 1931 during the reign of Emperor Khai Dinh. The structure reflects East-West cultural exchange through its architecture and building materials.",
+    "fr": "Le Tombeau de Khai Dinh a été construit de 1920 à 1931 sous le règne de l'empereur Khai Dinh. La structure reflète l'échange culturel Est-Ouest à travers son architecture et ses matériaux de construction."
+  },
+  "milestones": [
+    {
+      "date": "1920",
+      "vi": "Bắt đầu xây dựng lăng",
+      "en": "Construction of the tomb begins",
+      "fr": "Début de la construction de la tombe",
+      "claim": "construction-period"
+    },
+    {
+      "date": "1931",
+      "vi": "Hoàn thành xây dựng lăng",
+      "en": "Construction of the tomb is completed",
+      "fr": "La construction de la tombe est terminée",
+      "claim": "construction-period"
+    }
+  ],
+  "background": {
+    "vi": "Vua Khải Định là vị hoàng đế thứ 12 của triều Nguyễn, trị vì từ năm 1916 đến 1925. Ông đã cho xây dựng lăng mộ cho mình với phong cách kiến trúc độc đáo, kết hợp giữa truyền thống và hiện đại.",
+    "en": "Emperor Khai Dinh was the 12th emperor of the Nguyen Dynasty, reigning from 1916 to 1925. He had his tomb built with a unique architectural style, combining tradition and modernity.",
+    "fr": "L'empereur Khai Dinh était le 12e empereur de la dynastie Nguyen, régnant de 1916 à 1925. Il a fait construire sa tombe avec un style architectural unique, combinant tradition et modernité."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "doi-thien-an-va-ho-thuy-tien",
+  "name": {
+    "vi": "Đồi Thiên An và Hồ Thủy Tiên",
+    "en": "Thien An Hill and Thuy Tien Lake",
+    "fr": "Colline Thien An et Lac Thuy Tien"
+  },
+  "coords": {
+    "lat": 16.4635,
+    "lon": 107.5958,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Đồi Thiên An và Hồ Thủy Tiên là một trong những địa điểm du lịch nổi tiếng tại Huế, nổi bật với kiến trúc độc đáo và khung cảnh thiên nhiên thơ mộng.",
+    "en": "Thien An Hill and Thuy Tien Lake is one of the famous tourist destinations in Hue, standing out with its unique architecture and picturesque natural scenery.",
+    "fr": "La colline Thien An et le lac Thuy Tien sont l'un des sites touristiques célèbres à Hué, se distinguant par son architecture unique et son paysage naturel pittoresque."
+  },
+  "body": {
+    "vi": "Đồi Thiên An và Hồ Thủy Tiên là một khu vực du lịch nổi tiếng tại Huế, thu hút du khách bởi kiến trúc độc đáo và khung cảnh thiên nhiên thơ mộng. Hồ Thủy Tiên là một hồ nước nhân tạo rộng lớn, được xây dựng vào thời kỳ Pháp thuộc, với hình dáng giống như một con rồng đang bay. Đồi Thiên An nằm đối diện với hồ, là nơi có nhiều công trình kiến trúc độc đáo, bao gồm cả một nhà thờ và một đài quan sát. Từ đỉnh đồi, du khách có thể ngắm nhìn toàn cảnh thành phố Huế và hồ Thủy Tiên. Khu vực này cũng là nơi tổ chức nhiều sự kiện văn hóa và lễ hội, thu hút đông đảo du khách trong và ngoài nước.",
+    "en": "Thien An Hill and Thuy Tien Lake is a famous tourist area in Hue, attracting visitors with its unique architecture and picturesque natural scenery. Thuy Tien Lake is a large artificial lake, built during the French colonial period, shaped like a flying dragon. Thien An Hill is located opposite the lake, featuring many unique architectural structures, including a church and an observation tower. From the top of the hill, visitors can enjoy a panoramic view of Hue city and Thuy Tien Lake. This area is also the venue for many cultural events and festivals, attracting a large number of domestic and international tourists.",
+    "fr": "La colline Thien An et le lac Thuy Tien sont une zone touristique célèbre à Hué, attirant les visiteurs par son architecture unique et son paysage naturel pittoresque. Le lac Thuy Tien est un grand lac artificiel, construit pendant la période coloniale française, ayant la forme d'un dragon en vol. La colline Thien An est située en face du lac, avec de nombreuses structures architecturales uniques, y compris une église et une tour d'observation. Depuis le sommet de la colline, les visiteurs peuvent profiter d'une vue panoramique sur la ville de Hué et le lac Thuy Tien. Cette zone est également le lieu de nombreux événements culturels et festivals, attirant un grand nombre de touristes nationaux et internationaux."
+  },
+  "wow": {
+    "vi": "Hồ Thủy Tiên có hình dáng giống như một con rồng đang bay, tạo nên một khung cảnh độc đáo và thơ mộng.",
+    "en": "Thuy Tien Lake is shaped like a flying dragon, creating a unique and picturesque scene.",
+    "fr": "Le lac Thuy Tien a la forme d'un dragon en vol, créant une scène unique et pittoresque."
+  },
+  "claims": [
+    {
+      "id": "doi-thien-an-va-ho-thuy-tien",
+      "text_en": "Thien An Hill and Thuy Tien Lake is a famous tourist destination in Hue, known for its unique architecture and picturesque scenery.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/@q.anhcloset/7525440353932657170?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Đồi Thiên An và Hồ Thủy Tiên - Điểm đến du lịch nổi tiếng tại Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Đồi Thiên An và Hồ Thủy Tiên là một trong những địa điểm du lịch nổi tiếng tại Huế, nổi bật với kiến trúc độc đáo và khung cảnh thiên nhiên thơ mộng.",
+          "matchTerms": [
+            "Đồi Thiên An",
+            "Hồ Thủy Tiên",
+            "kiến trúc độc đáo",
+            "khung cảnh thiên nhiên thơ mộng"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Đồi Thiên An và Hồ Thủy Tiên là một trong những địa điểm du lịch nổi tiếng tại Huế, nổi bật với kiến trúc độc đáo và khung cảnh thiên nhiên thơ mộng.",
+    "en": "Thien An Hill and Thuy Tien Lake is one of the famous tourist destinations in Hue, standing out with its unique architecture and picturesque natural scenery.",
+    "fr": "La colline Thien An et le lac Thuy Tien sont l'un des sites touristiques célèbres à Hué, se distinguant par son architecture unique et son paysage naturel pittoresque."
+  },
+  "milestones": [
+    {
+      "date": "1920",
+      "vi": "Hồ Thủy Tiên được xây dựng vào thời kỳ Pháp thuộc.",
+      "en": "Thuy Tien Lake was built during the French colonial period.",
+      "fr": "Le lac Thuy Tien a été construit pendant la période coloniale française.",
+      "claim": "Hồ Thủy Tiên được xây dựng vào thời kỳ Pháp thuộc."
+    }
+  ],
+  "background": {
+    "vi": "Đồi Thiên An và Hồ Thủy Tiên là một khu vực du lịch nổi tiếng tại Huế, thu hút du khách bởi kiến trúc độc đáo và khung cảnh thiên nhiên thơ mộng.",
+    "en": "Thien An Hill and Thuy Tien Lake is a famous tourist area in Hue, attracting visitors with its unique architecture and picturesque natural scenery.",
+    "fr": "La colline Thien An et le lac Thuy Tien sont une zone touristique célèbre à Hué, attirant les visiteurs par son architecture unique et son paysage naturel pittoresque."
+  }
+}

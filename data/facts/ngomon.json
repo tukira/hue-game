@@ -1,0 +1,142 @@
+{
+  "id": "ngo-mon",
+  "name": {
+    "vi": "Ngọ Môn",
+    "en": "Ngọ Môn Gate",
+    "fr": "Porte Ngọ Môn"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cổng chính phía nam của Hoàng thành Huế",
+    "en": "The main southern gate of the Huế Imperial City",
+    "fr": "La porte principale au sud de la Cité Impériale de Huế"
+  },
+  "body": {
+    "vi": "Ngọ Môn là cổng chính phía nam của Hoàng thành Huế được xây dựng vào năm Minh Mạng 14 (1834). Ngọ Môn có nghĩa đen là Cổng xoay về hướng Ngọ, là cổng lớn nhất trong 4 cổng chính của Hoàng thành Huế. Về mặt từ nguyên, Ngọ Môn có nghĩa là chiếc cổng xoay mặt về hướng Ngọ, cũng là hướng Nam, theo Dịch học là hướng dành cho bậc vua Chúa. Ngọ Môn là nơi tổ chức các lễ nghi quan trọng như lễ Duyệt Binh, lễ Truyền Lô (đọc tên các Tiến sĩ tân khoa), lễ Ban Sóc (ban lịch năm mới).",
+    "en": "Ngọ Môn is the main southern gate of the Huế Imperial City, built in the 14th year of Minh Mạng (1834). Ngọ Môn literally means the Gate facing the Ngọ direction, and is the largest of the four main gates of the Imperial City. Etymologically, Ngọ Môn means the gate facing the Ngọ direction, which is also the South direction, considered in I Ching as the direction reserved for the Emperor. Ngọ Môn is the place where important ceremonies such as the Military Inspection Ceremony, the Transmission of the Scroll Ceremony (reading the names of new scholars), and the Ban Sóc Ceremony (issuing the new year calendar) were held.",
+    "fr": "Ngọ Môn est la porte principale au sud de la Cité Impériale de Huế, construite en 1834 (14e année de Minh Mạng). Ngọ Môn signifie littéralement la Porte face à la direction Ngọ, et est la plus grande des quatre portes principales de la Cité Impériale. Étymologiquement, Ngọ Môn signifie la porte face à la direction Ngọ, qui est aussi la direction Sud, considérée dans l'I Ching comme la direction réservée à l'Empereur. Ngọ Môn est le lieu où se tenaient des cérémonies importantes telles que la Cérémonie d'Inspection Militaire, la Cérémonie de Transmission du Déroulement (lecture des noms des nouveaux docteurs) et la Cérémonie Ban Sóc (émission du calendrier de la nouvelle année)."
+  },
+  "wow": {
+    "vi": "Ngọ Môn là cổng lớn nhất trong 4 cổng chính của Hoàng thành Huế, được xây dựng năm 1834, là nơi tổ chức các lễ nghi quan trọng của triều đình.",
+    "en": "Ngọ Môn is the largest of the four main gates of the Huế Imperial City, built in 1834, and is the place where important court ceremonies were held.",
+    "fr": "Ngọ Môn est la plus grande des quatre portes principales de la Cité Impériale de Huế, construite en 1834, et est le lieu où se tenaient les cérémonies importantes de la cour."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Ngọ Môn is the main southern gate of the Huế Imperial City.",
+      "appearsIn": [
+        "https://vnexpress.net/nhung-kien-truc-noi-tieng-o-co-do-hue-4477381.html"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Những kiến trúc nổi tiếng ở cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ngọ Môn, cổng chính của Hoàng thành Huế",
+          "matchTerms": [
+            "Ngọ Môn",
+            "cổng chính",
+            "Hoàng thành Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "Ngọ Môn was built in 1834 (14th year of Minh Mạng).",
+      "appearsIn": [
+        "https://vnexpress.net/nhung-kien-truc-noi-tieng-o-co-do-hue-4477381.html"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Những kiến trúc nổi tiếng ở cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ngọ Môn là cổng chính phía nam của Hoàng thành Huế được xây dựng vào năm Minh Mạng 14 (1834).",
+          "matchTerms": [
+            "Ngọ Môn",
+            "xây dựng",
+            "1834",
+            "Minh Mạng 14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "Ngọ Môn is the largest of the four main gates of the Huế Imperial City.",
+      "appearsIn": [
+        "https://vnexpress.net/nhung-kien-truc-noi-tieng-o-co-do-hue-4477381.html"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Những kiến trúc nổi tiếng ở cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ngọ Môn có nghĩa đen là Cổng xoay về hướng Ngọ, là cổng lớn nhất trong 4 cổng chính của Hoàng thành Huế.",
+          "matchTerms": [
+            "Ngọ Môn",
+            "cổng lớn nhất",
+            "4 cổng chính",
+            "Hoàng thành Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-4",
+      "text_en": "Ngọ Môn is the place where important ceremonies such as Military Inspection, Transmission of the Scroll, and Ban Sóc were held.",
+      "appearsIn": [
+        "https://vnexpress.net/nhung-kien-truc-noi-tieng-o-co-do-hue-4477381.html"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Những kiến trúc nổi tiếng ở cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ngọ Môn, cửa chính của Hoàng thành - nơi tổ chức lễ Duyệt Binh, lễ Truyền Lô (đọc tên các Tiến sĩ tân khoa), lễ Ban Sóc (ban lịch năm mới).",
+          "matchTerms": [
+            "Ngọ Môn",
+            "lễ Duyệt Binh",
+            "lễ Truyền Lô",
+            "lễ Ban Sóc"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Ngọ Môn được xây dựng năm 1834 dưới thời vua Minh Mạng.",
+    "en": "Ngọ Môn was built in 1834 during the reign of Emperor Minh Mạng.",
+    "fr": "Ngọ Môn a été construit en 1834 sous le règne de l'empereur Minh Mạng."
+  },
+  "milestones": [
+    {
+      "date": "1834",
+      "vi": "Ngọ Môn được xây dựng.",
+      "en": "Ngọ Môn was built.",
+      "fr": "Ngọ Môn a été construit.",
+      "claim": "claim-2"
+    }
+  ],
+  "background": {
+    "vi": "Ngọ Môn là một phần của Hoàng thành Huế, được xây dựng để bảo vệ các cung điện quan trọng nhất của triều đình và Tử Cấm thành.",
+    "en": "Ngọ Môn is part of the Huế Imperial City, built to protect the most important palaces of the court and the Forbidden Purple City.",
+    "fr": "Ngọ Môn fait partie de la Cité Impériale de Huế, construite pour protéger les palais les plus importants de la cour et la Cité Interdite."
+  }
+}

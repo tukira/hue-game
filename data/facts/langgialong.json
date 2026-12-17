@@ -1,0 +1,124 @@
+{
+  "id": "lang-gia-long",
+  "name": {
+    "vi": "Lăng Gia Long",
+    "en": "Gia Long Mausoleum",
+    "fr": "Mausolée de Gia Long"
+  },
+  "coords": {
+    "lat": 16.4367,
+    "lon": 107.5833,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Lăng tẩm của vua Gia Long, vị vua khai sáng triều Nguyễn, nổi tiếng với kiến trúc đồ sộ và phong cách cổ kính.",
+    "en": "The mausoleum of Emperor Gia Long, the founder of the Nguyen Dynasty, famous for its grand architecture and ancient style.",
+    "fr": "Le mausolée de l'empereur Gia Long, fondateur de la dynastie Nguyen, célèbre pour son architecture imposante et son style ancien."
+  },
+  "body": {
+    "vi": "Lăng Gia Long (Hiếu Lăng) là nơi an nghỉ của vua Gia Long, vị vua đầu tiên của triều Nguyễn. Lăng nằm ở xã Dương Xuân, thành phố Huế. Công trình được xây dựng từ năm 1814 đến năm 1820, thể hiện sự kết hợp hài hòa giữa kiến trúc cung đình và cảnh quan thiên nhiên. Lăng nổi bật với hệ thống kiến trúc đồ sộ, bao gồm các công trình như Hiển Đức môn, Đại bi đình, và khu mộ chính. Đây là một trong những lăng tẩm tiêu biểu nhất của triều Nguyễn, phản ánh tư tưởng và phong cách của vị vua khai quốc.",
+    "en": "Gia Long Mausoleum (Hieu Tomb) is the resting place of Emperor Gia Long, the first emperor of the Nguyen Dynasty. The mausoleum is located in Duong Xuan Commune, Hue City. The construction took place from 1814 to 1820, demonstrating a harmonious blend of palace architecture and natural landscape. The mausoleum stands out with its grand architectural system, including structures such as Hien Duc Gate, Dai Bi Pavilion, and the main tomb area. It is one of the most representative mausoleums of the Nguyen Dynasty, reflecting the ideology and style of the founding emperor.",
+    "fr": "Le mausolée de Gia Long (Tombeau Hieu) est le lieu de repos de l'empereur Gia Long, le premier empereur de la dynastie Nguyen. Le mausolée est situé dans la commune de Duong Xuan, ville de Hue. La construction a eu lieu de 1814 à 1820, démontrant un mélange harmonieux d'architecture palatine et de paysage naturel. Le mausolée se distingue par son système architectural imposant, comprenant des structures telles que la porte Hien Duc, le pavillon Dai Bi et la zone de la tombe principale. C'est l'un des mausolées les plus représentatifs de la dynastie Nguyen, reflétant l'idéologie et le style de l'empereur fondateur."
+  },
+  "wow": {
+    "vi": "Kiến trúc đồ sộ, phong cách cổ kính, kết hợp hài hòa với thiên nhiên.",
+    "en": "Grand architecture, ancient style, harmoniously integrated with nature.",
+    "fr": "Architecture imposante, style ancien, harmonieusement intégré à la nature."
+  },
+  "claims": [
+    {
+      "id": "1",
+      "text_en": "The mausoleum was built from 1814 to 1820.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng Gia Long được xây dựng từ năm 1814 đến năm 1820.",
+          "matchTerms": [
+            "Lăng Gia Long",
+            "1814",
+            "1820"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "text_en": "It is the resting place of Emperor Gia Long, the founder of the Nguyen Dynasty.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng Gia Long là nơi an nghỉ của vua Gia Long, vị vua khai sáng triều Nguyễn.",
+          "matchTerms": [
+            "Lăng Gia Long",
+            "vua Gia Long",
+            "khai sáng triều Nguyễn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "text_en": "The mausoleum is located in Duong Xuan Commune, Hue City.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng nằm ở xã Dương Xuân, thành phố Huế.",
+          "matchTerms": [
+            "Lăng",
+            "xã Dương Xuân",
+            "thành phố Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Lăng Gia Long được xây dựng từ năm 1814 đến năm 1820, là nơi an nghỉ của vua Gia Long, vị vua đầu tiên của triều Nguyễn.",
+    "en": "The Gia Long Mausoleum was built from 1814 to 1820, serving as the resting place of Emperor Gia Long, the first emperor of the Nguyen Dynasty.",
+    "fr": "Le mausolée de Gia Long a été construit de 1814 à 1820, servant de lieu de repos à l'empereur Gia Long, le premier empereur de la dynastie Nguyen."
+  },
+  "milestones": [
+    {
+      "date": "1814",
+      "vi": "Bắt đầu xây dựng Lăng Gia Long.",
+      "en": "Construction of Gia Long Mausoleum began.",
+      "fr": "Début de la construction du mausolée de Gia Long.",
+      "claim": "1"
+    },
+    {
+      "date": "1820",
+      "vi": "Hoàn thành xây dựng Lăng Gia Long.",
+      "en": "Construction of Gia Long Mausoleum was completed.",
+      "fr": "La construction du mausolée de Gia Long a été achevée.",
+      "claim": "1"
+    }
+  ],
+  "background": {
+    "vi": "Vua Gia Long là vị vua khai sáng triều Nguyễn, có công thống nhất đất nước sau nhiều năm chiến tranh. Lăng Gia Long được xây dựng với quy mô lớn, thể hiện sự tôn kính và công lao của vị vua đầu tiên.",
+    "en": "Emperor Gia Long was the founder of the Nguyen Dynasty, credited with unifying the country after many years of war. The Gia Long Mausoleum was built on a large scale, reflecting the respect and merit of the first emperor.",
+    "fr": "L'empereur Gia Long était le fondateur de la dynastie Nguyen, crédité d'avoir unifié le pays après de nombreuses années de guerre. Le mausolée de Gia Long a été construit à grande échelle, reflétant le respect et le mérite du premier empereur."
+  }
+}

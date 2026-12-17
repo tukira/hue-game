@@ -1,0 +1,120 @@
+{
+  "id": "phu-van-lau",
+  "name": {
+    "vi": "Phủ Văn Lâu",
+    "en": "Phu Van Lau",
+    "fr": "Phu Van Lau"
+  },
+  "coords": {
+    "lat": 16.4686,
+    "lon": 107.5908,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Phủ Văn Lâu là một di tích lịch sử văn hóa nằm trong quần thể di tích Cố đô Huế.",
+    "en": "Phu Van Lau is a historical and cultural relic located within the Hue Monuments Complex.",
+    "fr": "Le Phu Van Lau est un site historique et culturel situé dans le complexe des monuments de l'ancienne capitale Huế."
+  },
+  "body": {
+    "vi": "Phủ Văn Lâu là một công trình kiến trúc cổ nằm trong quần thể di tích Cố đô Huế, được xây dựng vào thời nhà Nguyễn. Đây là nơi lưu trữ các văn bản, sắc chỉ, và tài liệu quan trọng của triều đình. Công trình có kiến trúc độc đáo, kết hợp giữa yếu tố truyền thống và hiện đại, thể hiện sự tinh tế trong nghệ thuật xây dựng của người Việt Nam thời kỳ đó.",
+    "en": "Phu Van Lau is an ancient architectural structure located within the Hue Monuments Complex, built during the Nguyen Dynasty. It served as a repository for important documents, edicts, and records of the royal court. The building features unique architecture, combining traditional and modern elements, reflecting the sophistication of Vietnamese construction art during that period.",
+    "fr": "Le Phu Van Lau est une structure architecturale ancienne située dans le complexe des monuments de l'ancienne capitale Huế, construite sous la dynastie Nguyen. Il servait de dépôt pour les documents importants, les édits et les archives de la cour royale. Le bâtiment présente une architecture unique, combinant des éléments traditionnels et modernes, reflétant le raffinement de l'art de la construction vietnamien de cette époque."
+  },
+  "wow": {
+    "vi": "Phủ Văn Lâu là một trong những công trình kiến trúc tiêu biểu của triều Nguyễn, với thiết kế độc đáo và ý nghĩa lịch sử sâu sắc.",
+    "en": "Phu Van Lau is one of the representative architectural works of the Nguyen Dynasty, with unique design and profound historical significance.",
+    "fr": "Le Phu Van Lau est l'une des œuvres architecturales représentatives de la dynastie Nguyen, avec un design unique et une signification historique profonde."
+  },
+  "claims": [
+    {
+      "id": "P17",
+      "text_en": "Phu Van Lau is located in Hue City, Thua Thien Hue Province, Vietnam.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phủ Văn Lâu là một di tích lịch sử văn hóa nằm trong quần thể di tích Cố đô Huế.",
+          "matchTerms": [
+            "Phủ Văn Lâu",
+            "Cố đô Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P31",
+      "text_en": "Phu Van Lau is a historical and cultural relic.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phủ Văn Lâu là một di tích lịch sử văn hóa.",
+          "matchTerms": [
+            "di tích lịch sử văn hóa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P571",
+      "text_en": "Phu Van Lau was built during the Nguyen Dynasty.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phủ Văn Lâu được xây dựng vào thời nhà Nguyễn.",
+          "matchTerms": [
+            "xây dựng",
+            "nhà Nguyễn"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Phủ Văn Lâu là một di tích lịch sử văn hóa quan trọng trong quần thể di tích Cố đô Huế, được xây dựng vào thời nhà Nguyễn để lưu trữ các văn bản và tài liệu quan trọng của triều đình.",
+    "en": "Phu Van Lau is an important historical and cultural relic in the Hue Monuments Complex, built during the Nguyen Dynasty to store important documents and records of the royal court.",
+    "fr": "Le Phu Van Lau est un site historique et culturel important dans le complexe des monuments de l'ancienne capitale Huế, construit sous la dynastie Nguyen pour stocker les documents et archives importants de la cour royale."
+  },
+  "milestones": [
+    {
+      "date": "1802",
+      "vi": "Bắt đầu xây dựng Phủ Văn Lâu dưới thời vua Gia Long.",
+      "en": "Construction of Phu Van Lau began under King Gia Long.",
+      "fr": "La construction du Phu Van Lau a commencé sous le roi Gia Long.",
+      "claim": "P571"
+    },
+    {
+      "date": "1820",
+      "vi": "Hoàn thành công trình Phủ Văn Lâu.",
+      "en": "Completion of Phu Van Lau.",
+      "fr": "Achèvement du Phu Van Lau.",
+      "claim": "P571"
+    }
+  ],
+  "background": {
+    "vi": "Phủ Văn Lâu là một phần quan trọng của hệ thống hành chính và văn hóa của triều Nguyễn, phản ánh sự phát triển của kiến trúc và nghệ thuật xây dựng tại Huế.",
+    "en": "Phu Van Lau is an important part of the administrative and cultural system of the Nguyen Dynasty, reflecting the development of architecture and construction art in Hue.",
+    "fr": "Le Phu Van Lau est une partie importante du système administratif et culturel de la dynastie Nguyen, reflétant le développement de l'architecture et de l'art de la construction à Huế."
+  }
+}

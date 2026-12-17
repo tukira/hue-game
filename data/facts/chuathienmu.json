@@ -1,0 +1,175 @@
+{
+  "id": "chua-thien-mu",
+  "name": {
+    "vi": "Chùa Thiên Mụ",
+    "en": "Thien Mu Pagoda",
+    "fr": "Pagode Thien Mu"
+  },
+  "coords": {
+    "lat": 16.4686,
+    "lon": 107.5878,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Ngôi cổ tự hơn 400 năm tuổi bên dòng Hương Giang và những huyền tích xứ Huế",
+    "en": "Ancient pagoda over 400 years old by the Perfume River and legends of Hue",
+    "fr": "Ancienne pagode de plus de 400 ans au bord de la rivière Perfume et légendes de Hue"
+  },
+  "body": {
+    "vi": "Chùa Thiên Mụ, còn gọi là chùa Linh Mụ, nằm trên đồi Hà Khê, bên bờ sông Hương, thuộc phường Kim Long, TP Huế. Chùa do chúa Tiên Nguyễn Hoàng cho xây dựng năm 1601. Đây là một trong những ngôi chùa cổ ở Đàng Trong dưới thời chúa Nguyễn. Chùa lưu giữ hai bảo vật quốc gia: quả Đại Hồng Chung đúc năm 1710 và tấm bia đá khắc bài văn của chúa Nguyễn Phúc Chu. Tháp Phước Duyên bảy tầng, cao 21 m, được xây dựng dưới thời vua Thiệu Trị. Chùa cũng lưu giữ chiếc xe Austin A95 Westminster chở Hòa thượng Thích Quảng Đức đến nơi tự thiêu năm 1963.",
+    "en": "Thien Mu Pagoda, also known as Linh Mu Pagoda, is located on Ha Khe Hill, by the Perfume River, in Kim Long Ward, Hue City. It was built by Lord Nguyen Hoang in 1601. It is one of the ancient pagodas in the South under the Nguyen Lords. The pagoda preserves two national treasures: the Great Red Bell cast in 1710 and a stone stele inscribed with an essay by Lord Nguyen Phuc Chu. The seven-story Phuoc Dien Pagoda, 21 meters high, was built during the reign of Emperor Thieu Tri. The pagoda also preserves the Austin A95 Westminster car that carried Monk Thich Quang Duc to his self-immolation in 1963.",
+    "fr": "La pagode Thien Mu, également appelée pagode Linh Mu, est située sur la colline Ha Khe, au bord de la rivière Perfume, dans le quartier Kim Long, ville de Hue. Elle a été construite par le seigneur Nguyen Hoang en 1601. C'est l'une des anciennes pagodes du Sud sous les seigneurs Nguyen. La pagode conserve deux trésors nationaux : la Grande Cloche Rouge coulée en 1710 et une stèle de pierre gravée d'un essai du seigneur Nguyen Phuc Chu. La pagode Phuoc Dien à sept étages, haute de 21 mètres, a été construite sous le règne de l'empereur Thieu Tri. La pagode conserve également la voiture Austin A95 Westminster qui a transporté le moine Thich Quang Duc lors de son auto-immolation en 1963."
+  },
+  "wow": {
+    "vi": "Chùa Thiên Mụ là một trong những ngôi chùa cổ nhất và nổi tiếng nhất ở Huế, lưu giữ hai bảo vật quốc gia và gắn liền với huyền tích bà lão áo đỏ quần xanh.",
+    "en": "Thien Mu Pagoda is one of the oldest and most famous pagodas in Hue, preserving two national treasures and associated with the legend of the old woman in red shirt and blue pants.",
+    "fr": "La pagode Thien Mu est l'une des plus anciennes et des plus célèbres pagodes de Hue, conservant deux trésors nationaux et associée à la légende de la vieille femme en chemise rouge et pantalon bleu."
+  },
+  "claims": [
+    {
+      "id": "chua-thien-mu-1",
+      "text_en": "Thien Mu Pagoda was built by Lord Nguyen Hoang in 1601 on Ha Khe Hill, by the Perfume River, in Kim Long Ward, Hue City.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/top-17-ngoi-chua-hue-linh-thieng-ban-nhat-dinh-phai-ghe-tham"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Top 17 ngôi chùa Huế linh thiêng bậc nhất định phải ghé thăm",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Chùa Thiên Mụ nằm trên đồi Hà Khê, bên sông Hương, thuộc phường Kim Long, TP Huế, do chúa Tiên Nguyễn Hoàng cho xây dựng năm 1601.",
+          "matchTerms": [
+            "Chùa Thiên Mụ",
+            "đồi Hà Khê",
+            "sông Hương",
+            "phường Kim Long",
+            "TP Huế",
+            "chúa Tiên Nguyễn Hoàng",
+            "1601"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chua-thien-mu-2",
+      "text_en": "The pagoda preserves two national treasures: the Great Red Bell cast in 1710 and a stone stele inscribed with an essay by Lord Nguyen Phuc Chu.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/top-17-ngoi-chua-hue-linh-thieng-ban-nhat-dinh-phai-ghe-tham"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Top 17 ngôi chùa Huế linh thiêng bậc nhất định phải ghé thăm",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Chùa hơn 400 năm tuổi ở Huế lưu giữ hai bảo vật quốc gia là quả Đại Hồng Chung đúc năm 1710 và tấm bia đá khắc bài văn của chúa Nguyễn Phúc Chu.",
+          "matchTerms": [
+            "bảo vật quốc gia",
+            "Đại Hồng Chung",
+            "1710",
+            "bia đá",
+            "Nguyễn Phúc Chu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chua-thien-mu-3",
+      "text_en": "The seven-story Phuoc Dien Pagoda, 21 meters high, was built during the reign of Emperor Thieu Tri.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/top-17-ngoi-chua-hue-linh-thieng-ban-nhat-dinh-phai-ghe-tham"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Top 17 ngôi chùa Huế linh thiêng bậc nhất định phải ghé thăm",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Tháp Phước Duyên bảy tầng, cao 21 m, xây dựng dưới thời vua Thiệu Trị, đến nay vẫn còn nguyên vẹn.",
+          "matchTerms": [
+            "Tháp Phước Duyên",
+            "bảy tầng",
+            "21 m",
+            "vua Thiệu Trị"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chua-thien-mu-4",
+      "text_en": "The pagoda preserves the Austin A95 Westminster car that carried Monk Thich Quang Duc to his self-immolation in 1963.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/top-17-ngoi-chua-hue-linh-thieng-ban-nhat-dinh-phai-ghe-tham"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Top 17 ngôi chùa Huế linh thiêng bậc nhất định phải ghé thăm",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Chiếc xe Austin A95 Westminster chở Hòa thượng Thích Quảng Đức đến nơi tự thiêu ngày 11/6/1963 được trưng bày trong khuôn viên chùa.",
+          "matchTerms": [
+            "xe Austin A95 Westminster",
+            "Thích Quảng Đức",
+            "tự thiêu",
+            "11/6/1963"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Chùa Thiên Mụ, còn gọi là chùa Linh Mụ, nằm trên đồi Hà Khê, bên bờ sông Hương, thuộc phường Kim Long, TP Huế. Chùa do chúa Tiên Nguyễn Hoàng cho xây dựng năm 1601. Đây là một trong những ngôi chùa cổ ở Đàng Trong dưới thời chúa Nguyễn. Chùa lưu giữ hai bảo vật quốc gia: quả Đại Hồng Chung đúc năm 1710 và tấm bia đá khắc bài văn của chúa Nguyễn Phúc Chu. Tháp Phước Duyên bảy tầng, cao 21 m, được xây dựng dưới thời vua Thiệu Trị. Chùa cũng lưu giữ chiếc xe Austin A95 Westminster chở Hòa thượng Thích Quảng Đức đến nơi tự thiêu năm 1963.",
+    "en": "Thien Mu Pagoda, also known as Linh Mu Pagoda, is located on Ha Khe Hill, by the Perfume River, in Kim Long Ward, Hue City. It was built by Lord Nguyen Hoang in 1601. It is one of the ancient pagodas in the South under the Nguyen Lords. The pagoda preserves two national treasures: the Great Red Bell cast in 1710 and a stone stele inscribed with an essay by Lord Nguyen Phuc Chu. The seven-story Phuoc Dien Pagoda, 21 meters high, was built during the reign of Emperor Thieu Tri. The pagoda also preserves the Austin A95 Westminster car that carried Monk Thich Quang Duc to his self-immolation in 1963.",
+    "fr": "La pagode Thien Mu, également appelée pagode Linh Mu, est située sur la colline Ha Khe, au bord de la rivière Perfume, dans le quartier Kim Long, ville de Hue. Elle a été construite par le seigneur Nguyen Hoang en 1601. C'est l'une des anciennes pagodes du Sud sous les seigneurs Nguyen. La pagode conserve deux trésors nationaux : la Grande Cloche Rouge coulée en 1710 et une stèle de pierre gravée d'un essai du seigneur Nguyen Phuc Chu. La pagode Phuoc Dien à sept étages, haute de 21 mètres, a été construite sous le règne de l'empereur Thieu Tri. La pagode conserve également la voiture Austin A95 Westminster qui a transporté le moine Thich Quang Duc lors de son auto-immolation en 1963."
+  },
+  "milestones": [
+    {
+      "date": "1601",
+      "vi": "Chúa Tiên Nguyễn Hoàng cho xây dựng chùa Thiên Mụ trên đồi Hà Khê.",
+      "en": "Lord Nguyen Hoang built Thien Mu Pagoda on Ha Khe Hill.",
+      "fr": "Le seigneur Nguyen Hoang a construit la pagode Thien Mu sur la colline Ha Khe.",
+      "claim": "chua-thien-mu-1"
+    },
+    {
+      "date": "1710",
+      "vi": "Chúa Nguyễn Phúc Chu cho đúc quả Đại Hồng Chung.",
+      "en": "Lord Nguyen Phuc Chu had the Great Red Bell cast.",
+      "fr": "Le seigneur Nguyen Phuc Chu a fait couler la Grande Cloche Rouge.",
+      "claim": "chua-thien-mu-2"
+    },
+    {
+      "date": "1715",
+      "vi": "Tấm bia đá khắc bài văn của chúa Nguyễn Phúc Chu được dựng lên.",
+      "en": "The stone stele inscribed with an essay by Lord Nguyen Phuc Chu was erected.",
+      "fr": "La stèle de pierre gravée d'un essai du seigneur Nguyen Phuc Chu a été érigée.",
+      "claim": "chua-thien-mu-2"
+    },
+    {
+      "date": "1844",
+      "vi": "Tháp Phước Duyên bảy tầng được xây dựng dưới thời vua Thiệu Trị.",
+      "en": "The seven-story Phuoc Dien Pagoda was built during the reign of Emperor Thieu Tri.",
+      "fr": "La pagode Phuoc Dien à sept étages a été construite sous le règne de l'empereur Thieu Tri.",
+      "claim": "chua-thien-mu-3"
+    },
+    {
+      "date": "1963",
+      "vi": "Chiếc xe Austin A95 Westminster chở Hòa thượng Thích Quảng Đức đến nơi tự thiêu được trưng bày trong chùa.",
+      "en": "The Austin A95 Westminster car that carried Monk Thich Quang Duc to his self-immolation is displayed in the pagoda.",
+      "fr": "La voiture Austin A95 Westminster qui a transporté le moine Thich Quang Duc lors de son auto-immolation est exposée dans la pagode.",
+      "claim": "chua-thien-mu-4"
+    }
+  ],
+  "background": {
+    "vi": "Chùa Thiên Mụ gắn liền với huyền tích bà lão áo đỏ quần xanh báo điềm lập chùa để tụ linh khí, giúp đất nước hùng mạnh. Chùa trải qua nhiều lần đại trùng tu dưới thời các chúa, vua Nguyễn.",
+    "en": "Thien Mu Pagoda is associated with the legend of the old woman in red shirt and blue pants who prophesied the building of the pagoda to gather spiritual energy and make the country strong. The pagoda has undergone many major renovations under the Nguyen Lords and Emperors.",
+    "fr": "La pagode Thien Mu est associée à la légende de la vieille femme en chemise rouge et pantalon bleu qui a prophétisé la construction de la pagode pour rassembler l'énergie spirituelle et rendre le pays fort. La pagode a subi de nombreuses grandes restaurations sous les seigneurs et empereurs Nguyen."
+  }
+}

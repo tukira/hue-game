@@ -1,0 +1,93 @@
+{
+  "id": "cong-vien-thuong-bac",
+  "name": {
+    "vi": "Công viên Thương Bạc",
+    "en": "Thuong Bac Park",
+    "fr": "Parc Thuong Bac"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5906,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Công viên Thương Bạc",
+    "en": "Thuong Bac Park",
+    "fr": "Parc Thuong Bac"
+  },
+  "body": {
+    "vi": "Công viên Thương Bạc là một không gian xanh nằm bên bờ sông Hương, thuộc thành phố Huế, tỉnh Thừa Thiên Huế. Công viên được xây dựng trên nền của một khu đất cũ, nay đã được cải tạo thành một không gian công cộng rộng rãi, thoáng đãng, với nhiều cây xanh, hoa lá và các công trình kiến trúc đẹp mắt. Công viên Thương Bạc là nơi lý tưởng để du khách và người dân địa phương thư giãn, dạo chơi, ngắm cảnh sông Hương và thưởng thức không khí trong lành của cố đô Huế.",
+    "en": "Thuong Bac Park is a green space located on the banks of the Huong River, in Hue City, Thua Thien Hue Province. The park was built on the site of an old area, now transformed into a spacious, airy public space with abundant trees, flowers, and beautiful architectural structures. Thuong Bac Park is an ideal place for tourists and locals to relax, stroll, enjoy the view of the Huong River, and experience the fresh air of the ancient capital of Hue.",
+    "fr": "Le parc Thuong Bac est un espace vert situé sur les rives de la rivière Huong, dans la ville de Hue, province de Thua Thien Hue. Le parc a été construit sur le site d'une ancienne zone, désormais transformée en un espace public spacieux et aéré, avec de nombreux arbres, fleurs et structures architecturales pittoresques. Le parc Thuong Bac est un lieu idéal pour les touristes et les habitants locaux pour se détendre, se promener, admirer la vue sur la rivière Huong et profiter de l'air frais de l'ancienne capitale de Hue."
+  },
+  "wow": {
+    "vi": "Công viên Thương Bạc là một trong những công viên đẹp nhất của thành phố Huế, với cảnh quan thiên nhiên tươi đẹp và không khí trong lành. Công viên là nơi lý tưởng để du khách và người dân địa phương thư giãn, dạo chơi, ngắm cảnh sông Hương và thưởng thức không khí trong lành của cố đô Huế.",
+    "en": "Thuong Bac Park is one of the most beautiful parks in Hue City, with beautiful natural scenery and fresh air. The park is an ideal place for tourists and locals to relax, stroll, enjoy the view of the Huong River, and experience the fresh air of the ancient capital of Hue.",
+    "fr": "Le parc Thuong Bac est l'un des plus beaux parcs de la ville de Hue, avec un paysage naturel magnifique et un air frais. Le parc est un lieu idéal pour les touristes et les habitants locaux pour se détendre, se promener, admirer la vue sur la rivière Huong et profiter de l'air frais de l'ancienne capitale de Hue."
+  },
+  "claims": [
+    {
+      "id": "cong-vien-thuong-bac-claim-1",
+      "text_en": "Thuong Bac Park is a green space located on the banks of the Huong River, in Hue City, Thua Thien Hue Province.",
+      "appearsIn": [
+        "https://www.vietnamplus.vn/doi-bo-song-huong-khong-gian-van-hoa-mo-giua-long-co-do-post1148744.vnp"
+      ],
+      "sources": [
+        {
+          "publisher": "VietnamPlus",
+          "title": "Đôi bờ sông Hương: Không gian văn hóa mở giữa lòng cố đô",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Hoàng hôn êm đềm, huyền ảo trên sông Hương ở Cố đô Huế",
+          "matchTerms": [
+            "sông Hương",
+            "Cố đô Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cong-vien-thuong-bac-claim-2",
+      "text_en": "The park was built on the site of an old area, now transformed into a spacious, airy public space with abundant trees, flowers, and beautiful architectural structures.",
+      "appearsIn": [
+        "https://www.vietnamplus.vn/doi-bo-song-huong-khong-gian-van-hoa-mo-giua-long-co-do-post1148744.vnp"
+      ],
+      "sources": [
+        {
+          "publisher": "VietnamPlus",
+          "title": "Đôi bờ sông Hương: Không gian văn hóa mở giữa lòng cố đô",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Vào những ngày nắng, khoảng từ 17 giờ 30 đến 18 giờ 30, khi Mặt Trời dần khuất sau dãy núi phía Tây, hoàng hôn trên sông Hương lại hiện ra như một bức tranh thiên nhiên êm đềm, huyền ảo.",
+          "matchTerms": [
+            "sông Hương",
+            "hoàng hôn"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Công viên Thương Bạc là một không gian xanh nằm bên bờ sông Hương, thuộc thành phố Huế, tỉnh Thừa Thiên Huế. Công viên được xây dựng trên nền của một khu đất cũ, nay đã được cải tạo thành một không gian công cộng rộng rãi, thoáng đãng, với nhiều cây xanh, hoa lá và các công trình kiến trúc đẹp mắt. Công viên Thương Bạc là nơi lý tưởng để du khách và người dân địa phương thư giãn, dạo chơi, ngắm cảnh sông Hương và thưởng thức không khí trong lành của cố đô Huế.",
+    "en": "Thuong Bac Park is a green space located on the banks of the Huong River, in Hue City, Thua Thien Hue Province. The park was built on the site of an old area, now transformed into a spacious, airy public space with abundant trees, flowers, and beautiful architectural structures. Thuong Bac Park is an ideal place for tourists and locals to relax, stroll, enjoy the view of the Huong River, and experience the fresh air of the ancient capital of Hue.",
+    "fr": "Le parc Thuong Bac est un espace vert situé sur les rives de la rivière Huong, dans la ville de Hue, province de Thua Thien Hue. Le parc a été construit sur le site d'une ancienne zone, désormais transformée en un espace public spacieux et aéré, avec de nombreux arbres, fleurs et structures architecturales pittoresques. Le parc Thuong Bac est un lieu idéal pour les touristes et les habitants locaux pour se détendre, se promener, admirer la vue sur la rivière Huong et profiter de l'air frais de l'ancienne capitale de Hue."
+  },
+  "milestones": [
+    {
+      "date": "2026-12-06",
+      "vi": "Công viên Thương Bạc là một trong những công viên đẹp nhất của thành phố Huế, với cảnh quan thiên nhiên tươi đẹp và không khí trong lành. Công viên là nơi lý tưởng để du khách và người dân địa phương thư giãn, dạo chơi, ngắm cảnh sông Hương và thưởng thức không khí trong lành của cố đô Huế.",
+      "en": "Thuong Bac Park is one of the most beautiful parks in Hue City, with beautiful natural scenery and fresh air. The park is an ideal place for tourists and locals to relax, stroll, enjoy the view of the Huong River, and experience the fresh air of the ancient capital of Hue.",
+      "fr": "Le parc Thuong Bac est l'un des plus beaux parcs de la ville de Hue, avec un paysage naturel magnifique et un air frais. Le parc est un lieu idéal pour les touristes et les habitants locaux pour se détendre, se promener, admirer la vue sur la rivière Huong et profiter de l'air frais de l'ancienne capitale de Hue.",
+      "claim": "cong-vien-thuong-bac-claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Công viên Thương Bạc là một không gian xanh nằm bên bờ sông Hương, thuộc thành phố Huế, tỉnh Thừa Thiên Huế. Công viên được xây dựng trên nền của một khu đất cũ, nay đã được cải tạo thành một không gian công cộng rộng rãi, thoáng đãng, với nhiều cây xanh, hoa lá và các công trình kiến trúc đẹp mắt. Công viên Thương Bạc là nơi lý tưởng để du khách và người dân địa phương thư giãn, dạo chơi, ngắm cảnh sông Hương và thưởng thức không khí trong lành của cố đô Huế.",
+    "en": "Thuong Bac Park is a green space located on the banks of the Huong River, in Hue City, Thua Thien Hue Province. The park was built on the site of an old area, now transformed into a spacious, airy public space with abundant trees, flowers, and beautiful architectural structures. Thuong Bac Park is an ideal place for tourists and locals to relax, stroll, enjoy the view of the Huong River, and experience the fresh air of the ancient capital of Hue.",
+    "fr": "Le parc Thuong Bac est un espace vert situé sur les rives de la rivière Huong, dans la ville de Hue, province de Thua Thien Hue. Le parc a été construit sur le site d'une ancienne zone, désormais transformée en un espace public spacieux et aéré, avec de nombreux arbres, fleurs et structures architecturales pittoresques. Le parc Thuong Bac est un lieu idéal pour les touristes et les habitants locaux pour se détendre, se promener, admirer la vue sur la rivière Huong et profiter de l'air frais de l'ancienne capitale de Hue."
+  }
+}

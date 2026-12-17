@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/game/non.svg">
+<title>Huế du ký · Huế dưới vành nón</title>
+<canvas id="world" aria-label="Thế giới Huế 3D"></canvas>
+<div id="labels"></div>
+<header>
+ <div class="brand"><img src="/game/non.svg" alt="" width="47" height="47"><div>Huế du ký<small id="count"></small></div></div>
+ <nav><button id="art"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20Q2 20 1 9Q11 10 12 20Q13 10 23 9Q22 20 12 20ZM8 12Q7 7 12 2Q17 7 16 12"/></svg> Trúc chỉ <b></b></button><button id="guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6L9 3L15 6L22 3V18L15 21L9 18L2 21ZM9 3V18M15 6V21"/></svg> Lộ trình</button></nav>
+</header>
+<button id="minimap" aria-haspopup="dialog" aria-keyshortcuts="M" title="Mở bản đồ (M)"><canvas width="360" height="248" aria-hidden="true"></canvas><span>Bản đồ <kbd>M</kbd></span></button>
+<button id="daylight" aria-keyshortcuts="N"><svg width="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><g><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></g><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg><span>Chiều</span><kbd>N</kbd></button>
+<div id="transport" role="group" aria-label="Phương tiện và tốc độ"></div>
+<aside><button id="angle" aria-label="Đổi góc nhìn (V) · Sa bàn" title="Đổi góc nhìn (V) · Sa bàn" aria-keyshortcuts="V"><svg width="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 1v11H2V8q0-1 1-1Z"/><circle cx="12" cy="13" r="4"/></svg></button><span id="angle-name" role="status"></span><button id="plus" aria-label="Phóng to">+</button><button id="minus" aria-label="Thu nhỏ">−</button><button id="center" aria-label="Về nhân vật">◎</button></aside>
+<div id="pad" role="group" aria-label="Di chuyển bằng WASD hoặc phím mũi tên">
+ <button data-dir="up" aria-label="Tiến" aria-keyshortcuts="W ArrowUp" title="Tiến (W / ↑)">↑</button>
+ <button data-dir="left" aria-label="Quay trái" aria-keyshortcuts="A ArrowLeft" title="Quay trái (A / ←)">←</button>
+ <button data-dir="down" aria-label="Lùi" aria-keyshortcuts="S ArrowDown" title="Lùi (S / ↓)">↓</button>
+ <button data-dir="right" aria-label="Quay phải" aria-keyshortcuts="D ArrowRight" title="Quay phải (D / →)">→</button>
+</div>
+<div id="status"></div>
+<dialog><button id="close" aria-label="Đóng">×</button><section></section></dialog>
+<script type="module" src="/game/main.js"></script>
+</html>

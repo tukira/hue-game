@@ -1,0 +1,66 @@
+{
+  "id": "doi-vong-canh",
+  "name": {
+    "vi": "Đồi Vọng Cảnh",
+    "en": "Vong Canh Hill",
+    "fr": "Colline de Vong Canh"
+  },
+  "coords": {
+    "lat": 16.4385,
+    "lon": 107.5785,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Điểm ngắm cảnh lý tưởng tại Huế, phóng tầm mắt nhìn bao quát sông Hương và đồi thông.",
+    "en": "An ideal viewpoint in Hue, offering panoramic views of the Perfume River and pine hills.",
+    "fr": "Un point de vue idéal à Hué, offrant une vue panoramique sur la rivière Perfume et les collines de pins."
+  },
+  "body": {
+    "vi": "Đồi Vọng Cảnh là một trong những điểm ngắm cảnh lý tưởng tại Huế, nơi bạn có thể phóng tầm mắt nhìn bao quát sông Hương, những mái nhà rêu phong và đồi thông xanh mát. Vào lúc bình minh hoặc hoàng hôn, không gian nơi đây càng thêm phần thơ mộng và yên bình. Hoạt động gợi ý: Ngắm toàn cảnh sông Hương từ độ cao lý tưởng, chụp ảnh thiên nhiên vào sáng sớm hoặc chiều tà, tận hưởng không khí mát lành, yên tĩnh. Giá vé: Miễn phí.",
+    "en": "Vong Canh Hill is one of the ideal viewpoints in Hue, where you can gaze out at the Perfume River, mossy roofs, and cool pine hills. At sunrise or sunset, the space here becomes even more poetic and peaceful. Suggested activities: Enjoy panoramic views of the Perfume River from an ideal height, take nature photos in the early morning or late afternoon, and enjoy the cool, quiet atmosphere. Entrance fee: Free.",
+    "fr": "La colline de Vong Canh est l'un des points de vue idéaux à Hué, où vous pouvez contempler la rivière Perfume, les toits couverts de mousse et les collines de pins fraîches. Au lever ou au coucher du soleil, l'espace ici devient encore plus poétique et paisible. Activités suggérées : Admirer la vue panoramique sur la rivière Perfume depuis une hauteur idéale, prendre des photos de la nature tôt le matin ou tard l'après-midi, et profiter de l'atmosphère fraîche et calme. Prix d'entrée : Gratuit."
+  },
+  "wow": {
+    "vi": "Không gian thơ mộng và yên bình, đặc biệt vào lúc bình minh hoặc hoàng hôn.",
+    "en": "Poetic and peaceful space, especially at sunrise or sunset.",
+    "fr": "Espace poétique et paisible, surtout au lever ou au coucher du soleil."
+  },
+  "claims": [
+    {
+      "id": "doi-vong-canh",
+      "text_en": "Vong Canh Hill is an ideal viewpoint in Hue, offering views of the Perfume River, mossy roofs, and pine hills.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/@q.anhcloset/7525440353932657170?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Làng hương Thuỷ Xuân: Du lịch khám phá làng nghề 700 năm tuổi tại Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Đồi Vọng Cảnh là một trong những điểm ngắm cảnh lý tưởng tại Huế, nơi bạn có thể phóng tầm mắt nhìn bao quát sông Hương, những mái nhà rêu phong và đồi thông xanh mát.",
+          "matchTerms": [
+            "Đồi Vọng Cảnh",
+            "điểm ngắm cảnh lý tưởng",
+            "sông Hương",
+            "đồi thông"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất từ bài viết về Làng hương Thuỷ Xuân, phần gợi ý điểm tham quan lân cận.",
+    "en": "Extracted from the article about Thuy Xuan Incense Village, in the section suggesting nearby attractions.",
+    "fr": "Extrait de l'article sur le village de l'encens Thuy Xuan, dans la section suggérant des attractions à proximité."
+  },
+  "milestones": [],
+  "background": {
+    "vi": "Đồi Vọng Cảnh nằm gần làng hương Thuỷ Xuân, Lăng Tự Đức và Lăng Đồng Khánh, là điểm dừng chân lý tưởng để ngắm cảnh và chụp ảnh.",
+    "en": "Vong Canh Hill is located near Thuy Xuan Incense Village, Tu Duc Tomb, and Dong Khanh Tomb, making it an ideal stop for sightseeing and photography.",
+    "fr": "La colline de Vong Canh est située près du village de l'encens Thuy Xuan, de la tombe de Tu Duc et de la tombe de Dong Khanh, ce qui en fait une étape idéale pour la visite et la photographie."
+  }
+}

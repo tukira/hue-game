@@ -1,0 +1,177 @@
+{
+  "id": "cua-hau",
+  "name": {
+    "vi": "Cửa Hậu",
+    "en": "Cua Hau Gate",
+    "fr": "Porte Cua Hau"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa chính phía Bắc của Kinh thành Huế",
+    "en": "Main Northern Gate of the Hue Citadel",
+    "fr": "Porte principale nord de la Citadelle de Hue"
+  },
+  "body": {
+    "vi": "Cửa Hậu, còn gọi là cửa Chánh Bắc, nằm ở mặt sau của Kinh thành Huế, cuối đường Đinh Tiên Hoàng, nhìn ra đường Tăng Bạt Hổ. Phần cửa vòm được xây dựng năm 1809 dưới thời vua Gia Long. Vọng lâu được xây dựng vào năm 1831 dưới thời vua Minh Mạng. Sau khi thực dân Pháp chiếm kinh thành Huế (1885), cửa Chánh Bắc bị đóng kín để lập đồn Mang Cá. Do hậu quả của chiến tranh và thiên tai cửa đã bị hư hại, nên suốt 116 năm hai cửa này vẫn chưa được khai thông. Ngày 21/5/2004, sau 4 tháng thi công, Trung tâm Bảo tồn di tích Cố đô Huế đã chính thức làm lễ khánh thành, khai thông cửa Chánh Bắc trở lại.",
+    "en": "Cua Hau Gate, also known as the Main North Gate, is located at the back of the Hue Citadel, at the end of Dinh Tien Hoang Street, overlooking Tang Bat Ho Street. The gate arch was built in 1809 during the reign of King Gia Long. The watchtower was built in 1831 during the reign of King Minh Mang. After the French colonists occupied the Hue Citadel (1885), the Main North Gate was closed to establish the Mang Ca Fort. Due to the consequences of war and natural disasters, the gate was damaged, so for 116 years these two gates remained unopened. On May 21, 2004, after 4 months of construction, the Hue Monuments Conservation Center officially held the inauguration ceremony, reopening the Main North Gate.",
+    "fr": "La porte Cua Hau, également connue sous le nom de Porte Principale Nord, est située à l'arrière de la Citadelle de Hue, au bout de la rue Dinh Tien Hoang, surplombant la rue Tang Bat Ho. L'arche de la porte a été construite en 1809 sous le règne du roi Gia Long. La tour de guet a été construite en 1831 sous le règne du roi Minh Mang. Après que les colons français ont occupé la Citadelle de Hue (1885), la Porte Principale Nord a été fermée pour établir le Fort Mang Ca. En raison des conséquences de la guerre et des catastrophes naturelles, la porte a été endommagée, donc pendant 116 ans, ces deux portes sont restées fermées. Le 21 mai 2004, après 4 mois de travaux, le Centre de Conservation des Monuments de Hue a officiellement tenu la cérémonie d'inauguration, rouvrant la Porte Principale Nord."
+  },
+  "wow": {
+    "vi": "Cửa Hậu là một trong những cửa thành kiên cố của Kinh thành Huế, mang kiến trúc phòng thủ Vauban kết hợp với triết lý phương Đông. Sau hơn một thế kỷ bị đóng kín và hư hại do chiến tranh, cửa đã được trùng tu và khai thông trở lại vào năm 2004, khôi phục lại giá trị lịch sử và kiến trúc nguyên bản.",
+    "en": "Cua Hau Gate is one of the sturdy gates of the Hue Citadel, featuring Vauban defensive architecture combined with Eastern philosophy. After more than a century of being closed and damaged by war, the gate was restored and reopened in 2004, restoring its original historical and architectural value.",
+    "fr": "La porte Cua Hau est l'une des portes solides de la Citadelle de Hue, présentant une architecture défensive Vauban combinée à la philosophie orientale. Après plus d'un siècle de fermeture et de dommages causés par la guerre, la porte a été restaurée et rouverte en 2004, restaurant sa valeur historique et architecturale d'origine."
+  },
+  "claims": [
+    {
+      "id": "cua-hau-1",
+      "text_en": "Cua Hau Gate is also known as the Main North Gate (Chanh Bac Mon).",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cửa Hậu còn gọi là cửa Chánh Bắc-Đường Đinh Tiên Hoàng nối dài, vì tọa lạc ở mặt sau của Kinh thành Huế.",
+          "matchTerms": [
+            "Cửa Hậu",
+            "cửa Chánh Bắc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-hau-2",
+      "text_en": "The gate arch was built in 1809 during the reign of King Gia Long.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phần cửa vòm được xây dựng năm 1809 dưới thời Gia Long.",
+          "matchTerms": [
+            "1809",
+            "Gia Long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-hau-3",
+      "text_en": "The watchtower was built in 1831 during the reign of King Minh Mang.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Vọng lầu được xây dựng vào năm 1831 dưới thời vua Minh Mạng.",
+          "matchTerms": [
+            "1831",
+            "Minh Mạng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-hau-4",
+      "text_en": "The gate was closed by the French in 1885 to establish the Mang Ca Fort.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Sau khi thực dân Pháp chiếm kinh thành Huế (1885), cửa Chánh Bắc (Mang Cá lớn) và cửa Trài (Mang Cá nhỏ) bị đóng kín để lập đồn Mang Cá.",
+          "matchTerms": [
+            "1885",
+            "đồn Mang Cá"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-hau-5",
+      "text_en": "The gate was reopened on May 21, 2004, after 116 years of closure.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ngày 21/5/2004. sau 4 tháng thi công, Trung tâm Bảo tồn di tích Cố đô Huế đã chính thức làm lễ khánh thành, khai thông cửa Chánh Bắc trở lại.",
+          "matchTerms": [
+            "21/5/2004",
+            "khai thông"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa Hậu được xây dựng năm 1809 thời vua Gia Long, vọng lâu xây năm 1831 thời vua Minh Mạng. Năm 1885, cửa bị đóng kín khi thực dân Pháp lập đồn Mang Cá. Sau hơn 116 năm bị hư hại và đóng kín, cửa được trùng tu và khai thông trở lại vào ngày 21/5/2004.",
+    "en": "Cua Hau Gate was built in 1809 during the reign of King Gia Long, with the watchtower built in 1831 during the reign of King Minh Mang. In 1885, the gate was closed when the French established the Mang Ca Fort. After more than 116 years of damage and closure, the gate was restored and reopened on May 21, 2004.",
+    "fr": "La porte Cua Hau a été construite en 1809 sous le règne du roi Gia Long, avec la tour de guet construite en 1831 sous le règne du roi Minh Mang. En 1885, la porte a été fermée lorsque les Français ont établi le Fort Mang Ca. Après plus de 116 ans de dommages et de fermeture, la porte a été restaurée et rouverte le 21 mai 2004."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Xây dựng phần cửa vòm dưới thời vua Gia Long.",
+      "en": "Construction of the gate arch during the reign of King Gia Long.",
+      "fr": "Construction de l'arche de la porte sous le règne du roi Gia Long.",
+      "claim": "cua-hau-2"
+    },
+    {
+      "date": "1831",
+      "vi": "Xây dựng vọng lâu dưới thời vua Minh Mạng.",
+      "en": "Construction of the watchtower during the reign of King Minh Mang.",
+      "fr": "Construction de la tour de guet sous le règne du roi Minh Mang.",
+      "claim": "cua-hau-3"
+    },
+    {
+      "date": "1885",
+      "vi": "Cửa bị đóng kín khi thực dân Pháp lập đồn Mang Cá.",
+      "en": "The gate was closed when the French established the Mang Ca Fort.",
+      "fr": "La porte a été fermée lorsque les Français ont établi le Fort Mang Ca.",
+      "claim": "cua-hau-4"
+    },
+    {
+      "date": "2004-05-21",
+      "vi": "Khai thông cửa Chánh Bắc trở lại sau 116 năm đóng kín.",
+      "en": "Reopening of the Main North Gate after 116 years of closure.",
+      "fr": "Rouverture de la Porte Principale Nord après 116 ans de fermeture.",
+      "claim": "cua-hau-5"
+    }
+  ],
+  "background": {
+    "vi": "Cửa Hậu là một trong 13 cửa ra vào của Kinh thành Huế, thuộc vòng thành ngoài cùng. Kinh thành Huế được xây dựng từ đầu thế kỷ XIX dưới thời vua Gia Long và Minh Mạng, kết hợp kiến trúc phòng thủ Vauban của Pháp với triết lý phương Đông. Cửa Hậu nằm ở phía Bắc, còn gọi là cửa Chánh Bắc, từng bị đóng kín trong thời kỳ thực dân Pháp và chiến tranh, trước khi được phục dựng và khai thông vào năm 2004.",
+    "en": "Cua Hau Gate is one of the 13 gates of the Hue Citadel, belonging to the outermost ring. The Hue Citadel was built in the early 19th century under Kings Gia Long and Minh Mang, combining French Vauban defensive architecture with Eastern philosophy. Cua Hau Gate is located in the North, also known as the Main North Gate, and was closed during the French colonial period and war, before being restored and reopened in 2004.",
+    "fr": "La porte Cua Hau est l'une des 13 portes de la Citadelle de Hue, appartenant à l'anneau extérieur. La Citadelle de Hue a été construite au début du 19e siècle sous les rois Gia Long et Minh Mang, combinant l'architecture défensive Vauban française avec la philosophie orientale. La porte Cua Hau est située au Nord, également connue sous le nom de Porte Principale Nord, et a été fermée pendant la période coloniale française et la guerre, avant d'être restaurée et rouverte en 2004."
+  }
+}

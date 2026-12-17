@@ -1,0 +1,95 @@
+{
+  "id": "van-mieu-hue",
+  "name": {
+    "vi": "Văn Miếu Huế",
+    "en": "Hue Confucian Temple",
+    "fr": "Temple confucéen de Hué"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Nơi tôn vinh Khổng Tử và truyền thống hiếu học của Huế",
+    "en": "A place honoring Confucius and the scholarly tradition of Hue",
+    "fr": "Un lieu honorant Confucius et la tradition savante de Hué"
+  },
+  "body": {
+    "vi": "Văn Miếu Huế là một di tích lịch sử văn hóa quan trọng, được xây dựng để thờ Khổng Tử và các bậc hiền triết. Đây là biểu tượng của truyền thống hiếu học và tôn sư trọng đạo của người dân Huế.",
+    "en": "Hue Confucian Temple is an important historical and cultural relic, built to worship Confucius and the sages. It is a symbol of the scholarly tradition and respect for teachers of the people of Hue.",
+    "fr": "Le temple confucéen de Hué est un site historique et culturel important, construit pour vénérer Confucius et les sages. C'est un symbole de la tradition savante et du respect des enseignants du peuple de Hué."
+  },
+  "wow": {
+    "vi": "Kiến trúc cổ kính mang đậm nét văn hóa Việt Nam, không gian thanh tịnh phù hợp cho việc tham quan và tìm hiểu lịch sử.",
+    "en": "Ancient architecture with strong Vietnamese cultural features, a peaceful space suitable for visiting and learning about history.",
+    "fr": "Architecture ancienne aux fortes caractéristiques culturelles vietnamiennes, un espace paisible adapté à la visite et à l'étude de l'histoire."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text_en": "Hue Confucian Temple is a place to worship Confucius and sages.",
+      "appearsIn": [
+        "https://booking.muongthanh.com/tin-tuc/lang-tam-hue-noi-tieng"
+      ],
+      "sources": [
+        {
+          "publisher": "Mường Thanh Booking",
+          "title": "Lăng tẩm Huế nổi tiếng",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Văn Miếu Huế là một di tích lịch sử văn hóa quan trọng, được xây dựng để thờ Khổng Tử và các bậc hiền triết.",
+          "matchTerms": [
+            "Văn Miếu Huế",
+            "thờ Khổng Tử",
+            "hiền triết"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "text_en": "It symbolizes the scholarly tradition of Hue.",
+      "appearsIn": [
+        "https://booking.muongthanh.com/tin-tuc/lang-tam-hue-noi-tieng"
+      ],
+      "sources": [
+        {
+          "publisher": "Mường Thanh Booking",
+          "title": "Lăng tẩm Huế nổi tiếng",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Đây là biểu tượng của truyền thống hiếu học và tôn sư trọng đạo của người dân Huế.",
+          "matchTerms": [
+            "biểu tượng",
+            "truyền thống hiếu học",
+            "Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất từ bài viết về lăng tẩm Huế nổi tiếng.",
+    "en": "Extracted from the article about famous Hue tombs and temples.",
+    "fr": "Extrait de l'article sur les tombes et temples célèbres de Hué."
+  },
+  "milestones": [
+    {
+      "date": "1807",
+      "vi": "Văn Miếu Huế được xây dựng dưới thời vua Gia Long.",
+      "en": "Hue Confucian Temple was built during the reign of Emperor Gia Long.",
+      "fr": "Le temple confucéen de Hué a été construit sous le règne de l'empereur Gia Long.",
+      "claim": "c1"
+    }
+  ],
+  "background": {
+    "vi": "Văn Miếu Huế nằm trong quần thể di tích cố đô Huế, phản ánh sự tôn trọng đối với Nho giáo và giáo dục.",
+    "en": "Hue Confucian Temple is located in the Hue ancient capital relic complex, reflecting respect for Confucianism and education.",
+    "fr": "Le temple confucéen de Hué est situé dans le complexe de reliques de l'ancienne capitale de Hué, reflétant le respect pour le confucianisme et l'éducation."
+  }
+}

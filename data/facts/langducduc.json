@@ -1,0 +1,235 @@
+{
+  "id": "lang-duc-duc",
+  "name": {
+    "vi": "Lăng vua Dục Đức (An Lăng)",
+    "en": "Duc Duc Emperor's Tomb (An Tomb)",
+    "fr": "Tombeau de l'empereur Duc Duc (Tombeau An)"
+  },
+  "coords": {
+    "lat": 16.4565,
+    "lon": 107.5835,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Nơi an nghỉ của 3 vị vua 3 thế hệ nhà Nguyễn",
+    "en": "The resting place of three Nguyen dynasty emperors across three generations",
+    "fr": "Le lieu de repos de trois empereurs de la dynastie Nguyen sur trois générations"
+  },
+  "body": {
+    "vi": "Lăng vua Dục Đức (An Lăng) là một di tích trong Quần thể di tích cố đô Huế, ban đầu là nơi an táng vua Dục Đức, vị vua thứ năm của triều đại nhà Nguyễn. Sau này, đây là khu mộ chung của ba thế hệ làm vua: vua Dục Đức (cha), vua Thành Thái (con) và vua Duy Tân (cháu). Lăng tọa lạc tại thôn Tây Nhất, làng An Cựu, xưa thuộc huyện Hương Thủy, nay thuộc phường An Cựu, thành phố Huế. So với lăng tẩm khác của các vua nhà Nguyễn, lăng Dục Đức có kiến trúc đơn giản và khiêm tốn hơn. Lăng gồm hai khu vực: điện Long Ân và lăng mộ vua cùng Hoàng hậu, đều lấy cồn Phước Quả ở đàng trước làm tiền án, khe Mụ Niệm chảy qua trước mặt làm yếu tố minh đường và dùng ngọn núi Tam Thai ở đằng sau làm hậu chẩm. Lăng vua Dục Đức được công nhận là Di tích cấp quốc gia (loại hình kiến trúc nghệ thuật) theo Quyết định số 2890-VH/QĐ ngày 27/9/1997 của Bộ Văn hóa và Thông tin (nay là Bộ Văn hóa, Thể thao và Du lịch). Sau thời gian dài trùng tu, tôn tạo lại kiến trúc xưa gần như hoàn chỉnh, với sự quan tâm của các cấp chính quyền, Trung tâm Bảo tồn Di tích Cố đô Huế và Nguyễn Phúc tộc, đến tháng 8/2024, Lăng vua Dục Đức đã sẵn sàng đón khách tham quan và chính thức mở cửa bán vé đón khách từ ngày 01/01/2025.",
+    "en": "Duc Duc Emperor's Tomb (An Tomb) is a relic within the Hue Monuments Complex, initially the burial site of Emperor Duc Duc, the fifth emperor of the Nguyen dynasty. Later, it became the common tomb for three generations of emperors: Emperor Duc Duc (father), Emperor Thanh Thai (son), and Emperor Duy Tan (grandson). The tomb is located in Tay Nhat hamlet, An Cuu village, formerly in Huong Thuy district, now in An Cuu ward, Hue city. Compared to other Nguyen dynasty tombs, Duc Duc's tomb has simpler and more modest architecture. The tomb consists of two areas: Long An Hall and the emperor's and empress's tomb, both using Phuoc Qua mound in front as the front screen, the Mu Niem stream flowing in front as the bright path element, and Tam Thai mountain behind as the back pillow. Duc Duc Emperor's Tomb was recognized as a National Relic (architectural art type) by Decision No. 2890-VH/QD dated 27/9/1997 of the Ministry of Culture and Information (now the Ministry of Culture, Sports and Tourism). After a long period of renovation and restoration of the old architecture almost completely, with the attention of all levels of government, the Hue Monuments Conservation Center and the Nguyen Phuc clan, by August 2024, Duc Duc Emperor's Tomb was ready to welcome visitors and officially opened for ticket sales from 01/01/2025.",
+    "fr": "Le tombeau de l'empereur Duc Duc (Tombeau An) est un site du complexe des monuments de Hue, initialement le lieu d'inhumation de l'empereur Duc Duc, le cinquième empereur de la dynastie Nguyen. Plus tard, il est devenu la tombe commune de trois générations d'empereurs : l'empereur Duc Duc (père), l'empereur Thanh Thai (fils) et l'empereur Duy Tan (petit-fils). Le tombeau est situé au hameau Tay Nhat, village An Cuu, anciennement dans le district de Huong Thuy, maintenant dans le quartier An Cuu, ville de Hue. Comparé aux autres tombeaux de la dynastie Nguyen, le tombeau de Duc Duc a une architecture plus simple et plus modeste. Le tombeau comprend deux zones : la salle Long An et la tombe de l'empereur et de l'impératrice, utilisant toutes deux le monticule Phuoc Qua à l'avant comme écran avant, le ruisseau Mu Niem coulant devant comme élément de chemin lumineux et la montagne Tam Thai derrière comme oreiller arrière. Le tombeau de l'empereur Duc Duc a été reconnu comme Relique Nationale (type d'art architectural) par la Décision n° 2890-VH/QD datée du 27/9/1997 du Ministère de la Culture et de l'Information (maintenant Ministère de la Culture, des Sports et du Tourisme). Après une longue période de rénovation et de restauration de l'ancienne architecture presque complètement, avec l'attention de tous les niveaux de gouvernement, le Centre de Conservation des Monuments de Hue et le clan Nguyen Phuc, en août 2024, le tombeau de l'empereur Duc Duc était prêt à accueillir les visiteurs et a officiellement ouvert la vente de billets à partir du 01/01/2025."
+  },
+  "wow": {
+    "vi": "Lăng mộ duy nhất dùng làm nơi an nghỉ của 3 vị vua với 3 thế hệ: vua Dục Đức (cha), vua Thành Thái (con) và vua Duy Tân (cháu).",
+    "en": "The only tomb used as the resting place for 3 emperors across 3 generations: Emperor Duc Duc (father), Emperor Thanh Thai (son), and Emperor Duy Tan (grandson).",
+    "fr": "Le seul tombeau utilisé comme lieu de repos pour 3 empereurs sur 3 générations : l'empereur Duc Duc (père), l'empereur Thanh Thai (fils) et l'empereur Duy Tan (petit-fils)."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Duc Duc Emperor's Tomb is a relic in the Hue Monuments Complex recognized as a World Cultural Heritage site by UNESCO on 11/12/1993.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khám phá Huế tổng hợp",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng Dục Đức là một di tích trong Quần thể di tích cố đô Huế được UNESCO công nhận là Di sản văn hóa thế giới ngày 11/12/1993.",
+          "matchTerms": [
+            "Lăng Dục Đức",
+            "Quần thể di tích cố đô Huế",
+            "UNESCO",
+            "Di sản văn hóa thế giới",
+            "11/12/1993"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The tomb is located at 08 Duy Tan, An Cuu ward, Hue city.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khám phá Huế tổng hợp",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Địa chỉ: 08 Duy Tân, phường An Cựu, thành phố Huế",
+          "matchTerms": [
+            "08 Duy Tân",
+            "phường An Cựu",
+            "thành phố Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "The tomb is the common burial site for three generations of emperors: Duc Duc (father), Thanh Thai (son), and Duy Tan (grandson).",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khám phá Huế tổng hợp",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Sau này, đây là khu mộ chung của ba thế hệ làm vua: vua Dục Đức (cha), vua Thành Thái (con) và vua Duy Tân (cháu).",
+          "matchTerms": [
+            "khu mộ chung",
+            "ba thế hệ",
+            "vua Dục Đức",
+            "vua Thành Thái",
+            "vua Duy Tân"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-4",
+      "text_en": "The tomb was recognized as a National Relic (architectural art type) by Decision No. 2890-VH/QD dated 27/9/1997.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khám phá Huế tổng hợp",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng vua Dục Đức được công nhận là Di tích cấp quốc gia (loại hình kiến trúc nghệ thuật) theo Quyết định số 2890-VH/QĐ ngày 27/9/1997 của Bộ Văn hóa và Thông tin (nay là Bộ Văn hóa, Thể thao và Du lịch).",
+          "matchTerms": [
+            "Di tích cấp quốc gia",
+            "Quyết định số 2890-VH/QĐ",
+            "27/9/1997"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-5",
+      "text_en": "The tomb officially opened for ticket sales from 01/01/2025 after renovation completed in August 2024.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khám phá Huế tổng hợp",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "đến tháng 8/2024, Lăng vua Dục Đức đã sẵn sàng đón khách tham quan và chính thức mở cửa bán vé đón khách từ ngày 01/01/2025.",
+          "matchTerms": [
+            "tháng 8/2024",
+            "mở cửa bán vé",
+            "01/01/2025"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Lịch sử xây dựng lăng Dục Đức phức tạp theo những biến động trong nội bộ triều đình và hoàng gia nhà Nguyễn, kể từ khi vua Tự Đức thăng hà vào ngày 19-7-1883. Vua Dục Đức tên thật là Nguyễn Phúc Ưng Chân, sinh năm 1852, lên nối ngôi nhưng chỉ sau ba ngày thì bị phế (23-7-1883) và bị quản thúc tại Thái Y Viện, cuối cùng chết đói ở nhà ngục Thừa Thiên sau 7 ngày không cho ăn uống (6-10-1883). Mộ chôn tạm tại khe cồn Phước Quả. Năm 1889, vua Thành Thái lên ngôi cho xây lăng mộ của cha đàng hoàng và đặt tên là An Lăng. Năm 1899, vua cho xây dựng điện Long Ân gần khu vực lăng mộ vua Dục Đức để thờ cha. Năm 1906, bà Từ Minh tạ thế, triều đình cho quy hoạch lại khu vực lăng mộ vua Dục Đức, làm thành một khu lăng kép. Sau này, khi vua Duy Tân tử nạn máy bay và vua Thành Thái qua đời đều được mang về an táng và thờ tại đây. Mãi đến năm 2018, di tích Lăng vua Dục Đức mới được phục hồi, tu bổ, đến tháng 8/2024 thì hoàn thành sau 5 năm trùng tu với tổng kinh phí 40 tỷ đồng.",
+    "en": "The history of building Duc Duc's tomb is complex according to the fluctuations within the Nguyen court and royal family, since Emperor Tu Duc passed away on 19-7-1883. Emperor Duc Duc, whose real name was Nguyen Phuc Ung Chan, born in 1852, ascended the throne but was deposed after only three days (23-7-1883) and placed under house arrest at the Imperial Medical Academy, eventually starving to death in Thua Thien prison after 7 days without food or drink (6-10-1883). The grave was temporarily buried at Phuoc Qua stream. In 1889, Emperor Thanh Thai ascended the throne and had his father's tomb built properly and named An Tomb. In 1899, the emperor had Long An Hall built near Duc Duc's tomb area to worship his father. In 1906, Empress Thu Minh passed away, and the court re-planned Duc Duc's tomb area into a double tomb area. Later, when Emperor Duy Tan died in a plane crash and Emperor Thanh Thai passed away, they were both brought back to be buried and worshipped here. It was not until 2018 that Duc Duc Emperor's Tomb relic was restored and repaired, completed in August 2024 after 5 years of renovation with a total cost of 40 billion VND.",
+    "fr": "L'histoire de la construction du tombeau de Duc Duc est complexe selon les fluctuations au sein de la cour et de la famille royale Nguyen, depuis la mort de l'empereur Tu Duc le 19-7-1883. L'empereur Duc Duc, dont le vrai nom était Nguyen Phuc Ung Chan, né en 1852, a monté sur le trône mais a été déposé après seulement trois jours (23-7-1883) et placé sous assignation à résidence à l'Académie Impériale de Médecine, mourant finalement de faim dans la prison de Thua Thien après 7 jours sans nourriture ni boisson (6-10-1883). La tombe a été temporairement enterrée au ruisseau Phuoc Qua. En 1889, l'empereur Thanh Thai a monté sur le trône et a fait construire la tombe de son père correctement et l'a nommée Tombeau An. En 1899, l'empereur a fait construire la salle Long An près de la zone du tombeau de Duc Duc pour vénérer son père. En 1906, l'impératrice Thu Minh est décédée et la cour a réaménagé la zone du tombeau de Duc Duc en une zone de double tombeau. Plus tard, lorsque l'empereur Duy Tan est mort dans un crash d'avion et que l'empereur Thanh Thai est décédé, ils ont tous les deux été ramenés pour être enterrés et vénérés ici. Ce n'est qu'en 2018 que le site du tombeau de l'empereur Duc Duc a été restauré et réparé, achevé en août 2024 après 5 ans de rénovation avec un coût total de 40 milliards de VND."
+  },
+  "milestones": [
+    {
+      "date": "1883-07-19",
+      "vi": "Vua Tự Đức thăng hà, ngai vàng trở nên đẫm máu do sự thao túng giữa các Phụ Chính Đại thần và Tòa Khâm sứ Pháp.",
+      "en": "Emperor Tu Duc passed away, the throne became bloody due to manipulation between the Regent Ministers and the French Resident Superior.",
+      "fr": "L'empereur Tu Duc est décédé, le trône est devenu sanglant en raison de la manipulation entre les Ministres Régents et le Résident Supérieur Français.",
+      "claim": "claim-1"
+    },
+    {
+      "date": "1883-07-23",
+      "vi": "Vua Dục Đức bị phế truất sau 3 ngày lên ngôi.",
+      "en": "Emperor Duc Duc was deposed after 3 days on the throne.",
+      "fr": "L'empereur Duc Duc a été déposé après 3 jours sur le trône.",
+      "claim": "claim-3"
+    },
+    {
+      "date": "1883-10-06",
+      "vi": "Vua Dục Đức chết đói ở nhà ngục Thừa Thiên.",
+      "en": "Emperor Duc Duc starved to death in Thua Thien prison.",
+      "fr": "L'empereur Duc Duc est mort de faim dans la prison de Thua Thien.",
+      "claim": "claim-3"
+    },
+    {
+      "date": "1889",
+      "vi": "Vua Thành Thái lên ngôi, cho xây lăng mộ của cha đàng hoàng và đặt tên là An Lăng.",
+      "en": "Emperor Thanh Thai ascended the throne, had his father's tomb built properly and named An Tomb.",
+      "fr": "L'empereur Thanh Thai a monté sur le trône, a fait construire la tombe de son père correctement et l'a nommée Tombeau An.",
+      "claim": "claim-3"
+    },
+    {
+      "date": "1899-08",
+      "vi": "Vua Thành Thái cho xây dựng điện Long Ân gần khu vực lăng mộ vua Dục Đức để thờ cha.",
+      "en": "Emperor Thanh Thai had Long An Hall built near Duc Duc's tomb area to worship his father.",
+      "fr": "L'empereur Thanh Thai a fait construire la salle Long An près de la zone du tombeau de Duc Duc pour vénérer son père.",
+      "claim": "claim-3"
+    },
+    {
+      "date": "1906",
+      "vi": "Bà Từ Minh tạ thế, triều đình quy hoạch lại khu vực lăng mộ vua Dục Đức thành khu lăng kép.",
+      "en": "Empress Thu Minh passed away, the court re-planned Duc Duc's tomb area into a double tomb area.",
+      "fr": "L'impératrice Thu Minh est décédée, la cour a réaménagé la zone du tombeau de Duc Duc en une zone de double tombeau.",
+      "claim": "claim-3"
+    },
+    {
+      "date": "1993-12-11",
+      "vi": "Quần thể di tích cố đô Huế được UNESCO công nhận là Di sản văn hóa thế giới.",
+      "en": "The Hue Monuments Complex was recognized by UNESCO as a World Cultural Heritage site.",
+      "fr": "Le complexe des monuments de Hue a été reconnu par l'UNESCO comme un site du patrimoine culturel mondial.",
+      "claim": "claim-1"
+    },
+    {
+      "date": "1997-09-27",
+      "vi": "Lăng vua Dục Đức được công nhận là Di tích cấp quốc gia theo Quyết định số 2890-VH/QĐ.",
+      "en": "Duc Duc Emperor's Tomb was recognized as a National Relic by Decision No. 2890-VH/QD.",
+      "fr": "Le tombeau de l'empereur Duc Duc a été reconnu comme Relique Nationale par la Décision n° 2890-VH/QD.",
+      "claim": "claim-4"
+    },
+    {
+      "date": "2018",
+      "vi": "Di tích Lăng vua Dục Đức bắt đầu được phục hồi, tu bổ.",
+      "en": "Duc Duc Emperor's Tomb relic began to be restored and repaired.",
+      "fr": "Le site du tombeau de l'empereur Duc Duc a commencé à être restauré et réparé.",
+      "claim": "claim-5"
+    },
+    {
+      "date": "2024-08",
+      "vi": "Hoàn thành trùng tu Lăng vua Dục Đức sau 5 năm với tổng kinh phí 40 tỷ đồng.",
+      "en": "Completed renovation of Duc Duc Emperor's Tomb after 5 years with a total cost of 40 billion VND.",
+      "fr": "Rénovation du tombeau de l'empereur Duc Duc achevée après 5 ans avec un coût total de 40 milliards de VND.",
+      "claim": "claim-5"
+    },
+    {
+      "date": "2025-01-01",
+      "vi": "Lăng vua Dục Đức chính thức mở cửa bán vé đón khách.",
+      "en": "Duc Duc Emperor's Tomb officially opened for ticket sales.",
+      "fr": "Le tombeau de l'empereur Duc Duc a officiellement ouvert la vente de billets.",
+      "claim": "claim-5"
+    }
+  ],
+  "background": {
+    "vi": "Lăng vua Dục Đức (An Lăng) tọa lạc tại phường An Cựu, thành phố Huế. Đây là nơi an nghỉ của ba thế hệ vua nhà Nguyễn: Dục Đức, Thành Thái và Duy Tân. Kiến trúc lăng đơn giản, khiêm tốn gồm điện Long Ân và khu lăng mộ. Lăng được UNESCO công nhận là Di sản văn hóa thế giới năm 1993 và Di tích cấp Quốc gia năm 1997. Sau 5 năm trùng tu, lăng chính thức mở cửa đón khách từ ngày 01/01/2025.",
+    "en": "Duc Duc Emperor's Tomb (An Tomb) is located in An Cuu ward, Hue city. It is the resting place of three generations of Nguyen dynasty emperors: Duc Duc, Thanh Thai, and Duy Tan. The tomb's architecture is simple and modest, consisting of Long An Hall and the tomb area. The tomb was recognized by UNESCO as a World Cultural Heritage site in 1993 and as a National Relic in 1997. After 5 years of renovation, the tomb officially opened to visitors from 01/01/2025.",
+    "fr": "Le tombeau de l'empereur Duc Duc (Tombeau An) est situé dans le quartier An Cuu, ville de Hue. C'est le lieu de repos de trois générations d'empereurs de la dynastie Nguyen : Duc Duc, Thanh Thai et Duy Tan. L'architecture du tombeau est simple et modeste, comprenant la salle Long An et la zone du tombeau. Le tombeau a été reconnu par l'UNESCO comme un site du patrimoine culturel mondial en 1993 et comme une Relique Nationale en 1997. Après 5 ans de rénovation, le tombeau a officiellement ouvert aux visiteurs à partir du 01/01/2025."
+  }
+}

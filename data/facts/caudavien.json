@@ -1,0 +1,185 @@
+{
+  "id": "caudavien",
+  "name": {
+    "vi": "Cầu Dã Viên",
+    "en": "Da Vien Bridge",
+    "fr": "Pont Da Vien"
+  },
+  "coords": {
+    "lat": 16.4636,
+    "lon": 107.5906,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cây cầu lớn nhất vượt sông Hương tại trung tâm TP Huế",
+    "en": "The largest bridge crossing the Perfume River in central Hue City",
+    "fr": "Le plus grand pont traversant la rivière Perfume au centre de la ville de Hue"
+  },
+  "body": {
+    "vi": "Cầu Dã Viên là một cây cầu đường bộ bắc qua sông Hương, nối liền hai bờ thành phố Huế, Việt Nam. Cầu được khởi công xây dựng với tên gọi là 'cầu đường bộ Bạch Hổ' và khánh thành ngày 31 tháng 8 năm 2012. Tháng 12 cùng năm, Hội đồng nhân dân tỉnh Thừa Thiên – Huế chính thức đặt tên là cầu Dã Viên. Cầu dài 542,5 mét (gồm cả đường dẫn), rộng 24,5 mét với bốn làn xe và hai lề đường dành cho người đi bộ. Điểm đầu cầu tại ngã ba giao với Quốc lộ 1 và đường Kim Long, điểm cuối nối với đường Bùi Thị Xuân. Dọc theo thân cầu có sáu vọng lâu để người dân và du khách có thể ngồi hóng mát, ngắm cảnh. Trước khi có cầu Dã Viên, nơi đây đã có cầu sắt Bạch Hổ dùng cho tàu hỏa được xây dựng năm 1908. Tên cầu bắt nguồn từ cồn Dã Viên, nơi từng là khu vườn ngự của vua Tự Đức và được xem là yếu tố 'Bạch Hổ' trong phong thủy của Kinh thành Huế.",
+    "en": "Da Vien Bridge is a road bridge crossing the Perfume River, connecting the two banks of Hue City, Vietnam. Construction began under the name 'Bach Ho Road Bridge' and it was inaugurated on August 31, 2012. In December of the same year, the Thua Thien - Hue Provincial People's Council officially named it Da Vien Bridge. The bridge is 542.5 meters long (including approach roads), 24.5 meters wide, with four lanes and two sidewalks for pedestrians. The starting point is at the intersection of National Highway 1 and Kim Long Street, and the end point connects to Bui Thi Xuan Street. Along the bridge body, there are six pavilions for locals and tourists to relax and enjoy the scenery. Before the Da Vien Bridge, there was the Bach Ho railway bridge built in 1908. The name originates from Da Vien Islet, which was once the royal garden of Emperor Tu Duc and is considered the 'White Tiger' element in the feng shui of the Hue Imperial City.",
+    "fr": "Le pont Da Vien est un pont routier traversant la rivière Perfume, reliant les deux rives de la ville de Hue, au Vietnam. La construction a commencé sous le nom de 'Pont routier Bach Ho' et il a été inauguré le 31 août 2012. En décembre de la même année, le Conseil populaire provincial de Thua Thien - Hue l'a officiellement nommé pont Da Vien. Le pont mesure 542,5 mètres de long (y compris les routes d'accès), 24,5 mètres de large, avec quatre voies et deux trottoirs pour les piétons. Le point de départ se trouve à l'intersection de la Route nationale 1 et de la rue Kim Long, et le point final se connecte à la rue Bui Thi Xuan. Le long du corps du pont, il y a six pavillons pour que les habitants et les touristes puissent se détendre et profiter du paysage. Avant le pont Da Vien, il y avait le pont ferroviaire Bach Ho construit en 1908. Le nom provient de l'île Da Vien, qui était autrefois le jardin royal de l'empereur Tu Duc et est considérée comme l'élément 'Tigre Blanc' dans le feng shui de la Cité impériale de Hue."
+  },
+  "wow": {
+    "vi": "Cầu Dã Viên không chỉ là công trình giao thông quan trọng mà còn là biểu tượng kiến trúc độc đáo với 6 vọng lâu mái ngói đỏ, góp phần thay đổi diện mạo và thúc đẩy phát triển kinh tế - du lịch của cố đô Huế.",
+    "en": "Da Vien Bridge is not only an important transportation project but also a unique architectural symbol with 6 red-tiled pavilions, contributing to changing the appearance and promoting the economic and tourism development of the ancient capital of Hue.",
+    "fr": "Le pont Da Vien n'est pas seulement un projet de transport important, mais aussi un symbole architectural unique avec 6 pavillons aux tuiles rouges, contribuant à changer l'apparence et à promouvoir le développement économique et touristique de l'ancienne capitale de Hue."
+  },
+  "claims": [
+    {
+      "id": "caudavien_claim_1",
+      "text_en": "Da Vien Bridge is a road bridge crossing the Perfume River in Hue City, Vietnam.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_D%C3%A3_Vi%C3%AAn"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Cầu Dã Viên",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu Dã Viên là một cây cầu bắc qua sông Hương nối 2 phường Phú Xuân với Thuận Hóa thuộc thành phố Huế, Việt Nam.",
+          "matchTerms": [
+            "Cầu Dã Viên",
+            "sông Hương",
+            "Huế",
+            "Việt Nam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caudavien_claim_2",
+      "text_en": "The bridge was inaugurated on August 31, 2012, and officially named Da Vien Bridge in December 2012.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_D%C3%A3_Vi%C3%AAn"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Cầu Dã Viên",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu được khởi công xây dựng với tên gọi là 'cầu đường bộ Bạch Hổ'... và khánh thành ngày 31 tháng 8 năm 2012. Tháng 12 cùng năm... chính thức đặt tên là cầu Dã Viên.",
+          "matchTerms": [
+            "khánh thành",
+            "31 tháng 8 năm 2012",
+            "Tháng 12",
+            "cầu Dã Viên"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caudavien_claim_3",
+      "text_en": "The bridge is 542.5 meters long and 24.5 meters wide, featuring four lanes and two sidewalks.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_D%C3%A3_Vi%C3%AAn"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Cầu Dã Viên",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu dài 542,5 mét (gồm cả đường dẫn), rộng 24,5 mét với bốn làn xe và hai lề đường dành cho người đi bộ.",
+          "matchTerms": [
+            "542,5 mét",
+            "24,5 mét",
+            "bốn làn xe",
+            "hai lề đường"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caudavien_claim_4",
+      "text_en": "The bridge features six pavilions along its body for tourists and locals to enjoy the scenery.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_D%C3%A3_Vi%C3%AAn"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Cầu Dã Viên",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Dọc theo thân cầu có sáu vọng lâu để người dân và du khách có thể ngồi hóng mát, ngắm cảnh.",
+          "matchTerms": [
+            "sáu vọng lâu",
+            "ngắm cảnh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caudavien_claim_5",
+      "text_en": "The name Da Vien originates from Da Vien Islet, which was considered the 'White Tiger' element in the feng shui of the Hue Imperial City.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_D%C3%A3_Vi%C3%AAn"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Cầu Dã Viên",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cồn Dã Viên là một hòn đảo nhỏ... vua Gia Long và các nhà quy hoạch, phong thuỷ thời Nguyễn đã chọn cồn Dã Viên là yếu tố “Bạch Hổ” cho Kinh thành... Tên vua đặt là “Dữ Dã Viên”, nhưng người dân Huế lại gọi rút gọn thành “Dã Viên”... cuối cùng “Dã Viên” thành tên chính thức gắn với những địa danh, công trình ở đây như Cồn Dã Viên, cầu Dã Viên.",
+          "matchTerms": [
+            "Cồn Dã Viên",
+            "Bạch Hổ",
+            "Kinh thành",
+            "Dữ Dã Viên"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-09",
+    "vi": "Cầu Dã Viên được khởi công với tên gọi cầu đường bộ Bạch Hổ, khánh thành ngày 31/8/2012 và chính thức đổi tên thành cầu Dã Viên vào tháng 12/2012. Trước đó, tại vị trí này đã có cầu sắt Bạch Hổ xây dựng năm 1908 phục vụ tuyến đường sắt Huế - Quảng Trị. Tên cầu bắt nguồn từ cồn Dã Viên, nơi từng là khu vườn ngự của vua Tự Đức và mang ý nghĩa phong thủy 'Bạch Hổ' của Kinh thành Huế.",
+    "en": "Da Vien Bridge was started under the name Bach Ho Road Bridge, inaugurated on August 31, 2012, and officially renamed Da Vien Bridge in December 2012. Previously, the Bach Ho railway bridge was built in 1908 at this location to serve the Hue - Quang Tri railway line. The bridge's name originates from Da Vien Islet, which was once the royal garden of Emperor Tu Duc and holds the feng shui significance of 'White Tiger' for the Hue Imperial City.",
+    "fr": "Le pont Da Vien a été lancé sous le nom de Pont routier Bach Ho, inauguré le 31 août 2012 et officiellement renommé pont Da Vien en décembre 2012. Précédemment, le pont ferroviaire Bach Ho a été construit en 1908 à cet endroit pour servir la ligne ferroviaire Hue - Quang Tri. Le nom du pont provient de l'île Da Vien, qui était autrefois le jardin royal de l'empereur Tu Duc et possède la signification feng shui de 'Tigre Blanc' pour la Cité impériale de Hue."
+  },
+  "milestones": [
+    {
+      "date": "1908",
+      "vi": "Xây dựng cầu sắt Bạch Hổ và cầu sắt Dã Viên phục vụ tuyến đường sắt Huế - Quảng Trị.",
+      "en": "Construction of Bach Ho and Da Vien railway bridges for the Hue - Quang Tri railway line.",
+      "fr": "Construction des ponts ferroviaires Bach Ho et Da Vien pour la ligne ferroviaire Hue - Quang Tri.",
+      "claim": "caudavien_claim_5"
+    },
+    {
+      "date": "2009-12",
+      "vi": "Khởi công xây dựng cầu đường bộ Bạch Hổ (sau này là cầu Dã Viên).",
+      "en": "Construction started for Bach Ho Road Bridge (later Da Vien Bridge).",
+      "fr": "Le début de la construction du pont routier Bach Ho (plus tard pont Da Vien).",
+      "claim": "caudavien_claim_2"
+    },
+    {
+      "date": "2012-08-31",
+      "vi": "Khánh thành cầu đường bộ Bạch Hổ.",
+      "en": "Inauguration of Bach Ho Road Bridge.",
+      "fr": "Inauguration du pont routier Bach Ho.",
+      "claim": "caudavien_claim_2"
+    },
+    {
+      "date": "2012-12",
+      "vi": "Hội đồng nhân dân tỉnh Thừa Thiên - Huế chính thức đặt tên cầu là Dã Viên.",
+      "en": "Thua Thien - Hue Provincial People's Council officially named the bridge Da Vien.",
+      "fr": "Le Conseil populaire provincial de Thua Thien - Hue a officiellement nommé le pont Da Vien.",
+      "claim": "caudavien_claim_2"
+    }
+  ],
+  "background": {
+    "vi": "Cầu Dã Viên nằm trên dòng sông Hương thơ mộng, đối diện với Hoàng thành Huế. Việc xây dựng cầu nhằm giải quyết tình trạng ùn tắc giao thông tại các cầu Trường Tiền và Phú Xuân, đồng thời góp phần phát triển kinh tế - xã hội và du lịch cho thành phố Huế. Tên cầu gắn liền với lịch sử và văn hóa của cồn Dã Viên, nơi từng là khu vườn ngự của vua Tự Đức và mang ý nghĩa phong thủy quan trọng trong quy hoạch Kinh thành Huế.",
+    "en": "Da Vien Bridge is located on the picturesque Perfume River, opposite the Hue Imperial City. The bridge was built to solve traffic congestion at Truong Tien and Phu Xuan bridges, while contributing to the economic, social, and tourism development of Hue City. The bridge's name is closely linked to the history and culture of Da Vien Islet, which was once the royal garden of Emperor Tu Duc and holds significant feng shui meaning in the planning of the Hue Imperial City.",
+    "fr": "Le pont Da Vien est situé sur la pittoresque rivière Perfume, en face de la Cité impériale de Hue. Le pont a été construit pour résoudre la congestion du trafic aux ponts Truong Tien et Phu Xuan, tout en contribuant au développement économique, social et touristique de la ville de Hue. Le nom du pont est étroitement lié à l'histoire et à la culture de l'île Da Vien, qui était autrefois le jardin royal de l'empereur Tu Duc et possède une signification feng shui importante dans l'aménagement de la Cité impériale de Hue."
+  }
+}

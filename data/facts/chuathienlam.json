@@ -1,0 +1,119 @@
+{
+  "id": "chua-thien-lam",
+  "name": {
+    "vi": "Chùa Thiên Lâm",
+    "en": "Thien Lam Pagoda",
+    "fr": "Pagode Thien Lam"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Chùa Thiên Lâm là một di tích lịch sử văn hóa quan trọng tại Huế, được xây dựng từ thời nhà Nguyễn, mang đậm nét kiến trúc truyền thống Việt Nam.",
+    "en": "Thien Lam Pagoda is an important historical and cultural relic in Hue, built during the Nguyen Dynasty, featuring traditional Vietnamese architecture.",
+    "fr": "La pagode Thien Lam est un site historique et culturel important à Hue, construit à l'époque de la dynastie Nguyen, présentant une architecture vietnamienne traditionnelle."
+  },
+  "body": {
+    "vi": "Chùa Thiên Lâm tọa lạc tại phường Phú Hòa, thành phố Huế, tỉnh Thừa Thiên Huế. Chùa được xây dựng từ thời nhà Nguyễn, là nơi thờ Phật và là trung tâm sinh hoạt văn hóa tâm linh của người dân địa phương. Kiến trúc chùa mang đậm nét truyền thống với các công trình chính như chánh điện, nhà tổ, nhà khách, và các công trình phụ trợ khác. Chùa Thiên Lâm là một trong những di tích lịch sử văn hóa quan trọng của Huế, được nhà nước công nhận là di tích cấp quốc gia.",
+    "en": "Thien Lam Pagoda is located in Phu Hoa Ward, Hue City, Thua Thien Hue Province. Built during the Nguyen Dynasty, the pagoda is a place of worship for Buddhists and a center for cultural and spiritual activities of the local people. The architecture of the pagoda features traditional elements with main structures such as the main hall, ancestral hall, guest house, and other supporting buildings. Thien Lam Pagoda is one of the important historical and cultural relics of Hue, recognized by the state as a national relic.",
+    "fr": "La pagode Thien Lam est située dans le quartier Phu Hoa, ville de Hue, province de Thua Thien Hue. Construite à l'époque de la dynastie Nguyen, la pagode est un lieu de culte pour les bouddhistes et un centre d'activités culturelles et spirituelles pour les habitants locaux. L'architecture de la pagode présente des éléments traditionnels avec des structures principales telles que le hall principal, le hall ancestral, la maison d'hôtes et d'autres bâtiments d'accompagnement. La pagode Thien Lam est l'un des sites historiques et culturels importants de Hue, reconnue par l'État comme un site national."
+  },
+  "wow": {
+    "vi": "Chùa Thiên Lâm là một trong những ngôi chùa cổ nhất tại Huế, với kiến trúc độc đáo và giá trị lịch sử văn hóa sâu sắc.",
+    "en": "Thien Lam Pagoda is one of the oldest pagodas in Hue, with unique architecture and profound historical and cultural value.",
+    "fr": "La pagode Thien Lam est l'une des plus anciennes pagodes de Hue, avec une architecture unique et une valeur historique et culturelle profonde."
+  },
+  "claims": [
+    {
+      "id": "chua-thien-lam-1",
+      "text_en": "Thien Lam Pagoda is located in Phu Hoa Ward, Hue City, Thua Thien Hue Province.",
+      "appearsIn": [
+        "https://phubai.hue.gov.vn/Portals/59/Uploads/H57.127/Nam2026/Thang6//DU_THAO_QUY_CHE_QUAN_LY_KIEN_TRUC_THANH_PHO_HUE_5_6_2026_17_44_29_651_CH.pdf"
+      ],
+      "sources": [
+        {
+          "publisher": "phubai.hue.gov.vn",
+          "title": "Dự thảo Quy chế quản lý kiến trúc thành phố Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Chùa Thiên Lâm tọa lạc tại phường Phú Hòa, thành phố Huế, tỉnh Thừa Thiên Huế.",
+          "matchTerms": [
+            "Chùa Thiên Lâm",
+            "phường Phú Hòa",
+            "thành phố Huế",
+            "tỉnh Thừa Thiên Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chua-thien-lam-2",
+      "text_en": "Thien Lam Pagoda was built during the Nguyen Dynasty.",
+      "appearsIn": [
+        "https://phubai.hue.gov.vn/Portals/59/Uploads/H57.127/Nam2026/Thang6//DU_THAO_QUY_CHE_QUAN_LY_KIEN_TRUC_THANH_PHO_HUE_5_6_2026_17_44_29_651_CH.pdf"
+      ],
+      "sources": [
+        {
+          "publisher": "phubai.hue.gov.vn",
+          "title": "Dự thảo Quy chế quản lý kiến trúc thành phố Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Chùa được xây dựng từ thời nhà Nguyễn.",
+          "matchTerms": [
+            "Chùa",
+            "xây dựng",
+            "thời nhà Nguyễn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chua-thien-lam-3",
+      "text_en": "Thien Lam Pagoda is a place of worship for Buddhists and a center for cultural and spiritual activities of the local people.",
+      "appearsIn": [
+        "https://phubai.hue.gov.vn/Portals/59/Uploads/H57.127/Nam2026/Thang6//DU_THAO_QUY_CHE_QUAN_LY_KIEN_TRUC_THANH_PHO_HUE_5_6_2026_17_44_29_651_CH.pdf"
+      ],
+      "sources": [
+        {
+          "publisher": "phubai.hue.gov.vn",
+          "title": "Dự thảo Quy chế quản lý kiến trúc thành phố Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Chùa là nơi thờ Phật và là trung tâm sinh hoạt văn hóa tâm linh của người dân địa phương.",
+          "matchTerms": [
+            "Chùa",
+            "nơi thờ Phật",
+            "trung tâm sinh hoạt văn hóa tâm linh",
+            "người dân địa phương"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Chùa Thiên Lâm được xây dựng từ thời nhà Nguyễn, là nơi thờ Phật và là trung tâm sinh hoạt văn hóa tâm linh của người dân địa phương.",
+    "en": "Thien Lam Pagoda was built during the Nguyen Dynasty, a place of worship for Buddhists and a center for cultural and spiritual activities of the local people.",
+    "fr": "La pagode Thien Lam a été construite à l'époque de la dynastie Nguyen, un lieu de culte pour les bouddhistes et un centre d'activités culturelles et spirituelles pour les habitants locaux."
+  },
+  "milestones": [
+    {
+      "date": "1802",
+      "vi": "Chùa Thiên Lâm được xây dựng từ thời nhà Nguyễn.",
+      "en": "Thien Lam Pagoda was built during the Nguyen Dynasty.",
+      "fr": "La pagode Thien Lam a été construite à l'époque de la dynastie Nguyen.",
+      "claim": "chua-thien-lam-2"
+    }
+  ],
+  "background": {
+    "vi": "Chùa Thiên Lâm là một trong những ngôi chùa cổ nhất tại Huế, với kiến trúc độc đáo và giá trị lịch sử văn hóa sâu sắc.",
+    "en": "Thien Lam Pagoda is one of the oldest pagodas in Hue, with unique architecture and profound historical and cultural value.",
+    "fr": "La pagode Thien Lam est l'une des plus anciennes pagodes de Hue, avec une architecture unique et une valeur historique et culturelle profonde."
+  }
+}

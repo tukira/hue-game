@@ -1,0 +1,108 @@
+{
+  "id": "chua-huyen-khong-son-thuong",
+  "name": {
+    "vi": "Chùa Huyền Không Sơn Thượng",
+    "en": "Huyen Khong Son Thuong Pagoda",
+    "fr": "Pagode Huyen Khong Son Thuong"
+  },
+  "coords": {
+    "lat": 16.4639,
+    "lon": 107.5906,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Chùa nổi trên mây giữa rừng thông",
+    "en": "Pagoda floating on clouds amidst pine forest",
+    "fr": "Pagode flottant sur les nuages au milieu de la forêt de pins"
+  },
+  "body": {
+    "vi": "Chùa Huyền Không Sơn Thượng nằm trên đỉnh núi Bạch Mã, được xây dựng trên nền đất bằng phẳng giữa rừng thông. Chùa nổi tiếng với kiến trúc độc đáo, dường như lơ lửng trên mây, tạo nên khung cảnh huyền ảo. Đây là điểm đến tâm linh và du lịch hấp dẫn tại Huế.",
+    "en": "Huyen Khong Son Thuong Pagoda is located on the peak of Bach Ma mountain, built on a flat land amidst a pine forest. The pagoda is famous for its unique architecture, seemingly floating on clouds, creating a mystical scene. It is an attractive spiritual and tourist destination in Hue.",
+    "fr": "La pagode Huyen Khong Son Thuong est située au sommet de la montagne Bach Ma, construite sur un terrain plat au milieu d'une forêt de pins. La pagode est célèbre pour son architecture unique, semblant flotter sur les nuages, créant une scène mystique. C'est une destination spirituelle et touristique attrayante à Hue."
+  },
+  "wow": {
+    "vi": "Kiến trúc chùa dường như lơ lửng trên mây, hòa quyện với rừng thông và biển mây bao la.",
+    "en": "The pagoda's architecture seems to float on clouds, blending with the pine forest and vast sea of clouds.",
+    "fr": "L'architecture de la pagode semble flotter sur les nuages, se fondant avec la forêt de pins et la vaste mer de nuages."
+  },
+  "claims": [
+    {
+      "id": "location",
+      "text_en": "Located on Bach Ma mountain peak",
+      "appearsIn": [
+        "body"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Khám phá cố đô với top 34 địa điểm du lịch Huế cực hấp dẫn",
+          "url": "https://",
+          "tier": 2,
+          "accessed": "2026-12-06",
+          "evidence": "Chùa Huyền Không Sơn Thượng nằm trên đỉnh núi Bạch Mã",
+          "matchTerms": [
+            "đỉnh núi Bạch Mã",
+            "nằm trên"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "text_en": "Unique architecture seemingly floating on clouds",
+      "appearsIn": [
+        "body",
+        "tagline"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Khám phá cố đô với top 34 địa điểm du lịch Huế cực hấp dẫn",
+          "url": "https://",
+          "tier": 2,
+          "accessed": "2026-12-06",
+          "evidence": "Chùa nổi tiếng với kiến trúc độc đáo, dường như lơ lửng trên mây",
+          "matchTerms": [
+            "kiến trúc độc đáo",
+            "lơ lửng trên mây"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surroundings",
+      "text_en": "Surrounded by pine forest and sea of clouds",
+      "appearsIn": [
+        "body",
+        "wow"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Khám phá cố đô với top 34 địa điểm du lịch Huế cực hấp dẫn",
+          "url": "https://",
+          "tier": 2,
+          "accessed": "2026-12-06",
+          "evidence": "xây dựng trên nền đất bằng phẳng giữa rừng thông... hòa quyện với rừng thông và biển mây bao la",
+          "matchTerms": [
+            "rừng thông",
+            "biển mây"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Chùa Huyền Không Sơn Thượng là điểm du lịch tâm linh nổi tiếng tại Huế, nằm trên đỉnh núi Bạch Mã với kiến trúc độc đáo giữa rừng thông và biển mây.",
+    "en": "Huyen Khong Son Thuong Pagoda is a famous spiritual tourist spot in Hue, located on Bach Ma mountain peak with unique architecture amidst pine forest and sea of clouds.",
+    "fr": "La pagode Huyen Khong Son Thuong est un site touristique spirituel célèbre à Hue, située au sommet de la montagne Bach Ma avec une architecture unique au milieu de la forêt de pins et de la mer de nuages."
+  },
+  "milestones": [],
+  "background": {
+    "vi": "Chùa được xây dựng trên địa hình bằng phẳng giữa rừng thông trên đỉnh núi Bạch Mã, tạo nên vẻ đẹp huyền ảo khi mây bao phủ.",
+    "en": "The pagoda was built on flat terrain amidst a pine forest on Bach Ma mountain peak, creating a mystical beauty when covered by clouds.",
+    "fr": "La pagode a été construite sur un terrain plat au milieu d'une forêt de pins au sommet de la montagne Bach Ma, créant une beauté mystique lorsqu'elle est couverte de nuages."
+  }
+}

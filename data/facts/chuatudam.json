@@ -1,0 +1,74 @@
+{
+  "id": "chua-tu-dam",
+  "name": {
+    "vi": "Chùa Từ Đàm",
+    "en": "Tu Dam Pagoda",
+    "fr": "Pagode Tu Dam"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Trụ sở Trung ương Giáo hội Phật giáo Việt Nam tại Thừa Thiên Huế",
+    "en": "Headquarters of the Vietnam Buddhist Sangha in Thua Thien Hue",
+    "fr": "Siège du Sangha bouddhiste du Vietnam à Thua Thien Hue"
+  },
+  "body": {
+    "vi": "Chùa Từ Đàm là một trong những ngôi chùa lớn và nổi tiếng nhất tại Huế, được xây dựng vào năm 1939. Đây là trụ sở của Trung ương Giáo hội Phật giáo Việt Nam tại Thừa Thiên Huế và là nơi đào tạo tăng tài, nghiên cứu Phật học. Kiến trúc chùa mang đậm nét truyền thống Việt Nam với hệ thống mái ngói âm dương, các tượng Phật và không gian thanh tịnh, thu hút nhiều du khách và Phật tử đến tham quan, chiêm bái.",
+    "en": "Tu Dam Pagoda is one of the largest and most famous pagodas in Hue, built in 1939. It serves as the headquarters of the Vietnam Buddhist Sangha in Thua Thien Hue and is a center for training monks and studying Buddhism. The pagoda's architecture reflects traditional Vietnamese style with curved tile roofs, Buddha statues, and a serene atmosphere, attracting many visitors and Buddhists for sightseeing and worship.",
+    "fr": "La pagode Tu Dam est l'une des plus grandes et des plus célèbres pagodes de Hue, construite en 1939. Elle sert de siège au Sangha bouddhiste du Vietnam à Thua Thien Hue et est un centre de formation des moines et d'étude du bouddhisme. L'architecture de la pagode reflète le style vietnamien traditionnel avec des toits en tuiles courbées, des statues de Bouddha et une atmosphère sereine, attirant de nombreux visiteurs et bouddhistes pour la visite et l'adoration."
+  },
+  "wow": {
+    "vi": "Kiến trúc truyền thống uy nghi, không gian thiền định thanh tịnh và vai trò quan trọng trong cộng đồng Phật giáo Huế.",
+    "en": "Majestic traditional architecture, serene meditation space, and significant role in the Hue Buddhist community.",
+    "fr": "Architecture traditionnelle majestueuse, espace de méditation serein et rôle important dans la communauté bouddhiste de Hue."
+  },
+  "claims": [
+    {
+      "id": "chua-tu-dam-1",
+      "text_en": "Tu Dam Pagoda is the headquarters of the Vietnam Buddhist Sangha in Thua Thien Hue.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/kham-pha-co-do-voi-top-34-dia-diem-du-lich-hue-cuc-hap-dan"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Khám phá cố đô với top 34 địa điểm du lịch Huế cực hấp dẫn",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Chùa Từ Đàm là trụ sở của Trung ương Giáo hội Phật giáo Việt Nam tại Thừa Thiên Huế.",
+          "matchTerms": [
+            "Chùa Từ Đàm",
+            "trụ sở",
+            "Trung ương Giáo hội Phật giáo Việt Nam",
+            "Thừa Thiên Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Chùa Từ Đàm được xây dựng năm 1939, là trung tâm Phật giáo quan trọng tại Huế.",
+    "en": "Tu Dam Pagoda was built in 1939, serving as an important Buddhist center in Hue.",
+    "fr": "La pagode Tu Dam a été construite en 1939, servant de centre bouddhiste important à Hue."
+  },
+  "milestones": [
+    {
+      "date": "1939",
+      "vi": "Chùa Từ Đàm được xây dựng.",
+      "en": "Tu Dam Pagoda was built.",
+      "fr": "La pagode Tu Dam a été construite.",
+      "claim": "chua-tu-dam-1"
+    }
+  ],
+  "background": {
+    "vi": "Chùa Từ Đàm không chỉ là nơi thờ tự mà còn là trung tâm đào tạo tăng tài và nghiên cứu Phật học, góp phần quan trọng vào việc bảo tồn và phát triển Phật giáo tại Huế.",
+    "en": "Tu Dam Pagoda is not only a place of worship but also a center for training monks and studying Buddhism, playing an important role in preserving and developing Buddhism in Hue.",
+    "fr": "La pagode Tu Dam n'est pas seulement un lieu de culte mais aussi un centre de formation des moines et d'étude du bouddhisme, jouant un rôle important dans la préservation et le développement du bouddhisme à Hue."
+  }
+}

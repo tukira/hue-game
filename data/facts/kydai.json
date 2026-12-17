@@ -1,0 +1,73 @@
+{
+  "id": "ky-dai",
+  "name": {
+    "vi": "Kỳ đài",
+    "en": "Flag Tower",
+    "fr": "Tour du drapeau"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Kỳ đài tọa lạc tại mặt trước kinh thành Huế, được xây dựng vào năm 1807.",
+    "en": "The Flag Tower is located in front of the Hue Citadel, built in 1807.",
+    "fr": "La Tour du drapeau est située devant la Citadelle de Hué, construite en 1807."
+  },
+  "body": {
+    "vi": "Kỳ đài tọa lạc tại mặt trước kinh thành Huế, được xây dựng vào năm 1807. Công trình xây bằng gạch, ba tầng như ba hình tháp cụt xếp chồng lên nhau. Trên mặt đài, trước đây có hai điểm canh và bốn pháo xưởng để bố trí bốn khẩu đại bác. Trên đỉnh cột cờ còn đặt một trạm quan sát gọi là Vọng Đẩu. Trong những trường hợp cần thiết, lính canh sẽ trèo lên Vọng Đẩu dùng kính Thiên lý quan sát các hoạt động ngoài bờ biển.",
+    "en": "The Flag Tower is located in front of the Hue Citadel, built in 1807. The structure is built of bricks, with three tiers resembling three truncated towers stacked on top of each other. On the platform, there were previously two guard posts and four gun emplacements to position four cannons. At the top of the flagpole, there is an observation station called Vong Dau. In necessary situations, guards would climb up Vong Dau to use telescopes to observe activities along the coastline.",
+    "fr": "La Tour du drapeau est située devant la Citadelle de Hué, construite en 1807. La structure est construite en briques, avec trois niveaux ressemblant à trois tours tronquées empilées les unes sur les autres. Sur la plateforme, il y avait auparavant deux postes de garde et quatre emplacements pour canons pour positionner quatre canons. Au sommet du mât de drapeau, il y a une station d'observation appelée Vong Dau. Dans les situations nécessaires, les gardes grimpaient sur Vong Dau pour utiliser des télescopes afin d'observer les activités le long de la côte."
+  },
+  "wow": {
+    "vi": "Công trình xây bằng gạch, ba tầng như ba hình tháp cụt xếp chồng lên nhau.",
+    "en": "The structure is built of bricks, with three tiers resembling three truncated towers stacked on top of each other.",
+    "fr": "La structure est construite en briques, avec trois niveaux ressemblant à trois tours tronquées empilées les unes sur les autres."
+  },
+  "claims": [
+    {
+      "id": "ky-dai",
+      "text_en": "The Flag Tower is located in front of the Hue Citadel, built in 1807.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/hien-lam-cac-cong-trinh-kien-truc-co-dep-nguy-nga-o-hue"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Hiện lãm các công trình kiến trúc cổ đẹp nguy nga ở Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Kỳ đài toạ lạc tại mặt trước kinh thành Huế, được xây dựng vào năm 1807.",
+          "matchTerms": [
+            "Kỳ đài",
+            "1807",
+            "kinh thành Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Kỳ đài tọa lạc tại mặt trước kinh thành Huế, được xây dựng vào năm 1807. Công trình xây bằng gạch, ba tầng như ba hình tháp cụt xếp chồng lên nhau. Trên mặt đài, trước đây có hai điểm canh và bốn pháo xưởng để bố trí bốn khẩu đại bác. Trên đỉnh cột cờ còn đặt một trạm quan sát gọi là Vọng Đẩu. Trong những trường hợp cần thiết, lính canh sẽ trèo lên Vọng Đẩu dùng kính Thiên lý quan sát các hoạt động ngoài bờ biển.",
+    "en": "The Flag Tower is located in front of the Hue Citadel, built in 1807. The structure is built of bricks, with three tiers resembling three truncated towers stacked on top of each other. On the platform, there were previously two guard posts and four gun emplacements to position four cannons. At the top of the flagpole, there is an observation station called Vong Dau. In necessary situations, guards would climb up Vong Dau to use telescopes to observe activities along the coastline.",
+    "fr": "La Tour du drapeau est située devant la Citadelle de Hué, construite en 1807. La structure est construite en briques, avec trois niveaux ressemblant à trois tours tronquées empilées les unes sur les autres. Sur la plateforme, il y avait auparavant deux postes de garde et quatre emplacements pour canons pour positionner quatre canons. Au sommet du mât de drapeau, il y a une station d'observation appelée Vong Dau. Dans les situations nécessaires, les gardes grimpaient sur Vong Dau pour utiliser des télescopes afin d'observer les activités le long de la côte."
+  },
+  "milestones": [
+    {
+      "date": "1807",
+      "vi": "Kỳ đài được xây dựng.",
+      "en": "The Flag Tower was built.",
+      "fr": "La Tour du drapeau a été construite.",
+      "claim": "Kỳ đài tọa lạc tại mặt trước kinh thành Huế, được xây dựng vào năm 1807."
+    }
+  ],
+  "background": {
+    "vi": "Kỳ đài là một công trình kiến trúc nằm trong quần thể di tích Cố đô Huế. Nó được xây dựng bằng gạch với ba tầng hình tháp cụt chồng lên nhau. Công trình từng có chức năng phòng thủ với các khẩu đại bác và trạm quan sát Vọng Đẩu.",
+    "en": "The Flag Tower is an architectural structure within the Hue Monuments Complex. It was built of bricks with three tiers of truncated towers stacked on each other. The structure once served a defensive function with cannons and the Vong Dau observation station.",
+    "fr": "La Tour du drapeau est une structure architecturale au sein du complexe des monuments de Hué. Elle a été construite en briques avec trois niveaux de tours tronquées empilées les unes sur les autres. La structure a autrefois servi à une fonction défensive avec des canons et la station d'observation Vong Dau."
+  }
+}

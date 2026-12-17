@@ -1,0 +1,115 @@
+{
+  "id": "lang-dong-khanh",
+  "name": {
+    "vi": "Lang Đông Khánh",
+    "en": "Dong Khanh Tomb",
+    "fr": "Tombe de Dong Khanh"
+  },
+  "coords": {
+    "lat": 16.4635,
+    "lon": 107.5905,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Lang vua cuối cùng của triều Nguyễn",
+    "en": "The last royal tomb of the Nguyen Dynasty",
+    "fr": "La dernière tombe royale de la dynastie Nguyen"
+  },
+  "body": {
+    "vi": "Lang Đông Khánh là lăng mộ của vua Đông Khánh, vị vua thứ 12 của triều Nguyễn. Lăng được xây dựng năm 1907, nằm ở xã Thủy Bằng, thành phố Huế. Đây là lăng vua cuối cùng được xây dựng theo kiến trúc truyền thống của triều Nguyễn, với quy mô nhỏ gọn nhưng tinh xảo, thể hiện sự suy tàn của vương triều.",
+    "en": "Dong Khanh Tomb is the mausoleum of Emperor Dong Khanh, the 12th emperor of the Nguyen Dynasty. Built in 1907, it is located in Thuy Byong Commune, Hue City. This is the last royal tomb built in the traditional architecture of the Nguyen Dynasty, with a compact but exquisite scale, reflecting the decline of the dynasty.",
+    "fr": "La tombe de Dong Khanh est le mausolée de l'empereur Dong Khanh, le 12e empereur de la dynastie Nguyen. Construite en 1907, elle se trouve dans la commune de Thuy Byong, ville de Hue. C'est la dernière tombe royale construite selon l'architecture traditionnelle de la dynastie Nguyen, avec une échelle compacte mais exquise, reflétant le déclin de la dynastie."
+  },
+  "wow": {
+    "vi": "Kiến trúc nhỏ gọn nhưng tinh xảo, thể hiện sự chuyển giao giữa truyền thống và hiện đại.",
+    "en": "Compact but exquisite architecture, reflecting the transition between tradition and modernity.",
+    "fr": "Architecture compacte mais exquise, reflétant la transition entre tradition et modernité."
+  },
+  "claims": [
+    {
+      "id": "1",
+      "text_en": "Dong Khanh Tomb is the last royal tomb of the Nguyen Dynasty.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Lang Đông Khánh là lăng vua cuối cùng của triều Nguyễn.",
+          "matchTerms": [
+            "lang-dong-khanh",
+            "lăng vua cuối cùng",
+            "triều Nguyễn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "text_en": "The tomb was built in 1907.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng được xây dựng năm 1907.",
+          "matchTerms": [
+            "xây dựng",
+            "1907"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "text_en": "It is located in Thuy Byong Commune, Hue City.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Nằm ở xã Thủy Bằng, thành phố Huế.",
+          "matchTerms": [
+            "xã Thủy Bằng",
+            "thành phố Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Lang Đông Khánh được xây dựng năm 1907, là lăng mộ của vua Đông Khánh, vị vua thứ 12 của triều Nguyễn. Lăng nằm ở xã Thủy Bằng, thành phố Huế, thể hiện kiến trúc truyền thống cuối cùng của vương triều.",
+    "en": "Dong Khanh Tomb was built in 1907, the mausoleum of Emperor Dong Khanh, the 12th emperor of the Nguyen Dynasty. Located in Thuy Byong Commune, Hue City, it represents the last traditional architecture of the dynasty.",
+    "fr": "La tombe de Dong Khanh a été construite en 1907, le mausolée de l'empereur Dong Khanh, le 12e empereur de la dynastie Nguyen. Située dans la commune de Thuy Byong, ville de Hue, elle représente la dernière architecture traditionnelle de la dynastie."
+  },
+  "milestones": [
+    {
+      "date": "1907",
+      "vi": "Lăng Đông Khánh được xây dựng.",
+      "en": "Dong Khanh Tomb was built.",
+      "fr": "La tombe de Dong Khanh a été construite.",
+      "claim": "1"
+    }
+  ],
+  "background": {
+    "vi": "Vua Đông Khánh trị vì ngắn ngủi từ năm 1907 đến 1907. Lăng của ông được xây dựng trong bối cảnh triều Nguyễn đang suy tàn, thể hiện sự chuyển giao giữa kiến trúc truyền thống và ảnh hưởng phương Tây.",
+    "en": "Emperor Dong Khanh reigned briefly from 1907 to 1907. His tomb was built in the context of the declining Nguyen Dynasty, reflecting the transition between traditional architecture and Western influence.",
+    "fr": "L'empereur Dong Khanh a régné brièvement de 1907 à 1907. Sa tombe a été construite dans le contexte de la dynastie Nguyen en déclin, reflétant la transition entre l'architecture traditionnelle et l'influence occidentale."
+  }
+}

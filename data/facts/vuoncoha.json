@@ -1,0 +1,114 @@
+{
+  "id": "vuon-co-ha",
+  "name": {
+    "vi": "Vườn Cơ Hạ",
+    "en": "Co Ha Garden",
+    "fr": "Jardin Co Ha"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Khu vực dành cho các hoàng tử học tập và giải trí trong Hoàng thành Huế",
+    "en": "Area for princes to study and relax within the Hue Imperial City",
+    "fr": "Zone dédiée à l'étude et aux loisirs des princes dans la Cité impériale de Hué"
+  },
+  "body": {
+    "vi": "Vườn Cơ Hạ là một khu vực nằm trong Hoàng thành Huế, thuộc quần thể di tích Cố đô Huế. Đây là nơi dành cho các hoàng tử học tập và giải trí. Theo bản vẽ mặt bằng tổng thể Đại nội Huế năm 1909, Vườn Cơ Hạ được đánh số thứ tự 15. Khu vực này nằm ở phía sau, bên trái của trục chính Hoàng thành, gần các công trình như điện Khâm văn và Phủ Nội vụ. Vườn Cơ Hạ là một phần của hệ thống kiến trúc cung đình triều Nguyễn, thể hiện sự quy hoạch chặt chẽ và phân chia khu vực rõ ràng trong Hoàng thành.",
+    "en": "Co Ha Garden is an area located within the Hue Imperial City, part of the Hue Monuments Complex. It served as a place for princes to study and relax. According to the 1909 general layout drawing of the Hue Imperial City, Co Ha Garden is numbered 15. This area is situated behind and to the left of the main axis of the Imperial City, near structures such as the Ham Van Palace and the Phuc Noi Vu. Co Ha Garden is part of the Nguyen Dynasty's palace architecture system, reflecting the strict planning and clear zoning within the Imperial City.",
+    "fr": "Le Jardin Co Ha est une zone située dans la Cité impériale de Hué, faisant partie du complexe des monuments de Hué. Il servait de lieu d'étude et de détente pour les princes. Selon le plan général de la Cité impériale de Hué de 1909, le Jardin Co Ha est numéroté 15. Cette zone est située derrière et à gauche de l'axe principal de la Cité impériale, près de structures telles que le Palais Ham Van et le Phuc Noi Vu. Le Jardin Co Ha fait partie du système architectural du palais de la dynastie Nguyen, reflétant la planification stricte et la zonage clair au sein de la Cité impériale."
+  },
+  "wow": {
+    "vi": "Vườn Cơ Hạ là nơi các hoàng tử nhà Nguyễn học tập và vui chơi, thể hiện sự quan tâm của triều đình đến giáo dục và giải trí cho con cháu vua.",
+    "en": "Co Ha Garden is where the Nguyen princes studied and played, demonstrating the court's attention to the education and entertainment of the emperor's descendants.",
+    "fr": "Le Jardin Co Ha est l'endroit où les princes Nguyen étudiaient et jouaient, démontrant l'attention de la cour à l'éducation et aux loisirs des descendants de l'empereur."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Co Ha Garden is located within the Hue Imperial City.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Vườn Cơ Hạ được liệt kê trong danh sách các di tích trong Hoàng thành và được mô tả là khu vực dành cho các hoàng tử học tập, giải trí.",
+          "matchTerms": [
+            "Vườn Cơ Hạ",
+            "hoàng tử học tập",
+            "giải trí"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "Co Ha Garden is numbered 15 in the 1909 general layout drawing of the Hue Imperial City.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Trong phần liệt kê các công trình của Hoàng thành Huế, mục 15 là Vườn Cơ Hạ.",
+          "matchTerms": [
+            "15. Vườn Cơ Hạ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "Co Ha Garden is located behind and to the left of the main axis of the Imperial City.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Văn bản mô tả: 'Khu vực dành cho các hoàng tử học tập, giải trí như vườn Cơ Hạ, điện Khâm văn... (phía sau, bên trái).'",
+          "matchTerms": [
+            "vườn Cơ Hạ",
+            "phía sau, bên trái"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Vườn Cơ Hạ được xây dựng trong thời kỳ hình thành và phát triển của Hoàng thành Huế dưới triều Nguyễn, cụ thể là trong giai đoạn quy hoạch hệ thống cung điện của vua Minh Mạng (1833).",
+    "en": "Co Ha Garden was built during the formation and development of the Hue Imperial City under the Nguyen Dynasty, specifically during the planning phase of the palace system by King Minh Mang (1833).",
+    "fr": "Le Jardin Co Ha a été construit pendant la formation et le développement de la Cité impériale de Hué sous la dynastie Nguyen, plus précisément pendant la phase de planification du système de palais par le roi Minh Mang (1833)."
+  },
+  "milestones": [
+    {
+      "date": "1833",
+      "vi": "Hoàn chỉnh toàn bộ hệ thống cung điện Hoàng thành Huế, bao gồm Vườn Cơ Hạ.",
+      "en": "Completion of the entire palace system of the Hue Imperial City, including Co Ha Garden.",
+      "fr": "Achèvement de l'ensemble du système de palais de la Cité impériale de Hué, y compris le Jardin Co Ha.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Vườn Cơ Hạ là một phần của Hoàng thành Huế, nơi bảo vệ các cung điện quan trọng nhất của triều đình nhà Nguyễn. Khu vực này được quy hoạch để phục vụ nhu cầu học tập và giải trí của các hoàng tử, thể hiện sự quan tâm của triều đình đến giáo dục hoàng tộc.",
+    "en": "Co Ha Garden is part of the Hue Imperial City, which protects the most important palaces of the Nguyen Dynasty court. This area was planned to serve the educational and recreational needs of the princes, reflecting the court's attention to the education of the royal family.",
+    "fr": "Le Jardin Co Ha fait partie de la Cité impériale de Hué, qui protège les palais les plus importants de la cour de la dynastie Nguyen. Cette zone a été planifiée pour répondre aux besoins éducatifs et de loisirs des princes, reflétant l'attention de la cour à l'éducation de la famille royale."
+  }
+}

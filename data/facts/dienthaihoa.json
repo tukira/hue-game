@@ -1,0 +1,145 @@
+{
+  "id": "dien-thai-hoa",
+  "name": {
+    "vi": "Điện Thái Hòa",
+    "en": "Thái Hòa Palace",
+    "fr": "Palais Thái Hòa"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cung điện trung tâm của Hoàng thành Huế, nơi cử hành các đại lễ quan trọng của triều đình nhà Nguyễn.",
+    "en": "The central palace of the Huế Imperial City, where important court ceremonies of the Nguyễn dynasty were held.",
+    "fr": "Le palais central de la Cité Impériale de Huế, où se tenaient les grandes cérémonies de la cour de la dynastie Nguyễn."
+  },
+  "body": {
+    "vi": "Điện Thái Hòa (chữ Hán: 太和殿) là cung điện nằm trong khu vực Đại Nội của kinh thành Huế. Điện cùng với Sân Đại Triều Nghi là địa điểm được dùng cho các buổi triều nghi quan trọng của triều đình như: lễ Đăng Quang, sinh nhật vua, những buổi đón tiếp sứ thần chính thức và các buổi đại triều được tổ chức 2 lần vào ngày mồng 1 và 15 âm lịch hàng tháng. Trong chế độ phong kiến, cung điện này được coi là trung tâm của đất nước. Điện được xây dựng vào năm 1805 thời vua Gia Long. Năm 1833, khi vua Minh Mạng quy hoạch lại hệ thống kiến trúc cung đình ở Đại Nội, điện được dời về mé nam và làm lại đồ sộ và lộng lẫy hơn.",
+    "en": "Thái Hòa Palace (Chinese: 太和殿) is a palace located in the Đại Nội area of the Huế Imperial City. Along with the Đại Triều Nghi Court, it was the venue for important court ceremonies such as the Coronation Ceremony, the Emperor's birthday, official receptions for envoys, and grand court sessions held twice a month on the 1st and 15th of the lunar calendar. Under the feudal regime, this palace was considered the center of the country. The palace was built in 1805 during the reign of Emperor Gia Long. In 1833, when Emperor Minh Mạng reorganized the architectural system of the court in Đại Nội, the palace was moved to the southern edge and rebuilt to be more magnificent and grand.",
+    "fr": "Le palais Thái Hòa (chinois : 太和殿) est un palais situé dans la zone de Đại Nội de la Cité Impériale de Huế. Avec la Cour de Đại Triều Nghi, c'était le lieu des cérémonies de cour importantes telles que la cérémonie de couronnement, l'anniversaire de l'empereur, les réceptions officielles des envoyés et les grandes séances de cour tenues deux fois par mois les 1er et 15 du calendrier lunaire. Sous le régime féodal, ce palais était considéré comme le centre du pays. Le palais a été construit en 1805 sous le règne de l'empereur Gia Long. En 1833, lorsque l'empereur Minh Mạng a réorganisé le système architectural de la cour à Đại Nội, le palais a été déplacé vers le bord sud et reconstruit pour être plus magnifique et grandiose."
+  },
+  "wow": {
+    "vi": "Điện Thái Hòa là biểu tượng quyền lực tối cao của triều đình nhà Nguyễn, nơi diễn ra các nghi lễ long trọng nhất của quốc gia.",
+    "en": "Thái Hòa Palace is the symbol of the supreme power of the Nguyễn court, where the most solemn national ceremonies took place.",
+    "fr": "Le palais Thái Hòa est le symbole du pouvoir suprême de la cour Nguyễn, où se déroulaient les cérémonies nationales les plus solennelles."
+  },
+  "claims": [
+    {
+      "id": "dien-thai-hoa-1",
+      "text_en": "Thái Hòa Palace is located in the Đại Nội area of the Huế Imperial City.",
+      "appearsIn": [
+        "https://vnexpress.net/nhung-kien-truc-noi-tieng-o-co-do-hue-4477381.html"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Những kiến trúc nổi tiếng ở cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Điện Thái Hòa (chữ Hán: 太和殿) là cung điện nằm trong khu vực Đại Nội của kinh thành Huế.",
+          "matchTerms": [
+            "Điện Thái Hòa",
+            "Đại Nội",
+            "kinh thành Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dien-thai-hoa-2",
+      "text_en": "The palace was used for important court ceremonies such as the Coronation Ceremony, the Emperor's birthday, and grand court sessions.",
+      "appearsIn": [
+        "https://vnexpress.net/nhung-kien-truc-noi-tieng-o-co-do-hue-4477381.html"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Những kiến trúc nổi tiếng ở cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Điện cùng với Sân Đại Triều Nghi (sân chầu) là địa điểm được dùng cho các buổi triều nghi quan trọng của triều đình như: lễ Đăng Quang, sinh nhật vua, những buổi đón tiếp sứ thần chính thức và các buổi đại triều được tổ chức 2 lần vào ngày mồng 1 và 15 âm lịch hàng tháng.",
+          "matchTerms": [
+            "lễ Đăng Quang",
+            "sinh nhật vua",
+            "đại triều"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dien-thai-hoa-3",
+      "text_en": "The palace was built in 1805 during the reign of Emperor Gia Long.",
+      "appearsIn": [
+        "https://vnexpress.net/nhung-kien-truc-noi-tieng-o-co-do-hue-4477381.html"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Những kiến trúc nổi tiếng ở cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Điện được xây dựng vào năm 1805 thời vua Gia Long.",
+          "matchTerms": [
+            "1805",
+            "Gia Long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dien-thai-hoa-4",
+      "text_en": "In 1833, Emperor Minh Mạng moved the palace to the southern edge and rebuilt it to be more magnificent.",
+      "appearsIn": [
+        "https://vnexpress.net/nhung-kien-truc-noi-tieng-o-co-do-hue-4477381.html"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Những kiến trúc nổi tiếng ở cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Năm 1833 khi vua Minh Mạng quy hoạch lại hệ thống kiến trúc cung đình ở Đại Nội, trong đó có việc cho dời điện về mé nam và làm lại đồ sộ và lộng lẫy hơn.",
+          "matchTerms": [
+            "1833",
+            "Minh Mạng",
+            "dời điện về mé nam"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Điện được xây dựng vào năm 1805 thời vua Gia Long. Năm 1833, vua Minh Mạng cho dời điện về mé nam và làm lại đồ sộ và lộng lẫy hơn.",
+    "en": "The palace was built in 1805 during the reign of Emperor Gia Long. In 1833, Emperor Minh Mạng had the palace moved to the southern edge and rebuilt to be more magnificent.",
+    "fr": "Le palais a été construit en 1805 sous le règne de l'empereur Gia Long. En 1833, l'empereur Minh Mạng a fait déplacer le palais vers le bord sud et le reconstruire pour qu'il soit plus magnifique."
+  },
+  "milestones": [
+    {
+      "date": "1805",
+      "vi": "Điện được xây dựng thời vua Gia Long.",
+      "en": "The palace was built during the reign of Emperor Gia Long.",
+      "fr": "Le palais a été construit sous le règne de l'empereur Gia Long.",
+      "claim": "dien-thai-hoa-3"
+    },
+    {
+      "date": "1833",
+      "vi": "Vua Minh Mạng cho dời điện về mé nam và làm lại đồ sộ hơn.",
+      "en": "Emperor Minh Mạng had the palace moved to the southern edge and rebuilt to be more magnificent.",
+      "fr": "L'empereur Minh Mạng a fait déplacer le palais vers le bord sud et le reconstruire pour qu'il soit plus magnifique.",
+      "claim": "dien-thai-hoa-4"
+    }
+  ],
+  "background": {
+    "vi": "Điện Thái Hòa là cung điện trung tâm của Hoàng thành Huế, nơi diễn ra các nghi lễ quan trọng nhất của triều đình nhà Nguyễn. Điện được xây dựng trên trục đối xứng chính của Đại Nội, thể hiện quyền lực tối cao của vua.",
+    "en": "Thái Hòa Palace is the central palace of the Huế Imperial City, where the most important ceremonies of the Nguyễn court took place. The palace was built on the main axis of symmetry of Đại Nội, representing the supreme power of the emperor.",
+    "fr": "Le palais Thái Hòa est le palais central de la Cité Impériale de Huế, où se déroulaient les cérémonies les plus importantes de la cour Nguyễn. Le palais a été construit sur l'axe de symétrie principal de Đại Nội, représentant le pouvoir suprême de l'empereur."
+  }
+}

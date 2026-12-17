@@ -1,0 +1,460 @@
+import {reserveAccess} from './access.js'
+import {inRiverPark} from './river-park.js'
+import {cannonRow} from './cannons.js'
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
+import {blossomShader,weather} from './seasons.js'
+import {roadside} from './roadside.js'
+import {buildRoads,junctions} from './road-profiles.js'
+import {waterFeatures} from './water.js'
+import {outerBank,innerBank,inMoat,buildBridges} from './moat.js'
+import {buildCitadel,nearWall,forecourt} from './citadel.js'
+import {blossom,bamboo,lotus,canopy,hat,lanternPaper,patina,fibreShader} from './craft.js'
+import sealURL from './seal.svg?url'
+import {metres,gateModel,openingWidth} from './city-gate.js'
+import {cityGate,flagTower,riverPavilion} from './ky-dai.js'
+import {gateParts,terraceHeight} from './ngo-mon.js'
+import {createTerrain} from './terrain.js'
+import {createDuckBoat,createRide} from './transport.js'
+import {bridgeRails,roadRadius,roadSegments,placeLandmarks,clearRoads,nearRoad} from './placement.js'
+import {daylight} from './daylight.js'
+import {createUnfolding} from './unfold.js'
+import {streets} from './streets.js'
+import {createCamera} from './camera.js'
+import {landscape,palaceRoof,pavilion} from './enamel.js'
+import * as T from 'three'
+import {nodes,edges,waters,places,distance,profiles,footAccess} from './map.js'
+
+const models=import.meta.glob('./models/*.glb',{query:'?url',import:'default',eager:true})
+
+export async function createScene(canvas){
+ const custom=new Map()
+ if(Object.keys(models).length){
+   const {GLTFLoader}=await import('three/addons/loaders/GLTFLoader.js')
+   const loader=new GLTFLoader()
+   await Promise.all(Object.entries(models).map(async ([file,url])=>{
+     try{
+       const {scene:model}=await loader.loadAsync(url)
+       custom.set(file.split('/').pop().slice(0,-4),model)
+     }catch(error){console.warn('Không tải được mô hình',file,error)}
+   }))
+ }
+ const renderer=new T.WebGLRenderer({canvas,antialias:true})
+ renderer.setPixelRatio(Math.min(devicePixelRatio,2))
+ renderer.shadowMap.enabled=true
+ renderer.shadowMap.type=T.PCFShadowMap
+ const scene=new T.Scene()
+ const unfold=createUnfolding()
+ const sun=new T.DirectionalLight(0xfff2d9,1.95)
+ sun.castShadow=true
+ Object.assign(sun.shadow.camera,{left:-8,right:8,top:8,bottom:-8,near:.1,far:40})
+ sun.shadow.mapSize.set(2048,2048)
+ sun.shadow.radius=2.2
+ sun.shadow.bias=-.0002
+ sun.shadow.normalBias=.006
+ const lighting=daylight(scene,sun)
+ const box=new T.BoxGeometry(),beveled=new RoundedBoxGeometry(1,1,1,2,.054)
+ const disk=new T.CylinderGeometry(.5,.5,1,16), cone=new T.CylinderGeometry(.01,.5,1,16)
+ const roof=palaceRoof(), crown=new T.SphereGeometry(.5,16,10)
+ const blooms=blossom()
+ const grove=bamboo(),flower=lotus(),leaves=canopy()
+ const turned=points=>new T.LatheGeometry(points.map(([r,y])=>new T.Vector2(r,y)),24)
+ const lantern=turned([[0,-.5],[.32,-.5],[.423,-.4],[.484,-.23],[.5,0],[.484,.23],[.423,.4],[.32,.5],[0,.5]])
+ const pine=turned([[0,-.5],[.39,-.49],[.476,-.457],[.493,-.41],[.462,-.29],[.29,.1],[.14,.36],[.076,.453],[0,.5]])
+ const paper=lanternPaper()
+ const seal=new T.CircleGeometry(.5,40)
+ const inlay=await new T.TextureLoader().loadAsync(sealURL)
+ inlay.colorSpace=T.SRGBColorSpace
+ const batches=new Map(), dummy=new T.Object3D()
+ function add(g,c,x,y,z,w,h,d,r=0,tilt=0){
+   // Reserve rounded solids for substantial volumes, keeping thin details crisp.
+   if(g===box&&Math.min(w,h,d)>.068&&Math.max(w,h,d)<1.4)g=beveled
+   if(c===0xf53b46)g=lantern
+   g=lighting.geometry(g,c)
+   if(g.userData.light==='lamp')c=0xffd18c
+   dummy.position.set(x,y,z);dummy.scale.set(w,h,d);dummy.rotation.set(tilt,r,0,"YXZ");dummy.updateMatrix()
+   if(!batches.has(g)) batches.set(g,[])
+   batches.get(g).push(unfold.part(dummy.matrix.clone(),new T.Color(c)))
+ }
+ const ground=new T.Mesh(new T.PlaneGeometry(180,180).rotateX(-Math.PI/2),landscape(false,lighting.calendar.weights))
+ ground.receiveShadow=true
+ scene.add(ground)
+ const river=landscape(true,lighting.calendar.weights)
+ let seed=711
+ const rand=()=> (seed=seed*16807%2147483647)/2147483647
+ const contour=points=>points.map(([x,z])=>new T.Vector2(x,-z))
+ const features=waterFeatures(waters)
+ for(const {rings:[outline,...holes],banks} of features){
+   const shape=new T.Shape(contour(outline))
+   for(const island of holes)shape.holes.push(new T.Path(contour(island)))
+   const water=new T.Mesh(new T.ShapeGeometry(shape).rotateX(-Math.PI/2),river)
+   water.position.y=.008;water.receiveShadow=true;scene.add(water)
+   for(const [[a,b],[u,v]] of banks){
+     const len=Math.hypot(u-a,v-b), r=Math.atan2(u-a,v-b)
+     add(box,0xdec285,(u+a)/2,.01,(b+v)/2,.045,.006,len+.008,r)
+   }
+ }
+ const moatShape=new T.Shape(contour(outerBank))
+ moatShape.holes.push(new T.Path(contour(innerBank)))
+ const moat=new T.Mesh(new T.ShapeGeometry(moatShape).rotateX(-Math.PI/2),river)
+ moat.position.y=.008;moat.receiveShadow=true;scene.add(moat)
+ for(const bank of [innerBank,outerBank]){
+   bank.forEach(([x,z],i)=>{
+     const [a,b]=bank[(i+1)%bank.length]
+     const len=Math.hypot(a-x,b-z),r=Math.atan2(a-x,b-z)
+     add(box,0x816143,(x+a)/2,.009,(z+b)/2,.058,.018,len+.012,r)
+     add(box,0xd7b676,(x+a)/2,.019,(z+b)/2,.042,.006,len+.009,r)
+   })
+ }
+ const wet=(x,z)=>inMoat(x,z)||features.some(f=>f.contains(x,z))
+ const roads=roadSegments(edges,nodes)
+ const links=junctions(edges)
+ scene.add(buildRoads(roads,edges,links,profiles))
+ buildBridges({add,box,disk})
+ buildCitadel({begin:unfold.begin,add,box,disk})
+ const heights={},occupied=[], anchors={}, gates={}
+ // This GLB replaces the artwork on the existing through gate, not its plot.
+ const ngoMon=custom.get('ngomon')
+ custom.delete('ngomon')
+ const streetGate=custom.has(gateModel)?cityGate(custom.get(gateModel)):null
+ custom.delete(gateModel)
+ const cannon=custom.get('cuu-vi-than-cong')
+ custom.delete('cuu-vi-than-cong')
+ const cannonParts=[]
+ cannon?.updateMatrixWorld(true)
+ cannon?.traverse(o=>{
+   if(o.isMesh)cannonParts.push([o.geometry.clone().applyMatrix4(o.matrixWorld),o.material.color])
+ })
+ const kyDai=custom.get('kydai')
+ custom.delete('kydai')
+ const {center:[cx,cz],width:cw,depth:cd,angle:cr}=forecourt
+ occupied.push([cx,cz,Math.hypot(cw,cd)/2])
+ unfold.begin(cx,cz,5)
+ add(box,0xb77d59,cx,.005,cz,cw,.01,cd,cr)
+ // Low paving stays below the road surface and leaves both approaches clear.
+ for(let i=0;i<16;i++){
+   const u=(i-7.5)*cw/16
+   for(let j=0;j<14;j++){
+     const v=(j-6.5)*cd/14
+     add(box,(i+j)%2?0xd9ad81:0xe1b78e,cx+u*Math.cos(cr)+v*Math.sin(cr),.011,
+       cz-u*Math.sin(cr)+v*Math.cos(cr),cw/16-.003,.004,cd/14-.003,cr)
+   }
+ }
+ const layout=placeLandmarks(places,nodes,roads,wet,custom)
+ for(const p of places){
+   const [x,z]=nodes[p.arrival]
+   unfold.begin(x,z,3.8)
+   if(p.kind==='bridge'&&!custom.has(p.id)){
+     for(const beam of bridgeRails(p,nodes,edges,roads,wet))add(box,...beam)
+     anchors[p.id]=[x,z]
+     continue
+   }
+   if(!layout.has(p.id)){
+     anchors[p.id]=[x+.45,z+.68]
+     continue
+   }
+   const {x:X,z:Z,r,size,radius}=layout.get(p.id)
+   occupied.push([X,Z,radius])
+   const building=unfold.begin(X,Z,3.8,p.kind==='gate')
+   building.passage=layout.get(p.id).passage
+   if(building.gate)gates[p.id]=building
+   anchors[p.id]=[X,Z]
+   const row=cannonRow(p.id,layout.get(p.id))
+   if(row&&cannonParts.length){
+     const {guns,yaw,width,depth}=row,k=1/metres
+     add(box,0x92755f,X,.015,Z,width,.03,depth,r)
+     for(const [a,b] of guns){
+       for(const [g,color] of cannonParts)add(g,color,a,.03,b,k,k,k,yaw)
+     }
+     heights[p.id]=.03+1.8*k
+     Object.assign(layout.get(p.id),{w:width/2,d:depth/2})
+     continue
+   }
+   if(p.model===gateModel&&streetGate){
+     const [base,upper]=streetGate
+     const floor=.028,k=1/metres
+     building.hingeHeight=floor+8.5*k
+     heights[p.id]=building.hingeHeight+upper.boundingBox.max.y*k
+     add(base,0xffffff,X,floor,Z,k,k,k,r)
+     add(upper,0xffffff,X,building.hingeHeight,Z,k,k,k,r)
+     for(const side of [-1,1]){
+       const outer=14.7*k,inner=openingWidth/2,offset=side*(outer+inner)/2
+       add(box,0x776657,X+offset*Math.cos(r),floor/2,Z-offset*Math.sin(r),outer-inner,floor,5.2*k,r)
+     }
+     continue
+   }
+   if(p.id==='kydai'&&kyDai){
+     const [base,mast]=flagTower(kyDai)
+     building.gate=true
+     building.podium=true
+     add(base,0xffffff,X,0,Z,size,size,size,r)
+     // Keep the rampart fixed as the foreground pole retracts behind the walker.
+     const pole=unfold.begin(X,Z,3.8,true)
+     gates[p.id]=pole
+     pole.mast=true
+     pole.hingeHeight=mast.boundingBox.min.y*size
+     heights[p.id]=mast.boundingBox.max.y*size
+     add(mast,0xffffff,X,0,Z,size,size,size,r)
+     continue
+   }
+   if(p.id==='ngomon'&&ngoMon){
+     for(const side of [-1,1]){
+       const u=side*.565*size,v=.2695*size
+       add(seal,0xffffff,X+u*Math.cos(r)+v*Math.sin(r),.03+.153*size,Z+v*Math.cos(r)-u*Math.sin(r),.096*size,.096*size,1,r)
+       for(let j=-1;j<=1;j++){
+         const a=side*(.482+j*.067)*size,b=.211*size
+         add(lantern,0xff3754,X+a*Math.cos(r)+b*Math.sin(r),.03+.425*size,Z+b*Math.cos(r)-a*Math.sin(r),.025,.045,.025,r)
+       }
+     }
+     building.hingeHeight=.03+terraceHeight*size
+     for(const {g,hinge} of gateParts(ngoMon)){
+       patina(g)
+       add(g,0xffffff,X,.03+hinge*size,Z,size,size,size,r)
+       heights[p.id]=Math.max(heights[p.id]??0,.03+size*(hinge+g.boundingBox.max.y))
+     }
+     continue
+   }
+   if((p.id==='phuvanlau'||p.id==='nghenhluongdinh')&&custom.has(p.id)){
+     const g=riverPavilion(custom.get(p.id)),k=1/metres
+     add(g,0xffffff,X,0,Z,k,k,k,r)
+     heights[p.id]=g.boundingBox.max.y*k
+     continue
+   }
+   if(custom.has(p.id)){
+     const model=custom.get(p.id)
+     const bounds=new T.Box3().setFromObject(model)
+     const center=bounds.getCenter(new T.Vector3())
+     const extent=bounds.getSize(new T.Vector3())
+     model.position.sub(new T.Vector3(center.x,bounds.min.y,center.z))
+     model.traverse(o=>{if(o.isMesh)o.castShadow=o.receiveShadow=true})
+     const group=new T.Group()
+     group.add(model)
+     group.scale.setScalar(size/Math.max(extent.x,extent.z,.001))
+     group.rotation.y=r
+     group.position.set(X,.03,Z)
+     scene.add(group)
+     continue
+   }
+   const cos=Math.cos(r),sin=Math.sin(r)
+   const part=(g,c,a,y,b,w,h,d)=>{
+     if(!g.boundingBox)g.computeBoundingBox()
+     heights[p.id]=Math.max(heights[p.id]??0,(y+h*g.boundingBox.max.y)*size+.03)
+     add(g,c,X+(a*cos+b*sin)*size,y*size+.03,Z+(b*cos-a*sin)*size,w*size,h*size,d*size,r)
+   }
+   pavilion(part,{box,disk,cone,roof},p)
+ }
+ // Painted passenger boats along the Perfume River.
+ for(const [x,z] of [[3.9,6.82],[6.5,4.27],[9.1,1.79],[-6,6.42],[11,-.24]]){
+   if(inMoat(x,z)||!wet(x,z)||!clearRoads(roads,x,z,.43,.14,.39))continue
+   unfold.begin(x,z)
+   const r=.39
+   const boat=(g,c,a,y,b,w,h,d)=>add(g,c,x+a*Math.cos(r)+b*Math.sin(r),y,z-a*Math.sin(r)+b*Math.cos(r),w,h,d,r)
+   boat(crown,0x823829,0,.052,0,.85,.132,.24)
+   boat(crown,0xf5a523,.35,.152,0,.097,.192,.094)
+   boat(crown,0xffc246,.37,.242,0,.117,.077,.089)
+   for(const side of [-1,1]){
+     boat(cone,0xffdd66,.337,.296,side*.029,.023,.085,.023)
+     boat(crown,0x34235a,.377,.257,side*.04,.019,.019,.012)
+     for(let j=-4;j<=4;j++)boat(crown,0xffbc2b,j*.063,.07,side*.099,.057,.041,.018)
+   }
+   boat(disk,0xffcb43,0,.089,0,.766,.032,.221)
+   for(const a of [-.21,0,.21])for(const b of [-.078,.078])
+     boat(box,0xa52353,a,.166,b,.019,.147,.019)
+   boat(roof,0x235451,0,.22,0,.54,.093,.265)
+   boat(box,0xedbe61,0,.316,0,.389,.017,.024)
+   for(const a of [-.255,.255])boat(crown,0xff394a,a,.172,.095,.059,.079,.059)
+ }
+ reserveAccess(footAccess,nodes,occupied)
+ roadside({roads,edges,profiles,links,occupied,wet,begin:unfold.begin,add,box,disk,cone,crown,grove,flower,leaves,roof,blooms,pine})
+ const houses=streets({edges,profiles,begin:unfold.begin,add,roads,wet,occupied,box,disk,roof,crown})
+ for(let i=0;i<16000;i++){
+   const x=rand()*68-36,z=rand()*64-24
+   if(nearWall(x,z,.38)||inMoat(x,z))continue
+   unfold.begin(x,z,2.85)
+   if(wet(x,z)){
+     if(nearRoad(roads,x,z,roadRadius+.17))continue
+     if(!wet(x+.38,z)||!wet(x-.38,z)||!wet(x,z+.38)||!wet(x,z-.38)){
+       add(disk,0x577049,x,.021,z,.156,.013,.124)
+       add(disk,0x8e9854,x+.08,.023,z+.086,.108,.011,.094)
+       add(flower,0xfff9de,x,.029,z,.129,.117,.129,x+z)
+     }
+     if(rand()<.24)add(box,0xd1c487,x,.012,z,.05+rand()*.28,.005,.014,-.4)
+     continue
+   }
+   if(inRiverPark(x,z))continue
+   const s=.23+rand()*.44
+   if(occupied.some(([a,b,r])=>Math.hypot(x-a,z-b)<r+s*.4))continue
+   if(nearRoad(roads,x,z,roadRadius+.57*s))continue
+   const spread=.43*s
+   if(inMoat(x+spread,z)||inMoat(x-spread,z)||inMoat(x,z+spread)||inMoat(x,z-spread))continue
+   const c=rand()
+   const nearGate=Math.hypot(x-anchors.ngomon[0],z-anchors.ngomon[1])<1.55
+   if(nearGate&&c>.55&&c<.92){
+     add(grove,0xffffff,x,0,z,s*1.12,s*1.29,s*1.12,x*3.1)
+     add(leaves,0x758045,x,.16*s,z,.77*s,.52*s,.8*s,c*6)
+   }else if(c<.21){
+     for(let j=0;j<3;j++)add(disk,c<.12?0xdec486:0xa7a460,x+rand()*.12,.005,z+rand()*.12,.032,.006,.023)
+   }else if(c<.55){
+     add(grove,0xffffff,x,0,z,s,s*1.24,s,x*3.1)
+   }else{
+     add(disk,0x775135,x,.26*s,z,.045,s*.52,.045)
+     const pink=Math.sin(47*x+13*z)>0
+     const light=c>.76?0x8c9859:c>.65?0x47715a:0x326052
+     add(leaves,light,x,.66*s,z,s,s,s,c*6)
+     add(leaves,light,x+.25*s,.47*s,z,.55*s,.62*s,.55*s,c*3)
+     if(c>.66)for(let j=0;j<9;j++){
+       const a=j*2.4
+       const radius=s*(j%2?.21:.386)
+       add(blooms,pink?0xff83ac:0xffce21,x+Math.sin(a)*radius,s*(j%2?1.067:.802),z+Math.cos(a)*radius,s*.18,s*.18,s*.18,a,j%2?.83:1.04)
+     }
+   }
+ }
+ // Soften only geometry between the camera and the walker, in view-space units.
+ const walkerEye=new T.Vector3(),walkerFoot=new T.Vector3()
+ function cutaway(shader){
+   shader.uniforms.walkerEye={value:walkerEye}
+   shader.uniforms.walkerFoot={value:walkerFoot}
+   shader.fragmentShader='uniform vec3 walkerEye,walkerFoot;\n'+shader.fragmentShader.replace('#include <clipping_planes_fragment>',`
+     #include <clipping_planes_fragment>
+     vec3 hit=-vViewPosition;
+     if(hit.z>walkerFoot.z+.012 && dot(hit-walkerFoot,viewMatrix[1].xyz)>.015){
+       vec2 q=hit.xy*walkerEye.z/hit.z;
+       vec2 a=walkerFoot.xy*walkerEye.z/walkerFoot.z;
+       vec2 b=walkerEye.xy;
+       float t=clamp(dot(q-a,b-a)/max(dot(b-a,b-a),.00001),0.,1.);
+       float radius=length(q-mix(a,b,t));
+       float noise=fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711,.00584))));
+       if(hit.z>mix(walkerFoot.z,walkerEye.z,t)+.012 && noise>smoothstep(.071,.15,radius))discard;
+     }
+   `)
+ }
+ const seasonMeshes=new Map()
+ const calendar=lighting.calendar
+ for(const [g,list] of batches){
+   const mesh=new T.InstancedMesh(g,new T.MeshLambertMaterial({vertexColors:g.hasAttribute('color'),side:g.hasAttribute('color')?T.DoubleSide:T.FrontSide}),list.length)
+   unfold.register(mesh,list)
+   if(g===blooms||g===leaves||g===grove)seasonMeshes.set(g,mesh)
+   lighting.register(mesh)
+   if(g===seal){
+     mesh.material.map=inlay
+     mesh.material.alphaTest=.45
+   }
+   if(g.userData.light==='lamp')mesh.material.map=paper
+   mesh.material.onBeforeCompile=shader=>{
+     cutaway(shader)
+     if(g===blooms)blossomShader(shader,calendar.weights)
+     fibreShader(shader,g,lighting.night)
+   }
+   mesh.material.customProgramCacheKey=()=>g===blooms?'blossom':g.userData.palace?'palace':g.userData.edging?'edging':g.userData.light||'fibre'
+   mesh.receiveShadow=true;mesh.castShadow=g!==disk&&g!==blooms
+   scene.add(mesh)
+ }
+ const player=new T.Group(),walker=new T.Group()
+ const rides=[null,createRide(true),createRide(false),createDuckBoat()]
+ for(const ride of rides.slice(1,3))ride.group.scale.setScalar(.76)
+ player.add(walker,...rides.slice(1).map(ride=>ride.group))
+ function wear(g,c,y,w,h){
+   const mesh=new T.Mesh(g,new T.MeshStandardMaterial({color:c}))
+   mesh.position.y=y;mesh.scale.set(w,h,w);mesh.castShadow=true;walker.add(mesh)
+ }
+ const limbs=[]
+ for(const side of [-1,1]){
+   wear(disk,0x203733,.069,.052,.129)
+   const leg=walker.children.at(-1)
+   leg.position.x=side*.035
+   limbs.push(leg)
+ }
+ wear(new T.CylinderGeometry(.24,.5,1,16),0xba362b,.2,.207,.25)
+ wear(disk,0xffcf59,.085,.21,.019)
+ wear(disk,0xffcc53,.218,.153,.022)
+ wear(crown,0xffb68d,.34,.169,.177)
+ wear(crown,0x382318,.358,.169,.157)
+ walker.children.at(-1).position.z=-.023
+ wear(crown,0x382318,.34,.081,.082)
+ walker.children.at(-1).position.z=-.102
+ const non=hat(.213,.168)
+ non.position.y=.464;non.castShadow=true;walker.add(non)
+ wear(disk,0xa96a29,.38,.425,.009)
+ const ribbon=new T.Mesh(new T.PlaneGeometry(.099,.106),new T.MeshBasicMaterial({map:inlay,alphaTest:.5}))
+ ribbon.rotation.y=Math.PI
+ ribbon.position.set(0,.222,-.088)
+ walker.add(ribbon)
+ wear(crown,0x933025,.526,.042,.041)
+ for(const side of [-1,1]){
+   wear(crown,0x27144b,.346,.019,.026)
+   walker.children.at(-1).position.set(side*.032,.346,.078)
+   wear(crown,0x9d271c,.245,.064,.139)
+   walker.children.at(-1).position.x=side*.076
+ }
+ walker.scale.set(.29,.344,.29)
+ const view=createCamera(renderer,anchors)
+ player.rotation.y=view.yaw
+ let lastX,lastZ,stride=0
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+ scene.add(player)
+ const trail=new T.Mesh(new T.BufferGeometry(),new T.MeshBasicMaterial({color:0xb32d1d}))
+ scene.add(trail)
+ function route(points){
+   const verts=[]
+   for(let i=1;i<points.length;i++){
+     const [x,z]=points[i-1],[u,v]=points[i],len=distance(points[i-1],points[i])
+     if(!len)continue
+     const a=(v-z)*.016/len,b=(x-u)*.016/len
+     verts.push(x-a,.042,z-b,u-a,.042,v-b,x+a,.042,z+b,x+a,.042,z+b,u-a,.042,v-b,u+a,.042,v+b)
+   }
+   lastDraw=''
+   trail.geometry.dispose()
+   trail.geometry=new T.BufferGeometry()
+   trail.geometry.setAttribute('position',new T.Float32BufferAttribute(verts,3))
+ }
+ const drift=weather(scene,calendar,reduced)
+ let lastDraw=''
+ function draw([x,z],moving,following,dt,manual,focus,transport){
+   const lightChanged=lighting.update(dt)
+   const changed=view.update([x,z],following,dt,manual,focus,transport===3,anchors.kydai)
+   const opening=unfold.update(x,z,dt,view.diorama?view.viewYaw:undefined)
+   const state=[x,z,moving,transport].join()
+   const {x:spring,y:summer,z:autumn,w:winter}=calendar.weights.value
+   if(lightChanged){
+     // Tint only foliage, leaving lanterns, roofs and stonework untouched.
+     seasonMeshes.get(leaves).material.color.setRGB(1+.26*spring+2.25*autumn-.27*winter,1+.12*spring-.34*autumn-.28*winter,1-.34*autumn+.16*winter)
+     seasonMeshes.get(grove).material.color.setRGB(1+.33*autumn-.19*winter,1-.16*autumn-.24*winter,1+.14*winter)
+     seasonMeshes.get(blooms).visible=spring+summer>.01
+   }
+   const drifting=drift(x,z,lighting.night.value,moving||changed||lightChanged)
+   if(!drifting&&!lightChanged&&!opening&&!changed&&!moving&&lastDraw===state)return
+   lastDraw=state
+   const {x:a,y:b}=view.center
+   const dx=x-(lastX??x),dz=z-(lastZ??z)
+   lastX=x;lastZ=z
+   if(dx||dz)stride+=Math.hypot(dx,dz)*30
+   if(manual||view.diorama)player.rotation.y=view.yaw
+   else if(dx||dz){
+     const turn=Math.atan2(dx,dz)-player.rotation.y
+     player.rotation.y+=Math.atan2(Math.sin(turn),Math.cos(turn))*(1-Math.exp(-dt*20))
+   }
+   walker.visible=transport===0
+   for(let i=1;i<rides.length;i++)rides[i].group.visible=transport===i
+   if(transport){
+     const travel=manual?dx*Math.sin(view.yaw)+dz*Math.cos(view.yaw):Math.hypot(dx,dz)
+     rides[transport].roll(reduced.matches?0:travel/rides[transport].group.scale.x,!!(dx||dz)&&!reduced.matches)
+   }
+   const step=!transport&&moving&&!reduced.matches?Math.sin(stride):0
+   limbs.forEach((leg,i)=>{
+     leg.rotation.x=(i?1:-1)*step*.56
+     leg.position.z=(i?-1:1)*step*.038
+   })
+   player.position.set(x,transport===3?.008:.029+.005*Math.abs(step),z)
+   player.visible=!view.eyes
+   // Fog is measured from the lens, so keep the same clear area around the player.
+   const depth=view.diorama?view.camera.position.distanceTo(player.position)-.5:0
+   scene.fog.near=depth+1.94-.22*autumn-.38*winter
+   scene.fog.far=depth+5.27-.56*autumn-1.08*winter
+   lighting.position(view.camera,a,b)
+   walkerEye.set(x,.182,z).applyMatrix4(view.camera.matrixWorldInverse)
+   walkerFoot.set(x,.045,z).applyMatrix4(view.camera.matrixWorldInverse)
+   if(view.eyes)walkerFoot.z=1
+   renderer.render(scene,view.camera)
+   return changed
+ }
+ return {terrain:createTerrain(layout,houses,wet),groundPoint:view.groundPoint,heights,anchors,gates,houses,draw,get diorama(){return view.diorama},steer:view.steer,get yaw(){return view.yaw},screen:view.screen,route,zoom:view.zoom,pan:view.pan,cycle:view.cycle,reset:view.reset}
+}

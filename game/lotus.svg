@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#412519"/><stop offset=".52" stop-color="#a95923"/><stop offset="1" stop-color="#f3bc61"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff3b2"/><stop offset="1" stop-color="#e99439"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#54705a"/><stop offset="1" stop-color="#123b38"/></linearGradient>
+ <linearGradient id="pink" x2="0" y2="1"><stop stop-color="#fff6c1"/><stop offset=".32" stop-color="#ffd585"/><stop offset=".69" stop-color="#df843f"/><stop offset="1" stop-color="#8b3323"/></linearGradient>
+ <linearGradient id="jade" x2=".2" y2="1"><stop stop-color="#bbc088"/><stop offset=".55" stop-color="#627443"/><stop offset="1" stop-color="#213c34"/></linearGradient>
+ <pattern id="waves" width="64" height="28" patternUnits="userSpaceOnUse"><path d="M0 29Q32 -24 64 29M9 29Q32 -9 55 29M18 29Q32 6 46 29" fill="none" stroke="#eac67e" stroke-width="2"/></pattern>
+ <g id="petal" fill="url(#pink)"><path d="M300 294Q211 216 300 88Q389 216 300 294Z"/><path d="M300 280Q261 197 300 107Q339 197 300 280ZM300 274V139" fill="none" stroke-width="1.7"/></g>
+ <g id="side">
+  <path d="M0 199Q75 146 99 161Q146 108 210 198L300 240H0" fill="#67472b"/>
+  <path d="M0 172Q42 121 97 195Q150 174 200 215H0" fill="url(#jade)"/>
+  <path d="M0 105H140C168 105 165 75 147 75Q139 76 136 84C124 42 79 56 82 82H43M0 119H101M119 119H190M67 93H122" fill="none"/>
+  <path d="M24 314Q90 268 159 377Q53 374 24 314Z" fill="url(#jade)"/>
+  <path d="M51 324L159 377M65 274Q63 243 92 218Q117 273 65 274Z" fill="url(#pink)"/>
+  <path d="M65 274Q60 312 123 362M34 347H71" fill="none"/>
+ </g>
+<pattern id="rings" width="600" height="400" patternUnits="userSpaceOnUse"><g stroke="#ffedbc" stroke-width="1.5" opacity=".3" fill="none"><circle cx="300" cy="158" r="14"/><circle cx="300" cy="158" r="28"/><circle cx="300" cy="158" r="42"/><circle cx="300" cy="158" r="56"/><circle cx="300" cy="158" r="70"/><circle cx="300" cy="158" r="84"/><circle cx="300" cy="158" r="98"/><circle cx="300" cy="158" r="112"/><circle cx="300" cy="158" r="126"/><circle cx="300" cy="158" r="140"/><circle cx="300" cy="158" r="154"/><circle cx="300" cy="158" r="168"/><circle cx="300" cy="158" r="182"/><circle cx="300" cy="158" r="196"/><circle cx="300" cy="158" r="210"/><circle cx="300" cy="158" r="224"/><circle cx="300" cy="158" r="238"/><circle cx="300" cy="158" r="252"/><circle cx="300" cy="158" r="266"/><circle cx="300" cy="158" r="280"/><circle cx="300" cy="158" r="294"/><circle cx="300" cy="158" r="308"/></g></pattern></defs>
+<g stroke="#ffe2a1" stroke-width="3" stroke-linejoin="round">
+<rect width="600" height="400" fill="url(#sky)"/>
+<circle cx="300" cy="158" r="127" fill="none"/><circle cx="300" cy="158" r="116" fill="url(#sun)"/>
+<rect y="201" width="600" height="199" fill="url(#water)"/>
+<rect y="201" width="600" height="199" fill="url(#waves)" opacity=".55"/>
+<use href="#side"/><use href="#side" transform="translate(600) scale(-1 1)"/>
+<path fill="url(#jade)" d="M300 351Q174 381 106 258Q218 220 300 351Q382 220 494 258Q426 381 300 351Z"/>
+<path fill="none" d="M122 266L300 351L478 266M300 392V263"/>
+<use href="#petal" transform="rotate(-69 300 294)"/><use href="#petal" transform="rotate(69 300 294)"/>
+<use href="#petal" transform="rotate(-35 300 294)"/><use href="#petal" transform="rotate(35 300 294)"/>
+<use href="#petal"/>
+<path fill="url(#pink)" d="M300 315Q239 318 164 233Q261 229 300 287Q339 229 436 233Q361 318 300 315Z"/>
+<path fill="url(#pink)" d="M300 320Q224 283 300 213Q376 283 300 320Z"/>
+<rect width="600" height="400" fill="url(#rings)"/><rect x="10" y="10" width="580" height="380" fill="none"/><rect x="18" y="18" width="564" height="364" fill="none" stroke-width="1.5"/>
+</g></svg>

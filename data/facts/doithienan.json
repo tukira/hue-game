@@ -1,0 +1,117 @@
+{
+  "id": "doithienan",
+  "name": {
+    "vi": "Đồi Thiên An Huế",
+    "en": "Thien An Hill Hue",
+    "fr": "Colline Thien An Hue"
+  },
+  "coords": {
+    "lat": 16.4285,
+    "lon": 107.5755,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Điểm check-in mới lạ với cảnh thiên nhiên thơ mộng và Đan Viện Biển Đức độc đáo",
+    "en": "A unique check-in spot with poetic nature and the unique Benedictine Abbey",
+    "fr": "Un lieu de check-in unique avec une nature poétique et l'Abbaye bénédictine unique"
+  },
+  "body": {
+    "vi": "Đồi Thiên An Huế là một địa điểm du lịch cực đẹp nằm ở phường Thủy Xuân, TP Huế, cách trung tâm thành phố khoảng 10km. Nơi đây nổi tiếng với cảnh quan thiên nhiên thơ mộng, rừng thông mát mẻ và Đan Viện Biển Đức (Thiên An) được xây dựng từ năm 1940 theo phong cách kiến trúc Á Đông. Du khách có thể tham quan công viên nước hồ Thủy Tiên ma mị, trải nghiệm cắm trại hoặc chụp ảnh check-in giữa không gian bình yên rộng 60ha. Tên gọi 'Thiên An' mang ý nghĩa là sự bình an của trời.",
+    "en": "Thien An Hill Hue is a beautiful tourist destination located in Thuy Xuan Ward, Hue City, about 10km from the city center. It is famous for its poetic natural landscape, cool pine forest, and the Benedictine Abbey (Thien An) built in 1940 in an East Asian architectural style. Visitors can explore the mysterious Thuy Tien Lake water park, experience camping, or take check-in photos in the peaceful 60ha space. The name 'Thien An' means peace from heaven.",
+    "fr": "La Colline Thien An Hue est une belle destination touristique située dans le quartier Thuy Xuan, ville de Hue, à environ 10 km du centre-ville. Elle est célèbre pour son paysage naturel poétique, sa forêt de pins fraîche et l'Abbaye bénédictine (Thien An) construite en 1940 dans un style architectural d'Asie de l'Est. Les visiteurs peuvent explorer le parc aquatique mystérieux du lac Thuy Tien, faire de l'expérience de camping ou prendre des photos de check-in dans l'espace paisible de 60 hectares. Le nom 'Thien An' signifie la paix du ciel."
+  },
+  "wow": {
+    "vi": "Đan Viện Biển Đức Thiên An với kiến trúc Á Đông độc đáo giữa rừng thông 60ha",
+    "en": "Thien An Benedictine Abbey with unique East Asian architecture amidst a 60ha pine forest",
+    "fr": "L'Abbaye bénédictine Thien An avec une architecture unique d'Asie de l'Est au milieu d'une forêt de pins de 60 hectares"
+  },
+  "claims": [
+    {
+      "id": "location",
+      "text_en": "Located in Thuy Xuan Ward, Hue City, about 10km from the city center.",
+      "appearsIn": [
+        "https://vietnamcatholictours.vn/destination/thien-an-monastery/"
+      ],
+      "sources": [
+        {
+          "publisher": "Vietnam Catholic Tours",
+          "title": "Thien An Monastery",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Location: Thuy Xuan Ward, Hue City, Vietnam... Thien An Monastery is 10km from south of Hue city center",
+          "matchTerms": [
+            "Thuy Xuan Ward",
+            "10km",
+            "Hue city center"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "text_en": "Established in 1940 by French Benedictine monks, named Thien An meaning peace from heaven.",
+      "appearsIn": [
+        "https://vietnamcatholictours.vn/destination/thien-an-monastery/"
+      ],
+      "sources": [
+        {
+          "publisher": "Vietnam Catholic Tours",
+          "title": "Thien An Monastery",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "In April 1940... Father Romain and Father Corentin celebrated the first Mass to establish the Order... The French monks of the Benedictines exploited and named Thien An (peace from heaven).",
+          "matchTerms": [
+            "1940",
+            "Benedictine",
+            "peace from heaven"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "text_en": "Features a 60ha area with pine forest, Benedictine Abbey, and the mysterious Thuy Tien Lake water park.",
+      "appearsIn": [
+        "https://vietnamcatholictours.vn/destination/thien-an-monastery/"
+      ],
+      "sources": [
+        {
+          "publisher": "Vietnam Catholic Tours",
+          "title": "Thien An Monastery",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Thien An Monastery is located on the highest hill... in an area of about 60ha... romantic, airy space in the middle of the forest of pine... Thuy Tien Lake water park",
+          "matchTerms": [
+            "60ha",
+            "pine forest",
+            "Thuy Tien Lake"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-08",
+    "vi": "Đồi Thiên An Huế là điểm du lịch nổi tiếng với Đan Viện Biển Đức xây dựng năm 1940.",
+    "en": "Thien An Hill Hue is a famous tourist spot with the Benedictine Abbey built in 1940.",
+    "fr": "La Colline Thien An Hue est un lieu touristique célèbre avec l'Abbaye bénédictine construite en 1940."
+  },
+  "milestones": [
+    {
+      "date": "1940",
+      "vi": "Đan Viện Biển Đức Thiên An được thành lập.",
+      "en": "Thien An Benedictine Abbey was established.",
+      "fr": "L'Abbaye bénédictine Thien An a été fondée.",
+      "claim": "history"
+    }
+  ],
+  "background": {
+    "vi": "Đồi Thiên An nằm trong nhóm 140 ngọn đồi chồng lên nhau, là nơi tu viện Công giáo được xây dựng theo phong cách Á Đông, hòa hợp với thiên nhiên.",
+    "en": "Thien An Hill is part of a group of 140 overlapping hills, where a Catholic monastery was built in an East Asian style, harmonizing with nature.",
+    "fr": "La Colline Thien An fait partie d'un groupe de 140 collines superposées, où un monastère catholique a été construit dans un style asiatique, en harmonie avec la nature."
+  }
+}

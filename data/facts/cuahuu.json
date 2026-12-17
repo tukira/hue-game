@@ -1,0 +1,164 @@
+{
+  "id": "cua-huu",
+  "name": {
+    "vi": "Cửa Hữu",
+    "en": "Cua Huu Gate",
+    "fr": "Porte Cua Huu"
+  },
+  "coords": {
+    "lat": 16.4666,
+    "lon": 107.5833,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa Tây Nam của Kinh thành Huế",
+    "en": "Southwest Gate of Hue Citadel",
+    "fr": "Porte Sud-Ouest de la Citadelle de Hue"
+  },
+  "body": {
+    "vi": "Cửa Hữu, còn gọi là cửa Tây Nam, nằm ở đầu đường Yết Kiêu, phía Tây Nam của Kinh Thành Huế. Tên gọi 'Hữu' vì nằm bên phải của Kinh thành. Phần vòm cửa được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu được xây dựng năm 1829 thời Minh Mạng. Đêm mồng 5/7/1885, vua Hàm Nghi đã xuất bôn từ cửa này ra khỏi Kinh Thành để ban hịch Cần Vương. Trong chiến sự năm 1968, cửa bị sập vọng lâu và vòm cửa.",
+    "en": "Cua Huu Gate, also known as the Southwest Gate, is located at the beginning of Yết Kiêu Street, in the southwest of the Hue Citadel. The name 'Huu' means right, as it is on the right side of the Citadel. The gate arch was built in 1809 under King Gia Long, and the watchtower was built in 1829 during the reign of King Minh Mang. On the night of July 5, 1885, King Ham Nghi fled through this gate to issue the Can Vuong Edict. During the 1968 war, the watchtower and gate arch were destroyed.",
+    "fr": "La porte Cua Huu, également appelée porte Sud-Ouest, se trouve au début de la rue Yết Kiêu, au sud-ouest de la Citadelle de Hue. Le nom 'Huu' signifie droite, car elle se trouve sur le côté droit de la Citadelle. L'arche de la porte a été construite en 1809 sous le roi Gia Long, et la tour de guet a été construite en 1829 sous le règne du roi Minh Mang. Dans la nuit du 5 juillet 1885, le roi Ham Nghi a fui par cette porte pour publier l'édit Can Vuong. Pendant la guerre de 1968, la tour de guet et l'arche de la porte ont été détruites."
+  },
+  "wow": {
+    "vi": "Là nơi vua Hàm Nghi xuất bôn năm 1885",
+    "en": "Where King Ham Nghi fled in 1885",
+    "fr": "Lieu où le roi Ham Nghi a fui en 1885"
+  },
+  "claims": [
+    {
+      "id": "cua-huu-1",
+      "text_en": "Cua Huu Gate is the Southwest Gate of the Hue Citadel.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "10. Cửa Hữu. Còn gọi là cửa Tây Nam – Đường Yết Kêu, vì nằm bên phải (hữu) của Kinh thành. Cửa Hữu, có tên chữ là Tây Nam Môn, nằm ở phía Tây Nam của Kinh Thành, ở đầu đường Yết Kiêu.",
+          "matchTerms": [
+            "Cửa Hữu",
+            "cửa Tây Nam",
+            "Đường Yết Kêu",
+            "Tây Nam Môn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-huu-2",
+      "text_en": "The gate arch was built in 1809 under King Gia Long, and the watchtower was built in 1829 during the reign of King Minh Mang.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phần cửa vòm, được xây dựng vào năm 1809, dưới thời vua Gia Long, vọng lâu được xây dựng năm 1829 thời Minh Mạng.",
+          "matchTerms": [
+            "1809",
+            "Gia Long",
+            "1829",
+            "Minh Mạng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-huu-3",
+      "text_en": "On the night of July 5, 1885, King Ham Nghi fled through this gate to issue the Can Vuong Edict.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Đêm mồng 5/7/1885, vua Hàm Nghi đã xuất bôn từ cửa này ra khỏi Kinh Thành, để ban hịch Cần Vương.",
+          "matchTerms": [
+            "5/7/1885",
+            "Hàm Nghi",
+            "xuất bôn",
+            "Cần Vương"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-huu-4",
+      "text_en": "During the 1968 war, the watchtower and gate arch were destroyed.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Chiến sự năm 1968, đã làm sập vọng lâu và vòm cửa.",
+          "matchTerms": [
+            "1968",
+            "sập",
+            "vọng lâu",
+            "vòm cửa"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa Hữu được xây dựng năm 1809 dưới thời Gia Long, vọng lâu xây năm 1829 thời Minh Mạng. Năm 1885, vua Hàm Nghi xuất bôn từ đây. Năm 1968, cửa bị hư hại nặng.",
+    "en": "Cua Huu Gate was built in 1809 under Gia Long, with the watchtower added in 1829 under Minh Mang. In 1885, King Ham Nghi fled through this gate. In 1968, the gate was severely damaged.",
+    "fr": "La porte Cua Huu a été construite en 1809 sous Gia Long, avec la tour de guet ajoutée en 1829 sous Minh Mang. En 1885, le roi Ham Nghi a fui par cette porte. En 1968, la porte a été gravement endommagée."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Xây dựng phần vòm cửa",
+      "en": "Construction of the gate arch",
+      "fr": "Construction de l'arche de la porte",
+      "claim": "cua-huu-2"
+    },
+    {
+      "date": "1829",
+      "vi": "Xây dựng vọng lâu",
+      "en": "Construction of the watchtower",
+      "fr": "Construction de la tour de guet",
+      "claim": "cua-huu-2"
+    },
+    {
+      "date": "1885-07-05",
+      "vi": "Vua Hàm Nghi xuất bôn",
+      "en": "King Ham Nghi's flight",
+      "fr": "La fuite du roi Ham Nghi",
+      "claim": "cua-huu-3"
+    },
+    {
+      "date": "1968",
+      "vi": "Cửa bị hư hại trong chiến sự",
+      "en": "Gate damaged in war",
+      "fr": "Porte endommagée pendant la guerre",
+      "claim": "cua-huu-4"
+    }
+  ],
+  "background": {
+    "vi": "Cửa Hữu là một trong 13 cửa ra vào của Kinh thành Huế, thuộc vòng thành ngoài cùng. Nó nằm ở phía Tây Nam, đầu đường Yết Kiêu. Tên gọi 'Hữu' xuất phát từ vị trí bên phải của Kinh thành. Cửa này có ý nghĩa lịch sử quan trọng khi là nơi vua Hàm Nghi rời khỏi kinh thành để phát động phong trào Cần Vương.",
+    "en": "Cua Huu Gate is one of the 13 gates of the Hue Citadel, part of the outermost wall. It is located in the southwest, at the beginning of Yết Kiêu Street. The name 'Huu' comes from its position on the right side of the Citadel. This gate has significant historical importance as the place where King Ham Nghi left the citadel to launch the Can Vuong movement.",
+    "fr": "La porte Cua Huu est l'une des 13 portes de la Citadelle de Hue, faisant partie du mur extérieur. Elle est située au sud-ouest, au début de la rue Yết Kiêu. Le nom 'Huu' vient de sa position sur le côté droit de la Citadelle. Cette porte a une importance historique significative car c'est l'endroit où le roi Ham Nghi a quitté la citadelle pour lancer le mouvement Can Vuong."
+  }
+}

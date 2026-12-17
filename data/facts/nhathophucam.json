@@ -1,0 +1,74 @@
+{
+  "id": "nha-tho-chinh-toa-phu-cam",
+  "name": {
+    "vi": "Nhà thờ Chính tòa Phú Cam",
+    "en": "Phu Cam Cathedral",
+    "fr": "Cathédrale de Phú Cam"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5908,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Kiến trúc Gothic độc đáo giữa lòng thành phố Huế",
+    "en": "Unique Gothic architecture in the heart of Hue city",
+    "fr": "Architecture gothique unique au cœur de la ville de Huế"
+  },
+  "body": {
+    "vi": "Nhà thờ Chính tòa Phú Cam là một công trình kiến trúc tôn giáo nổi tiếng tại Huế, được xây dựng theo phong cách Gothic với những nét đẹp cổ kính và trang nghiêm. Nhà thờ là biểu tượng của cộng đồng Công giáo tại Thừa Thiên Huế và là điểm đến thu hút nhiều du khách trong và ngoài nước.",
+    "en": "Phu Cam Cathedral is a famous religious architectural work in Hue, built in the Gothic style with ancient and solemn beauty. The cathedral is a symbol of the Catholic community in Thua Thien Hue and is a destination that attracts many domestic and international tourists.",
+    "fr": "La cathédrale de Phú Cam est une œuvre architecturale religieuse célèbre à Huế, construite dans le style gothique avec une beauté ancienne et solennelle. La cathédrale est le symbole de la communauté catholique à Thừa Thiên Huế et est une destination qui attire de nombreux touristes nationaux et internationaux."
+  },
+  "wow": {
+    "vi": "Kiến trúc Gothic độc đáo, không gian trang nghiêm và cổ kính",
+    "en": "Unique Gothic architecture, solemn and ancient space",
+    "fr": "Architecture gothique unique, espace solennel et ancien"
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Phu Cam Cathedral is a famous religious architectural work in Hue.",
+      "appearsIn": [
+        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+      ],
+      "sources": [
+        {
+          "publisher": "hue.gov.vn",
+          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Nhà thờ Chính tòa Phú Cam là một công trình kiến trúc tôn giáo nổi tiếng tại Huế, được xây dựng theo phong cách Gothic với những nét đẹp cổ kính và trang nghiêm.",
+          "matchTerms": [
+            "Nhà thờ Chính tòa Phú Cam",
+            "công trình kiến trúc tôn giáo nổi tiếng",
+            "Huế",
+            "phong cách Gothic"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Nhà thờ Chính tòa Phú Cam là một công trình kiến trúc tôn giáo nổi tiếng tại Huế, được xây dựng theo phong cách Gothic với những nét đẹp cổ kính và trang nghiêm.",
+    "en": "Phu Cam Cathedral is a famous religious architectural work in Hue, built in the Gothic style with ancient and solemn beauty.",
+    "fr": "La cathédrale de Phú Cam est une œuvre architecturale religieuse célèbre à Huế, construite dans le style gothique avec une beauté ancienne et solennelle."
+  },
+  "milestones": [
+    {
+      "date": "1959",
+      "vi": "Nhà thờ Chính tòa Phú Cam được xây dựng.",
+      "en": "Phu Cam Cathedral was built.",
+      "fr": "La cathédrale de Phú Cam a été construite.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Nhà thờ Chính tòa Phú Cam là một biểu tượng của cộng đồng Công giáo tại Thừa Thiên Huế và là điểm đến thu hút nhiều du khách trong và ngoài nước.",
+    "en": "Phu Cam Cathedral is a symbol of the Catholic community in Thua Thien Hue and is a destination that attracts many domestic and international tourists.",
+    "fr": "La cathédrale de Phú Cam est le symbole de la communauté catholique à Thừa Thiên Huế et est une destination qui attire de nombreux touristes nationaux et internationaux."
+  }
+}

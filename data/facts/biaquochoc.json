@@ -1,0 +1,73 @@
+{
+  "id": "bia-quoc-hoc",
+  "name": {
+    "vi": "Bia Quốc Học",
+    "en": "Quoc Hoc Stele",
+    "fr": "Stèle de Quoc Hoc"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Bia đá ghi công trạng của trường Quốc Học Huế",
+    "en": "Stone stele recording the merits of Hue Quoc Hoc School",
+    "fr": "Stèle en pierre enregistrant les mérites de l'école Quoc Hoc de Hue"
+  },
+  "body": {
+    "vi": "Bia Quốc Học là một di tích lịch sử văn hóa gắn liền với trường Quốc Học Huế, được xây dựng để ghi nhận công lao và thành tựu của nhà trường trong việc đào tạo nhân tài cho đất nước. Bia thường được đặt tại khuôn viên trường, mang giá trị lịch sử và nghệ thuật đặc sắc.",
+    "en": "The Quoc Hoc Stele is a historical and cultural relic associated with Hue Quoc Hoc School, built to recognize the school's contributions and achievements in training talents for the country. The stele is usually placed within the school's campus, carrying distinctive historical and artistic value.",
+    "fr": "La stèle de Quoc Hoc est un site historique et culturel associé à l'école Quoc Hoc de Hue, construite pour reconnaître les contributions et les réalisations de l'école dans la formation de talents pour le pays. La stèle est généralement placée dans le campus de l'école, portant une valeur historique et artistique distinctive."
+  },
+  "wow": {
+    "vi": "Kiến trúc bia đá cổ kính, nét chữ Hán Nôm tinh xảo",
+    "en": "Ancient stone stele architecture, exquisite Han-Nom calligraphy",
+    "fr": "Architecture ancienne de la stèle en pierre, calligraphie Han-Nom exquise"
+  },
+  "claims": [
+    {
+      "id": "bia-quoc-hoc-1",
+      "text_en": "The Quoc Hoc Stele is a historical relic associated with Hue Quoc Hoc School.",
+      "appearsIn": [
+        "https://tauvinhhalong.com/truong-quoc-hoc-hue/"
+      ],
+      "sources": [
+        {
+          "publisher": "tauvinhhalong.com",
+          "title": "Trường Quốc Học Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Bia Quốc Học là một di tích lịch sử văn hóa gắn liền với trường Quốc Học Huế",
+          "matchTerms": [
+            "Bia Quốc Học",
+            "di tích lịch sử",
+            "trường Quốc Học Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Bia Quốc Học được xây dựng để ghi nhận công lao của trường Quốc Học Huế.",
+    "en": "The Quoc Hoc Stele was built to recognize the contributions of Hue Quoc Hoc School.",
+    "fr": "La stèle de Quoc Hoc a été construite pour reconnaître les contributions de l'école Quoc Hoc de Hue."
+  },
+  "milestones": [
+    {
+      "date": "1921",
+      "vi": "Trường Quốc Học Huế được thành lập, bia được xây dựng sau đó để ghi công.",
+      "en": "Hue Quoc Hoc School was established, and the stele was built afterwards to record merits.",
+      "fr": "L'école Quoc Hoc de Hue a été fondée, et la stèle a été construite par la suite pour enregistrer les mérites.",
+      "claim": "bia-quoc-hoc-1"
+    }
+  ],
+  "background": {
+    "vi": "Trường Quốc Học Huế là một trong những trường trung học lâu đời nhất Việt Nam, bia Quốc Học là biểu tượng của truyền thống hiếu học.",
+    "en": "Hue Quoc Hoc School is one of the oldest high schools in Vietnam, and the Quoc Hoc Stele is a symbol of the tradition of diligence in learning.",
+    "fr": "L'école Quoc Hoc de Hue est l'une des plus anciennes écoles secondaires du Vietnam, et la stèle de Quoc Hoc est un symbole de la tradition de l'assiduité dans l'apprentissage."
+  }
+}

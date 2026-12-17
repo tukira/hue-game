@@ -1,0 +1,124 @@
+{
+  "id": "dapda",
+  "name": {
+    "vi": "Đập Đá",
+    "en": "Dap Da Dam",
+    "fr": "Barrage Dap Da"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5906,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Công trình thủy lợi lịch sử và điểm quan trắc lũ quen thuộc tại Huế",
+    "en": "Historical irrigation structure and familiar flood monitoring point in Hue",
+    "fr": "Ouvrage d'irrigation historique et point de surveillance des inondations familier à Hué"
+  },
+  "body": {
+    "vi": "Đập Đá là một công trình thủy lợi được xây dựng từ đầu thế kỷ 20, nằm tại khu vực nối đường Lê Lợi (phường Thuận Hóa) và đường Nguyễn Sinh Cung (phường Vĩ Dạ), TP Huế. Ban đầu, đập có chức năng ngăn mặn xâm nhập vùng nông nghiệp hạ lưu sông Như Ý (một chi lưu của sông Hương) và làm đường giao thông trên tuyến TP.Huế - Thuận An. Sau khi công trình thủy lợi đập Thảo Long hoàn thành, chức năng ngăn mặn của Đập Đá không còn, nhưng nó trở thành điểm quan trắc mực nước lũ quan trọng và là địa điểm đặc biệt trong lòng người dân xứ Huế. Năm 2014, dự án cải tạo Đập Đá với kinh phí trên 18 tỉ đồng được phê duyệt để xây dựng mới công trình theo hình thức cống bê tông cốt thép, nhằm ngăn lũ tiểu mãn, cải thiện môi trường và bổ sung nguồn nước tưới. Hiện nay, Đập Đá cũng là nơi đặt camera công cộng trực tuyến của Trung tâm Giám sát điều hành đô thị thông minh TP Huế (IOC), giúp người dân theo dõi tình hình mưa lũ.",
+    "en": "Dap Da Dam is an irrigation structure built in the early 20th century, located in the area connecting Le Loi Street (Thuan Hoa Ward) and Nguyen Sinh Cung Street (Vi Da Ward), Hue City. Initially, the dam served to prevent saltwater intrusion into the agricultural areas downstream of the Nhu Y River (a tributary of the Huong River) and functioned as a transportation route on the Hue - Thuan An line. After the completion of the Thao Long irrigation dam, the saltwater prevention function of Dap Da Dam became obsolete, but it became an important flood level monitoring point and a special place in the hearts of Hue people. In 2014, a renovation project for Dap Da Dam with a budget of over 18 billion VND was approved to reconstruct the structure as a reinforced concrete sluice gate, aiming to prevent summer floods, improve the environment, and supplement irrigation water. Currently, Dap Da Dam is also the location of a public online camera operated by the Hue City Smart Urban Operation Monitoring Center (IOC), helping residents monitor rain and flood conditions.",
+    "fr": "Le barrage Dap Da est une structure d'irrigation construite au début du 20e siècle, située dans la zone reliant la rue Le Loi (quartier Thuan Hoa) et la rue Nguyen Sinh Cung (quartier Vi Da), ville de Hue. Initialement, le barrage servait à empêcher l'intrusion d'eau salée dans les zones agricoles en aval de la rivière Nhu Y (un affluent de la rivière Huong) et fonctionnait comme une route de transport sur la ligne Hue - Thuan An. Après l'achèvement du barrage d'irrigation Thao Long, la fonction de prévention de l'eau salée du barrage Dap Da est devenue obsolète, mais il est devenu un point de surveillance important du niveau des inondations et un lieu spécial dans le cœur des habitants de Hue. En 2014, un projet de rénovation du barrage Dap Da avec un budget de plus de 18 milliards de VND a été approuvé pour reconstruire la structure sous forme de van en béton armé, visant à prévenir les inondations estivales, améliorer l'environnement et compléter l'eau d'irrigation. Actuellement, le barrage Dap Da est également le lieu d'une caméra publique en ligne exploitée par le Centre de surveillance et de gestion urbaine intelligente de la ville de Hue (IOC), aidant les résidents à surveiller les conditions de pluie et d'inondation."
+  },
+  "wow": {
+    "vi": "Đập Đá không chỉ là công trình lịch sử mà còn là 'thước đo' mực nước lũ quen thuộc mỗi mùa mưa, nơi hàng ngàn người dân Huế theo dõi qua camera trực tuyến để ứng phó kịp thời.",
+    "en": "Dap Da Dam is not only a historical structure but also a familiar 'measuring stick' for flood levels every rainy season, where thousands of Hue residents monitor via online cameras to respond promptly.",
+    "fr": "Le barrage Dap Da n'est pas seulement une structure historique, mais aussi une 'règle de mesure' familière pour les niveaux d'inondation chaque saison des pluies, où des milliers d'habitants de Hué surveillent via des caméras en ligne pour répondre rapidement."
+  },
+  "claims": [
+    {
+      "id": "claim_1",
+      "text_en": "Dap Da Dam was built in the early 20th century to prevent saltwater intrusion and serve as a transportation route.",
+      "appearsIn": [
+        "https://laodong.vn/photo/nuoc-tran-qua-dap-da-cong-vien-ven-song-o-hue-ngap-sau-1598576.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Báo Thanh Niên (via Laodong.vn content)",
+          "title": "Huế sẽ cải tạo Đập Đá",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Công trình Đập Đá (TP.Huế) được xây dựng từ đầu thế kỷ 20, với chức năng ngăn mặn xâm nhập vùng nông nghiệp hạ lưu sông Như Ý... đồng thời làm đường giao thông trên tuyến TP.Huế - Thuận An.",
+          "matchTerms": [
+            "xây dựng từ đầu thế kỷ 20",
+            "chức năng ngăn mặn",
+            "làm đường giao thông"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_2",
+      "text_en": "A renovation project for Dap Da Dam with a budget of over 18 billion VND was approved in 2014 to reconstruct it as a reinforced concrete sluice gate.",
+      "appearsIn": [
+        "https://laodong.vn/photo/nuoc-tran-qua-dap-da-cong-vien-ven-song-o-hue-ngap-sau-1598576.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Báo Thanh Niên (via Laodong.vn content)",
+          "title": "Huế sẽ cải tạo Đập Đá",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Chủ tịch UBND tỉnh Thừa Thiên-Huế đã thống nhất quy mô đầu tư dự án cải tạo Đập Đá, TP.Huế với kinh phí trên 18 tỉ đồng... xây dựng mới công trình Đập Đá... thành một công trình đẹp, với kết cấu bê tông cốt thép theo hình thức cống có nhiều khoang.",
+          "matchTerms": [
+            "kinh phí trên 18 tỉ đồng",
+            "xây dựng mới",
+            "kết cấu bê tông cốt thép"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_3",
+      "text_en": "Dap Da Dam is a key flood monitoring point where residents use online cameras from the Hue City Smart Urban Operation Monitoring Center (IOC) to track water levels.",
+      "appearsIn": [
+        "https://laodong.vn/photo/nuoc-tran-qua-dap-da-cong-vien-ven-song-o-hue-ngap-sau-1598576.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Báo Lao Động",
+          "title": "“Ido camera Đập Đá” nói gì về hành động lau camera để người dân xem lũ?",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Đập Đá từ lâu đã là địa điểm đặc biệt trong lòng người dân xứ Huế... là 'thước đo' quen thuộc mỗi mùa mưa lũ. Cứ khi nước dâng, hàng ngàn người lại vào ứng dụng Hue-S xem camera Đập Đá để biết 'mức nước sông Hương tới đâu rồi'.",
+          "matchTerms": [
+            "địa điểm đặc biệt",
+            "thước đo quen thuộc",
+            "xem camera Đập Đá"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-09",
+    "vi": "Trích xuất thông tin về Đập Đá từ bài viết trên Lao Động và Thanh Niên, bao gồm lịch sử xây dựng, chức năng, dự án cải tạo và vai trò quan trắc lũ hiện nay.",
+    "en": "Extracted information about Dap Da Dam from articles on Lao Dong and Thanh Nien, including construction history, functions, renovation project, and current flood monitoring role.",
+    "fr": "Extrait d'informations sur le barrage Dap Da à partir d'articles de Lao Dong et Thanh Nien, y compris l'histoire de la construction, les fonctions, le projet de rénovation et le rôle actuel de surveillance des inondations."
+  },
+  "milestones": [
+    {
+      "date": "1900-01-01",
+      "vi": "Đập Đá được xây dựng từ đầu thế kỷ 20.",
+      "en": "Dap Da Dam was built in the early 20th century.",
+      "fr": "Le barrage Dap Da a été construit au début du 20e siècle.",
+      "claim": "claim_1"
+    },
+    {
+      "date": "2014-10-03",
+      "vi": "Dự án cải tạo Đập Đá với kinh phí trên 18 tỉ đồng được phê duyệt.",
+      "en": "The Dap Da Dam renovation project with a budget of over 18 billion VND was approved.",
+      "fr": "Le projet de rénovation du barrage Dap Da avec un budget de plus de 18 milliards de VND a été approuvé.",
+      "claim": "claim_2"
+    }
+  ],
+  "background": {
+    "vi": "Đập Đá nằm tại khu vực giao hòa giữa sông Hương và sông Như Ý, từng có vai trò ngăn mặn và giao thông. Hiện nay, nó là điểm tham chiếu quan trọng cho người dân Huế theo dõi mực nước lũ qua hệ thống camera công cộng.",
+    "en": "Dap Da Dam is located at the confluence of the Huong River and Nhu Y River, once playing a role in saltwater prevention and transportation. Currently, it is an important reference point for Hue residents to monitor flood levels via the public camera system.",
+    "fr": "Le barrage Dap Da est situé à la confluence de la rivière Huong et de la rivière Nhu Y, jouant autrefois un rôle dans la prévention de l'eau salée et le transport. Actuellement, c'est un point de référence important pour les habitants de Hué pour surveiller les niveaux d'inondation via le système de caméras publiques."
+  }
+}

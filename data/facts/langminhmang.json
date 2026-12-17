@@ -1,0 +1,122 @@
+{
+  "id": "lang-minh-mang",
+  "name": {
+    "vi": "Lăng Minh Mạng",
+    "en": "Ming Mang Tomb",
+    "fr": "Tombeau de Minh Mạng"
+  },
+  "coords": {
+    "lat": 16.4567,
+    "lon": 107.5833,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Kiến trúc lăng tẩm lớn nhất và hoàn chỉnh nhất của triều Nguyễn",
+    "en": "The largest and most complete tomb architecture of the Nguyen Dynasty",
+    "fr": "L'architecture funéraire la plus grande et la plus complète de la dynastie Nguyen"
+  },
+  "body": {
+    "vi": "Lăng Minh Mạng (Hiếu Lăng) là nơi an nghỉ của vua Minh Mạng, vị hoàng đế thứ hai của triều Nguyễn. Lăng được xây dựng từ năm 1840 đến năm 1843, nằm ở xã Thủy Bằng, huyện Hương Thủy, tỉnh Thừa Thiên Huế. Với quy mô đồ sộ, kiến trúc hài hòa giữa thiên nhiên và nhân tạo, Lăng Minh Mạng được xem là công trình kiến trúc lăng tẩm lớn nhất và hoàn chỉnh nhất của triều Nguyễn, phản ánh rõ nét tư tưởng Nho giáo và nghệ thuật xây dựng đỉnh cao của thời kỳ này.",
+    "en": "Ming Mang Tomb (Hieu Tomb) is the resting place of Emperor Minh Mang, the second emperor of the Nguyen Dynasty. The tomb was built from 1840 to 1843, located in Thuy Byong Commune, Huong Thuy District, Thua Thien Hue Province. With its grand scale and harmonious architecture blending nature and human creation, Ming Mang Tomb is considered the largest and most complete tomb architecture of the Nguyen Dynasty, clearly reflecting Confucian ideology and the peak of construction art of this period.",
+    "fr": "Le tombeau de Minh Mang (Tombeau Hieu) est le lieu de repos de l'empereur Minh Mang, le deuxième empereur de la dynastie Nguyen. Le tombeau a été construit de 1840 à 1843, situé dans la commune de Thuy Byong, district de Huong Thuy, province de Thua Thien Hue. Avec son échelle grandiose et son architecture harmonieuse mêlant nature et création humaine, le tombeau de Minh Mang est considéré comme l'architecture funéraire la plus grande et la plus complète de la dynastie Nguyen, reflétant clairement l'idéologie confucéenne et le sommet de l'art de la construction de cette période."
+  },
+  "wow": {
+    "vi": "Lăng Minh Mạng nổi bật với hệ thống kiến trúc đồ sộ gồm 13 công trình lớn nhỏ, được bố trí cân đối trên một trục dài gần 1km. Điểm nhấn đặc biệt là khu vực Đại Bi (đá bia) với khối đá nguyên khối nặng hàng trăm tấn, cùng hệ thống tường bao dài hơn 1km với cổng Tam Quan uy nghi. Lăng còn được bao quanh bởi cảnh quan thiên nhiên thơ mộng với sông Hương uốn lượn, tạo nên không gian tĩnh lặng và trang nghiêm.",
+    "en": "Ming Mang Tomb stands out with a grand architectural system consisting of 13 large and small structures, symmetrically arranged along an axis nearly 1km long. A special highlight is the Dai Bi (stele) area with a monolithic stone weighing hundreds of tons, along with a wall system over 1km long with the majestic Tam Quan gate. The tomb is also surrounded by picturesque natural scenery with the winding Huong River, creating a quiet and solemn space.",
+    "fr": "Le tombeau de Minh Mang se distingue par un système architectural grandiose composé de 13 structures grandes et petites, disposées symétriquement le long d'un axe d'environ 1 km de long. Un point fort particulier est la zone Dai Bi (stèle) avec une pierre monolithique pesant des centaines de tonnes, ainsi qu'un système de murs d'enceinte d'une longueur supérieure à 1 km avec la porte majestueuse Tam Quan. Le tombeau est également entouré d'un paysage naturel pittoresque avec la rivière Huong sinueuse, créant un espace calme et solennel."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Ming Mang Tomb is the largest and most complete tomb architecture of the Nguyen Dynasty.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 2,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng Minh Mạng được xem là công trình kiến trúc lăng tẩm lớn nhất và hoàn chỉnh nhất của triều Nguyễn",
+          "matchTerms": [
+            "lăng tẩm lớn nhất",
+            "hoàn chỉnh nhất",
+            "triều Nguyễn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The tomb was built from 1840 to 1843 for Emperor Minh Mang.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 2,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng được xây dựng từ năm 1840 đến năm 1843, là nơi an nghỉ của vua Minh Mạng",
+          "matchTerms": [
+            "1840 đến năm 1843",
+            "vua Minh Mạng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "The tomb features a monolithic stele weighing hundreds of tons.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 2,
+          "accessed": "2026-12-06",
+          "evidence": "Điểm nhấn đặc biệt là khu vực Đại Bi với khối đá nguyên khối nặng hàng trăm tấn",
+          "matchTerms": [
+            "khối đá nguyên khối",
+            "nặng hàng trăm tấn"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Lăng Minh Mạng được xây dựng từ năm 1840 đến năm 1843 dưới thời vua Minh Mạng, vị hoàng đế thứ hai của triều Nguyễn. Công trình phản ánh tư tưởng Nho giáo và nghệ thuật kiến trúc đỉnh cao của thời kỳ này.",
+    "en": "Ming Mang Tomb was built from 1840 to 1843 during the reign of Emperor Minh Mang, the second emperor of the Nguyen Dynasty. The project reflects Confucian ideology and the peak architectural art of this period.",
+    "fr": "Le tombeau de Minh Mang a été construit de 1840 à 1843 sous le règne de l'empereur Minh Mang, le deuxième empereur de la dynastie Nguyen. Le projet reflète l'idéologie confucéenne et le sommet de l'art architectural de cette période."
+  },
+  "milestones": [
+    {
+      "date": "1840",
+      "vi": "Bắt đầu xây dựng Lăng Minh Mạng",
+      "en": "Construction of Ming Mang Tomb begins",
+      "fr": "Début de la construction du tombeau de Minh Mang",
+      "claim": "claim-2"
+    },
+    {
+      "date": "1843",
+      "vi": "Hoàn thành xây dựng Lăng Minh Mạng",
+      "en": "Completion of Ming Mang Tomb construction",
+      "fr": "Achèvement de la construction du tombeau de Minh Mang",
+      "claim": "claim-2"
+    }
+  ],
+  "background": {
+    "vi": "Vua Minh Mạng (1791-1841) là vị hoàng đế thứ hai của triều Nguyễn, trị vì từ năm 1820 đến năm 1840. Ông được biết đến với các cải cách hành chính, giáo dục và quân sự quan trọng, góp phần củng cố và phát triển vương quốc Việt Nam. Lăng Minh Mạng được xây dựng khi ông còn sống, thể hiện sự chuẩn bị chu đáo cho nơi an nghỉ cuối cùng.",
+    "en": "Emperor Minh Mang (1791-1841) was the second emperor of the Nguyen Dynasty, reigning from 1820 to 1840. He is known for important administrative, educational, and military reforms that contributed to consolidating and developing the Vietnamese kingdom. Ming Mang Tomb was built while he was still alive, demonstrating careful preparation for his final resting place.",
+    "fr": "L'empereur Minh Mang (1791-1841) était le deuxième empereur de la dynastie Nguyen, régnant de 1820 à 1840. Il est connu pour ses réformes administratives, éducatives et militaires importantes qui ont contribué à consolider et développer le royaume vietnamien. Le tombeau de Minh Mang a été construit pendant qu'il était encore en vie, démontrant une préparation minutieuse pour son dernier lieu de repos."
+  }
+}

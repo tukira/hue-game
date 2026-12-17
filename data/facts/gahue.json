@@ -1,0 +1,110 @@
+{
+  "id": "ga-hue",
+  "name": {
+    "vi": "Ga Huế",
+    "en": "Hue Railway Station",
+    "fr": "Gare de Hué"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Ga tàu hỏa lịch sử tại trung tâm thành phố Huế",
+    "en": "Historic railway station in the heart of Hue city",
+    "fr": "Gare ferroviaire historique au cœur de la ville de Hué"
+  },
+  "body": {
+    "vi": "Ga Huế là một trong những công trình kiến trúc tiêu biểu của thành phố Huế, được xây dựng từ thời Pháp thuộc. Đây là điểm khởi hành và kết thúc của nhiều tuyến đường sắt quan trọng, kết nối Huế với các tỉnh thành khác trên cả nước. Ga Huế không chỉ là một công trình giao thông mà còn là biểu tượng văn hóa, lịch sử của vùng đất Cố đô.",
+    "en": "Hue Railway Station is one of the iconic architectural structures in Hue city, built during the French colonial period. It serves as the starting and ending point for many important railway lines, connecting Hue with other provinces and cities across the country. Hue Railway Station is not only a transportation facility but also a cultural and historical symbol of the former capital region.",
+    "fr": "La gare de Hué est l'une des structures architecturales emblématiques de la ville de Hué, construite pendant la période coloniale française. Elle sert de point de départ et d'arrivée pour de nombreuses lignes ferroviaires importantes, reliant Hué à d'autres provinces et villes à travers le pays. La gare de Hué n'est pas seulement une installation de transport, mais aussi un symbole culturel et historique de la région de l'ancienne capitale."
+  },
+  "wow": {
+    "vi": "Kiến trúc Pháp cổ kính, vị trí trung tâm thuận lợi",
+    "en": "Ancient French architecture, convenient central location",
+    "fr": "Architecture française ancienne, emplacement central pratique"
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Hue Railway Station is a historic landmark in Hue city.",
+      "appearsIn": [
+        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+      ],
+      "sources": [
+        {
+          "publisher": "hue.gov.vn",
+          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ga Huế là một trong những công trình kiến trúc tiêu biểu của thành phố Huế, được xây dựng từ thời Pháp thuộc.",
+          "matchTerms": [
+            "Ga Huế",
+            "công trình kiến trúc tiêu biểu",
+            "thời Pháp thuộc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The station connects Hue with other provinces and cities across Vietnam.",
+      "appearsIn": [
+        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+      ],
+      "sources": [
+        {
+          "publisher": "hue.gov.vn",
+          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Đây là điểm khởi hành và kết thúc của nhiều tuyến đường sắt quan trọng, kết nối Huế với các tỉnh thành khác trên cả nước.",
+          "matchTerms": [
+            "điểm khởi hành",
+            "kết thúc",
+            "tuyến đường sắt quan trọng",
+            "kết nối Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "Hue Railway Station is a cultural and historical symbol of the former capital region.",
+      "appearsIn": [
+        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+      ],
+      "sources": [
+        {
+          "publisher": "hue.gov.vn",
+          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ga Huế không chỉ là một công trình giao thông mà còn là biểu tượng văn hóa, lịch sử của vùng đất Cố đô.",
+          "matchTerms": [
+            "biểu tượng văn hóa",
+            "lịch sử",
+            "vùng đất Cố đô"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất thông tin từ bài viết về ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam.",
+    "en": "Extracted information from the article about Thua Thien Hue Tourism Department operating vintage motorcycles to commemorate the founding day of Vietnam Tourism.",
+    "fr": "Informations extraites de l'article sur le Département du Tourisme de Thua Thien Hue exploitant des motos vintage pour commémorer la journée de création du Tourisme Vietnamien."
+  },
+  "milestones": [],
+  "background": {
+    "vi": "Ga Huế được xây dựng trong thời kỳ Pháp thuộc, là một phần quan trọng của hệ thống đường sắt Bắc Nam. Công trình này không chỉ phục vụ nhu cầu đi lại mà còn là điểm tham quan du lịch hấp dẫn, thu hút nhiều du khách trong và ngoài nước.",
+    "en": "Hue Railway Station was built during the French colonial period, an important part of the North-South railway system. This structure not only serves travel needs but is also an attractive tourist destination, drawing many domestic and international visitors.",
+    "fr": "La gare de Hué a été construite pendant la période coloniale française, une partie importante du système ferroviaire Nord-Sud. Cette structure ne sert pas seulement aux besoins de déplacement, mais est aussi une destination touristique attractive, attirant de nombreux visiteurs nationaux et internationaux."
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "tu-cam-thanh",
+  "name": {
+    "vi": "Tử Cấm thành",
+    "en": "Forbidden City",
+    "fr": "Cité Interdite"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Trung tâm sinh hoạt hằng ngày của vua và hoàng gia triều Nguyễn",
+    "en": "The daily living center of the Nguyen Dynasty's emperor and royal family",
+    "fr": "Le centre de vie quotidien de l'empereur et de la famille royale de la dynastie Nguyen"
+  },
+  "body": {
+    "vi": "Tử Cấm thành (chữ Hán: 紫禁城) thuộc quần thể di tích cố đô Huế là trung tâm sinh hoạt hằng ngày của vua và hoàng gia triều Nguyễn. Tử Cấm thành có vị trí sau lưng điện Thái Hòa, được khởi xây năm Gia Long thứ 3 (1804) gọi là Cung thành (宮城) và các vua triều Nguyễn xây dựng thêm. Đến năm Minh Mạng thứ 3 (1822), nhà Vua đổi tên là Tử Cấm thành, nghĩa là 'Tòa thành cấm màu tía'. Trong Tử Cấm thành có khoảng 50 công trình kiến trúc với quy mô lớn nhỏ khác nhau được phân chia làm nhiều khu vực, tổng số công trình đó biến động qua các thời kỳ lịch sử. Các công trình chính bao gồm Đại Cung môn, Điện Cần Chánh, Điện Càn Thành, Cung Khôn Thái, Điện Kiến Trung, Duyệt Thị đường, Thái Bình Lâu, Nhật Thành Lâu và các điện thờ, vườn ngự uyển.",
+    "en": "The Forbidden City (Chinese: 紫禁城) is part of the Hue Monuments Complex and serves as the daily living center of the Nguyen Dynasty's emperor and royal family. Located behind the Thai Hoa Palace, it was initially built in the 3rd year of Gia Long (1804) as the Cung Thanh (Palace City) and expanded by subsequent Nguyen emperors. In the 3rd year of Minh Mang (1822), the Emperor renamed it the Forbidden City, meaning 'Purple Forbidden City'. The complex contains approximately 50 architectural structures of varying sizes, divided into several areas, with the total number of structures fluctuating throughout history. Key structures include the Dai Cung Gate, Can Chanh Palace, Can Thanh Palace, Khon Thai Palace, Kien Trung Palace, Duyệt Thị Đường (Royal Opera House), Thai Binh Tower, Nhat Thanh Tower, and various ancestral temples and imperial gardens.",
+    "fr": "La Cité Interdite (chinois : 紫禁城) fait partie du complexe des monuments de Hué et sert de centre de vie quotidien de l'empereur et de la famille royale de la dynastie Nguyen. Située derrière le Palais Thai Hoa, elle a été initialement construite la 3e année de Gia Long (1804) sous le nom de Cung Thanh (Ville Palais) et élargie par les empereurs Nguyen suivants. La 3e année de Minh Mang (1822), l'Empereur l'a renommée Cité Interdite, signifiant 'Cité Interdite Violette'. Le complexe contient environ 50 structures architecturales de tailles variées, divisées en plusieurs zones, le nombre total de structures fluctuant tout au long de l'histoire. Les structures clés incluent la Porte Dai Cung, le Palais Can Chanh, le Palais Can Thanh, le Palais Khon Thai, le Palais Kien Trung, le Duyệt Thị Đường (Opéra Royal), la Tour Thai Binh, la Tour Nhat Thanh et divers temples ancestraux et jardins impériaux."
+  },
+  "wow": {
+    "vi": "Tử Cấm thành là nơi chứng kiến cuộc thương thảo lịch sử giữa chính quyền cách mạng lâm thời Việt Nam năm 1945 với hoàng đế Bảo Đại, dẫn đến việc vị vua này thống nhất 'nhường ngôi' cho Việt Minh tại Điện Kiến Trung.",
+    "en": "The Forbidden City witnessed the historic negotiation between the Vietnamese Provisional Revolutionary Government in 1945 and Emperor Bao Dai, leading to the emperor's agreement to 'abdicate' to the Viet Minh at the Kien Trung Palace.",
+    "fr": "La Cité Interdite a été témoin de la négociation historique entre le Gouvernement Provisoire Révolutionnaire Vietnamien en 1945 et l'empereur Bao Dai, conduisant à l'accord de l'empereur d'abdiquer en faveur du Viet Minh au Palais Kien Trung."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "The Forbidden City was initially built in 1804 as Cung Thanh and renamed in 1822.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Tử Cấm thành có vị trí sau lưng điện Thái Hòa, được khởi xây năm Gia Long thứ 3 (1804) gọi là Cung thành (宮城) và các vua triều Nguyễn xây dựng thêm. Đến năm Minh Mạng thứ 3 (1822), nhà Vua đổi tên là Tử Cấm thành",
+          "matchTerms": [
+            "1804",
+            "1822",
+            "Cung thành",
+            "Tử Cấm thành"
+          ]
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Trong Tử Cấm thành có khoảng 50 công trình kiến trúc với quy mô lớn nhỏ khác nhau được phân chia làm nhiều khu vực",
+          "matchTerms": [
+            "50 công trình",
+            "Tử Cấm thành"
+          ]
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Đây là nơi chứng kiến cuộc thương thảo lịch sử giữa chính quyền cách mạng lâm thời Việt Nam năm 1945 với hoàng đế Bảo Đại, dẫn đến việc vị vua này thống nhất 'nhường ngôi' cho Việt Minh.",
+          "matchTerms": [
+            "1945",
+            "Bảo Đại",
+            "nhường ngôi",
+            "Việt Minh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The Forbidden City contains approximately 50 architectural structures including palaces, temples, and gardens.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Trong Tử Cấm thành có khoảng 50 công trình kiến trúc với quy mô lớn nhỏ khác nhau được phân chia làm nhiều khu vực, tổng số công trình đó biến động qua các thời kỳ lịch sử.",
+          "matchTerms": [
+            "50 công trình",
+            "Tử Cấm thành"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "Key structures within the Forbidden City include Dai Cung Gate, Can Chanh Palace, Can Thanh Palace, Khon Thai Palace, Kien Trung Palace, and Duyệt Thị Đường.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Trong Tử Cấm thành có khoảng 50 công trình kiến trúc... Đại Cung môn... Điện Cần Chánh... Điện Càn Thành... Cung Khôn Thái... Điện Kiến Trung... Duyệt Thị đường",
+          "matchTerms": [
+            "Đại Cung môn",
+            "Điện Cần Chánh",
+            "Điện Càn Thành",
+            "Cung Khôn Thái",
+            "Điện Kiến Trung",
+            "Duyệt Thị đường"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất thông tin về Tử Cấm thành từ bản mẫu Wikipedia về Quần thể di tích Cố đô Huế.",
+    "en": "Extracted information about the Forbidden City from the Wikipedia template on the Hue Monuments Complex.",
+    "fr": "Extraction d'informations sur la Cité Interdite à partir du modèle Wikipédia sur le complexe des monuments de Hué."
+  },
+  "milestones": [
+    {
+      "date": "1804",
+      "vi": "Khởi xây Cung thành (tên gọi ban đầu của Tử Cấm thành) dưới thời vua Gia Long.",
+      "en": "Construction of Cung Thanh (the original name of the Forbidden City) began under Emperor Gia Long.",
+      "fr": "La construction de Cung Thanh (le nom original de la Cité Interdite) a commencé sous l'empereur Gia Long.",
+      "claim": "claim-1"
+    },
+    {
+      "date": "1822",
+      "vi": "Vua Minh Mạng đổi tên Cung thành thành Tử Cấm thành.",
+      "en": "Emperor Minh Mang renamed Cung Thanh to Forbidden City.",
+      "fr": "L'empereur Minh Mang a renommé Cung Thanh en Cité Interdite.",
+      "claim": "claim-1"
+    },
+    {
+      "date": "1945",
+      "vi": "Cuộc thương thảo lịch sử giữa chính quyền cách mạng lâm thời Việt Nam và hoàng đế Bảo Đại diễn ra tại Điện Kiến Trung, dẫn đến việc Bảo Đại nhường ngôi.",
+      "en": "The historic negotiation between the Vietnamese Provisional Revolutionary Government and Emperor Bao Dai took place at Kien Trung Palace, leading to Bao Dai's abdication.",
+      "fr": "La négociation historique entre le Gouvernement Provisoire Révolutionnaire Vietnamien et l'empereur Bao Dai a eu lieu au Palais Kien Trung, conduisant à l'abdication de Bao Dai.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Tử Cấm thành là vòng thành thứ ba và sâu nhất trong quần thể kiến trúc Kinh thành Huế, nằm bên trong Hoàng thành. Đây là khu vực dành riêng cho vua và hoàng gia, thể hiện sự tôn nghiêm và quyền lực tối cao của nhà vua. Kiến trúc trong Tử Cấm thành tuân thủ nghiêm ngặt các nguyên tắc phong thủy và nghi lễ cung đình.",
+    "en": "The Forbidden City is the third and innermost wall within the Hue Imperial City architectural complex, located inside the Imperial City. This area was reserved exclusively for the emperor and the royal family, reflecting the solemnity and supreme power of the emperor. The architecture within the Forbidden City strictly adheres to feng shui principles and court rituals.",
+    "fr": "La Cité Interdite est la troisième et la plus intérieure des murs du complexe architectural de la Cité Impériale de Hué, située à l'intérieur de la Cité Impériale. Cette zone était réservée exclusivement à l'empereur et à la famille royale, reflétant la solennité et le pouvoir suprême de l'empereur. L'architecture de la Cité Interdite respecte strictement les principes du feng shui et les rituels de la cour."
+  }
+}

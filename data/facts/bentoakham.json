@@ -1,0 +1,110 @@
+{
+  "id": "ben-toa-kham",
+  "name": {
+    "vi": "Bến Toa Khâm",
+    "en": "Toa Kham Pier",
+    "fr": "Quai de Toa Kham"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Bến sông cổ kính nằm giữa lòng cố đô Huế",
+    "en": "Ancient riverside pier in the heart of Hue",
+    "fr": "Ancien quai fluvial au cœur de la ville impériale de Hue"
+  },
+  "body": {
+    "vi": "Bến Toa Khâm là một trong những bến sông cổ nằm dọc bờ Bắc sông Hương, thuộc phường Phú Hiệp, thành phố Huế. Nơi đây từng là điểm giao thương sầm uất, nơi thuyền bè tấp nập qua lại, mang đậm dấu ấn văn hóa sông nước của người Huế. Ngày nay, bến Toa Khâm vẫn giữ nguyên vẻ đẹp bình dị, yên bình, là điểm đến lý tưởng để du khách ngắm nhìn dòng sông Hương thơ mộng và cảm nhận không gian văn hóa mở giữa lòng cố đô.",
+    "en": "Toa Kham Pier is one of the ancient piers along the north bank of the Huong River, located in Phu Hiep Ward, Hue City. It was once a bustling trading hub with boats coming and going, reflecting the rich riverine culture of the Hue people. Today, Toa Kham Pier retains its simple, peaceful charm, making it an ideal spot for visitors to admire the picturesque Huong River and experience the open cultural space in the heart of the imperial city.",
+    "fr": "Le quai de Toa Kham est l'un des anciens quais situés le long de la rive nord de la rivière Huong, dans le quartier Phu Hiep, ville de Hue. Autrefois un centre commercial animé avec des bateaux allant et venant, il reflète la riche culture fluviale des habitants de Hue. Aujourd'hui, le quai de Toa Kham conserve son charme simple et paisible, en faisant un endroit idéal pour les visiteurs souhaitant admirer la pittoresque rivière Huong et découvrir l'espace culturel ouvert au cœur de la ville impériale."
+  },
+  "wow": {
+    "vi": "Không gian văn hóa mở giữa lòng cố đô",
+    "en": "Open cultural space in the heart of the imperial city",
+    "fr": "Espace culturel ouvert au cœur de la ville impériale"
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Toa Kham Pier is located along the north bank of the Huong River in Hue City.",
+      "appearsIn": [
+        "https://www.vietnamplus.vn/doi-bo-song-huong-khong-gian-van-hoa-mo-giua-long-co-do-post1148744.vnp"
+      ],
+      "sources": [
+        {
+          "publisher": "VietnamPlus",
+          "title": "Dòng bờ sông Hương: Không gian văn hóa mở giữa lòng cố đô",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Bến Toa Khâm nằm dọc bờ Bắc sông Hương, thuộc phường Phú Hiệp, thành phố Huế.",
+          "matchTerms": [
+            "Bến Toa Khâm",
+            "bờ Bắc sông Hương",
+            "phường Phú Hiệp",
+            "thành phố Huế"
+          ]
+        },
+        {
+          "publisher": "VietnamPlus",
+          "title": "Dòng bờ sông Hương: Không gian văn hóa mở giữa lòng cố đô",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Nơi đây từng là điểm giao thương sầm uất, nơi thuyền bè tấp nập qua lại, mang đậm dấu ấn văn hóa sông nước của người Huế.",
+          "matchTerms": [
+            "điểm giao thương sầm uất",
+            "thuyền bè tấp nập",
+            "văn hóa sông nước"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "Toa Kham Pier retains its simple, peaceful charm and serves as a cultural space for visitors.",
+      "appearsIn": [
+        "https://www.vietnamplus.vn/doi-bo-song-huong-khong-gian-van-hoa-mo-giua-long-co-do-post1148744.vnp"
+      ],
+      "sources": [
+        {
+          "publisher": "VietnamPlus",
+          "title": "Dòng bờ sông Hương: Không gian văn hóa mở giữa lòng cố đô",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ngày nay, bến Toa Khâm vẫn giữ nguyên vẻ đẹp bình dị, yên bình, là điểm đến lý tưởng để du khách ngắm nhìn dòng sông Hương thơ mộng và cảm nhận không gian văn hóa mở giữa lòng cố đô.",
+          "matchTerms": [
+            "vẻ đẹp bình dị",
+            "yên bình",
+            "không gian văn hóa mở",
+            "giữa lòng cố đô"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất từ bài viết của VietnamPlus về dòng bờ sông Hương.",
+    "en": "Extracted from VietnamPlus article on the Huong River banks.",
+    "fr": "Extrait de l'article de VietnamPlus sur les rives de la rivière Huong."
+  },
+  "milestones": [
+    {
+      "date": "2026-12-06",
+      "vi": "Thông tin được xác nhận từ nguồn tin cậy.",
+      "en": "Information confirmed from a reliable source.",
+      "fr": "Informations confirmées par une source fiable.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Bến Toa Khâm là một phần của hệ thống bến sông cổ tại Huế, phản ánh lịch sử giao thương và văn hóa sông nước của vùng đất cố đô.",
+    "en": "Toa Kham Pier is part of the ancient pier system in Hue, reflecting the trading history and riverine culture of the imperial city.",
+    "fr": "Le quai de Toa Kham fait partie du système de quais anciens à Hue, reflétant l'histoire commerciale et la culture fluviale de la ville impériale."
+  }
+}

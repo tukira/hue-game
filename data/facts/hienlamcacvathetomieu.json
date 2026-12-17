@@ -1,0 +1,108 @@
+{
+  "id": "hien-lam-cac-va-the-to-mieu",
+  "name": {
+    "vi": "Hiển Lâm Các và Thế Tổ Miếu",
+    "en": "Hien Lam Pavilion and The Emperor's Ancestral Temple",
+    "fr": "Pavillon Hien Lam et Temple Ancestral de l'Empereur"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Khu vực miếu thờ tổ tiên nhà Nguyễn trong Hoàng thành Huế",
+    "en": "Area of ancestral temples of the Nguyen Dynasty within the Hue Imperial City",
+    "fr": "Zone des temples ancestraux de la dynastie Nguyen dans la Cité Impériale de Hue"
+  },
+  "body": {
+    "vi": "Theo bản vẽ mặt bằng tổng thể Đại nội Huế năm 1909, Hiển Lâm Các (số 25) và Thế Miếu (số 23) là các công trình nằm trong Hoàng thành Huế. Khu vực các miếu thờ được bố trí ở phía trước, hai bên trục dọc của Hoàng thành theo thứ tự từ trong ra. Thế Tổ Miếu thờ các vị vua nhà Nguyễn. Hiển Lâm Các là một công trình kiến trúc nằm trong khu vực này, thường được nhắc đến cùng với Cửu Đỉnh và các miếu thờ khác như Triệu Miếu, Thái Miếu, Hưng Miếu.",
+    "en": "According to the 1909 general layout drawing of the Hue Imperial City, Hien Lam Pavilion (No. 25) and The Emperor's Ancestral Temple (No. 23) are structures located within the Hue Imperial City. The area of ancestral temples is arranged in the front, on both sides of the longitudinal axis of the Imperial City, in order from inside out. The Emperor's Ancestral Temple worships the emperors of the Nguyen Dynasty. Hien Lam Pavilion is an architectural structure in this area, often mentioned along with the Nine Tripod Cauldrons and other temples such as Trieu Mieu, Thai Mieu, and Hung Mieu.",
+    "fr": "Selon le plan général de la Cité Impériale de Hue de 1909, le Pavillon Hien Lam (n° 25) et le Temple Ancestral de l'Empereur (n° 23) sont des structures situées dans la Cité Impériale de Hue. La zone des temples ancestraux est disposée à l'avant, de chaque côté de l'axe longitudinal de la Cité Impériale, dans l'ordre de l'intérieur vers l'extérieur. Le Temple Ancestral de l'Empereur vénère les empereurs de la dynastie Nguyen. Le Pavillon Hien Lam est une structure architecturale dans cette zone, souvent mentionnée avec les Neuf Trépieds et d'autres temples tels que Trieu Mieu, Thai Mieu et Hung Mieu."
+  },
+  "wow": {
+    "vi": "Khu vực miếu thờ tuân thủ nguyên tắc 'tả chiêu hữu mục' (bên trái trước, bên phải sau, lần lượt theo thời gian).",
+    "en": "The temple area adheres to the principle of 'left first, right last' (left before, right after, in chronological order).",
+    "fr": "La zone des temples respecte le principe de 'gauche d'abord, droite ensuite' (gauche avant, droite après, dans l'ordre chronologique)."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Hien Lam Pavilion and The Emperor's Ancestral Temple are located within the Hue Imperial City.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_th%C3%A0nh_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Hoàng thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Bản vẽ mặt bằng tổng thể Đại nội Huế năm 1909... 23. Thế Miếu... 25. Hiển Lâm Các",
+          "matchTerms": [
+            "Hiển Lâm Các",
+            "Thế Miếu",
+            "Hoàng thành Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The Emperor's Ancestral Temple worships the emperors of the Nguyen Dynasty.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_th%C3%A0nh_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Hoàng thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Thế Tổ Miếu thờ các vị vua nhà Nguyễn.",
+          "matchTerms": [
+            "Thế Tổ Miếu",
+            "vua nhà Nguyễn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "The temple area is arranged on both sides of the longitudinal axis of the Imperial City.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_th%C3%A0nh_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Hoàng thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Khu vực các miếu thờ: được bố trí ở phía trước, hai bên trục dọc của Hoàng thành",
+          "matchTerms": [
+            "miếu thờ",
+            "trục dọc",
+            "Hoàng thành"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất từ bài viết Hoàng thành Huế trên Wikipedia.",
+    "en": "Extracted from the Wikipedia article on Hue Imperial City.",
+    "fr": "Extrait de l'article Wikipédia sur la Cité Impériale de Hue."
+  },
+  "milestones": [],
+  "background": {
+    "vi": "Hoàng thành Huế là vòng thành thứ hai bên trong Kinh thành Huế, bảo vệ các cung điện quan trọng và các miếu thờ tổ tiên nhà Nguyễn.",
+    "en": "The Hue Imperial City is the second ring of walls within the Hue Citadel, protecting important palaces and ancestral temples of the Nguyen Dynasty.",
+    "fr": "La Cité Impériale de Hue est la deuxième ceinture de murs à l'intérieur de la Citadelle de Hue, protégeant les palais importants et les temples ancestraux de la dynastie Nguyen."
+  }
+}

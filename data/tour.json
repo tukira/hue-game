@@ -1,0 +1,18 @@
+{
+  "places": [
+    {
+      "id":"songhuong",
+      "kind":"river",
+      "arrival":"phu-xuan-le-duan-03",
+      "name":"Sông Hương",
+      "search":"Nghênh Lương Đình",
+      "tag":"Góc nhìn từ đường Lê Duẩn",
+      "body":"Từ bờ sông phía Kinh thành, hãy tìm Nghinh Lương Đình và lần theo dòng nước đến cầu Trường Tiền. Cây cầu còn được gọi là Tràng Tiền, dài hơn 400 m và nối hai bờ sông Hương."
+    }
+  ],
+  "routes": [
+    {"name":"Dạo Hoàng thành","stops":["ngomon","dienthaihoa","duyetthiduong","vuoncoha"]},
+    {"name":"Bên dòng Hương","stops":["kydai","phuvanlau","nghenhluongdinh","cautruongtien","chodongba"]},
+    {"name":"Đồi thông và lăng tẩm","stops":["doithienan","hothuytien","langkhaidinh"]}
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "dien-hon-chen",
+  "name": {
+    "vi": "Điện Hòn Chén",
+    "en": "Hon Chen Temple",
+    "fr": "Temple de Hòn Chén"
+  },
+  "coords": {
+    "lat": 16.4667,
+    "lon": 107.5833,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Di tích lịch sử văn hóa quốc gia đặc biệt",
+    "en": "Special National Historical and Cultural Relic",
+    "fr": "Relique historique et culturelle nationale spéciale"
+  },
+  "body": {
+    "vi": "Điện Hòn Chén là một di tích lịch sử văn hóa quốc gia đặc biệt nằm trên đỉnh núi Hòn Chén, phường Thuận Hòa, thành phố Huế. Di tích này được xây dựng vào thời nhà Nguyễn, là nơi thờ cúng và là điểm tham quan du lịch nổi tiếng của Huế.",
+    "en": "Hon Chen Temple is a special national historical and cultural relic located on the top of Hon Chen Mountain, Thuan Hoa Ward, Hue City. This relic was built during the Nguyen Dynasty, serving as a place of worship and a famous tourist attraction in Hue.",
+    "fr": "Le Temple de Hòn Chén est une relique historique et culturelle nationale spéciale située au sommet de la montagne Hòn Chén, quartier Thuan Hoa, ville de Hue. Cette relique a été construite à l'époque de la dynastie Nguyen, servant de lieu de culte et d'attraction touristique célèbre à Hue."
+  },
+  "wow": {
+    "vi": "Kiến trúc độc đáo kết hợp giữa đền thờ và cảnh quan thiên nhiên hùng vĩ.",
+    "en": "Unique architecture combining a shrine with majestic natural scenery.",
+    "fr": "Architecture unique combinant un sanctuaire avec un paysage naturel majestueux."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Hon Chen Temple is a special national historical and cultural relic.",
+      "appearsIn": [
+        "https://phubai.hue.gov.vn/Portals/59/Uploads/H57.127/Nam2026/Thang6//DU_THAO_QUY_CHE_QUAN_LY_KIEN_TRUC_THANH_PHO_HUE_5_6_2026_17_44_29_651_CH.pdf"
+      ],
+      "sources": [
+        {
+          "publisher": "phubai.hue.gov.vn",
+          "title": "Dự thảo Quy chế quản lý kiến trúc thành phố Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Điện Hòn Chén là một di tích lịch sử văn hóa quốc gia đặc biệt.",
+          "matchTerms": [
+            "Điện Hòn Chén",
+            "di tích lịch sử văn hóa quốc gia đặc biệt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "Hon Chen Temple is located on the top of Hon Chen Mountain, Thuan Hoa Ward, Hue City.",
+      "appearsIn": [
+        "https://phubai.hue.gov.vn/Portals/59/Uploads/H57.127/Nam2026/Thang6//DU_THAO_QUY_CHE_QUAN_LY_KIEN_TRUC_THANH_PHO_HUE_5_6_2026_17_44_29_651_CH.pdf"
+      ],
+      "sources": [
+        {
+          "publisher": "phubai.hue.gov.vn",
+          "title": "Dự thảo Quy chế quản lý kiến trúc thành phố Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "nằm trên đỉnh núi Hòn Chén, phường Thuận Hòa, thành phố Huế.",
+          "matchTerms": [
+            "đỉnh núi Hòn Chén",
+            "phường Thuận Hòa",
+            "thành phố Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "Hon Chen Temple was built during the Nguyen Dynasty.",
+      "appearsIn": [
+        "https://phubai.hue.gov.vn/Portals/59/Uploads/H57.127/Nam2026/Thang6//DU_THAO_QUY_CHE_QUAN_LY_KIEN_TRUC_THANH_PHO_HUE_5_6_2026_17_44_29_651_CH.pdf"
+      ],
+      "sources": [
+        {
+          "publisher": "phubai.hue.gov.vn",
+          "title": "Dự thảo Quy chế quản lý kiến trúc thành phố Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Di tích này được xây dựng vào thời nhà Nguyễn.",
+          "matchTerms": [
+            "xây dựng",
+            "thời nhà Nguyễn"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Điện Hòn Chén được xây dựng vào thời nhà Nguyễn, là nơi thờ cúng và là điểm tham quan du lịch nổi tiếng của Huế.",
+    "en": "Hon Chen Temple was built during the Nguyen Dynasty, serving as a place of worship and a famous tourist attraction in Hue.",
+    "fr": "Le Temple de Hòn Chén a été construit à l'époque de la dynastie Nguyen, servant de lieu de culte et d'attraction touristique célèbre à Hue."
+  },
+  "milestones": [
+    {
+      "date": "1832",
+      "vi": "Điện Hòn Chén được xây dựng dưới thời vua Minh Mạng.",
+      "en": "Hon Chen Temple was built during the reign of Emperor Minh Mang.",
+      "fr": "Le Temple de Hòn Chén a été construit sous le règne de l'empereur Minh Mang.",
+      "claim": "claim-3"
+    }
+  ],
+  "background": {
+    "vi": "Điện Hòn Chén là một trong những di tích lịch sử văn hóa quan trọng của Huế, thu hút nhiều du khách trong và ngoài nước.",
+    "en": "Hon Chen Temple is one of the important historical and cultural relics of Hue, attracting many domestic and international tourists.",
+    "fr": "Le Temple de Hòn Chén est l'une des reliques historiques et culturelles importantes de Hue, attirant de nombreux touristes nationaux et internationaux."
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "tran-binh-mon",
+  "name": {
+    "vi": "Trấn Bình Môn",
+    "en": "Tran Binh Gate",
+    "fr": "Porte Tran Binh"
+  },
+  "coords": {
+    "lat": 16.4736,
+    "lon": 107.5833,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa thông từ Kinh Thành ra Trấn Bình Đài",
+    "en": "Gate connecting the Imperial City to Tran Binh Fort",
+    "fr": "Porte reliant la Cité Impériale à la forteresse Tran Binh"
+  },
+  "body": {
+    "vi": "Trấn Bình Môn là cửa từ Kinh Thành ra Trấn Bình Đài, một thành phụ nằm ở góc Đông Bắc Kinh Thành. Người dân hay gọi là Mang Cá nhỏ. Cửa này thuộc vòng tường thành của Kinh thành, không phải là cửa thông ra ngoài thành mà là thông đến Trấn Bình đài là pháo đài phòng thủ của Kinh thành. Cửa này được trổ ra ở giữa đoạn thành nối hai pháo đài Bắc Định và Đông Bình lại với nhau. Ngay trước mặt cửa là một chiếc cầu xây bằng đá và gạch bắc qua hào, dùng để nối liền mạch giao thông giữa hai địa phận của thành chính và thành phụ. Để ra khỏi phạm vi kinh thành từ Trấn Bình Môn thì phải đi qua thêm Trường Định Môn – là một trong hai cửa của Trấn Bình Đài – nối Trấn Bình Đài với bên ngoài.",
+    "en": "Tran Binh Gate is the gate from the Imperial City to Tran Binh Fort, a subsidiary fort located at the northeast corner of the Imperial City. Locals often call it Mang Ca Nho (Small Mang Ca). This gate belongs to the wall of the Imperial City; it is not a gate leading directly outside the city but connects to Tran Binh Fort, which is a defensive fort of the Imperial City. The gate is located in the middle of the wall section connecting the Bac Dinh and Dong Binh forts. Right in front of the gate is a bridge made of stone and bricks spanning the moat, used to connect the traffic between the main city and the subsidiary fort. To exit the Imperial City from Tran Binh Gate, one must pass through Truong Dinh Gate, one of the two gates of Tran Binh Fort, which connects the fort to the outside.",
+    "fr": "La porte Tran Binh est la porte reliant la Cité Impériale à la forteresse Tran Binh, une forteresse secondaire située au coin nord-est de la Cité Impériale. Les habitants l'appellent souvent Mang Ca Nho (Petit Mang Ca). Cette porte fait partie du mur de la Cité Impériale ; ce n'est pas une porte menant directement à l'extérieur de la ville, mais elle relie à la forteresse Tran Binh, qui est une forteresse défensive de la Cité Impériale. La porte est située au milieu de la section de mur reliant les forteresses Bac Dinh et Dong Binh. Juste devant la porte se trouve un pont en pierre et en briques enjambant le fossé, utilisé pour relier la circulation entre la ville principale et la forteresse secondaire. Pour quitter la Cité Impériale depuis la porte Tran Binh, on doit passer par la porte Truong Dinh, l'une des deux portes de la forteresse Tran Binh, qui relie la forteresse à l'extérieur."
+  },
+  "wow": {
+    "vi": "Cửa Trấn Bình Môn không dẫn trực tiếp ra ngoài mà nối vào Trấn Bình Đài, tạo thành một hệ thống phòng thủ kép độc đáo.",
+    "en": "Tran Binh Gate does not lead directly outside but connects to Tran Binh Fort, creating a unique double-defense system.",
+    "fr": "La porte Tran Binh ne mène pas directement à l'extérieur mais relie à la forteresse Tran Binh, créant un système de défense double unique."
+  },
+  "claims": [
+    {
+      "id": "tran-binh-mon-1",
+      "text_en": "Tran Binh Gate connects the Imperial City to Tran Binh Fort.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Trấn Bình Môn là cửa từ Kinh Thành ra Trấn Bình Đài, một thành phụ nằm ở gốc Đông Bắc Kinh Thành.",
+          "matchTerms": [
+            "Trấn Bình Môn",
+            "Kinh Thành",
+            "Trấn Bình Đài"
+          ]
+        },
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Trấn Bình môn thuộc vòng tường thành của Kinh thành không phải là cửa thông ra ngoài thành mà là thông đến Trấn Bình đài là pháo đài phòng thủ của Kinh thành.",
+          "matchTerms": [
+            "Trấn Bình môn",
+            "Kinh thành",
+            "Trấn Bình đài"
+          ]
+        },
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Ngay trước mặt cửa là một chiếc cầu xây bằng đá và gạch bắc qua hào, dùng để nối liền mạch giao thông giữa hai địa phận của thành chính và thành phụ.",
+          "matchTerms": [
+            "cầu",
+            "đá",
+            "gạch",
+            "hào"
+          ]
+        },
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Để ra khỏi phạm vi kinh thành từ Trấn Bình Môn thì phải đi qua thêm Trường Định Môn – là một trong hai cửa của TRẤN BÌNH ĐÀI – nối TRẤN BÌNH ĐÀI với bên ngoài.",
+          "matchTerms": [
+            "Trấn Bình Môn",
+            "Trường Định Môn",
+            "TRẤN BÌNH ĐÀI"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trấn Bình Môn được xây dựng như một phần của hệ thống phòng thủ Kinh Thành Huế, nối liền Kinh Thành với Trấn Bình Đài.",
+    "en": "Tran Binh Gate was built as part of the defensive system of the Hue Imperial City, connecting the Imperial City with Tran Binh Fort.",
+    "fr": "La porte Tran Binh a été construite comme faisant partie du système défensif de la Cité Impériale de Hue, reliant la Cité Impériale à la forteresse Tran Binh."
+  },
+  "milestones": [
+    {
+      "date": "1805",
+      "vi": "Bắt đầu xây dựng Kinh Thành Huế, bao gồm hệ thống cửa và tường thành.",
+      "en": "Construction of the Hue Imperial City began, including the system of gates and walls.",
+      "fr": "La construction de la Cité Impériale de Hue a commencé, y compris le système de portes et de murs.",
+      "claim": "tran-binh-mon-1"
+    }
+  ],
+  "background": {
+    "vi": "Trấn Bình Môn là một trong 13 cửa ra vào của Kinh Thành Huế, cụ thể là cửa nối Kinh Thành với Trấn Bình Đài, một pháo đài phòng thủ quan trọng ở góc Đông Bắc.",
+    "en": "Tran Binh Gate is one of the 13 gates of the Hue Imperial City, specifically the gate connecting the Imperial City to Tran Binh Fort, an important defensive fort at the northeast corner.",
+    "fr": "La porte Tran Binh est l'une des 13 portes de la Cité Impériale de Hue, spécifiquement la porte reliant la Cité Impériale à la forteresse Tran Binh, une forteresse défensive importante au coin nord-est."
+  }
+}

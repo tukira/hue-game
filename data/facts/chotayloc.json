@@ -1,0 +1,153 @@
+{
+  "id": "cho-tay-loc",
+  "name": {
+    "vi": "Chợ Tây Lộc",
+    "en": "Tay Loc Market",
+    "fr": "Marché de Tay Loc"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Thiên đường mua sắm và ẩm thực giá rẻ giữa lòng Cố đô Huế",
+    "en": "A budget shopping and culinary paradise in the heart of Hue's Imperial City",
+    "fr": "Un paradis du shopping et de la gastronomie à petit prix au cœur de la Cité Impériale de Hue"
+  },
+  "body": {
+    "vi": "Chợ Tây Lộc là một trong những khu chợ sầm uất và nổi tiếng của Huế, nằm tại 209 Nguyễn Trãi, phường Tây Lộc (trước đây là Phú Xuân), TP. Huế. Chợ mở cửa từ 6 giờ sáng đến 10 giờ tối, nhộn nhịp nhất vào buổi chiều và tối. Đây là điểm đến lý tưởng cho việc mua sắm đồ secondhand giá rẻ, quà lưu niệm (nón bài thơ, lụa tơ tằm, tinh dầu tràm) và thưởng thức ẩm thực đặc sản Huế như bún bò, bánh bèo, bánh lọc, bánh nậm, cơm hến và các loại chè Huế. Khu chợ trời trước cổng chợ là điểm nhấn với không khí mua sắm đồ cũ sôi động, thu hút nhiều học sinh, sinh viên và du khách.",
+    "en": "Tay Loc Market is one of the busiest and most famous markets in Hue, located at 209 Nguyen Trai, Tay Loc Ward (formerly Phu Xuan), Hue City. The market operates from 6 AM to 10 PM, being most bustling in the afternoon and evening. It is an ideal destination for shopping for cheap secondhand goods, souvenirs (poem hats, silk, camphor oil), and enjoying Hue's specialty cuisine such as Bun Bo Hue, Banh Beo, Banh Loc, Banh Nam, Com Hen, and various Hue desserts. The flea market area in front of the main gate is a highlight with a vibrant atmosphere for secondhand shopping, attracting many students and tourists.",
+    "fr": "Le marché de Tay Loc est l'un des marchés les plus animés et célèbres de Hue, situé au 209 Nguyen Trai, quartier Tay Loc (anciennement Phu Xuan), ville de Hue. Le marché est ouvert de 6h à 22h, avec une animation maximale l'après-midi et le soir. C'est une destination idéale pour le shopping de vêtements de seconde main à bas prix, de souvenirs (chapeaux poétiques, soie, huile de camphre) et pour déguster la gastronomie typique de Hue comme le Bun Bo Hue, Banh Beo, Banh Loc, Banh Nam, Com Hen et diverses pâtisseries sucrées de Hue. La zone du marché aux puces devant l'entrée principale est un point fort avec une atmosphère vibrante pour le shopping de seconde main, attirant de nombreux étudiants et touristes."
+  },
+  "wow": {
+    "vi": "Thưởng thức ẩm thực đường phố Huế đa dạng với giá cả phải chăng và săn đồ secondhand chất lượng tại chợ trời.",
+    "en": "Enjoy diverse Hue street food at affordable prices and hunt for quality secondhand items at the flea market.",
+    "fr": "Déguster une gastronomie de rue de Hue diversifiée à des prix abordables et chasser des articles de seconde main de qualité au marché aux puces."
+  },
+  "claims": [
+    {
+      "id": "address",
+      "text_en": "Address: 209 Nguyen Trai, Tay Loc Ward, Hue City",
+      "appearsIn": [
+        "https://luhanhvietnam.com.vn/du-lich/am-thuc-cho-tay-loc-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Lu Hanh Vietnam",
+          "title": "Chợ Tây Lộc Huế: Địa điểm mua sắm, ẩm thực nổi tiếng Cố đô có gì?",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Địa chỉ: 209 Nguyễn Trãi, phường Phú Xuân, TP Huế... phường Tây Lộc, TP. Huế",
+          "matchTerms": [
+            "209 Nguyễn Trãi",
+            "phường Tây Lộc",
+            "TP Huế"
+          ]
+        },
+        {
+          "publisher": "MIA.vn",
+          "title": "Khám phá Chợ Tây Lộc Huế: Điểm đến vui chơi, mua sắm và ăn uống",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Địa chỉ: 209 Nguyễn Trãi, phường Tây Lộc, TP. Huế",
+          "matchTerms": [
+            "209 Nguyễn Trãi",
+            "phường Tây Lộc",
+            "TP. Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opening_hours",
+      "text_en": "Opening hours: 6:00 AM to 10:00 PM",
+      "appearsIn": [
+        "https://luhanhvietnam.com.vn/du-lich/am-thuc-cho-tay-loc-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Lu Hanh Vietnam",
+          "title": "Chợ Tây Lộc Huế: Địa điểm mua sắm, ẩm thực nổi tiếng Cố đô có gì?",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Chợ Tây Lộc mở cửa từ 6 giờ sáng đến 10 giờ tối.",
+          "matchTerms": [
+            "6 giờ sáng",
+            "10 giờ tối"
+          ]
+        },
+        {
+          "publisher": "MIA.vn",
+          "title": "Khám phá Chợ Tây Lộc Huế: Điểm đến vui chơi, mua sắm và ăn uống",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Giờ mở cửa tham khảo: 6h00 - 22h00",
+          "matchTerms": [
+            "6h00",
+            "22h00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specialties",
+      "text_en": "Famous for secondhand goods, souvenirs, and Hue specialties like Bun Bo, Banh Beo, Banh Loc, Banh Nam, Com Hen, and Che Hue.",
+      "appearsIn": [
+        "https://luhanhvietnam.com.vn/du-lich/am-thuc-cho-tay-loc-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Lu Hanh Vietnam",
+          "title": "Chợ Tây Lộc Huế: Địa điểm mua sắm, ẩm thực nổi tiếng Cố đô có gì?",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "thiên đường mua sắm đồ secondhand... quà lưu niệm... bún bò, bánh bèo, bánh xèo... chè Huế",
+          "matchTerms": [
+            "secondhand",
+            "lưu niệm",
+            "bún bò",
+            "bánh bèo",
+            "chè Huế"
+          ]
+        },
+        {
+          "publisher": "MIA.vn",
+          "title": "Khám phá Chợ Tây Lộc Huế: Điểm đến vui chơi, mua sắm và ăn uống",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "bún bò, bánh bèo, bánh nậm, chè Huế... đồ secondhand... nón bài thơ, lụa tơ tằm, tinh dầu tràm",
+          "matchTerms": [
+            "bún bò",
+            "bánh bèo",
+            "bánh nậm",
+            "chè Huế",
+            "secondhand",
+            "nón bài thơ",
+            "lụa tơ tằm",
+            "tinh dầu tràm"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-08",
+    "vi": "Trích xuất thông tin từ bài viết về Chợ Tây Lộc Huế.",
+    "en": "Extracted information from the article about Tay Loc Market in Hue.",
+    "fr": "Informations extraites de l'article sur le marché de Tay Loc à Hue."
+  },
+  "milestones": [],
+  "background": {
+    "vi": "Chợ Tây Lộc nằm bên trong kinh thành Huế, trước đây có tên là chợ Phú Xuân. Đây là địa điểm mua sắm và ẩm thực nổi tiếng, thu hút cả người dân địa phương và du khách nhờ giá cả phải chăng và không khí nhộn nhịp, đặc biệt vào buổi chiều tối.",
+    "en": "Tay Loc Market is located within the Hue Imperial City, formerly known as Phu Xuan Market. It is a famous shopping and culinary destination, attracting both locals and tourists due to its affordable prices and bustling atmosphere, especially in the afternoon and evening.",
+    "fr": "Le marché de Tay Loc est situé à l'intérieur de la Cité Impériale de Hue, anciennement connu sous le nom de marché Phu Xuan. C'est une destination célèbre pour le shopping et la gastronomie, attirant à la fois les habitants et les touristes grâce à ses prix abordables et son atmosphère animée, en particulier l'après-midi et le soir."
+  }
+}

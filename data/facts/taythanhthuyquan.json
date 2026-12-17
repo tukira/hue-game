@@ -1,0 +1,73 @@
+{
+  "id": "tay-thanh-thuy-quan",
+  "name": {
+    "vi": "Tây Thành Thủy Quan",
+    "en": "West City Water Gate",
+    "fr": "Porte d'eau de la Cité Ouest"
+  },
+  "coords": {
+    "lat": 16.4685,
+    "lon": 107.5835,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa đường thủy phía Tây của Kinh thành Huế",
+    "en": "The western water gate of the Hue Imperial City",
+    "fr": "La porte d'eau ouest de la Cité Impériale de Hué"
+  },
+  "body": {
+    "vi": "Tây Thành Thủy Quan, còn gọi là cống Thủy Quan, là một trong hai cửa đường thủy của Kinh thành Huế (cùng với Đông Thành Thủy Quan). Nó nằm ở phía Tây, thông giữa sông Ngự Hà trong kinh thành với sông đào Kẻ Vạn khu vực Kim Long. Phía bên ngoài thành là cầu Thủy Quan nằm trên đường Lê Duẫn (Quốc lộ 1A). Cửa này có chức năng phòng thủ, với các họng súng được đặt trên khoảng hở bờ thành. Hiện tại, cửa này có đập chắn ngang, gây khó khăn cho việc thuyền bè qua lại.",
+    "en": "Tay Thanh Thuy Quan, also known as the Thuy Quan sluice, is one of the two water gates of the Hue Imperial City (along with Dong Thanh Thuy Quan). Located in the west, it connects the Ngự River within the citadel to the Ke Van canal in the Kim Long area. Outside the citadel is the Thuy Quan Bridge on Le Duan Street (National Highway 1A). This gate served a defensive function, with gun ports placed on the open sections of the ramparts. Currently, there is a dam blocking the entrance, making boat passage difficult.",
+    "fr": "Tay Thanh Thuy Quan, également connu sous le nom de van Thuy Quan, est l'une des deux portes d'eau de la Cité Impériale de Hué (avec Dong Thanh Thuy Quan). Situé à l'ouest, il relie la rivière Ngự à l'intérieur de la citadelle au canal Ke Van dans la zone de Kim Long. À l'extérieur de la citadelle se trouve le pont Thuy Quan sur la rue Le Duan (Route Nationale 1A). Cette porte avait une fonction défensive, avec des embrasures pour les canons placées sur les sections ouvertes des remparts. Actuellement, un barrage bloque l'entrée, rendant le passage des bateaux difficile."
+  },
+  "wow": {
+    "vi": "Cửa đường thủy phòng thủ độc đáo kết nối hệ thống sông ngòi nội thành với bên ngoài.",
+    "en": "A unique defensive water gate connecting the internal river system with the outside.",
+    "fr": "Une porte d'eau défensive unique reliant le système fluvial interne à l'extérieur."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Tay Thanh Thuy Quan is one of the 13 gates of the Hue Imperial City.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "13. Tây Thành Thủy Quan. Còn gọi là cống Thủy Quan, Tây thành Thủy Quan là cửa đường thủy thông giữa sông Ngự Hà trong kinh thành với sông đào Kẻ Vạn khu vực Kim Long.",
+          "matchTerms": [
+            "Tây Thành Thủy Quan",
+            "cửa đường thủy",
+            "Kinh thành Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Tây Thành Thủy Quan được xây dựng cùng với hệ thống phòng thủ của Kinh thành Huế dưới thời vua Gia Long và Minh Mạng (đầu thế kỷ 19). Nó đóng vai trò là cửa ngõ đường thủy phía Tây, kết nối sông Ngự Hà với sông đào Kẻ Vạn. Cửa này có các lỗ đặt súng để phòng thủ. Hiện nay, cửa bị chắn bởi đập, hạn chế giao thông đường thủy.",
+    "en": "Tay Thanh Thuy Quan was built along with the defensive system of the Hue Imperial City during the reigns of Emperor Gia Long and Minh Mang (early 19th century). It served as the western water gate, connecting the Ngự River with the Ke Van canal. The gate featured gun ports for defense. Currently, the gate is blocked by a dam, restricting water traffic.",
+    "fr": "Tay Thanh Thuy Quan a été construit avec le système défensif de la Cité Impériale de Hué sous les règnes des empereurs Gia Long et Minh Mang (début du XIXe siècle). Il servait de porte d'eau ouest, reliant la rivière Ngự au canal Ke Van. La porte comportait des embrasures pour la défense. Actuellement, la porte est bloquée par un barrage, restreignant le trafic fluvial."
+  },
+  "milestones": [
+    {
+      "date": "1805",
+      "vi": "Bắt đầu xây dựng Kinh thành Huế, bao gồm hệ thống cửa thành và thủy quan.",
+      "en": "Construction of the Hue Imperial City began, including the system of gates and water sluices.",
+      "fr": "Le début de la construction de la Cité Impériale de Hué, y compris le système de portes et de vannes d'eau.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Kinh thành Huế được xây dựng từ năm 1805 dưới thời vua Gia Long và hoàn thiện dưới thời Minh Mạng. Hệ thống phòng thủ bao gồm 13 cửa ra vào, trong đó có 11 cửa đường bộ và 2 cửa đường thủy (Đông Thành Thủy Quan và Tây Thành Thủy Quan). Tây Thành Thủy Quan nằm ở phía Tây, kết nối sông Ngự Hà với sông đào Kẻ Vạn, phục vụ cho việc vận chuyển và phòng thủ.",
+    "en": "The Hue Imperial City was built starting in 1805 under Emperor Gia Long and completed under Minh Mang. The defensive system included 13 gates, of which 11 were land gates and 2 were water gates (Dong Thanh Thuy Quan and Tay Thanh Thuy Quan). Tay Thanh Thuy Quan is located in the west, connecting the Ngự River with the Ke Van canal, serving transportation and defense purposes.",
+    "fr": "La Cité Impériale de Hué a été construite à partir de 1805 sous l'empereur Gia Long et achevée sous Minh Mang. Le système défensif comprenait 13 portes, dont 11 portes terrestres et 2 portes d'eau (Dong Thanh Thuy Quan et Tay Thanh Thuy Quan). Tay Thanh Thuy Quan est situé à l'ouest, reliant la rivière Nguy au canal Ke Van, servant aux transports et à la défense."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "truong-thpt-hai-ba-trung",
+  "name": {
+    "vi": "Trường THPT Hai Bà Trưng",
+    "en": "Hai Ba Trung High School",
+    "fr": "Lycée Hai Ba Trung"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Trường nữ sinh trung học đầu tiên ở Huế",
+    "en": "The first secondary school for girls in Hue",
+    "fr": "Le premier lycée pour filles à Huế"
+  },
+  "body": {
+    "vi": "Một góc hoa ban tím ở trường Đồng Khánh (nay là trường THPT Hai Bà Trưng), nằm trên đường Lê Lợi. Đây là trường nữ sinh trung học đầu tiên ở Huế. Ông Albert Sarraaut, toàn quyền Đông Dương và vua Khải Định đặt viên đá đầu tiên xây dựng trường vào năm 1917, đến nay vẫn giữ những nét kiến trúc ban đầu. Rộng 32.000 m2, ngoài các khu nhà chức năng thì phần lớn diện tích còn lại là sân trường trồng cây xanh.",
+    "en": "A corner of purple ban flowers at Dong Khanh School (now Hai Ba Trung High School), located on Le Loi Street. This is the first secondary school for girls in Hue. Mr. Albert Sarraut, Governor-General of Indochina, and King Khai Dinh laid the first stone for the school's construction in 1917, and it still retains its original architectural features. Covering an area of 32,000 m2, apart from the functional building areas, most of the remaining area is the schoolyard planted with green trees.",
+    "fr": "Un coin de fleurs ban violettes à l'école Dong Khanh (maintenant Lycée Hai Ba Trung), situé sur la rue Le Loi. C'est le premier lycée pour filles à Huế. M. Albert Sarraut, gouverneur général de l'Indochine, et le roi Khai Dinh ont posé la première pierre de la construction de l'école en 1917, et elle conserve encore ses caractéristiques architecturales d'origine. Couvrant une superficie de 32 000 m2, à part les zones de bâtiments fonctionnels, la majeure partie de la superficie restante est la cour de l'école plantée d'arbres verts."
+  },
+  "wow": {
+    "vi": "Giữ nguyên nét kiến trúc ban đầu từ năm 1917",
+    "en": "Retains original architectural features since 1917",
+    "fr": "Conserve les caractéristiques architecturales d'origine depuis 1917"
+  },
+  "claims": [
+    {
+      "id": "truong-thpt-hai-ba-trung",
+      "text_en": "The first secondary school for girls in Hue",
+      "appearsIn": [
+        "https://tauvinhhalong.com/truong-quoc-hoc-hue/"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Xứ Huế trầm tư",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Đây là trường nữ sinh trung học đầu tiên ở Huế.",
+          "matchTerms": [
+            "truong-thpt-hai-ba-trung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "truong-thpt-hai-ba-trung",
+      "text_en": "Founded in 1917 by Governor-General Albert Sarraut and King Khai Dinh",
+      "appearsIn": [
+        "https://tauvinhhalong.com/truong-quoc-hoc-hue/"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Xứ Huế trầm tư",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ông Albert Sarraaut, toàn quyền Đông Dương và vua Khải Định đặt viên đá đầu tiên xây dựng trường vào năm 1917",
+          "matchTerms": [
+            "truong-thpt-hai-ba-trung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "truong-thpt-hai-ba-trung",
+      "text_en": "Covers an area of 32,000 m2",
+      "appearsIn": [
+        "https://tauvinhhalong.com/truong-quoc-hoc-hue/"
+      ],
+      "sources": [
+        {
+          "publisher": "VnExpress",
+          "title": "Xứ Huế trầm tư",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Rộng 32.000 m2",
+          "matchTerms": [
+            "truong-thpt-hai-ba-trung"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trường nữ sinh trung học đầu tiên ở Huế, xây dựng năm 1917",
+    "en": "The first secondary school for girls in Hue, built in 1917",
+    "fr": "Le premier lycée pour filles à Huế, construit en 1917"
+  },
+  "milestones": [
+    {
+      "date": "1917",
+      "vi": "Đặt viên đá đầu tiên xây dựng trường",
+      "en": "Laid the first stone for the school's construction",
+      "fr": "Pose de la première pierre de la construction de l'école",
+      "claim": "truong-thpt-hai-ba-trung"
+    }
+  ],
+  "background": {
+    "vi": "Trường Đồng Khánh (nay là trường THPT Hai Bà Trưng) là trường nữ sinh trung học đầu tiên ở Huế. Ông Albert Sarraaut, toàn quyền Đông Dương và vua Khải Định đặt viên đá đầu tiên xây dựng trường vào năm 1917, đến nay vẫn giữ những nét kiến trúc ban đầu. Rộng 32.000 m2, ngoài các khu nhà chức năng thì phần lớn diện tích còn lại là sân trường trồng cây xanh.",
+    "en": "Dong Khanh School (now Hai Ba Trung High School) is the first secondary school for girls in Hue. Mr. Albert Sarraut, Governor-General of Indochina, and King Khai Dinh laid the first stone for the school's construction in 1917, and it still retains its original architectural features. Covering an area of 32,000 m2, apart from the functional building areas, most of the remaining area is the schoolyard planted with green trees.",
+    "fr": "L'école Dong Khanh (maintenant Lycée Hai Ba Trung) est le premier lycée pour filles à Huế. M. Albert Sarraut, gouverneur général de l'Indochine, et le roi Khai Dinh ont posé la première pierre de la construction de l'école en 1917, et elle conserve encore ses caractéristiques architecturales d'origine. Couvrant une superficie de 32 000 m2, à part les zones de bâtiments fonctionnels, la majeure partie de la superficie restante est la cour de l'école plantée d'arbres verts."
+  }
+}

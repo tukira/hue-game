@@ -1,0 +1,109 @@
+{
+  "id": "cua-nha-do",
+  "name": {
+    "vi": "Cửa Nhà Đồ",
+    "en": "Cua Nha Do Gate",
+    "fr": "Porte Cua Nha Do"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa thành phía Nam của Kinh thành Huế",
+    "en": "South Gate of the Hue Imperial City",
+    "fr": "Porte sud de la Cité Impériale de Hué"
+  },
+  "body": {
+    "vi": "Cửa Nhà Đồ, còn gọi là cửa Chánh Nam, nằm ở phía Nam Kinh thành Huế, cuối đường Nguyễn Trãi. Tên gọi dân gian này xuất phát từ việc gần đó có một kho chứa binh khí và đồ dùng cho nhà vua gọi là Đồ Gia (Nhà Đồ) thời vua Gia Long. Phần cửa vòm được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu bên trên được xây dựng vào năm 1829 dưới thời vua Minh Mạng. Trận lũ năm 1953 đã làm sập phần vòm và vọng lâu bên trên cửa. Hiện nay, cửa này chỉ cho phép lưu thông một chiều từ đường Nguyễn Trãi ra đường Lê Duẩn.",
+    "en": "Cua Nha Do Gate, also known as the South Gate (Chanh Nam Gate), is located on the southern side of the Hue Imperial City, at the end of Nguyen Trai Street. The folk name originates from a nearby arsenal and supply house for the king called Do Gia (Nha Do) during the reign of Emperor Gia Long. The archway was built in 1809 under Emperor Gia Long, and the watchtower above was constructed in 1829 under Emperor Minh Mang. The 1953 flood collapsed the archway and the watchtower above. Currently, this gate allows one-way traffic from Nguyen Trai Street to Le Duan Street.",
+    "fr": "La porte Cua Nha Do, également appelée porte du Sud (Chanh Nam), est située sur le côté sud de la Cité Impériale de Hué, au bout de la rue Nguyen Trai. Le nom populaire provient d'un arsenal et d'une maison de fournitures pour le roi situé à proximité, appelé Do Gia (Nha Do) sous le règne de l'empereur Gia Long. L'arche a été construite en 1809 sous l'empereur Gia Long, et la tour de guet au-dessus a été érigée en 1829 sous l'empereur Minh Mang. L'inondation de 1953 a effondré l'arche et la tour de guet au-dessus. Actuellement, cette porte permet un trafic à sens unique de la rue Nguyen Trai vers la rue Le Duan."
+  },
+  "wow": {
+    "vi": "Cửa Nhà Đồ là một trong những cửa thành đẹp nhất ở Huế, mang kiến trúc kết hợp giữa nguyên tắc truyền thống Việt Nam và ảnh hưởng quân sự phương Tây kiểu Vauban.",
+    "en": "Cua Nha Do Gate is one of the most beautiful city gates in Hue, featuring architecture that combines traditional Vietnamese principles with Western Vauban-style military influences.",
+    "fr": "La porte Cua Nha Do est l'une des plus belles portes de la ville à Hué, présentant une architecture qui combine les principes traditionnels vietnamiens avec les influences militaires occidentales de style Vauban."
+  },
+  "claims": [
+    {
+      "id": "cua-nha-do",
+      "text_en": "Cua Nha Do Gate is the South Gate of the Hue Imperial City.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cửa Nhà Đồ còn gọi là cửa Chánh Nam-Đường Nguyễn Trãi... Cửa Chánh Nam nằm gần Nhà Đồ nên dân gian gọi là Cửa Nhà Đồ.",
+          "matchTerms": [
+            "Cửa Nhà Đồ",
+            "Cửa Chánh Nam",
+            "Kinh thành Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-nha-do",
+      "text_en": "The archway of Cua Nha Do Gate was built in 1809 under Emperor Gia Long.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phần cửa vòm được xây dựng năm 1809, dưới thời vua Gia Long.",
+          "matchTerms": [
+            "1809",
+            "Gia Long",
+            "cửa vòm"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa Nhà Đồ được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu xây năm 1829 dưới thời vua Minh Mạng. Trận lũ năm 1953 làm sập phần vòm và vọng lâu.",
+    "en": "Cua Nha Do Gate was built in 1809 under Emperor Gia Long, with the watchtower constructed in 1829 under Emperor Minh Mang. The 1953 flood collapsed the archway and the watchtower.",
+    "fr": "La porte Cua Nha Do a été construite en 1809 sous l'empereur Gia Long, avec la tour de guet érigée en 1829 sous l'empereur Minh Mang. L'inondation de 1953 a effondré l'arche et la tour de guet."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Xây dựng phần cửa vòm dưới thời vua Gia Long.",
+      "en": "Construction of the archway under Emperor Gia Long.",
+      "fr": "Construction de l'arche sous l'empereur Gia Long.",
+      "claim": "cua-nha-do"
+    },
+    {
+      "date": "1829",
+      "vi": "Xây dựng vọng lâu bên trên dưới thời vua Minh Mạng.",
+      "en": "Construction of the watchtower above under Emperor Minh Mang.",
+      "fr": "Construction de la tour de guet au-dessus sous l'empereur Minh Mang.",
+      "claim": "cua-nha-do"
+    },
+    {
+      "date": "1953",
+      "vi": "Trận lũ làm sập phần vòm và vọng lâu.",
+      "en": "The flood collapsed the archway and the watchtower.",
+      "fr": "L'inondation a effondré l'arche et la tour de guet.",
+      "claim": "cua-nha-do"
+    }
+  ],
+  "background": {
+    "vi": "Cửa Nhà Đồ là một trong 13 cửa ra vào của Kinh thành Huế. Tên gọi dân gian xuất phát từ kho chứa binh khí và đồ dùng cho nhà vua (Đồ Gia) nằm gần đó thời vua Gia Long.",
+    "en": "Cua Nha Do Gate is one of the 13 gates of the Hue Imperial City. The folk name originates from the arsenal and supply house for the king (Do Gia) located nearby during the reign of Emperor Gia Long.",
+    "fr": "La porte Cua Nha Do est l'une des 13 portes de la Cité Impériale de Hué. Le nom populaire provient de l'arsenal et de la maison de fournitures pour le roi (Do Gia) situé à proximité sous le règne de l'empereur Gia Long."
+  }
+}

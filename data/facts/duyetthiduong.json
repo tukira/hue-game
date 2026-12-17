@@ -1,0 +1,87 @@
+{
+  "id": "duyet-thi-duong",
+  "name": {
+    "vi": "Duyệt Thị đường",
+    "en": "Duyet Thi Hall",
+    "fr": "Salle Duyet Thi"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Nhà hát cổ nhất Việt Nam",
+    "en": "The oldest theater in Vietnam",
+    "fr": "Le plus ancien théâtre du Vietnam"
+  },
+  "body": {
+    "vi": "Duyệt Thị đường là một nhà hát hoàng gia dành cho vua, hoàng thân quốc thích, các quan đại thần và là nơi biểu diễn các vở tuồng dành cho quan khách, sứ thần thưởng thức. Đây được xem là nhà hát cổ nhất của ngành sân khấu Việt Nam. Nhà hát được xây dựng năm Minh Mạng thứ 5 (1824-1826) nằm ở góc đông nam bên trong Tử Cấm thành trên nền cũ của nhà hát Thanh Phong Đường (1805). Duyệt Thị đường có tổng diện tích 11.740 m². Diện tích xây dựng nhà hát 1.182 m². Nhà hát được chống đỡ bởi hai hàng cột lim sơn son có chiều cao 12 m, vẽ rồng ẩn mây cuốn chung quanh chia làm 2 tầng.",
+    "en": "Duyet Thi Hall is a royal theater for the king, royal relatives, high officials, and a place for performing Tuong operas for guests and envoys to enjoy. It is considered the oldest theater in the Vietnamese theater industry. The theater was built in the 5th year of Minh Mang (1824-1826) located in the southeast corner inside the Forbidden Purple City on the old foundation of the Thanh Phong Theater (1805). Duyet Thi Hall has a total area of 11,740 m². The construction area of the theater is 1,182 m². The theater is supported by two rows of lacquered limewood columns 12 m high, painted with dragons hidden in clouds winding around, divided into 2 floors.",
+    "fr": "La salle Duyet Thi est un théâtre royal pour le roi, les membres de la famille royale, les hauts fonctionnaires et un lieu de représentation d'opéras Tuong pour les invités et les envoyés. Il est considéré comme le plus ancien théâtre de l'industrie théâtrale vietnamienne. Le théâtre a été construit la 5e année de Minh Mang (1824-1826) situé dans le coin sud-est à l'intérieur de la Cité interdite pourpre sur l'ancienne fondation du théâtre Thanh Phong (1805). La salle Duyet Thi a une superficie totale de 11 740 m². La superficie de construction du théâtre est de 1 182 m². Le théâtre est soutenu par deux rangées de colonnes en lim lacquées de 12 m de haut, peintes avec des dragons cachés dans les nuages qui s'enroulent autour, divisées en 2 étages."
+  },
+  "wow": {
+    "vi": "Nhà hát cổ nhất Việt Nam",
+    "en": "The oldest theater in Vietnam",
+    "fr": "Le plus ancien théâtre du Vietnam"
+  },
+  "claims": [
+    {
+      "id": "duyet-thi-duong",
+      "text_en": "Duyet Thi Hall is a royal theater for the king, royal relatives, high officials, and a place for performing Tuong operas for guests and envoys to enjoy. It is considered the oldest theater in the Vietnamese theater industry. The theater was built in the 5th year of Minh Mang (1824-1826) located in the southeast corner inside the Forbidden Purple City on the old foundation of the Thanh Phong Theater (1805). Duyet Thi Hall has a total area of 11,740 m². The construction area of the theater is 1,182 m². The theater is supported by two rows of lacquered limewood columns 12 m high, painted with dragons hidden in clouds winding around, divided into 2 floors.",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_th%C3%A0nh_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Hoàng thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Duyệt Thị đường (chữ Hán: 閲視堂) là một nhà hát hoàng gia dành cho vua, hoàng thân quốc thích, các quan đại thần và là nơi biểu diễn các vở tuồng dành cho quan khách, sứ thần thưởng thức. Đây được xem là nhà hát cổ nhất của ngành sân khấu Việt Nam. Nhà hát Duyệt Thị đường được xây dựng năm Minh Mạng thứ 5 (1824-1826) nằm ở góc đông nam bên trong Tử Cấm thành trên nền cũ của nhà hát Thanh Phong Đường (1805). Duyệt Thị đường có tổng diện tích 11.740 m². Diện tích xây dựng nhà hát 1.182 m². Nhà hát được chống đỡ bởi hai hàng cột lim sơn son có chiều cao 12 m, vẽ rồng ẩn mây cuốn chung quanh chia làm 2 tầng.",
+          "matchTerms": [
+            "Duyệt Thị đường",
+            "nhà hát hoàng gia",
+            "Minh Mạng thứ 5",
+            "1824-1826",
+            "Tử Cấm thành",
+            "Thanh Phong Đường",
+            "11.740 m²",
+            "1.182 m²",
+            "cột lim",
+            "12 m"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Duyệt Thị đường là một nhà hát hoàng gia dành cho vua, hoàng thân quốc thích, các quan đại thần và là nơi biểu diễn các vở tuồng dành cho quan khách, sứ thần thưởng thức. Đây được xem là nhà hát cổ nhất của ngành sân khấu Việt Nam. Nhà hát được xây dựng năm Minh Mạng thứ 5 (1824-1826) nằm ở góc đông nam bên trong Tử Cấm thành trên nền cũ của nhà hát Thanh Phong Đường (1805). Duyệt Thị đường có tổng diện tích 11.740 m². Diện tích xây dựng nhà hát 1.182 m². Nhà hát được chống đỡ bởi hai hàng cột lim sơn son có chiều cao 12 m, vẽ rồng ẩn mây cuốn chung quanh chia làm 2 tầng.",
+    "en": "Duyet Thi Hall is a royal theater for the king, royal relatives, high officials, and a place for performing Tuong operas for guests and envoys to enjoy. It is considered the oldest theater in the Vietnamese theater industry. The theater was built in the 5th year of Minh Mang (1824-1826) located in the southeast corner inside the Forbidden Purple City on the old foundation of the Thanh Phong Theater (1805). Duyet Thi Hall has a total area of 11,740 m². The construction area of the theater is 1,182 m². The theater is supported by two rows of lacquered limewood columns 12 m high, painted with dragons hidden in clouds winding around, divided into 2 floors.",
+    "fr": "La salle Duyet Thi est un théâtre royal pour le roi, les membres de la famille royale, les hauts fonctionnaires et un lieu de représentation d'opéras Tuong pour les invités et les envoyés. Il est considéré comme le plus ancien théâtre de l'industrie théâtrale vietnamienne. Le théâtre a été construit la 5e année de Minh Mang (1824-1826) situé dans le coin sud-est à l'intérieur de la Cité interdite pourpre sur l'ancienne fondation du théâtre Thanh Phong (1805). La salle Duyet Thi a une superficie totale de 11 740 m². La superficie de construction du théâtre est de 1 182 m². Le théâtre est soutenu par deux rangées de colonnes en lim lacquées de 12 m de haut, peintes avec des dragons cachés dans les nuages qui s'enroulent autour, divisées en 2 étages."
+  },
+  "milestones": [
+    {
+      "date": "1805",
+      "vi": "Nhà hát Thanh Phong Đường được xây dựng trên nền cũ của Duyệt Thị đường.",
+      "en": "Thanh Phong Theater was built on the old foundation of Duyet Thi Hall.",
+      "fr": "Le théâtre Thanh Phong a été construit sur l'ancienne fondation de la salle Duyet Thi.",
+      "claim": "Duyệt Thị đường được xây dựng trên nền cũ của nhà hát Thanh Phong Đường (1805)."
+    },
+    {
+      "date": "1824-1826",
+      "vi": "Nhà hát Duyệt Thị đường được xây dựng năm Minh Mạng thứ 5.",
+      "en": "Duyet Thi Hall was built in the 5th year of Minh Mang.",
+      "fr": "La salle Duyet Thi a été construite la 5e année de Minh Mang.",
+      "claim": "Nhà hát Duyệt Thị đường được xây dựng năm Minh Mạng thứ 5 (1824-1826)."
+    }
+  ],
+  "background": {
+    "vi": "Duyệt Thị đường là một nhà hát hoàng gia dành cho vua, hoàng thân quốc thích, các quan đại thần và là nơi biểu diễn các vở tuồng dành cho quan khách, sứ thần thưởng thức. Đây được xem là nhà hát cổ nhất của ngành sân khấu Việt Nam. Nhà hát được xây dựng năm Minh Mạng thứ 5 (1824-1826) nằm ở góc đông nam bên trong Tử Cấm thành trên nền cũ của nhà hát Thanh Phong Đường (1805). Duyệt Thị đường có tổng diện tích 11.740 m². Diện tích xây dựng nhà hát 1.182 m². Nhà hát được chống đỡ bởi hai hàng cột lim sơn son có chiều cao 12 m, vẽ rồng ẩn mây cuốn chung quanh chia làm 2 tầng.",
+    "en": "Duyet Thi Hall is a royal theater for the king, royal relatives, high officials, and a place for performing Tuong operas for guests and envoys to enjoy. It is considered the oldest theater in the Vietnamese theater industry. The theater was built in the 5th year of Minh Mang (1824-1826) located in the southeast corner inside the Forbidden Purple City on the old foundation of the Thanh Phong Theater (1805). Duyet Thi Hall has a total area of 11,740 m². The construction area of the theater is 1,182 m². The theater is supported by two rows of lacquered limewood columns 12 m high, painted with dragons hidden in clouds winding around, divided into 2 floors.",
+    "fr": "La salle Duyet Thi est un théâtre royal pour le roi, les membres de la famille royale, les hauts fonctionnaires et un lieu de représentation d'opéras Tuong pour les invités et les envoyés. Il est considéré comme le plus ancien théâtre de l'industrie théâtrale vietnamienne. Le théâtre a été construit la 5e année de Minh Mang (1824-1826) situé dans le coin sud-est à l'intérieur de la Cité interdite pourpre sur l'ancienne fondation du théâtre Thanh Phong (1805). La salle Duyet Thi a une superficie totale de 11 740 m². La superficie de construction du théâtre est de 1 182 m². Le théâtre est soutenu par deux rangées de colonnes en lim lacquées de 12 m de haut, peintes avec des dragons cachés dans les nuages qui s'enroulent autour, divisées en 2 étages."
+  }
+}

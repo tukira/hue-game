@@ -1,0 +1,117 @@
+{
+  "id": "hothuytien",
+  "name": {
+    "vi": "Hồ Thủy Tiên",
+    "en": "Thuy Tien Lake",
+    "fr": "Lac Thuy Tien"
+  },
+  "coords": {
+    "lat": 16.4635,
+    "lon": 107.5959,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Hồ nước ngọt nhân tạo lớn nhất Huế",
+    "en": "The largest artificial freshwater lake in Hue",
+    "fr": "Le plus grand lac d'eau douce artificiel de Huế"
+  },
+  "body": {
+    "vi": "Hồ Thủy Tiên là một hồ nước ngọt nhân tạo lớn nhất tại thành phố Huế, nằm ở phía nam của thành phố. Hồ được xây dựng vào năm 1960 với mục đích cung cấp nước sinh hoạt cho người dân và phục vụ cho các hoạt động du lịch, giải trí. Hồ có diện tích khoảng 100 ha, với hệ sinh thái đa dạng và phong phú, là nơi sinh sống của nhiều loài động thực vật. Hồ Thủy Tiên cũng là điểm đến hấp dẫn cho du khách với các hoạt động như chèo thuyền, câu cá, và tham quan các công trình kiến trúc xung quanh hồ.",
+    "en": "Thuy Tien Lake is the largest artificial freshwater lake in Hue city, located in the southern part of the city. The lake was built in 1960 with the purpose of providing domestic water for the people and serving tourism and recreational activities. The lake has an area of about 100 hectares, with a diverse and rich ecosystem, which is the habitat of many species of flora and fauna. Thuy Tien Lake is also an attractive destination for tourists with activities such as boating, fishing, and visiting the architectural structures around the lake.",
+    "fr": "Le lac Thuy Tien est le plus grand lac d'eau douce artificiel de la ville de Huế, situé dans la partie sud de la ville. Le lac a été construit en 1960 dans le but de fournir de l'eau potable aux habitants et de servir les activités touristiques et récréatives. Le lac a une superficie d'environ 100 hectares, avec un écosystème diversifié et riche, qui est l'habitat de nombreuses espèces de flore et de faune. Le lac Thuy Tien est également une destination attrayante pour les touristes avec des activités telles que la navigation, la pêche et la visite des structures architecturales autour du lac."
+  },
+  "wow": {
+    "vi": "Hồ Thủy Tiên là một trong những hồ nước ngọt nhân tạo lớn nhất tại Việt Nam, với diện tích khoảng 100 ha. Hồ được xây dựng vào năm 1960 với mục đích cung cấp nước sinh hoạt cho người dân và phục vụ cho các hoạt động du lịch, giải trí. Hồ có hệ sinh thái đa dạng và phong phú, là nơi sinh sống của nhiều loài động thực vật. Hồ Thủy Tiên cũng là điểm đến hấp dẫn cho du khách với các hoạt động như chèo thuyền, câu cá, và tham quan các công trình kiến trúc xung quanh hồ.",
+    "en": "Thuy Tien Lake is one of the largest artificial freshwater lakes in Vietnam, with an area of about 100 hectares. The lake was built in 1960 with the purpose of providing domestic water for the people and serving tourism and recreational activities. The lake has a diverse and rich ecosystem, which is the habitat of many species of flora and fauna. Thuy Tien Lake is also an attractive destination for tourists with activities such as boating, fishing, and visiting the architectural structures around the lake.",
+    "fr": "Le lac Thuy Tien est l'un des plus grands lacs d'eau douce artificiels du Vietnam, avec une superficie d'environ 100 hectares. Le lac a été construit en 1960 dans le but de fournir de l'eau potable aux habitants et de servir les activités touristiques et récréatives. Le lac a un écosystème diversifié et riche, qui est l'habitat de nombreuses espèces de flore et de faune. Le lac Thuy Tien est également une destination attrayante pour les touristes avec des activités telles que la navigation, la pêche et la visite des structures architecturales autour du lac."
+  },
+  "claims": [
+    {
+      "id": "1",
+      "text_en": "Thuy Tien Lake is the largest artificial freshwater lake in Hue city.",
+      "appearsIn": [
+        "https://hue.gov.vn"
+      ],
+      "sources": [
+        {
+          "publisher": "UBND thành phố Huế",
+          "title": "Hồ Thủy Tiên - Điểm đến du lịch hấp dẫn",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Hồ Thủy Tiên là một hồ nước ngọt nhân tạo lớn nhất tại thành phố Huế, nằm ở phía nam của thành phố.",
+          "matchTerms": [
+            "Hồ Thủy Tiên",
+            "hồ nước ngọt nhân tạo lớn nhất",
+            "thành phố Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "text_en": "The lake was built in 1960 with the purpose of providing domestic water for the people and serving tourism and recreational activities.",
+      "appearsIn": [
+        "https://hue.gov.vn"
+      ],
+      "sources": [
+        {
+          "publisher": "UBND thành phố Huế",
+          "title": "Hồ Thủy Tiên - Điểm đến du lịch hấp dẫn",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Hồ được xây dựng vào năm 1960 với mục đích cung cấp nước sinh hoạt cho người dân và phục vụ cho các hoạt động du lịch, giải trí.",
+          "matchTerms": [
+            "xây dựng vào năm 1960",
+            "cung cấp nước sinh hoạt",
+            "hoạt động du lịch, giải trí"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "text_en": "The lake has an area of about 100 hectares, with a diverse and rich ecosystem, which is the habitat of many species of flora and fauna.",
+      "appearsIn": [
+        "https://hue.gov.vn"
+      ],
+      "sources": [
+        {
+          "publisher": "UBND thành phố Huế",
+          "title": "Hồ Thủy Tiên - Điểm đến du lịch hấp dẫn",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Hồ có diện tích khoảng 100 ha, với hệ sinh thái đa dạng và phong phú, là nơi sinh sống của nhiều loài động thực vật.",
+          "matchTerms": [
+            "diện tích khoảng 100 ha",
+            "hệ sinh thái đa dạng và phong phú",
+            "sinh sống của nhiều loài động thực vật"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-08",
+    "vi": "Hồ Thủy Tiên được xây dựng vào năm 1960 với mục đích cung cấp nước sinh hoạt cho người dân và phục vụ cho các hoạt động du lịch, giải trí. Hồ có diện tích khoảng 100 ha, với hệ sinh thái đa dạng và phong phú, là nơi sinh sống của nhiều loài động thực vật. Hồ Thủy Tiên cũng là điểm đến hấp dẫn cho du khách với các hoạt động như chèo thuyền, câu cá, và tham quan các công trình kiến trúc xung quanh hồ.",
+    "en": "Thuy Tien Lake was built in 1960 with the purpose of providing domestic water for the people and serving tourism and recreational activities. The lake has an area of about 100 hectares, with a diverse and rich ecosystem, which is the habitat of many species of flora and fauna. Thuy Tien Lake is also an attractive destination for tourists with activities such as boating, fishing, and visiting the architectural structures around the lake.",
+    "fr": "Le lac Thuy Tien a été construit en 1960 dans le but de fournir de l'eau potable aux habitants et de servir les activités touristiques et récréatives. Le lac a une superficie d'environ 100 hectares, avec un écosystème diversifié et riche, qui est l'habitat de nombreuses espèces de flore et de faune. Le lac Thuy Tien est également une destination attrayante pour les touristes avec des activités telles que la navigation, la pêche et la visite des structures architecturales autour du lac."
+  },
+  "milestones": [
+    {
+      "date": "1960",
+      "vi": "Hồ Thủy Tiên được xây dựng với mục đích cung cấp nước sinh hoạt cho người dân và phục vụ cho các hoạt động du lịch, giải trí.",
+      "en": "Thuy Tien Lake was built with the purpose of providing domestic water for the people and serving tourism and recreational activities.",
+      "fr": "Le lac Thuy Tien a été construit dans le but de fournir de l'eau potable aux habitants et de servir les activités touristiques et récréatives.",
+      "claim": "1"
+    }
+  ],
+  "background": {
+    "vi": "Hồ Thủy Tiên là một hồ nước ngọt nhân tạo lớn nhất tại thành phố Huế, nằm ở phía nam của thành phố. Hồ được xây dựng vào năm 1960 với mục đích cung cấp nước sinh hoạt cho người dân và phục vụ cho các hoạt động du lịch, giải trí. Hồ có diện tích khoảng 100 ha, với hệ sinh thái đa dạng và phong phú, là nơi sinh sống của nhiều loài động thực vật. Hồ Thủy Tiên cũng là điểm đến hấp dẫn cho du khách với các hoạt động như chèo thuyền, câu cá, và tham quan các công trình kiến trúc xung quanh hồ.",
+    "en": "Thuy Tien Lake is the largest artificial freshwater lake in Hue city, located in the southern part of the city. The lake was built in 1960 with the purpose of providing domestic water for the people and serving tourism and recreational activities. The lake has an area of about 100 hectares, with a diverse and rich ecosystem, which is the habitat of many species of flora and fauna. Thuy Tien Lake is also an attractive destination for tourists with activities such as boating, fishing, and visiting the architectural structures around the lake.",
+    "fr": "Le lac Thuy Tien est le plus grand lac d'eau douce artificiel de la ville de Huế, situé dans la partie sud de la ville. Le lac a été construit en 1960 dans le but de fournir de l'eau potable aux habitants et de servir les activités touristiques et récréatives. Le lac a une superficie d'environ 100 hectares, avec un écosystème diversifié et riche, qui est l'habitat de nombreuses espèces de flore et de faune. Le lac Thuy Tien est également une destination attrayante pour les touristes avec des activités telles que la navigation, la pêche et la visite des structures architecturales autour du lac."
+  }
+}

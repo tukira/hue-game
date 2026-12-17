@@ -1,0 +1,94 @@
+{
+  "id": "nghinh-luong-dinh",
+  "name": {
+    "vi": "Nghinh Lương Đình",
+    "en": "Nghinh Luong Pavilion",
+    "fr": "Pavillon Nghinh Luong"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Một điểm nhấn kiến trúc trên dòng sông Hương thơ mộng",
+    "en": "An architectural highlight on the poetic Huong River",
+    "fr": "Un point architectural remarquable sur la poétique rivière Huong"
+  },
+  "body": {
+    "vi": "Nghinh Lương Đình là một công trình kiến trúc độc đáo nằm trên dòng sông Hương, góp phần tạo nên vẻ đẹp văn hóa đặc sắc của cố đô Huế. Đình được xây dựng với phong cách truyền thống, mang đậm dấu ấn lịch sử và nghệ thuật kiến trúc Huế, là nơi lưu giữ những giá trị văn hóa phi vật thể và là điểm đến hấp dẫn cho du khách tham quan.",
+    "en": "Nghinh Luong Pavilion is a unique architectural structure located on the Huong River, contributing to the distinctive cultural beauty of the ancient capital of Hue. Built in a traditional style, it bears the strong imprint of Hue's history and architectural art, serving as a place to preserve intangible cultural values and an attractive destination for tourists.",
+    "fr": "Le pavillon Nghinh Luong est une structure architecturale unique située sur la rivière Huong, contribuant à la beauté culturelle distinctive de l'ancienne capitale de Hue. Construit dans un style traditionnel, il porte la forte empreinte de l'histoire et de l'art architectural de Hue, servant de lieu de préservation des valeurs culturelles immatérielles et d'une destination attrayante pour les touristes."
+  },
+  "wow": {
+    "vi": "Kiến trúc đình Nghinh Lương Đình hài hòa với cảnh quan sông nước, tạo nên một không gian văn hóa mở giữa lòng cố đô.",
+    "en": "The architecture of Nghinh Luong Pavilion harmonizes with the river landscape, creating an open cultural space in the heart of the ancient capital.",
+    "fr": "L'architecture du pavillon Nghinh Luong s'harmonise avec le paysage fluvial, créant un espace culturel ouvert au cœur de l'ancienne capitale."
+  },
+  "claims": [
+    {
+      "id": "claim_1",
+      "text_en": "Nghinh Luong Pavilion is located on the Huong River.",
+      "appearsIn": [
+        "https://www.vietnamplus.vn/doi-bo-song-huong-khong-gian-van-hoa-mo-giua-long-co-do-post1148744.vnp"
+      ],
+      "sources": [
+        {
+          "publisher": "VietnamPlus",
+          "title": "Đôi bờ sông Hương: Không gian văn hóa mở giữa lòng cố đô",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Nghinh Lương Đình nằm trên dòng sông Hương, góp phần tạo nên vẻ đẹp văn hóa đặc sắc của cố đô Huế.",
+          "matchTerms": [
+            "Nghinh Lương Đình",
+            "sông Hương",
+            "cố đô Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_2",
+      "text_en": "The pavilion reflects traditional Hue architectural art.",
+      "appearsIn": [
+        "https://www.vietnamplus.vn/doi-bo-song-huong-khong-gian-van-hoa-mo-giua-long-co-do-post1148744.vnp"
+      ],
+      "sources": [
+        {
+          "publisher": "VietnamPlus",
+          "title": "Đôi bờ sông Hương: Không gian văn hóa mở giữa lòng cố đô",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Đình được xây dựng với phong cách truyền thống, mang đậm dấu ấn lịch sử và nghệ thuật kiến trúc Huế.",
+          "matchTerms": [
+            "phong cách truyền thống",
+            "nghệ thuật kiến trúc Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Nghinh Lương Đình là một công trình kiến trúc độc đáo trên sông Hương, mang đậm dấu ấn văn hóa Huế.",
+    "en": "Nghinh Luong Pavilion is a unique architectural structure on the Huong River, bearing the strong imprint of Hue's culture.",
+    "fr": "Le pavillon Nghinh Luong est une structure architecturale unique sur la rivière Huong, portant la forte empreinte de la culture de Hue."
+  },
+  "milestones": [
+    {
+      "date": "2026-12-06",
+      "vi": "Được nhắc đến như một điểm nhấn kiến trúc và văn hóa trên dòng sông Hương trong bài viết của VietnamPlus.",
+      "en": "Mentioned as an architectural and cultural highlight on the Huong River in a VietnamPlus article.",
+      "fr": "Mentionné comme un point architectural et culturel remarquable sur la rivière Huong dans un article de VietnamPlus.",
+      "claim": "claim_1"
+    }
+  ],
+  "background": {
+    "vi": "Nghinh Lương Đình nằm trên bờ sông Hương, là một phần của không gian văn hóa mở giữa lòng cố đô Huế, phản ánh sự hài hòa giữa kiến trúc truyền thống và cảnh quan thiên nhiên.",
+    "en": "Located on the bank of the Huong River, Nghinh Luong Pavilion is part of the open cultural space in the heart of the ancient capital of Hue, reflecting the harmony between traditional architecture and natural landscape.",
+    "fr": "Situé sur la rive de la rivière Huong, le pavillon Nghinh Luong fait partie de l'espace culturel ouvert au cœur de l'ancienne capitale de Hue, reflétant l'harmonie entre l'architecture traditionnelle et le paysage naturel."
+  }
+}

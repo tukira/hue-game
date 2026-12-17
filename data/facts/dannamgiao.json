@@ -1,0 +1,73 @@
+{
+  "id": "dan-nam-giao",
+  "name": {
+    "vi": "Đàn Nam Giao",
+    "en": "Dan Nam Giao",
+    "fr": "Dan Nam Giao"
+  },
+  "coords": {
+    "lat": 16.4635,
+    "lon": 107.5947,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Nơi vua Nguyễn tế trời đất",
+    "en": "Where Nguyen emperors sacrificed to Heaven and Earth",
+    "fr": "Lieu où les empereurs Nguyen sacrifiaient au Ciel et à la Terre"
+  },
+  "body": {
+    "vi": "Đàn Nam Giao là nơi các vua Nguyễn tế trời đất, cầu cho quốc thái dân an. Đây là một trong những công trình kiến trúc quan trọng nhất của triều Nguyễn, thể hiện sự tôn kính đối với thiên nhiên và vũ trụ.",
+    "en": "Dan Nam Giao is where the Nguyen emperors sacrificed to Heaven and Earth, praying for national peace and prosperity. It is one of the most important architectural works of the Nguyen Dynasty, reflecting reverence for nature and the universe.",
+    "fr": "Dan Nam Giao est l'endroit où les empereurs Nguyen sacrifiaient au Ciel et à la Terre, priant pour la paix et la prospérité nationales. C'est l'une des œuvres architecturales les plus importantes de la dynastie Nguyen, reflétant le respect pour la nature et l'univers."
+  },
+  "wow": {
+    "vi": "Kiến trúc độc đáo với ba tầng đàn hình chữ nhật, thể hiện triết lý âm dương và ngũ hành.",
+    "en": "Unique architecture with three rectangular altar levels, embodying the philosophy of Yin-Yang and Five Elements.",
+    "fr": "Architecture unique avec trois niveaux d'autels rectangulaires, incarnant la philosophie du Yin-Yang et des Cinq Éléments."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Dan Nam Giao is a historical site where Nguyen emperors performed sacrifices to Heaven and Earth.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "Khampha Hue",
+          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Đàn Nam Giao là nơi các vua Nguyễn tế trời đất, cầu cho quốc thái dân an.",
+          "matchTerms": [
+            "Đàn Nam Giao",
+            "vua Nguyễn",
+            "tế trời đất"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Đàn Nam Giao được xây dựng dưới thời vua Gia Long, là nơi diễn ra các lễ tế trời đất quan trọng của triều Nguyễn.",
+    "en": "Dan Nam Giao was built during the reign of Emperor Gia Long, serving as the site for important Heaven and Earth sacrifice ceremonies of the Nguyen Dynasty.",
+    "fr": "Dan Nam Giao a été construit sous le règne de l'empereur Gia Long, servant de lieu pour les cérémonies importantes de sacrifice au Ciel et à la Terre de la dynastie Nguyen."
+  },
+  "milestones": [
+    {
+      "date": "1806",
+      "vi": "Vua Gia Long khởi công xây dựng Đàn Nam Giao.",
+      "en": "Emperor Gia Long started the construction of Dan Nam Giao.",
+      "fr": "L'empereur Gia Long a commencé la construction de Dan Nam Giao.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Đàn Nam Giao là một phần của hệ thống di tích cố đô Huế, được UNESCO công nhận là Di sản Văn hóa Thế giới.",
+    "en": "Dan Nam Giao is part of the Hue Monuments Complex, recognized by UNESCO as a World Cultural Heritage Site.",
+    "fr": "Dan Nam Giao fait partie du complexe des monuments de Hue, reconnu par l'UNESCO comme un site du patrimoine culturel mondial."
+  }
+}

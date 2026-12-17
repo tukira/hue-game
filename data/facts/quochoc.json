@@ -1,0 +1,184 @@
+{
+  "id": "truong-thpt-chuyen-quoc-hoc-hue",
+  "name": {
+    "vi": "Trường THPT Chuyên Quốc Học Huế",
+    "en": "Quoc Hoc Hue High School for the Gifted",
+    "fr": "Lycée National de Hué pour les Élèves Doués"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Biểu tượng hiếu học, lịch sử và kiến trúc Đông Dương của cố đô Huế",
+    "en": "A symbol of scholarship, history, and Indochinese architecture in the ancient capital of Hue",
+    "fr": "Un symbole d'étude, d'histoire et d'architecture indochinoise dans l'ancienne capitale de Hué"
+  },
+  "body": {
+    "vi": "Trường THPT Chuyên Quốc Học Huế (thường gọi tắt là Trường Quốc Học hay Quốc Học Huế) là ngôi trường trung học lâu đời thứ ba tại Việt Nam, thành lập năm 1896. Ngôi trường nổi bật với kiến trúc Đông Dương độc đáo, sắc đỏ gạch sậm chủ đạo, các dãy lớp học hai tầng kiểu Pháp và cổng trường mang đậm dấu ấn cung đình triều Nguyễn. Quốc Học Huế là nơi đã nuôi dưỡng nhiều anh hùng dân tộc, danh nhân văn hóa và nhà khoa học lỗi lạc như Chủ tịch Hồ Chí Minh, Đại tướng Võ Nguyên Giáp, Thủ tướng Phạm Văn Đồng... Trường nằm tại số 12 đường Lê Lợi, phường Vĩnh Ninh, thành phố Huế, đối diện với Bia Quốc Học và công viên bờ sông Hương. Điểm nhấn du lịch là mùa hoa điệp anh đào (tháng 2-3) và mùa hoa phượng vĩ (tháng 5-6).",
+    "en": "Quoc Hoc Hue High School for the Gifted (often referred to as Quoc Hoc School) is the third oldest high school in Vietnam, established in 1896. The school is renowned for its unique Indochinese architecture, featuring dominant dark brick-red colors, two-story French-style classrooms, and a gate with strong Nguyen Dynasty palace influences. Quoc Hoc Hue has nurtured many national heroes, cultural figures, and outstanding scientists, including President Ho Chi Minh, General Vo Nguyen Giap, and Prime Minister Pham Van Dong. Located at 12 Le Loi Street, Vinh Ninh Ward, Hue City, opposite the Quoc Hoc Monument and the Perfume River park, the school is a cultural landmark. Key tourist highlights include the cherry blossom season (February-March) and the flamboyant flower season (May-June).",
+    "fr": "Le Lycée National de Hué pour les Élèves Doués (souvent appelé École Quoc Hoc) est le troisième lycée le plus ancien du Vietnam, fondé en 1896. L'école est célèbre pour son architecture indochinoise unique, caractérisée par une couleur rouge brique foncé dominante, des salles de classe à deux étages de style français et une porte influencée par l'architecture palatine de la dynastie Nguyen. Quoc Hoc Hué a formé de nombreux héros nationaux, figures culturelles et scientifiques éminents, tels que le Président Ho Chi Minh, le Général Vo Nguyen Giap et le Premier Ministre Pham Van Dong. Situé au 12 rue Le Loi, quartier Vinh Ninh, ville de Hué, en face du Monument Quoc Hoc et du parc du fleuve Perfume, l'école est un repère culturel. Les points forts pour les touristes incluent la saison des fleurs de cerisier (février-mars) et la saison des flamboyants (mai-juin)."
+  },
+  "wow": {
+    "vi": "Kiến trúc Đông Dương độc đáo với sắc đỏ gạch sậm, cửa sổ vòm xanh rêu và cổng trường mang phong cách cung đình triều Nguyễn.",
+    "en": "Unique Indochinese architecture with dark brick-red walls, moss-green arched windows, and a gate featuring Nguyen Dynasty palace style.",
+    "fr": "Architecture indochinoise unique avec des murs rouge brique foncé, des fenêtres en arc vert mousse et une porte au style palatin de la dynastie Nguyen."
+  },
+  "claims": [
+    {
+      "id": "truong-thpt-chuyen-quoc-hoc-hue",
+      "text_en": "Quoc Hoc Hue High School for the Gifted is the third oldest high school in Vietnam, established in 1896.",
+      "appearsIn": [
+        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+      ],
+      "sources": [
+        {
+          "publisher": "hue.gov.vn",
+          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Trường THPT Chuyên Quốc Học Huế (thường gọi tắt là Trường Quốc Học hay Quốc Học Huế) không chỉ là ngôi trường trung học lâu đời thứ ba tại Việt Nam... Trường được thành lập theo sắc lệnh của vua Thành Thái ký ngày 23 tháng 10 năm 1896",
+          "matchTerms": [
+            "truong-thpt-chuyen-quoc-hoc-hue",
+            "lâu đời thứ ba",
+            "1896"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "truong-thpt-chuyen-quoc-hoc-hue",
+      "text_en": "The school is located at 12 Le Loi Street, Vinh Ninh Ward, Hue City, on the south bank of the Perfume River.",
+      "appearsIn": [
+        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+      ],
+      "sources": [
+        {
+          "publisher": "hue.gov.vn",
+          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Địa chỉ: Số 12 đường Lê Lợi, phường Vĩnh Ninh, thành phố Huế, tỉnh Thừa Thiên Huế. Trường nằm ngay mặt tiền đường Lê Lợi – đại lộ đẹp nhất bờ Nam sông Hương.",
+          "matchTerms": [
+            "12 đường Lê Lợi",
+            "phường Vĩnh Ninh",
+            "bờ Nam sông Hương"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "truong-thpt-chuyen-quoc-hoc-hue",
+      "text_en": "Notable alumni include President Ho Chi Minh, General Vo Nguyen Giap, Prime Minister Pham Van Dong, and poet Xuan Dieu.",
+      "appearsIn": [
+        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+      ],
+      "sources": [
+        {
+          "publisher": "hue.gov.vn",
+          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Chủ tịch Hồ Chí Minh: Người học trò Nguyễn Tất Thành đã từng theo học tại đây vào những năm 1908. Các nhà lãnh đạo cách mạng: Tổng bí thư Trần Phú, Tổng bí thư Hà Huy Tập, Thủ tướng Phạm Văn Đồng, Đại tướng Võ Nguyên Giáp... Các nhà khoa học, văn nghệ sĩ lớn: Giáo sư Đặng Thai Mai, Giáo sư Tạ Quang Bửu, nhà thơ Xuân Diệu...",
+          "matchTerms": [
+            "Hồ Chí Minh",
+            "Võ Nguyên Giáp",
+            "Phạm Văn Đồng",
+            "Xuân Diệu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "truong-thpt-chuyen-quoc-hoc-hue",
+      "text_en": "The school features unique Indochinese architecture with dark brick-red walls, moss-green arched windows, and a gate with Nguyen Dynasty palace style.",
+      "appearsIn": [
+        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+      ],
+      "sources": [
+        {
+          "publisher": "hue.gov.vn",
+          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ấn tượng đầu tiên và sâu đậm nhất của bất kỳ ai khi đến Quốc Học chính là màu sơn đỏ gạch sậm... Những ô cửa sổ mái vòm (arch) cao lớn bằng gỗ sơn màu xanh rêu... Cổng trường Quốc Học là một trong những chiếc cổng trường đẹp nhất Việt Nam. Được xây dựng theo lối kiến trúc lầu vọng cảnh mang phong cách hoàng cung triều Nguyễn",
+          "matchTerms": [
+            "đỏ gạch sậm",
+            "xanh rêu",
+            "phong cách hoàng cung triều Nguyễn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "truong-thpt-chuyen-quoc-hoc-hue",
+      "text_en": "The best times to visit are during the cherry blossom season (February-March) and the flamboyant flower season (May-June).",
+      "appearsIn": [
+        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+      ],
+      "sources": [
+        {
+          "publisher": "hue.gov.vn",
+          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Mùa hoa điệp anh đào (Khoảng tháng 2 – tháng 3) – Mùa lãng mạn nhất... Mùa hè rực lửa hoa phượng vĩ (Tháng 5 – tháng 6)",
+          "matchTerms": [
+            "hoa điệp anh đào",
+            "tháng 2 – tháng 3",
+            "hoa phượng vĩ",
+            "Tháng 5 – tháng 6"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trường được thành lập năm 1896 theo sắc lệnh của vua Thành Thái. Ban đầu có tên là Pháp tự Quốc học Đường. Qua các thời kỳ, trường đổi tên thành Trường Trung học Khải Định (1915-1936), Trường Trung học Bảo Đại (1936-1954) và trở thành Trường THPT Chuyên Quốc Học Huế từ năm 1955 đến nay.",
+    "en": "The school was established in 1896 by decree of King Thanh Thai. Initially named Phap Tu Quoc Hoc Duong. Over time, it was renamed Khai Dinh High School (1915-1936), Bao Dai High School (1936-1954), and became Quoc Hoc Hue High School for the Gifted from 1955 to present.",
+    "fr": "L'école a été fondée en 1896 par décret du roi Thanh Thai. Initialement nommée Phap Tu Quoc Hoc Duong. Au fil du temps, elle a été renommée Lycée Khai Dinh (1915-1936), Lycée Bao Dai (1936-1954) et est devenue le Lycée National de Hué pour les Élèves Doués de 1955 à nos jours."
+  },
+  "milestones": [
+    {
+      "date": "1896-10-23",
+      "vi": "Thành lập theo sắc lệnh của vua Thành Thái",
+      "en": "Established by decree of King Thanh Thai",
+      "fr": "Fondé par décret du roi Thanh Thai",
+      "claim": "truong-thpt-chuyen-quoc-hoc-hue"
+    },
+    {
+      "date": "1915",
+      "vi": "Đổi tên thành Trường Trung học Khải Định sau khi xây dựng lại",
+      "en": "Renamed Khai Dinh High School after reconstruction",
+      "fr": "Renommé Lycée Khai Dinh après reconstruction",
+      "claim": "truong-thpt-chuyen-quoc-hoc-hue"
+    },
+    {
+      "date": "1936",
+      "vi": "Đổi tên thành Trường Trung học Bảo Đại",
+      "en": "Renamed Bao Dai High School",
+      "fr": "Renommé Lycée Bao Dai",
+      "claim": "truong-thpt-chuyen-quoc-hoc-hue"
+    },
+    {
+      "date": "1955",
+      "vi": "Đổi tên thành Trường THPT Chuyên Quốc Học Huế",
+      "en": "Renamed Quoc Hoc Hue High School for the Gifted",
+      "fr": "Renommé Lycée National de Hué pour les Élèves Doués",
+      "claim": "truong-thpt-chuyen-quoc-hoc-hue"
+    }
+  ],
+  "background": {
+    "vi": "Trường Quốc Học Huế là biểu tượng của truyền thống hiếu học và lịch sử giáo dục Việt Nam. Với kiến trúc Đông Dương độc đáo, ngôi trường không chỉ là nơi đào tạo nhân tài mà còn là điểm đến văn hóa, du lịch quan trọng của cố đô Huế. Trường đã nuôi dưỡng nhiều lãnh tụ cách mạng, nhà khoa học và văn nghệ sĩ nổi tiếng.",
+    "en": "Quoc Hoc Hue High School is a symbol of Vietnam's scholarly tradition and educational history. With its unique Indochinese architecture, the school is not only a place for training talent but also an important cultural and tourist destination in the ancient capital of Hue. It has nurtured many revolutionary leaders, scientists, and famous artists.",
+    "fr": "Le Lycée National de Hué est un symbole de la tradition studieuse et de l'histoire éducative du Vietnam. Avec son architecture indochinoise unique, l'école n'est pas seulement un lieu de formation de talents mais aussi une destination culturelle et touristique importante dans l'ancienne capitale de Hué. Elle a formé de nombreux dirigeants révolutionnaires, scientifiques et artistes célèbres."
+  }
+}

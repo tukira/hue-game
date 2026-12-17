@@ -1,0 +1,74 @@
+{
+  "id": "chuaquangminh",
+  "name": {
+    "vi": "Chùa Quang Minh",
+    "en": "Quang Minh Pagoda",
+    "fr": "Pagode Quang Minh"
+  },
+  "coords": {
+    "lat": 16.4175403,
+    "lon": 107.575,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Chùa Quang Minh (Huế)",
+    "en": "Quang Minh Pagoda (Huế)",
+    "fr": "Pagode Quang Minh (Huế)"
+  },
+  "body": {
+    "vi": "Chùa Quang Minh tọa lạc tại Đường Khải Định, phường Thủy Xuân, TP Huế, tỉnh Thừa Thiên - Huế, Việt Nam. Điện thoại liên hệ: (234) 362 2959.",
+    "en": "Quang Minh Pagoda is located at Khai Dinh Street, Thuy Xuan Ward, Hue City, Thua Thien - Hue Province, Vietnam. Contact phone: (234) 362 2959.",
+    "fr": "La pagode Quang Minh est située au rue Khai Dinh, quartier Thuy Xuan, ville de Hue, province de Thua Thien - Hue, Vietnam. Téléphone de contact : (234) 362 2959."
+  },
+  "wow": {
+    "vi": "Chùa Quang Minh là một điểm đến tâm linh nổi tiếng tại Huế, thu hút nhiều du khách và Phật tử đến tham quan và hành hương.",
+    "en": "Quang Minh Pagoda is a famous spiritual destination in Hue, attracting many tourists and Buddhists to visit and pilgrimage.",
+    "fr": "La pagode Quang Minh est une destination spirituelle célèbre à Hue, attirant de nombreux touristes et bouddhistes pour visiter et pèlerinage."
+  },
+  "claims": [
+    {
+      "id": "chuaquangminh",
+      "text_en": "Quang Minh Pagoda is located at Khai Dinh Street, Thuy Xuan Ward, Hue City, Thua Thien - Hue Province, Vietnam.",
+      "appearsIn": [
+        "https://theochanphat.com/chua-o/chua-quang-minh-quang-minh-pagoda"
+      ],
+      "sources": [
+        {
+          "publisher": "Theo Chan Phat",
+          "title": "Chùa Quang Minh (Huế)",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-08",
+          "evidence": "Địa chỉ: Đường Khải Định, phường Thủy Xuân, TP Huế, Thừa Thiên - Huế, Việt Nam",
+          "matchTerms": [
+            "Chùa Quang Minh",
+            "Đường Khải Định",
+            "Thủy Xuân",
+            "Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-08",
+    "vi": "Chùa Quang Minh tọa lạc tại Đường Khải Định, phường Thủy Xuân, TP Huế, tỉnh Thừa Thiên - Huế, Việt Nam. Điện thoại liên hệ: (234) 362 2959.",
+    "en": "Quang Minh Pagoda is located at Khai Dinh Street, Thuy Xuan Ward, Hue City, Thua Thien - Hue Province, Vietnam. Contact phone: (234) 362 2959.",
+    "fr": "La pagode Quang Minh est située au rue Khai Dinh, quartier Thuy Xuan, ville de Hue, province de Thua Thien - Hue, Vietnam. Téléphone de contact : (234) 362 2959."
+  },
+  "milestones": [
+    {
+      "date": "2026-12-08",
+      "vi": "Chùa Quang Minh tọa lạc tại Đường Khải Định, phường Thủy Xuân, TP Huế, tỉnh Thừa Thiên - Huế, Việt Nam. Điện thoại liên hệ: (234) 362 2959.",
+      "en": "Quang Minh Pagoda is located at Khai Dinh Street, Thuy Xuan Ward, Hue City, Thua Thien - Hue Province, Vietnam. Contact phone: (234) 362 2959.",
+      "fr": "La pagode Quang Minh est située au rue Khai Dinh, quartier Thuy Xuan, ville de Hue, province de Thua Thien - Hue, Vietnam. Téléphone de contact : (234) 362 2959.",
+      "claim": "Chùa Quang Minh tọa lạc tại Đường Khải Định, phường Thủy Xuân, TP Huế, tỉnh Thừa Thiên - Huế, Việt Nam. Điện thoại liên hệ: (234) 362 2959."
+    }
+  ],
+  "background": {
+    "vi": "Chùa Quang Minh là một điểm đến tâm linh nổi tiếng tại Huế, thu hút nhiều du khách và Phật tử đến tham quan và hành hương.",
+    "en": "Quang Minh Pagoda is a famous spiritual destination in Hue, attracting many tourists and Buddhists to visit and pilgrimage.",
+    "fr": "La pagode Quang Minh est une destination spirituelle célèbre à Hue, attirant de nombreux touristes et bouddhistes pour visiter et pèlerinage."
+  }
+}

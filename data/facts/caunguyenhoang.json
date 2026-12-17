@@ -1,0 +1,278 @@
+{
+  "id": "cau-nguyen-hoang",
+  "name": {
+    "vi": "Cầu Nguyễn Hoàng",
+    "en": "Nguyen Hoang Bridge",
+    "fr": "Pont Nguyen Hoang"
+  },
+  "coords": {
+    "lat": 16.4635,
+    "lon": 107.5955,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cầu thứ tám bắc qua sông Hương, kết nối Phú Xuân và Thuận Hóa",
+    "en": "The eighth bridge across the Huong River, connecting Phu Xuan and Thuan Hoa",
+    "fr": "Le huitième pont traversant la rivière Huong, reliant Phu Xuan et Thuan Hoa"
+  },
+  "body": {
+    "vi": "Cầu Nguyễn Hoàng là cầu thứ tám bắc qua sông Hương tại TP Huế, nối quận Phú Xuân với Thuận Hóa. Cầu có kết cấu bê tông cốt thép, dài 380 m với 5 nhịp dầm, rộng 43 m bao gồm 6 làn ôtô, 2 làn xe mô tô và làn đi bộ. Điểm nhấn kiến trúc là hệ thống vòm thép cao hơn 20 m và 60 chiếc lọng theo kiểu cung đình Huế. Cầu được khởi công tháng 12/2022, thông xe kỹ thuật ngày 26/3/2025 đúng dịp kỷ niệm 50 năm giải phóng TP Huế, và được đặt tên chính thức vào tháng 9/2025 nhân kỷ niệm 500 năm ngày sinh chúa Nguyễn Hoàng.",
+    "en": "Nguyen Hoang Bridge is the eighth bridge across the Huong River in Hue City, connecting Phu Xuan and Thuan Hoa districts. The bridge has a reinforced concrete structure, 380 m long with 5 spans, and 43 m wide including 6 car lanes, 2 motorcycle lanes, and a pedestrian lane. Architectural highlights include a steel arch system over 20 m high and 60 parasols in the style of Hue's royal court. Construction started in December 2022, technical opening was on March 26, 2025, coinciding with the 50th anniversary of Hue's liberation, and it was officially named in September 2025 to commemorate the 500th anniversary of Lord Nguyen Hoang's birth.",
+    "fr": "Le pont Nguyen Hoang est le huitième pont traversant la rivière Huong à la ville de Hue, reliant les districts de Phu Xuan et Thuan Hoa. Le pont a une structure en béton armé, long de 380 m avec 5 travées, et large de 43 m comprenant 6 voies pour voitures, 2 voies pour motos et une voie piétonne. Les points forts architecturaux incluent un système d'arche en acier de plus de 20 m de haut et 60 parasols au style de la cour royale de Hue. La construction a commencé en décembre 2022, l'ouverture technique a eu lieu le 26 mars 2025, coïncidant avec le 50e anniversaire de la libération de Hue, et il a été officiellement nommé en septembre 2025 pour commémorer le 500e anniversaire de la naissance du seigneur Nguyen Hoang."
+  },
+  "wow": {
+    "vi": "Hệ thống đèn chiếu sáng thiết kế như những chiếc lọng cung đình triều Nguyễn, tạo điểm nhấn riêng biệt cho cầu về đêm.",
+    "en": "The lighting system is designed like parasols of the Nguyen Dynasty court, creating a distinctive highlight for the bridge at night.",
+    "fr": "Le système d'éclairage est conçu comme des parasols de la cour de la dynastie Nguyen, créant un point distinctif pour le pont la nuit."
+  },
+  "claims": [
+    {
+      "id": "claim_1",
+      "text_en": "Nguyen Hoang Bridge is the eighth bridge across the Huong River.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Thông xe cầu Nguyễn Hoàng bắc qua sông Hương",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu Nguyễn Hoàng là cầu thứ 8 bắc qua sông Hương, sau 7 cầu Trường Tiền, Phú Xuân, Dã Viên, Bạch Hổ, Tuần, Chợ Dinh và Thảo Long.",
+          "matchTerms": [
+            "cầu thứ 8",
+            "bắc qua sông Hương"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_2",
+      "text_en": "The bridge connects Phu Xuan district with Thuan Hoa district.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Thông xe cầu Nguyễn Hoàng bắc qua sông Hương",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu Nguyễn Hoàng bắc qua sông Hương nối quận Phú Xuân với Thuận Hóa được thông xe kỹ thuật đúng ngày kỷ niệm 50 năm giải phóng TP Huế, sáng 26/3.",
+          "matchTerms": [
+            "nối quận Phú Xuân",
+            "với Thuận Hóa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_3",
+      "text_en": "The bridge was technically opened on March 26, 2025.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Thông xe cầu Nguyễn Hoàng bắc qua sông Hương",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu Nguyễn Hoàng bắc qua sông Hương nối quận Phú Xuân với Thuận Hóa được thông xe kỹ thuật đúng ngày kỷ niệm 50 năm giải phóng TP Huế, sáng 26/3.",
+          "matchTerms": [
+            "thông xe kỹ thuật",
+            "sáng 26/3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_4",
+      "text_en": "The bridge is 380 meters long with 5 spans.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Thông xe cầu Nguyễn Hoàng bắc qua sông Hương",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu Nguyễn Hoàng kết cấu bêtông cốt thép, dài 380 m với 5 nhịp dầm.",
+          "matchTerms": [
+            "dài 380 m",
+            "5 nhịp dầm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_5",
+      "text_en": "The bridge is 43 meters wide with 6 car lanes, 2 motorcycle lanes, and a 3.5m pedestrian lane.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Thông xe cầu Nguyễn Hoàng bắc qua sông Hương",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Cầu Nguyễn Hoàng kết cấu bêtông cốt thép, dài 380 m với 5 nhịp dầm, rộng 43 m với 6 làn ôtô, 2 làn xe môtô rộng 3,5 m, làn đi bộ rộng 3,5 m.",
+          "matchTerms": [
+            "rộng 43 m",
+            "6 làn ôtô",
+            "2 làn xe môtô",
+            "làn đi bộ rộng 3,5 m"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_6",
+      "text_en": "The bridge features a steel arch system and 60 royal-style parasols.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Thông xe cầu Nguyễn Hoàng bắc qua sông Hương",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Điểm nổi bật của công trình là hệ thống dạng vòm thép và 60 chiếc lọng theo kiểu cung đình Huế.",
+          "matchTerms": [
+            "hệ thống dạng vòm thép",
+            "60 chiếc lọng",
+            "kiểu cung đình Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_7",
+      "text_en": "Construction started in December 2022.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Thông xe cầu Nguyễn Hoàng bắc qua sông Hương",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Công trình được khởi công xây dựng tháng 12/2022.",
+          "matchTerms": [
+            "khởi công xây dựng",
+            "tháng 12/2022"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_8",
+      "text_en": "The bridge was named Nguyen Hoang to commemorate the 500th anniversary of Lord Nguyen Hoang's birth.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Hoàn thiện cầu Nguyễn Hoàng",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "HĐND TP Huế vừa thống nhất đặt tên cầu là Nguyễn Hoàng để ghi nhớ người có công mở cõi về phương Nam... Việc đặt tên cầu đúng dịp kỷ niệm 500 năm ngày sinh chúa Nguyễn Hoàng (1525-2025).",
+          "matchTerms": [
+            "đặt tên cầu là Nguyễn Hoàng",
+            "kỷ niệm 500 năm ngày sinh chúa Nguyễn Hoàng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_9",
+      "text_en": "The bridge connects Nguyen Hoang street in the north with Bui Thi Xuan street in the south.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Hoàn thiện cầu Nguyễn Hoàng",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "HĐND TP Huế thông qua đề án đặt tên cho cầu vượt sông Hương kết nối từ đường Nguyễn Hoàng ở phía bắc với đường Bùi Thị Xuân ở phía nam.",
+          "matchTerms": [
+            "kết nối từ đường Nguyễn Hoàng ở phía bắc",
+            "với đường Bùi Thị Xuân ở phía nam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_10",
+      "text_en": "The bridge has a navigation clearance of 6m high and minimum 30m wide.",
+      "appearsIn": [
+        "https://huengaynay.vn/kinh-te/du-an-mo-rong-duong-nguyen-hoang-chu-dong-tich-cuc-ban-giao-mat-bang-164217.html"
+      ],
+      "sources": [
+        {
+          "publisher": "Thanh Nien",
+          "title": "Thông xe cầu Nguyễn Hoàng bắc qua sông Hương",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-09",
+          "evidence": "Khả năng thông thuyền cao 6 m, rộng tối thiểu 30 m.",
+          "matchTerms": [
+            "thông thuyền cao 6 m",
+            "rộng tối thiểu 30 m"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-09",
+    "vi": "Cầu Nguyễn Hoàng được khởi công tháng 12/2022, thông xe kỹ thuật ngày 26/3/2025, và được đặt tên chính thức vào tháng 9/2025.",
+    "en": "Nguyen Hoang Bridge construction started in December 2022, technically opened on March 26, 2025, and officially named in September 2025.",
+    "fr": "La construction du pont Nguyen Hoang a commencé en décembre 2022, ouvert techniquement le 26 mars 2025, et officiellement nommé en septembre 2025."
+  },
+  "milestones": [
+    {
+      "date": "2022-12",
+      "vi": "Khởi công xây dựng cầu Nguyễn Hoàng.",
+      "en": "Construction of Nguyen Hoang Bridge started.",
+      "fr": "La construction du pont Nguyen Hoang a commencé.",
+      "claim": "claim_7"
+    },
+    {
+      "date": "2025-03-26",
+      "vi": "Thông xe kỹ thuật cầu Nguyễn Hoàng.",
+      "en": "Technical opening of Nguyen Hoang Bridge.",
+      "fr": "Ouverture technique du pont Nguyen Hoang.",
+      "claim": "claim_3"
+    },
+    {
+      "date": "2025-09",
+      "vi": "Đặt tên chính thức cầu Nguyễn Hoàng.",
+      "en": "Official naming of Nguyen Hoang Bridge.",
+      "fr": "Nomination officielle du pont Nguyen Hoang.",
+      "claim": "claim_8"
+    }
+  ],
+  "background": {
+    "vi": "Cầu Nguyễn Hoàng là cầu thứ tám bắc qua sông Hương, nối liền hai bờ Bắc - Nam của TP Huế. Công trình nằm trong dự án cầu vượt bắc qua sông Hương và đường Nguyễn Hoàng mở rộng, tổng đầu tư hơn 2.280 tỷ đồng. Việc đặt tên cầu nhằm ghi nhớ công ơn chúa Nguyễn Hoàng, người có công mở cõi về phương Nam, đặt nền móng cho vương triều Nguyễn.",
+    "en": "Nguyen Hoang Bridge is the eighth bridge across the Huong River, connecting the North and South banks of Hue City. The project is part of the Huong River overpass and Nguyen Hoang street expansion project, with a total investment of over 2,280 billion VND. The naming of the bridge aims to commemorate Lord Nguyen Hoang, who contributed to expanding the territory to the South and laying the foundation for the Nguyen Dynasty.",
+    "fr": "Le pont Nguyen Hoang est le huitième pont traversant la rivière Huong, reliant les rives Nord et Sud de la ville de Hue. Le projet fait partie du projet de pont routier traversant la rivière Huong et de l'élargissement de la rue Nguyen Hoang, avec un investissement total de plus de 2 280 milliards de VND. Le nom du pont vise à commémorer le seigneur Nguyen Hoang, qui a contribué à l'expansion du territoire vers le Sud et à poser les bases de la dynastie Nguyen."
+  }
+}

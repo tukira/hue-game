@@ -1,0 +1,190 @@
+{
+  "id": "lang-tu-duc",
+  "name": {
+    "vi": "Lăng Tự Đức",
+    "en": "Tu Duc Tomb",
+    "fr": "Tombeau de Tự Đức"
+  },
+  "coords": {
+    "lat": 16.4467,
+    "lon": 107.5833,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Lăng tẩm mang đậm dấu ấn tâm hồn thi sĩ của vua Tự Đức",
+    "en": "A tomb reflecting the poetic soul of Emperor Tu Duc",
+    "fr": "Une tombe reflétant l'âme poétique de l'empereur Tự Đức"
+  },
+  "body": {
+    "vi": "Lăng Tự Đức, còn gọi là Khiêm Lăng, là nơi an nghỉ của vua Tự Đức (1829 – 1883), vị hoàng đế có thời gian trị vì lâu nhất triều Nguyễn. Lăng tọa lạc ở thôn Thượng Ba, phường Thủy Xuân, TP. Huế, cách trung tâm khoảng 7km về phía tây nam. Đây là một công trình kiến trúc nghệ thuật độc đáo, mang đậm dấu ấn tâm hồn thi sĩ của vị vua này, được ví như một bức tranh sơn thủy hữu tình. Lăng có diện tích 12 ha, gồm gần 50 công trình lớn nhỏ, tất cả đều mang chữ “Khiêm”. Không gian mở, kết hợp giữa hồ nước, rừng thông, cầu đá, đình tạ. Các công trình nổi bật gồm Điện Hòa Khiêm, Lương Khiêm Điện, Minh Khiêm Đường (nhà hát cung đình cổ nhất Việt Nam), hồ Lưu Khiêm, đảo Tịnh Khiêm. Đặc biệt, vua Tự Đức không được an táng tại đây, vị trí thực sự của mộ vua vẫn là một bí ẩn. Giá vé tham quan: Người lớn 150.000 VNĐ, Trẻ em (dưới 12 tuổi) 30.000 VNĐ. Giờ mở cửa: 7:00 - 17:30 hàng ngày.",
+    "en": "Tu Duc Tomb, also known as Khiem Lang, is the resting place of Emperor Tu Duc (1829 – 1883), the longest-reigning emperor of the Nguyen Dynasty. Located in Thuong Ba village, Thuy Xuan ward, Hue City, about 7km southwest of the center, it is a unique architectural art work reflecting the poetic soul of the emperor, likened to a picturesque landscape painting. The tomb covers 12 hectares and includes nearly 50 large and small structures, all bearing the character 'Khiem' (Modesty). The open space combines lakes, pine forests, stone bridges, and pavilions. Notable structures include Hoa Khiem Palace, Luong Khiem Palace, Minh Khiem Hall (Vietnam's oldest court theater), Luu Khiem Lake, and Tinh Khiem Island. Notably, Emperor Tu Duc is not buried here; the true location of his grave remains a mystery. Ticket price: Adults 150,000 VND, Children (under 12) 30,000 VND. Opening hours: 7:00 - 17:30 daily.",
+    "fr": "Le tombeau de Tự Đức, également appelé Khiem Lang, est le lieu de repos de l'empereur Tự Đức (1829 – 1883), l'empereur ayant régné le plus longtemps de la dynastie Nguyen. Situé au village de Thuong Ba, quartier Thuy Xuan, ville de Hue, à environ 7 km au sud-ouest du centre, c'est une œuvre d'art architectural unique reflétant l'âme poétique de l'empereur, comparée à une peinture de paysage pittoresque. Le tombeau couvre 12 hectares et comprend près de 50 grandes et petites structures, toutes portant le caractère 'Khiem' (Modestie). L'espace ouvert combine lacs, forêts de pins, ponts en pierre et pavillons. Les structures notables incluent le palais Hoa Khiem, le palais Luong Khiem, la salle Minh Khiem (le plus ancien théâtre de cour du Vietnam), le lac Luu Khiem et l'île Tinh Khiem. Fait remarquable, l'empereur Tự Đức n'est pas enterré ici ; la véritable localisation de sa tombe reste un mystère. Prix du billet : Adultes 150 000 VND, Enfants (moins de 12 ans) 30 000 VND. Horaires d'ouverture : 7h00 - 17h30 tous les jours."
+  },
+  "wow": {
+    "vi": "Minh Khiêm Đường là nhà hát cung đình cổ nhất Việt Nam còn tồn tại.",
+    "en": "Minh Khiem Hall is the oldest surviving court theater in Vietnam.",
+    "fr": "La salle Minh Khiem est le plus ancien théâtre de cour encore existant au Vietnam."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Tu Duc Tomb is the resting place of Emperor Tu Duc (1829 – 1883).",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "khamphahue.com.vn",
+          "title": "Khám phá 7 lăng tẩm Huế nổi tiếng mang đậm nét văn hóa lịch sử",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng Tự Đức, còn gọi là Khiêm Lăng, là nơi an nghỉ của vua Tự Đức (1829 – 1883), vị hoàng đế có thời gian trị vì lâu nhất triều Nguyễn.",
+          "matchTerms": [
+            "Lăng Tự Đức",
+            "Khiêm Lăng",
+            "vua Tự Đức",
+            "1829 – 1883"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The tomb is located in Thuong Ba village, Thuy Xuan ward, Hue City, about 7km southwest of the center.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "khamphahue.com.vn",
+          "title": "Khám phá 7 lăng tẩm Huế nổi tiếng mang đậm nét văn hóa lịch sử",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Vị trí: Lăng nằm ở thôn Thượng Ba, phường Thủy Xuân, TP. Huế, cách trung tâm khoảng 7km về phía tây nam.",
+          "matchTerms": [
+            "thôn Thượng Ba",
+            "phường Thủy Xuân",
+            "7km",
+            "tây nam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "The tomb covers 12 hectares and includes nearly 50 structures, all bearing the character 'Khiem'.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "khamphahue.com.vn",
+          "title": "Khám phá 7 lăng tẩm Huế nổi tiếng mang đậm nét văn hóa lịch sử",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Lăng có diện tích 12 ha, gồm gần 50 công trình lớn nhỏ, tất cả đều mang chữ “Khiêm”.",
+          "matchTerms": [
+            "12 ha",
+            "50 công trình",
+            "chữ Khiêm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-4",
+      "text_en": "Minh Khiem Hall is the oldest court theater in Vietnam.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "khamphahue.com.vn",
+          "title": "Khám phá 7 lăng tẩm Huế nổi tiếng mang đậm nét văn hóa lịch sử",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Minh Khiêm Đường (nhà hát cung đình cổ nhất Việt Nam).",
+          "matchTerms": [
+            "Minh Khiêm Đường",
+            "nhà hát cung đình cổ nhất Việt Nam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-5",
+      "text_en": "Emperor Tu Duc is not buried at the tomb; the true location of his grave remains a mystery.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "khamphahue.com.vn",
+          "title": "Khám phá 7 lăng tẩm Huế nổi tiếng mang đậm nét văn hóa lịch sử",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Đặc biệt, vua Tự Đức không được an táng tại đây, vị trí thực sự của mộ vua vẫn là một bí ẩn.",
+          "matchTerms": [
+            "vua Tự Đức không được an táng tại đây",
+            "bí ẩn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-6",
+      "text_en": "Ticket price is 150,000 VND for adults and 30,000 VND for children under 12.",
+      "appearsIn": [
+        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+      ],
+      "sources": [
+        {
+          "publisher": "khamphahue.com.vn",
+          "title": "Khám phá 7 lăng tẩm Huế nổi tiếng mang đậm nét văn hóa lịch sử",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Giá vé: Người lớn: 150.000 VNĐ, Trẻ em (dưới 12 tuổi): 30.000 VNĐ.",
+          "matchTerms": [
+            "150.000 VNĐ",
+            "30.000 VNĐ",
+            "dưới 12 tuổi"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất thông tin từ bài viết về 7 lăng tẩm Huế nổi tiếng.",
+    "en": "Extracted information from the article about 7 famous Hue tombs.",
+    "fr": "Informations extraites de l'article sur les 7 célèbres tombeaux de Hue."
+  },
+  "milestones": [
+    {
+      "date": "1829",
+      "vi": "Vua Tự Đức sinh.",
+      "en": "Emperor Tu Duc was born.",
+      "fr": "Naissance de l'empereur Tự Đức.",
+      "claim": "claim-1"
+    },
+    {
+      "date": "1883",
+      "vi": "Vua Tự Đức băng hà.",
+      "en": "Emperor Tu Duc passed away.",
+      "fr": "Décès de l'empereur Tự Đức.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Lăng Tự Đức là một trong những lăng tẩm đẹp bậc nhất tại Huế, nổi bật với kiến trúc tinh tế, nên thơ và sự hài hòa giữa thiên nhiên và nghệ thuật. Tên gọi Khiêm Lăng thể hiện phong cách sống nhún nhường mà vua Tự Đức muốn đề cao.",
+    "en": "Tu Duc Tomb is one of the most beautiful tombs in Hue, standing out for its delicate, poetic architecture and the harmony between nature and art. The name Khiem Lang reflects the modest lifestyle that Emperor Tu Duc wished to emphasize.",
+    "fr": "Le tombeau de Tự Đức est l'un des plus beaux tombeaux de Hue, se distinguant par son architecture délicate et poétique ainsi que par l'harmonie entre la nature et l'art. Le nom Khiem Lang reflète le style de vie modeste que l'empereur Tự Đức souhaitait mettre en avant."
+  }
+}

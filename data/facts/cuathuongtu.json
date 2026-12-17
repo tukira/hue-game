@@ -1,0 +1,123 @@
+{
+  "id": "cua-thuong-tu",
+  "name": {
+    "vi": "Cửa Thượng Tứ",
+    "en": "Thuong Tu Gate",
+    "fr": "Porte Thuong Tu"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa Đông Nam của Kinh thành Huế",
+    "en": "Southeast Gate of Hue Imperial City",
+    "fr": "Porte Sud-Est de la Cité Impériale de Hué"
+  },
+  "body": {
+    "vi": "Cửa Thượng Tứ, còn gọi là cửa Đông Nam, nằm ở góc Đông Nam của Kinh thành Huế. Tên gọi dân gian này xuất phát từ Viện Thượng Tứ, cơ quan chuyên trông coi việc nuôi ngựa để kéo xe cho vua, nằm gần bên trong cửa thành. Phần vòm cửa được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu được xây dựng vào năm 1829 dưới thời vua Minh Mạng. Hiện nay, cửa chỉ lưu thông một chiều từ đường Trần Hưng Đạo đi vào đường Đinh Tiên Hoàng.",
+    "en": "Thuong Tu Gate, also known as the Southeast Gate, is located at the southeast corner of the Hue Imperial City. This folk name originates from the Thuong Tu Institute, an agency responsible for raising horses to pull the king's carriages, located just inside the gate. The gate's arch was built in 1809 during the reign of King Gia Long, and the watchtower was constructed in 1829 during the reign of King Minh Mang. Currently, the gate allows one-way traffic from Tran Hung Dao Street into Dinh Tien Hoang Street.",
+    "fr": "La porte Thuong Tu, également connue sous le nom de porte Sud-Est, est située au coin sud-est de la Cité Impériale de Hué. Ce nom populaire provient de l'Institut Thuong Tu, une agence chargée de l'élevage des chevaux pour tirer les carrosses du roi, située juste à l'intérieur de la porte. L'arc de la porte a été construit en 1809 sous le règne du roi Gia Long, et la tour de guet a été érigée en 1829 sous le règne du roi Minh Mang. Actuellement, la porte permet la circulation à sens unique de la rue Tran Hung Dao vers la rue Dinh Tien Hoang."
+  },
+  "wow": {
+    "vi": "Cửa Thượng Tứ là một trong 13 cửa ra vào của Kinh thành Huế, mang kiến trúc kết hợp giữa truyền thống Việt Nam và ảnh hưởng quân sự phương Tây kiểu Vauban.",
+    "en": "Thuong Tu Gate is one of the 13 gates of the Hue Imperial City, featuring architecture that combines Vietnamese traditions with Western Vauban-style military influences.",
+    "fr": "La porte Thuong Tu est l'une des 13 portes de la Cité Impériale de Hué, présentant une architecture qui combine les traditions vietnamiennes avec les influences militaires occidentales de style Vauban."
+  },
+  "claims": [
+    {
+      "id": "cua-thuong-tu-1",
+      "text_en": "Thuong Tu Gate is also known as the Southeast Gate (Dong Nam Mon).",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cửa Thượng Tứ còn gọi là cửa Đông Nam-Đường Đinh Tiên Hoàng",
+          "matchTerms": [
+            "Cửa Thượng Tứ",
+            "cửa Đông Nam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-thuong-tu-2",
+      "text_en": "The gate's name originates from the Thuong Tu Institute, which managed horses for the king's carriages.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Sở dĩ cửa có tên gọi là Thượng Tứ ngày xưa, ở gần bên trong cửa thành này... triều đình đã thiết lập một cơ quan tên là Viện Thượng Tứ, chuyên trông coi việc nuôi ngựa để kéo xe cho vua.",
+          "matchTerms": [
+            "Viện Thượng Tứ",
+            "nuôi ngựa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-thuong-tu-3",
+      "text_en": "The gate's arch was built in 1809 under King Gia Long, and the watchtower was built in 1829 under King Minh Mang.",
+      "appearsIn": [
+        "https://laodong.vn/photo/doc-dao-ten-goi-cua-loat-13-cua-ra-vao-kinh-thanh-hue-1304943.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Độc đáo tên gọi của loạt 13 cửa ra vào Kinh thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phần cửa vòm được xây dựng vào năm 1809 dưới thời vua Gia Long, vọng lầu được xây dựng vào năm 1829, thời Minh Mạng.",
+          "matchTerms": [
+            "1809",
+            "Gia Long",
+            "1829",
+            "Minh Mạng"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa Thượng Tứ được xây dựng vòm cửa năm 1809 dưới thời vua Gia Long và vọng lâu năm 1829 dưới thời vua Minh Mạng. Tên gọi dân gian xuất phát từ Viện Thượng Tứ nằm gần đó.",
+    "en": "Thuong Tu Gate's arch was built in 1809 under King Gia Long and its watchtower in 1829 under King Minh Mang. The folk name originates from the nearby Thuong Tu Institute.",
+    "fr": "L'arc de la porte Thuong Tu a été construit en 1809 sous le roi Gia Long et sa tour de guet en 1829 sous le roi Minh Mang. Le nom populaire provient de l'Institut Thuong Tu situé à proximité."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Xây dựng phần vòm cửa dưới thời vua Gia Long.",
+      "en": "Construction of the gate's arch under King Gia Long.",
+      "fr": "Construction de l'arc de la porte sous le roi Gia Long.",
+      "claim": "cua-thuong-tu-3"
+    },
+    {
+      "date": "1829",
+      "vi": "Xây dựng vọng lâu dưới thời vua Minh Mạng.",
+      "en": "Construction of the watchtower under King Minh Mang.",
+      "fr": "Construction de la tour de guet sous le roi Minh Mang.",
+      "claim": "cua-thuong-tu-3"
+    }
+  ],
+  "background": {
+    "vi": "Cửa Thượng Tứ là một trong 11 cửa đường bộ của Kinh thành Huế, nằm ở góc Đông Nam. Tên gọi chính thức là Đông Nam Môn, nhưng dân gian gọi là Cửa Thượng Tứ do gần Viện Thượng Tứ.",
+    "en": "Thuong Tu Gate is one of the 11 land gates of the Hue Imperial City, located at the southeast corner. Its official name is Dong Nam Mon, but it is commonly called Thuong Tu Gate due to its proximity to the Thuong Tu Institute.",
+    "fr": "La porte Thuong Tu est l'une des 11 portes terrestres de la Cité Impériale de Hué, située au coin sud-est. Son nom officiel est Dong Nam Mon, mais elle est couramment appelée porte Thuong Tu en raison de sa proximité avec l'Institut Thuong Tu."
+  }
+}

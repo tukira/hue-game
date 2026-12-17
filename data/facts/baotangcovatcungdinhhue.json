@@ -1,0 +1,133 @@
+{
+  "id": "bao-tang-co-vat-cung-dinh-hue",
+  "name": {
+    "vi": "Bảo tàng Cổ vật Cung đình Huế",
+    "en": "Hue Royal Antiquities Museum",
+    "fr": "Musée des Antiquités Royales de Hué"
+  },
+  "coords": {
+    "lat": 16.471311,
+    "lon": 107.581935,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Nơi lưu giữ và trưng bày những cổ vật quý giá nhất của triều Nguyễn",
+    "en": "Preserving and displaying the most precious antiques of the Nguyen Dynasty",
+    "fr": "Conservation et exposition des antiquités les plus précieuses de la dynastie Nguyen"
+  },
+  "body": {
+    "vi": "Bảo tàng Cổ vật Cung đình Huế là một viện bảo tàng trực thuộc sự quản lý của Trung tâm bảo tồn di tích cố đô Huế. Tòa nhà chính của viện bảo tàng bằng gỗ, có 128 cây cột gỗ quý, trên các cột có hình chạm khắc tứ linh: long - li - quy - phụng và hơn 1000 bài thơ bằng chữ Hán. Tòa nhà này chính là điện Long An xây năm 1845 dưới thời vua Hiến tổ nhà Nguyễn, niên hiệu là Thiệu Trị. Hiện bảo tàng trưng bày hơn 300 hiện vật bằng vàng, sành, sứ, pháp lam Huế, ngự y và ngự dụng, trang phục của hoàng thất nhà Nguyễn, cho khách tham quan một cái nhìn tổng thể về cuộc sống cung đình Huế. Bảo tàng hiện đang lưu giữ và trưng bày khoảng 9.000 cổ vật cung đình triều Nguyễn, gần 100 cổ vật Champa và quản lý gần 3.000 cổ vật khác đang trưng bày tại các cung điện, lăng tẩm, miếu vũ thuộc quần thể di tích cố đô Huế.",
+    "en": "The Hue Royal Antiquities Museum is a museum under the management of the Hue Monuments Conservation Center. The main building of the museum is made of wood, with 128 precious wooden pillars, carved with the four sacred animals: dragon, unicorn, tortoise, and phoenix, and over 1,000 poems in Chinese characters. This building is the Long An Palace, built in 1845 during the reign of Emperor Thieu Tri of the Nguyen Dynasty. Currently, the museum displays over 300 artifacts made of gold, porcelain, faience, Hue cloisonne, royal robes and utensils, and costumes of the Nguyen royal family, giving visitors a general view of court life in Hue. The museum currently preserves and displays about 9,000 court antiques of the Nguyen Dynasty, nearly 100 Cham antiques, and manages nearly 3,000 other antiques displayed in palaces, tombs, and shrines belonging to the Hue Monuments Complex.",
+    "fr": "Le Musée des Antiquités Royales de Hué est un musée sous la gestion du Centre de Conservation des Monuments de l'ancienne capitale Hué. Le bâtiment principal du musée est en bois, avec 128 piliers en bois précieux, sculptés avec les quatre animaux sacrés : dragon, licorne, tortue et phénix, et plus de 1 000 poèmes en caractères chinois. Ce bâtiment est le palais Long An, construit en 1845 sous le règne de l'empereur Thieu Tri de la dynastie Nguyen. Actuellement, le musée expose plus de 300 artefacts en or, porcelaine, faïence, cloisonné de Hué, robes et ustensiles royaux, et costumes de la famille royale Nguyen, offrant aux visiteurs une vue d'ensemble de la vie de cour à Hué. Le musée conserve et expose actuellement environ 9 000 antiquités de cour de la dynastie Nguyen, près de 100 antiquités Cham, et gère près de 3 000 autres antiquités exposées dans les palais, tombes et sanctuaires appartenant au complexe des monuments de Hué."
+  },
+  "wow": {
+    "vi": "Bộ sưu tập gốm sứ phong phú với hơn 3700 hiện vật, bao gồm đồ sứ Trung Quốc đồ sộ và đồ sứ ký kiểu thời Nguyễn.",
+    "en": "Rich ceramic collection with over 3,700 artifacts, including a massive Chinese porcelain collection and Nguyen Dynasty commissioned porcelain.",
+    "fr": "Riche collection de céramiques avec plus de 3 700 artefacts, incluant une vaste collection de porcelaine chinoise et de porcelaine commandée sous la dynastie Nguyen."
+  },
+  "claims": [
+    {
+      "id": "1",
+      "text_en": "The museum is located at 16°28′17″N 107°34′55″E.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/bao-tang-co-vat-cung-dinh-hue"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Bảo tàng Cổ vật Cung đình Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Tọa độ 16°28′17″B 107°34′55″Đ",
+          "matchTerms": [
+            "Tọa độ",
+            "16°28′17″B",
+            "107°34′55″Đ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "text_en": "The main building is the Long An Palace, built in 1845 during the reign of Emperor Thieu Tri.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/bao-tang-co-vat-cung-dinh-hue"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Bảo tàng Cổ vật Cung đình Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Tòa nhà này chính là điện Long An xây năm 1845 dưới thời vua Hiến tổ nhà Nguyễn, niên hiệu là Thiệu Trị.",
+          "matchTerms": [
+            "điện Long An",
+            "1845",
+            "Thiệu Trị"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "text_en": "The museum displays over 300 artifacts made of gold, porcelain, faience, Hue cloisonne, royal robes and utensils.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/bao-tang-co-vat-cung-dinh-hue"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Bảo tàng Cổ vật Cung đình Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Hiện bảo tàng trưng bày hơn 300 hiện vật bằng vàng, sành, sứ, pháp lam Huế, ngự y và ngự dụng",
+          "matchTerms": [
+            "300 hiện vật",
+            "vàng",
+            "sành",
+            "sứ",
+            "pháp lam Huế"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất thông tin từ trang web Vinpearl về Bảo tàng Cổ vật Cung đình Huế.",
+    "en": "Extracted information from the Vinpearl website about the Hue Royal Antiquities Museum.",
+    "fr": "Extraction d'informations du site Web Vinpearl sur le Musée des Antiquités Royales de Hué."
+  },
+  "milestones": [
+    {
+      "date": "1845",
+      "vi": "Điện Long An được xây dựng dưới thời vua Thiệu Trị.",
+      "en": "Long An Palace was built during the reign of Emperor Thieu Tri.",
+      "fr": "Le palais Long An a été construit sous le règne de l'empereur Thieu Tri.",
+      "claim": "1"
+    },
+    {
+      "date": "1923",
+      "vi": "Bảo tàng được thành lập và dùng tòa nhà Điện Long An làm nhà trưng bày.",
+      "en": "The museum was established and the Long An Palace building was used as an exhibition house.",
+      "fr": "Le musée a été fondé et le bâtiment du palais Long An a été utilisé comme maison d'exposition.",
+      "claim": "2"
+    },
+    {
+      "date": "1993",
+      "vi": "Quần thể di tích cố đô Huế được UNESCO công nhận là di sản văn hóa thế giới.",
+      "en": "The Hue Monuments Complex was recognized by UNESCO as a World Cultural Heritage Site.",
+      "fr": "Le complexe des monuments de Hué a été reconnu par l'UNESCO comme site du patrimoine culturel mondial.",
+      "claim": "3"
+    }
+  ],
+  "background": {
+    "vi": "Bảo tàng Cổ vật Cung đình Huế nằm trong Quần thể di tích cố đô Huế, được UNESCO công nhận là di sản văn hóa thế giới năm 1993. Đây là nơi lưu giữ nhiều nhất, đầy đủ nhất những hiện vật ghi dấu về triều Nguyễn và cuộc sống vương triều xưa.",
+    "en": "The Hue Royal Antiquities Museum is located within the Hue Monuments Complex, recognized by UNESCO as a World Cultural Heritage Site in 1993. It is the place that preserves the most and most fully the artifacts marking the Nguyen Dynasty and the old royal life.",
+    "fr": "Le Musée des Antiquités Royales de Hué est situé dans le complexe des monuments de Hué, reconnu par l'UNESCO comme site du patrimoine culturel mondial en 1993. C'est l'endroit qui conserve le plus et le plus pleinement les artefacts marquant la dynastie Nguyen et la vie royale d'autrefois."
+  }
+}

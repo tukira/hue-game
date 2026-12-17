@@ -1,0 +1,146 @@
+{
+  "id": "cua-dong-ba",
+  "name": {
+    "vi": "Cửa Đông Ba",
+    "en": "Dong Ba Gate",
+    "fr": "Porte Dong Ba"
+  },
+  "coords": {
+    "lat": 16.4685,
+    "lon": 107.5885,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa chính phía Đông của Kinh thành Huế",
+    "en": "The main eastern gate of the Hue Citadel",
+    "fr": "La porte principale à l'est de la Citadelle de Hue"
+  },
+  "body": {
+    "vi": "Cửa Đông Ba, còn gọi là cửa Chánh Đông, nằm ở phía Đông Kinh thành Huế, cuối đường Mai Thúc Loan. Tên gọi phát xuất từ tên pháo đài Đông Hoa thời Gia Long, sau đổi thành Đông Gia vì kiêng húy, nhưng dân gian quen gọi là Đông Ba. Phần cửa vòm được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu được xây dựng năm 1824 dưới thời Minh Mạng. Nơi đây từng diễn ra trận giao tranh ác liệt giữa quân Pháp và quân triều đình năm 1885, và bị hư hại nặng trong chiến sự 1968.",
+    "en": "Dong Ba Gate, also known as the East Gate, is located on the eastern side of the Hue Citadel, at the end of Mai Thuc Loan Street. The name originates from the Dong Hoa fortress during the Gia Long era, later changed to Dong Gia due to naming taboos, but commonly referred to as Dong Ba by locals. The arched gate was built in 1809 under King Gia Long, and the watchtower was constructed in 1824 under King Minh Mang. This site witnessed fierce fighting between French forces and the royal army in 1885 and was heavily damaged during the 1968 war.",
+    "fr": "La porte Dong Ba, également appelée porte Est, est située du côté est de la Citadelle de Hue, au bout de la rue Mai Thuc Loan. Le nom provient de la forteresse Dong Hoa à l'époque de Gia Long, ensuite changée en Dong Gia en raison de tabous de nom, mais communément appelée Dong Ba par les habitants. La porte en arche a été construite en 1809 sous le roi Gia Long, et la tour de guet a été érigée en 1824 sous le roi Minh Mang. Ce site a été le théâtre de combats acharnés entre les forces françaises et l'armée royale en 1885 et a été lourdement endommagé pendant la guerre de 1968."
+  },
+  "wow": {
+    "vi": "Cửa Đông Ba là một trong những cửa thành đẹp và mang nhiều giá trị lịch sử, chứng kiến các sự kiện quan trọng của triều Nguyễn.",
+    "en": "Dong Ba Gate is one of the beautiful and historically significant gates, witnessing important events of the Nguyen Dynasty.",
+    "fr": "La porte Dong Ba est l'une des portes belles et historiquement significatives, témoin d'événements importants de la dynastie Nguyen."
+  },
+  "claims": [
+    {
+      "id": "cua-dong-ba-1",
+      "text_en": "Dong Ba Gate is located on the eastern side of the Hue Citadel, at the end of Mai Thuc Loan Street.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Cửa Đông Ba có tên chữ là Chánh Đông Môn, tức cửa nằm ở phía Đông Kinh Thành, cuối đường Mai Thúc Loan, thành phố Huế.",
+          "matchTerms": [
+            "Cửa Đông Ba",
+            "Chánh Đông Môn",
+            "Mai Thúc Loan"
+          ]
+        },
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Phần cửa vòm được xây dựng từ năm 1809, dưới thời vua Gia Long, vọng lầu được xây dựng năm 1824 dưới thời Minh Mạng.",
+          "matchTerms": [
+            "1809",
+            "Gia Long",
+            "1824",
+            "Minh Mạng"
+          ]
+        },
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Ngày 5/7/1885, nơi đây đã diễn ra trận giao tranh ác liệt giữa quân Pháp và quân triều đình do Tôn Thất Thuyết chỉ huy.",
+          "matchTerms": [
+            "1885",
+            "quân Pháp",
+            "Tôn Thất Thuyết"
+          ]
+        },
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Trong chiến sự năm 1968, bom đạn đã đánh sập phần vọng lầu làm hư hại nặng nề cửa chính Đông Ba.",
+          "matchTerms": [
+            "1968",
+            "hư hại"
+          ]
+        },
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Địa danh này phát xuất từ tên của pháo đài Đông Hoa có từ thời Gia Long. Đến đầu thời Thiệu Trị, vì triều đình kiêng dùng tên húy của mẹ nhà vua là bà Hồ Thị Hoa, cho nên đổi tên thành Đông Gia. Nhưng nhân dân quen gọi là Đông Ba.",
+          "matchTerms": [
+            "Đông Hoa",
+            "Đông Gia",
+            "Đông Ba"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa Đông Ba được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu xây năm 1824 thời Minh Mạng. Tên gọi bắt nguồn từ pháo đài Đông Hoa, sau đổi thành Đông Gia và dân gian gọi là Đông Ba. Nơi đây chứng kiến trận giao tranh năm 1885 và bị hư hại nặng trong chiến sự 1968.",
+    "en": "Dong Ba Gate was built in 1809 under King Gia Long, with the watchtower constructed in 1824 during the reign of King Minh Mang. The name originates from the Dong Hoa fortress, later changed to Dong Gia and commonly called Dong Ba by locals. The site witnessed the 1885 battle and was heavily damaged in the 1968 war.",
+    "fr": "La porte Dong Ba a été construite en 1809 sous le roi Gia Long, avec la tour de guet érigée en 1824 sous le règne du roi Minh Mang. Le nom provient de la forteresse Dong Hoa, ensuite changée en Dong Gia et communément appelée Dong Ba par les habitants. Le site a été le théâtre de la bataille de 1885 et a été lourdement endommagé pendant la guerre de 1968."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Xây dựng phần cửa vòm dưới thời vua Gia Long.",
+      "en": "Construction of the arched gate under King Gia Long.",
+      "fr": "Construction de la porte en arche sous le roi Gia Long.",
+      "claim": "cua-dong-ba-1"
+    },
+    {
+      "date": "1824",
+      "vi": "Xây dựng vọng lâu dưới thời vua Minh Mạng.",
+      "en": "Construction of the watchtower under King Minh Mang.",
+      "fr": "Construction de la tour de guet sous le roi Minh Mang.",
+      "claim": "cua-dong-ba-1"
+    },
+    {
+      "date": "1885",
+      "vi": "Diễn ra trận giao tranh ác liệt giữa quân Pháp và quân triều đình.",
+      "en": "Fierce fighting between French forces and the royal army.",
+      "fr": "Combats acharnés entre les forces françaises et l'armée royale.",
+      "claim": "cua-dong-ba-1"
+    },
+    {
+      "date": "1968",
+      "vi": "Bị hư hại nặng nề trong chiến sự, vọng lầu bị đánh sập.",
+      "en": "Heavily damaged during the war, the watchtower was destroyed.",
+      "fr": "Lourdement endommagé pendant la guerre, la tour de guet a été détruite.",
+      "claim": "cua-dong-ba-1"
+    }
+  ],
+  "background": {
+    "vi": "Cửa Đông Ba là một trong 13 cửa ra vào của Kinh thành Huế, thuộc vòng thành ngoài cùng. Tên gọi gắn liền với lịch sử hình thành và biến đổi của khu vực chợ Đông Ba và các quy định kiêng húy của triều Nguyễn.",
+    "en": "Dong Ba Gate is one of the 13 gates of the Hue Citadel, belonging to the outermost ring. The name is associated with the history of the Dong Ba market area and the naming taboos of the Nguyen Dynasty.",
+    "fr": "La porte Dong Ba est l'une des 13 portes de la Citadelle de Hue, appartenant à l'anneau extérieur. Le nom est associé à l'histoire de la zone du marché Dong Ba et aux tabous de nom de la dynastie Nguyen."
+  }
+}

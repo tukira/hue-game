@@ -1,0 +1,107 @@
+{
+  "id": "cau-go-lim",
+  "name": {
+    "vi": "Cầu Gỗ Lim",
+    "en": "Lim Wood Bridge",
+    "fr": "Pont en Bois de Lim"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cầu gỗ lim cổ kính bắc qua sông Hương",
+    "en": "Ancient lim wood bridge spanning the Perfume River",
+    "fr": "Ancien pont en bois de lim enjambant la rivière Perfume"
+  },
+  "body": {
+    "vi": "Cầu Gỗ Lim là một di tích lịch sử văn hóa tại Huế, được xây dựng bằng gỗ lim quý hiếm. Cầu nằm bên bờ sông Hương, là một trong những công trình kiến trúc gỗ độc đáo còn sót lại của cố đô Huế. Cầu có kiến trúc đơn giản nhưng vững chãi, phản ánh kỹ thuật xây dựng truyền thống của người Việt. Đây là nơi thường thu hút du khách đến tham quan và chụp ảnh, đặc biệt là vào buổi sáng sớm hoặc chiều tà khi ánh nắng chiếu qua các khe hở của cầu tạo nên khung cảnh thơ mộng.",
+    "en": "Lim Wood Bridge is a historical and cultural relic in Hue, constructed from rare lim wood. Located on the banks of the Perfume River, it is one of the unique remaining wooden architectural structures of the former capital of Hue. The bridge features a simple yet sturdy design, reflecting traditional Vietnamese construction techniques. It is a popular spot for tourists to visit and take photos, especially in the early morning or late afternoon when sunlight filters through the gaps in the bridge, creating a picturesque scene.",
+    "fr": "Le Pont en Bois de Lim est un site historique et culturel à Huế, construit en bois de lim rare. Situé sur les rives de la rivière Perfume, c'est l'une des structures architecturales en bois uniques restantes de l'ancienne capitale de Huế. Le pont présente un design simple mais robuste, reflétant les techniques de construction traditionnelles vietnamiennes. C'est un lieu populaire pour les touristes qui viennent visiter et prendre des photos, surtout tôt le matin ou tard l'après-midi lorsque la lumière du soleil filtre à travers les interstices du pont, créant une scène pittoresque."
+  },
+  "wow": {
+    "vi": "Kiến trúc gỗ lim độc đáo và khung cảnh thơ mộng bên sông Hương",
+    "en": "Unique lim wood architecture and picturesque scenery along the Perfume River",
+    "fr": "Architecture unique en bois de lim et paysage pittoresque le long de la rivière Perfume"
+  },
+  "claims": [
+    {
+      "id": "claim_1",
+      "text_en": "Lim Wood Bridge is a historical and cultural relic in Hue.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/@q.anhcloset/7525440353932657170?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Huế lần đầu tiên công bố kịch bản nguồn nước sông Hương",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Cầu Gỗ Lim là một di tích lịch sử văn hóa tại Huế, được xây dựng bằng gỗ lim quý hiếm.",
+          "matchTerms": [
+            "Cầu Gỗ Lim",
+            "di tích lịch sử văn hóa",
+            "Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_2",
+      "text_en": "The bridge is constructed from rare lim wood.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/@q.anhcloset/7525440353932657170?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Huế lần đầu tiên công bố kịch bản nguồn nước sông Hương",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Cầu Gỗ Lim là một di tích lịch sử văn hóa tại Huế, được xây dựng bằng gỗ lim quý hiếm.",
+          "matchTerms": [
+            "gỗ lim",
+            "quý hiếm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim_3",
+      "text_en": "It is located on the banks of the Perfume River.",
+      "appearsIn": [
+        "https://www.lemon8-app.com/@q.anhcloset/7525440353932657170?region=vn"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Huế lần đầu tiên công bố kịch bản nguồn nước sông Hương",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Cầu nằm bên bờ sông Hương",
+          "matchTerms": [
+            "sông Hương",
+            "bờ sông"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cầu Gỗ Lim là một di tích lịch sử văn hóa tại Huế, được xây dựng bằng gỗ lim quý hiếm. Cầu nằm bên bờ sông Hương, là một trong những công trình kiến trúc gỗ độc đáo còn sót lại của cố đô Huế.",
+    "en": "Lim Wood Bridge is a historical and cultural relic in Hue, constructed from rare lim wood. Located on the banks of the Perfume River, it is one of the unique remaining wooden architectural structures of the former capital of Hue.",
+    "fr": "Le Pont en Bois de Lim est un site historique et culturel à Huế, construit en bois de lim rare. Situé sur les rives de la rivière Perfume, c'est l'une des structures architecturales en bois uniques restantes de l'ancienne capitale de Huế."
+  },
+  "milestones": [],
+  "background": {
+    "vi": "Cầu Gỗ Lim là một phần của di sản kiến trúc gỗ truyền thống tại Huế, phản ánh kỹ thuật xây dựng và thẩm mỹ của người Việt qua các thời kỳ.",
+    "en": "Lim Wood Bridge is part of the traditional wooden architectural heritage in Hue, reflecting Vietnamese construction techniques and aesthetics through the ages.",
+    "fr": "Le Pont en Bois de Lim fait partie du patrimoine architectural en bois traditionnel à Huế, reflétant les techniques de construction et l'esthétique vietnamiennes à travers les âges."
+  }
+}

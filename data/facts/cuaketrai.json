@@ -1,0 +1,125 @@
+{
+  "id": "cua-ke-trai",
+  "name": {
+    "vi": "Cửa Kẻ Trài",
+    "en": "Ke Trai Gate",
+    "fr": "Porte Ke Trai"
+  },
+  "coords": {
+    "lat": 16.4765,
+    "lon": 107.5885,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa Đông Bắc của Kinh thành Huế",
+    "en": "The Northeast Gate of the Hue Citadel",
+    "fr": "La porte nord-est de la Citadelle de Hué"
+  },
+  "body": {
+    "vi": "Cửa Kẻ Trài, còn gọi là cửa Đông Bắc, nằm ở góc Đông Bắc của Kinh thành Huế, bên bờ Tây của sông Đông Ba. Phần vòm cửa được xây dựng vào năm 1809 dưới thời Gia Long, vọng lâu được xây dựng vào năm 1824 dưới thời Minh Mạng. Tên gọi dân gian xuất phát từ xóm Kẻ Trài phía trước cửa thành, nơi các thương nhân Bắc kỳ làm lều quán buôn bán. Hiện cửa này dẫn vào khu quân đội.",
+    "en": "Ke Trai Gate, also known as the Northeast Gate, is located at the northeast corner of the Hue Citadel, on the west bank of the Dong Ba River. The gate arch was built in 1809 under King Gia Long, and the watchtower was constructed in 1824 under King Minh Mang. The folk name originates from the Ke Trai village in front of the gate, where Northern merchants set up stalls for trade. Currently, this gate leads into a military area.",
+    "fr": "La porte Ke Trai, également appelée porte nord-est, est située au coin nord-est de la Citadelle de Hué, sur la rive ouest de la rivière Dong Ba. L'arche de la porte a été construite en 1809 sous le roi Gia Long, et la tour de guet a été érigée en 1824 sous le roi Minh Mang. Le nom populaire provient du village de Ke Trai situé devant la porte, où les marchands du Nord installaient des étals pour le commerce. Actuellement, cette porte mène vers une zone militaire."
+  },
+  "wow": {
+    "vi": "Cửa Kẻ Trài là một trong những cửa thành ít người biết đến, mang đậm dấu ấn lịch sử thương mại và phòng thủ của Kinh thành Huế.",
+    "en": "Ke Trai Gate is one of the lesser-known citadel gates, bearing the historical marks of commerce and defense of the Hue Citadel.",
+    "fr": "La porte Ke Trai est l'une des portes de la citadelle les moins connues, portant les marques historiques du commerce et de la défense de la Citadelle de Hué."
+  },
+  "claims": [
+    {
+      "id": "cua-ke-trai-1",
+      "text_en": "Ke Trai Gate is the Northeast Gate of the Hue Citadel.",
+      "appearsIn": [
+        "https://laodong.vn/xa-hoi/kinh-thanh-hue-va-canh-cua-dong-kin-hon-100-nam-1712099.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Kinh thành Huế và cánh cửa đóng kín hơn 100 năm",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Đông Bắc Môn có tên gọi dân gian là cửa Kẻ Trài, nằm ở góc Đông Bắc của Kinh Thành, bên bờ Tây của sông Đông Ba.",
+          "matchTerms": [
+            "Cửa Kẻ Trài",
+            "Đông Bắc Môn",
+            "Kinh Thành"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-ke-trai-2",
+      "text_en": "The gate arch was built in 1809 under King Gia Long, and the watchtower was built in 1824 under King Minh Mang.",
+      "appearsIn": [
+        "https://laodong.vn/xa-hoi/kinh-thanh-hue-va-canh-cua-dong-kin-hon-100-nam-1712099.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Kinh thành Huế và cánh cửa đóng kín hơn 100 năm",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phần vòm cửa được xây dựng vào năm 1809, dưới thời Gia Long, vọng lầu được xây dựng vào năm 1824, dưới thời vua Minh Mạng.",
+          "matchTerms": [
+            "1809",
+            "Gia Long",
+            "1824",
+            "Minh Mạng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-ke-trai-3",
+      "text_en": "The name Ke Trai comes from a village in front of the gate where Northern merchants set up stalls.",
+      "appearsIn": [
+        "https://laodong.vn/xa-hoi/kinh-thanh-hue-va-canh-cua-dong-kin-hon-100-nam-1712099.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Kinh thành Huế và cánh cửa đóng kín hơn 100 năm",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Ngày xưa, Kẻ Trài là tên một xóm ở phía trước cửa thành, nơi đây có chợ Mới, có Hàng Bè, có phố Đông Hội, thương nhân Bắc kỳ đưa hàng hóa vào buôn bán, họ làm lều quán lúp xúp, thành những dãy nhà trài hai bên bờ sông, dân bản địa thường gọi là Kẻ Trài, từ đó cửa Đông Bắc cũng có tên là Kẻ Trài.",
+          "matchTerms": [
+            "Kẻ Trài",
+            "thương nhân Bắc kỳ",
+            "lều quán"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa Kẻ Trài được xây dựng vào năm 1809 dưới thời Gia Long, vọng lâu xây năm 1824 dưới thời Minh Mạng. Tên gọi xuất phát từ xóm Kẻ Trài nơi thương nhân Bắc kỳ buôn bán. Hiện cửa dẫn vào khu quân đội.",
+    "en": "Ke Trai Gate was built in 1809 under King Gia Long, with the watchtower constructed in 1824 under King Minh Mang. The name originates from the Ke Trai village where Northern merchants traded. Currently, the gate leads into a military area.",
+    "fr": "La porte Ke Trai a été construite en 1809 sous le roi Gia Long, avec la tour de guet érigée en 1824 sous le roi Minh Mang. Le nom provient du village de Ke Trai où les marchands du Nord commerçaient. Actuellement, la porte mène vers une zone militaire."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Xây dựng phần vòm cửa dưới thời Gia Long",
+      "en": "Construction of the gate arch under King Gia Long",
+      "fr": "Construction de l'arche de la porte sous le roi Gia Long",
+      "claim": "cua-ke-trai-2"
+    },
+    {
+      "date": "1824",
+      "vi": "Xây dựng vọng lâu dưới thời Minh Mạng",
+      "en": "Construction of the watchtower under King Minh Mang",
+      "fr": "Construction de la tour de guet sous le roi Minh Mang",
+      "claim": "cua-ke-trai-2"
+    }
+  ],
+  "background": {
+    "vi": "Cửa Kẻ Trài là một trong 13 cửa ra vào của Kinh thành Huế, thuộc vòng thành ngoài cùng. Nó nằm ở góc Đông Bắc, bên bờ Tây sông Đông Ba. Tên gọi dân gian phản ánh hoạt động thương mại sôi động của khu vực này trong quá khứ, nơi các thương nhân từ Bắc kỳ đến buôn bán. Hiện nay, cửa này ít được biết đến và dẫn vào khu vực quân đội.",
+    "en": "Ke Trai Gate is one of the 13 entrances to the Hue Citadel, part of the outermost wall. It is located at the northeast corner, on the west bank of the Dong Ba River. The folk name reflects the vibrant commercial activity of this area in the past, where merchants from the North came to trade. Today, this gate is less known and leads into a military area.",
+    "fr": "La porte Ke Trai est l'une des 13 entrées de la Citadelle de Hué, faisant partie du mur le plus extérieur. Elle est située au coin nord-est, sur la rive ouest de la rivière Dong Ba. Le nom populaire reflète l'activité commerciale animée de cette zone dans le passé, où les marchands du Nord venaient commercer. Aujourd'hui, cette porte est moins connue et mène vers une zone militaire."
+  }
+}

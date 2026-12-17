@@ -1,0 +1,101 @@
+{
+  "id": "bao-tang-ho-chi-minh",
+  "name": {
+    "vi": "Bảo tàng Hồ Chí Minh",
+    "en": "Ho Chi Minh Museum",
+    "fr": "Musée Ho Chi Minh"
+  },
+  "coords": {
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Di tích lịch sử và bảo tàng trưng bày về cuộc đời và sự nghiệp của Chủ tịch Hồ Chí Minh",
+    "en": "Historical site and museum exhibiting the life and career of President Ho Chi Minh",
+    "fr": "Site historique et musée exposant la vie et la carrière du Président Ho Chi Minh"
+  },
+  "body": {
+    "vi": "Bảo tàng Hồ Chí Minh tại Huế là nơi lưu giữ và trưng bày các hiện vật, tài liệu liên quan đến cuộc đời, sự nghiệp cách mạng của Chủ tịch Hồ Chí Minh, đặc biệt là những giai đoạn Người hoạt động tại Huế và vùng đất Thừa Thiên Huế. Đây là điểm đến quan trọng cho du khách muốn tìm hiểu sâu hơn về lịch sử và di sản văn hóa của Việt Nam.",
+    "en": "The Ho Chi Minh Museum in Hue is a place that preserves and exhibits artifacts and documents related to the life and revolutionary career of President Ho Chi Minh, especially the periods when he was active in Hue and the Thua Thien Hue region. This is an important destination for visitors who want to learn more about the history and cultural heritage of Vietnam.",
+    "fr": "Le Musée Ho Chi Minh à Hue est un lieu qui préserve et expose des artefacts et des documents liés à la vie et à la carrière révolutionnaire du Président Ho Chi Minh, en particulier les périodes où il a été actif à Hue et dans la région de Thua Thien Hue. C'est une destination importante pour les visiteurs qui souhaitent en savoir plus sur l'histoire et le patrimoine culturel du Vietnam."
+  },
+  "wow": {
+    "vi": "Kiến trúc độc đáo kết hợp giữa phong cách cổ điển và hiện đại, cùng hệ thống trưng bày hiện đại giúp du khách dễ dàng tiếp cận với lịch sử.",
+    "en": "Unique architecture combining classical and modern styles, along with a modern exhibition system that helps visitors easily access history.",
+    "fr": "Architecture unique combinant les styles classiques et modernes, ainsi qu'un système d'exposition moderne qui aide les visiteurs à accéder facilement à l'histoire."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "The museum exhibits artifacts related to Ho Chi Minh's revolutionary activities in Hue.",
+      "appearsIn": [
+        "body"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Di sản Huế - Bảo tàng Hồ Chí Minh",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Bảo tàng Hồ Chí Minh tại Huế là nơi lưu giữ và trưng bày các hiện vật, tài liệu liên quan đến cuộc đời, sự nghiệp cách mạng của Chủ tịch Hồ Chí Minh, đặc biệt là những giai đoạn Người hoạt động tại Huế và vùng đất Thừa Thiên Huế.",
+          "matchTerms": [
+            "Bảo tàng Hồ Chí Minh",
+            "trưng bày",
+            "hiện vật",
+            "cuộc đời",
+            "sự nghiệp cách mạng",
+            "Chủ tịch Hồ Chí Minh",
+            "Hoạt động tại Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The museum is an important destination for visitors interested in Vietnamese history and cultural heritage.",
+      "appearsIn": [
+        "body"
+      ],
+      "sources": [
+        {
+          "publisher": "Lemon8",
+          "title": "Di sản Huế - Bảo tàng Hồ Chí Minh",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Đây là điểm đến quan trọng cho du khách muốn tìm hiểu sâu hơn về lịch sử và di sản văn hóa của Việt Nam.",
+          "matchTerms": [
+            "điểm đến quan trọng",
+            "du khách",
+            "lịch sử",
+            "di sản văn hóa",
+            "Việt Nam"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Trích xuất từ Lemon8",
+    "en": "Extracted from Lemon8",
+    "fr": "Extrait de Lemon8"
+  },
+  "milestones": [
+    {
+      "date": "2026-12-06",
+      "vi": "Ngày truy cập dữ liệu",
+      "en": "Data access date",
+      "fr": "Date d'accès aux données",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Bảo tàng Hồ Chí Minh tại Huế là một phần của hệ thống bảo tàng Hồ Chí Minh trên toàn quốc, được xây dựng để tôn vinh và lưu giữ di sản của Chủ tịch Hồ Chí Minh.",
+    "en": "The Ho Chi Minh Museum in Hue is part of the national Ho Chi Minh Museum system, built to honor and preserve the legacy of President Ho Chi Minh.",
+    "fr": "Le Musée Ho Chi Minh à Hue fait partie du système national des musées Ho Chi Minh, construit pour honorer et préserver l'héritage du Président Ho Chi Minh."
+  }
+}

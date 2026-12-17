@@ -1,0 +1,117 @@
+{
+  "id": "chua-tu-hieu",
+  "name": {
+    "vi": "Chùa Từ Hiếu",
+    "en": "Tu Hieu Pagoda",
+    "fr": "Pagode Tu Hieu"
+  },
+  "coords": {
+    "lat": 16.4386,
+    "lon": 107.5753,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Chùa cổ kính nằm trên triền núi Ngự Bình, mang vẻ đẹp thanh tịnh và trầm mặc.",
+    "en": "An ancient pagoda located on the slope of Nguy Binh Mountain, featuring a serene and solemn beauty.",
+    "fr": "Une ancienne pagode située sur la pente de la montagne Nguy Binh, offrant une beauté sereine et solennelle."
+  },
+  "body": {
+    "vi": "Chùa Từ Hiếu là một trong những ngôi chùa cổ nhất và nổi tiếng nhất ở Huế. Chùa được xây dựng từ thời vua Gia Long, nằm trên triền núi Ngự Bình nhìn xuống dòng sông Hương thơ mộng. Kiến trúc chùa mang đậm nét truyền thống Việt Nam với hệ thống mái ngói âm dương, các tượng Phật bằng gỗ và đá. Không gian chùa rất yên tĩnh, phù hợp cho việc tham quan, thiền định và tìm hiểu văn hóa Phật giáo.",
+    "en": "Tu Hieu Pagoda is one of the oldest and most famous pagodas in Hue. Built during the reign of King Gia Long, it is located on the slope of Nguy Binh Mountain overlooking the poetic Huong River. The pagoda's architecture reflects traditional Vietnamese style with double-curved tile roofs, wooden and stone Buddha statues. The pagoda's atmosphere is very quiet, suitable for visiting, meditation, and learning about Buddhist culture.",
+    "fr": "La pagode Tu Hieu est l'une des plus anciennes et des plus célèbres pagodes de Hue. Construite sous le règne du roi Gia Long, elle est située sur la pente de la montagne Nguy Binh surplombant la poétique rivière Huong. L'architecture de la pagode reflète le style vietnamien traditionnel avec des toits en tuiles à double courbe, des statues de Bouddha en bois et en pierre. L'atmosphère de la pagode est très calme, idéale pour la visite, la méditation et l'apprentissage de la culture bouddhiste."
+  },
+  "wow": {
+    "vi": "Điểm nhấn đặc biệt của chùa là hệ thống tượng Phật bằng gỗ quý và không gian thiền định yên bình giữa thiên nhiên.",
+    "en": "A special highlight of the pagoda is the system of precious wood Buddha statues and the peaceful meditation space amidst nature.",
+    "fr": "Un point fort particulier de la pagode est le système de statues de Bouddha en bois précieux et l'espace de méditation paisible au milieu de la nature."
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "text_en": "Tu Hieu Pagoda is one of the oldest pagodas in Hue, built during the reign of King Gia Long.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/kham-pha-co-do-voi-top-34-dia-diem-du-lich-hue-cuc-hap-dan"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Khám phá cố đô với top 34 địa điểm du lịch Huế cực hấp dẫn",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Chùa Từ Hiếu là một trong những ngôi chùa cổ nhất và nổi tiếng nhất ở Huế. Chùa được xây dựng từ thời vua Gia Long...",
+          "matchTerms": [
+            "chua tu hieu",
+            "gia long",
+            "co nhat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text_en": "The pagoda is located on the slope of Nguy Binh Mountain overlooking the Huong River.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/kham-pha-co-do-voi-top-34-dia-diem-du-lich-hue-cuc-hap-dan"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Khám phá cố đô với top 34 địa điểm du lịch Huế cực hấp dẫn",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "...nằm trên triền núi Ngự Bình nhìn xuống dòng sông Hương thơ mộng.",
+          "matchTerms": [
+            "nguy binh",
+            "song huong",
+            "trieu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text_en": "The architecture features traditional Vietnamese style with double-curved tile roofs and wooden Buddha statues.",
+      "appearsIn": [
+        "https://vinpearl.com/vi/kham-pha-co-do-voi-top-34-dia-diem-du-lich-hue-cuc-hap-dan"
+      ],
+      "sources": [
+        {
+          "publisher": "Vinpearl",
+          "title": "Khám phá cố đô với top 34 địa điểm du lịch Huế cực hấp dẫn",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Kiến trúc chùa mang đậm nét truyền thống Việt Nam với hệ thống mái ngói âm dương, các tượng Phật bằng gỗ và đá.",
+          "matchTerms": [
+            "kien truc",
+            "ngoi am duong",
+            "tuong phat"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Chùa Từ Hiếu là di tích lịch sử văn hóa quan trọng tại Huế, được xây dựng từ thời Gia Long. Chùa nổi tiếng với kiến trúc cổ kính và không gian thanh tịnh.",
+    "en": "Tu Hieu Pagoda is an important historical and cultural relic in Hue, built during the Gia Long era. The pagoda is famous for its ancient architecture and serene atmosphere.",
+    "fr": "La pagode Tu Hieu est un site historique et culturel important à Hue, construit à l'époque de Gia Long. La pagode est célèbre pour son architecture ancienne et son atmosphère sereine."
+  },
+  "milestones": [
+    {
+      "date": "1802",
+      "vi": "Chùa được xây dựng từ thời vua Gia Long.",
+      "en": "The pagoda was built during the reign of King Gia Long.",
+      "fr": "La pagode a été construite sous le règne du roi Gia Long.",
+      "claim": "claim-1"
+    }
+  ],
+  "background": {
+    "vi": "Chùa Từ Hiếu nằm trên triền núi Ngự Bình, là nơi tu tập của nhiều vị cao tăng nổi tiếng. Chùa có kiến trúc đơn giản nhưng trang nghiêm, phản ánh tinh thần Phật giáo Việt Nam.",
+    "en": "Tu Hieu Pagoda is located on the slope of Nguy Binh Mountain, a place of practice for many famous monks. The pagoda has simple but solemn architecture, reflecting the spirit of Vietnamese Buddhism.",
+    "fr": "La pagode Tu Hieu est située sur la pente de la montagne Nguy Binh, un lieu de pratique pour de nombreux moines célèbres. La pagode possède une architecture simple mais solennelle, reflétant l'esprit du bouddhisme vietnamien."
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "id": "cua-kinh-thanh",
+  "name": {
+    "vi": "Cửa Kinh thành Huế",
+    "en": "Gates of the Hue Imperial City",
+    "fr": "Portes de la Cité Impériale de Hué"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "13 cửa ra vào của Kinh thành Huế, bao gồm 11 cửa đường bộ và 2 cửa đường thủy, là biểu tượng kiến trúc phòng thủ độc đáo kết hợp giữa truyền thống Việt Nam và phong cách Vauban.",
+    "en": "13 gates of the Hue Imperial City, including 11 land gates and 2 water gates, are unique defensive architectural symbols combining Vietnamese tradition and Vauban style.",
+    "fr": "13 portes de la Cité Impériale de Hué, dont 11 portes terrestres et 2 portes aquatiques, sont des symboles architecturaux défensifs uniques combinant la tradition vietnamienne et le style Vauban."
+  },
+  "body": {
+    "vi": "Kinh thành Huế được xây dựng từ đầu thế kỷ XIX (thời vua Gia Long và Minh Mạng), tọa lạc ở phía Bắc sông Hương, mặt quay về hướng Nam. Kinh thành có 3 vòng thành: Kinh thành (vòng ngoài), Hoàng thành (vòng giữa) và Tử Cấm thành (vòng trong). Vòng thành ngoài cùng (Kinh thành) có 13 cửa ra vào, gồm 11 cửa đường bộ và 2 cửa đường thủy. Các cửa đều có tên chữ Hán khắc ở mặt trước và sau, do Nhà Nguyễn đặt, nhưng dân gian thường gọi theo tên quen thuộc. 11 cửa đường bộ bao gồm: Cửa Ngăn (Thể Nhân Môn), Cửa Sập (Quảng Đức Môn), Cửa Nhà Đồ (Chánh Nam Môn), Cửa Thượng Tứ (Đông Nam Môn), Cửa Hậu (Chánh Bắc Môn), Cửa An Hòa (Tây Bắc Môn), Cửa Đông Ba (Chánh Đông Môn), Cửa Kẻ Trài (Đông Bắc Môn), Cửa Chánh Tây, Cửa Hữu (Tây Nam Môn) và Trấn Bình Môn. 2 cửa đường thủy là Đông Thành Thủy Quan và Tây Thành Thủy Quan. Kiến trúc các cửa kết hợp nguyên tắc truyền thống Việt Nam, triết lý phương Đông và ảnh hưởng kiến trúc quân sự phương Tây kiểu Vauban.",
+    "en": "The Hue Imperial City was built in the early 19th century (during the reigns of Emperor Gia Long and Minh Mang), located north of the Perfume River, facing south. The Imperial City has three concentric walls: the Imperial City (outer ring), the Royal City (middle ring), and the Forbidden Purple City (inner ring). The outermost wall (Imperial City) has 13 gates, including 11 land gates and 2 water gates. All gates have Chinese names inscribed on the front and back, designated by the Nguyen Dynasty, but folk names are commonly used. The 11 land gates include: Cua Ngan (The Nhan Gate), Cua Sap (Quang Duc Gate), Cua Nha Do (Chanh Nam Gate), Cua Thuong Tu (Dong Nam Gate), Cua Hau (Chanh Bac Gate), Cua An Hoa (Tay Bac Gate), Cua Dong Ba (Chanh Dong Gate), Cua Ke Trai (Dong Bac Gate), Chanh Tay Gate, Cua Huu (Tay Nam Gate), and Tran Binh Gate. The 2 water gates are Dong Thanh Thuy Quan and Tay Thanh Thuy Quan. The architecture of the gates combines traditional Vietnamese principles, Eastern philosophy, and Western military architectural influences in the Vauban style.",
+    "fr": "La Cité Impériale de Hué a été construite au début du XIXe siècle (sous les règnes des empereurs Gia Long et Minh Mang), située au nord de la rivière des Parfums, face au sud. La Cité Impériale possède trois murs concentriques : la Cité Impériale (bague extérieure), la Cité Royale (bague intermédiaire) et la Cité Interdite Pourpre (bague intérieure). Le mur le plus extérieur (Cité Impériale) possède 13 portes, dont 11 portes terrestres et 2 portes aquatiques. Toutes les portes portent des noms chinois gravés à l'avant et à l'arrière, désignés par la dynastie Nguyen, mais les noms populaires sont couramment utilisés. Les 11 portes terrestres incluent : Cua Ngan (Porte The Nhan), Cua Sap (Porte Quang Duc), Cua Nha Do (Porte Chanh Nam), Cua Thuong Tu (Porte Dong Nam), Cua Hau (Porte Chanh Bac), Cua An Hoa (Porte Tay Bac), Cua Dong Ba (Porte Chanh Dong), Cua Ke Trai (Porte Dong Bac), Porte Chanh Tay, Cua Huu (Porte Tay Nam) et Porte Tran Binh. Les 2 portes aquatiques sont Dong Thanh Thuy Quan et Tay Thanh Thuy Quan. L'architecture des portes combine les principes traditionnels vietnamiens, la philosophie orientale et les influences architecturales militaires occidentales de style Vauban."
+  },
+  "wow": {
+    "vi": "13 cửa ra vào",
+    "en": "13 gates",
+    "fr": "13 portes"
+  },
+  "claims": [
+    {
+      "id": "cua-kinh-thanh-1",
+      "text_en": "The Hue Imperial City has 13 gates, including 11 land gates and 2 water gates.",
+      "appearsIn": [
+        "https://laodong.vn/xa-hoi/kinh-thanh-hue-va-canh-cua-dong-kin-hon-100-nam-1712099.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Kinh thành Huế và cánh cửa đóng kín hơn 100 năm",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Kinh thành Huế với 13 cửa ra vào đều có tên chữ Hán khắc ở mặt trước và sau cửa... Kinh thành: vòng ngoài cùng gồm 13 cửa ra vào (11 cửa đường bộ và 2 cửa đường thủy).",
+          "matchTerms": [
+            "13 cửa ra vào",
+            "11 cửa đường bộ",
+            "2 cửa đường thủy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-kinh-thanh-2",
+      "text_en": "The gates combine traditional Vietnamese architectural principles, Eastern philosophy, and Western military architectural influences in the Vauban style.",
+      "appearsIn": [
+        "https://laodong.vn/xa-hoi/kinh-thanh-hue-va-canh-cua-dong-kin-hon-100-nam-1712099.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Kinh thành Huế và cánh cửa đóng kín hơn 100 năm",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Kinh thành Huế là sự kết hợp độc đáo giữa những nguyên tắc kiến trúc truyền thống Việt Nam, tư tưởng triết lý phương Đông với thuyết âm dương ngũ hành cùng những đặc điểm mang ảnh hưởng kiến trúc quân sự phương Tây kiểu Vauban.",
+          "matchTerms": [
+            "nguyên tắc kiến trúc truyền thống Việt Nam",
+            "triết lý phương Đông",
+            "kiến trúc quân sự phương Tây kiểu Vauban"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-kinh-thanh-3",
+      "text_en": "The 11 land gates include Cua Ngan, Cua Sap, Cua Nha Do, Cua Thuong Tu, Cua Hau, Cua An Hoa, Cua Dong Ba, Cua Ke Trai, Chanh Tay Gate, Cua Huu, and Tran Binh Gate.",
+      "appearsIn": [
+        "https://laodong.vn/xa-hoi/kinh-thanh-hue-va-canh-cua-dong-kin-hon-100-nam-1712099.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Kinh thành Huế và cánh cửa đóng kín hơn 100 năm",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "11 cửa đường bộ... 1. Cửa Ngăn... 2. Cửa Sập... 3. Cửa Nhà Đồ... 4. Cửa Thượng Tứ... 5. Cửa Hậu... 6. Cửa An Hòa... 7. Cửa Đông Ba... 8. Cửa Kẻ Trài... 9. Cửa Chánh Tây... 10. Cửa Hữu... 11. Trấn Bình Môn",
+          "matchTerms": [
+            "Cửa Ngăn",
+            "Cửa Sập",
+            "Cửa Nhà Đồ",
+            "Cửa Thượng Tứ",
+            "Cửa Hậu",
+            "Cửa An Hòa",
+            "Cửa Đông Ba",
+            "Cửa Kẻ Trài",
+            "Cửa Chánh Tây",
+            "Cửa Hữu",
+            "Trấn Bình Môn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-kinh-thanh-4",
+      "text_en": "The 2 water gates are Dong Thanh Thuy Quan and Tay Thanh Thuy Quan.",
+      "appearsIn": [
+        "https://laodong.vn/xa-hoi/kinh-thanh-hue-va-canh-cua-dong-kin-hon-100-nam-1712099.ldo"
+      ],
+      "sources": [
+        {
+          "publisher": "Laodong.vn",
+          "title": "Kinh thành Huế và cánh cửa đóng kín hơn 100 năm",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "12. Đông Thành Thủy Quan... 13. Tây Thành Thủy Quan",
+          "matchTerms": [
+            "Đông Thành Thủy Quan",
+            "Tây Thành Thủy Quan"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Kinh thành Huế được xây dựng từ đầu thế kỷ XIX (thời vua Gia Long và Minh Mạng).",
+    "en": "The Hue Imperial City was built in the early 19th century (during the reigns of Emperor Gia Long and Minh Mang).",
+    "fr": "La Cité Impériale de Hué a été construite au début du XIXe siècle (sous les règnes des empereurs Gia Long et Minh Mang)."
+  },
+  "milestones": [
+    {
+      "date": "1803",
+      "vi": "Vua Gia Long bắt đầu quá trình quy hoạch, thiết kế kinh thành Huế.",
+      "en": "Emperor Gia Long began the process of planning and designing the Hue Imperial City.",
+      "fr": "L'empereur Gia Long a commencé le processus de planification et de conception de la Cité Impériale de Hué.",
+      "claim": "cua-kinh-thanh-1"
+    },
+    {
+      "date": "1805",
+      "vi": "Công cuộc xây dựng toàn bộ kinh thành được triển khai.",
+      "en": "The construction of the entire Imperial City was launched.",
+      "fr": "La construction de toute la Cité Impériale a été lancée.",
+      "claim": "cua-kinh-thanh-1"
+    },
+    {
+      "date": "1809",
+      "vi": "Phần cửa vòm của nhiều cửa thành được xây dựng dưới thời vua Gia Long.",
+      "en": "The archway parts of many city gates were built during the reign of Emperor Gia Long.",
+      "fr": "Les parties en arc des nombreuses portes de la ville ont été construites sous le règne de l'empereur Gia Long.",
+      "claim": "cua-kinh-thanh-3"
+    },
+    {
+      "date": "1824",
+      "vi": "Vọng lầu của Cửa Đông Ba và Cửa Kẻ Trài được xây dựng dưới thời vua Minh Mạng.",
+      "en": "The watchtowers of Dong Ba Gate and Ke Trai Gate were built during the reign of Emperor Minh Mang.",
+      "fr": "Les tours de guet de la porte Dong Ba et de la porte Ke Trai ont été construites sous le règne de l'empereur Minh Mang.",
+      "claim": "cua-kinh-thanh-3"
+    },
+    {
+      "date": "1829",
+      "vi": "Vọng lầu của Cửa Ngăn, Cửa Sập, Cửa Nhà Đồ, Cửa Thượng Tứ, Cửa Chánh Tây và Cửa Hữu được xây dựng dưới thời vua Minh Mạng.",
+      "en": "The watchtowers of Ngan Gate, Sap Gate, Nha Do Gate, Thuong Tu Gate, Chanh Tay Gate, and Huu Gate were built during the reign of Emperor Minh Mang.",
+      "fr": "Les tours de guet des portes Ngan, Sap, Nha Do, Thuong Tu, Chanh Tay et Huu ont été construites sous le règne de l'empereur Minh Mang.",
+      "claim": "cua-kinh-thanh-3"
+    },
+    {
+      "date": "1831",
+      "vi": "Vọng lầu của Cửa Hậu và Cửa An Hòa được xây dựng dưới thời vua Minh Mạng.",
+      "en": "The watchtowers of Hau Gate and An Hoa Gate were built during the reign of Emperor Minh Mang.",
+      "fr": "Les tours de guet des portes Hau et An Hoa ont été construites sous le règne de l'empereur Minh Mang.",
+      "claim": "cua-kinh-thanh-3"
+    },
+    {
+      "date": "1953",
+      "vi": "Cửa Sập (Quảng Đức) và Cửa Nhà Đồ bị sập phần vòm và vọng lâu do trận lụt.",
+      "en": "Sap Gate (Quang Duc) and Nha Do Gate had their archways and watchtowers collapsed due to a flood.",
+      "fr": "Les portes Sap (Quang Duc) et Nha Do ont vu leurs arcs et tours de guet s'effondrer en raison d'une inondation.",
+      "claim": "cua-kinh-thanh-3"
+    },
+    {
+      "date": "1968",
+      "vi": "Nhiều cửa thành bị phá hoại nặng nề trong chiến sự, bao gồm Cửa Đông Ba, Cửa Chánh Tây, Cửa Hữu và Cửa Sập.",
+      "en": "Many city gates were heavily damaged in the fighting, including Dong Ba Gate, Chanh Tay Gate, Huu Gate, and Sap Gate.",
+      "fr": "De nombreuses portes de la ville ont été lourdement endommagées lors des combats, notamment les portes Dong Ba, Chanh Tay, Huu et Sap.",
+      "claim": "cua-kinh-thanh-3"
+    },
+    {
+      "date": "1998",
+      "vi": "Cửa Sập (Quảng Đức) được phục chế lại.",
+      "en": "Sap Gate (Quang Duc) was restored.",
+      "fr": "La porte Sap (Quang Duc) a été restaurée.",
+      "claim": "cua-kinh-thanh-3"
+    },
+    {
+      "date": "2004",
+      "vi": "Cửa Hậu (Chánh Bắc) được khai thông trở lại sau 116 năm đóng kín.",
+      "en": "Hau Gate (Chanh Bac) was reopened after 116 years of being closed.",
+      "fr": "La porte Hau (Chanh Bac) a été rouverte après 116 ans de fermeture.",
+      "claim": "cua-kinh-thanh-3"
+    }
+  ],
+  "background": {
+    "vi": "Kinh thành Huế là sự kết hợp độc đáo giữa những nguyên tắc kiến trúc truyền thống Việt Nam, tư tưởng triết lý phương Đông với thuyết âm dương ngũ hành cùng những đặc điểm mang ảnh hưởng kiến trúc quân sự phương Tây kiểu Vauban. Kinh thành có 3 vòng thành: Kinh thành (vòng ngoài), Hoàng thành (vòng giữa) và Tử Cấm thành (vòng trong).",
+    "en": "The Hue Imperial City is a unique combination of traditional Vietnamese architectural principles, Eastern philosophical thoughts with the theory of Yin-Yang and Five Elements, along with characteristics influenced by Western military architecture in the Vauban style. The Imperial City has three concentric walls: the Imperial City (outer ring), the Royal City (middle ring), and the Forbidden Purple City (inner ring).",
+    "fr": "La Cité Impériale de Hué est une combinaison unique de principes architecturaux traditionnels vietnamiens, de pensées philosophiques orientales avec la théorie du Yin-Yang et des Cinq Éléments, ainsi que de caractéristiques influencées par l'architecture militaire occidentale de style Vauban. La Cité Impériale possède trois murs concentriques : la Cité Impériale (bague extérieure), la Cité Royale (bague intermédiaire) et la Cité Interdite Pourpre (bague intérieure)."
+  }
+}

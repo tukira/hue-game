@@ -1,0 +1,150 @@
+{
+  "id": "cua-an-hoa",
+  "name": {
+    "vi": "Cửa An Hòa",
+    "en": "An Hoa Gate",
+    "fr": "Porte An Hoa"
+  },
+  "coords": {
+    "lat": 16.4715,
+    "lon": 107.5765,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa Tây Bắc của Kinh thành Huế",
+    "en": "Northwest Gate of the Hue Citadel",
+    "fr": "Porte Nord-Ouest de la Citadelle de Hué"
+  },
+  "body": {
+    "vi": "Cửa An Hòa, còn gọi là cửa Tây Bắc, nằm ở góc Tây Bắc của Kinh thành Huế, nối từ đường Nguyễn Trãi ra thẳng đường Tăng Bạt Hổ. Phần vòm cửa được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu được xây dựng vào năm 1831, thời vua Minh Mạng. Người dân Huế gọi là cửa An Hòa vì trước mặt cửa thành này là làng An Hòa và chợ An Hòa.",
+    "en": "An Hoa Gate, also known as the Northwest Gate, is located at the northwest corner of the Hue Citadel, connecting Nguyen Trai Street directly to Tang Bat Ho Street. The gate's arch was built in 1809 during the reign of Emperor Gia Long, and the watchtower was constructed in 1831 during the reign of Emperor Minh Mang. The people of Hue call it An Hoa Gate because the An Hoa village and An Hoa market are located directly in front of this gate.",
+    "fr": "La porte An Hoa, également connue sous le nom de porte Nord-Ouest, est située dans le coin nord-ouest de la Citadelle de Hué, reliant la rue Nguyen Trai directement à la rue Tang Bat Ho. L'arche de la porte a été construite en 1809 sous le règne de l'empereur Gia Long, et la tour de guet a été construite en 1831 sous le règne de l'empereur Minh Mang. Les habitants de Hué l'appellent porte An Hoa parce que le village An Hoa et le marché An Hoa se trouvent directement devant cette porte."
+  },
+  "wow": {
+    "vi": "Cửa An Hòa là một trong 13 cửa ra vào của Kinh thành Huế, mang kiến trúc phòng thủ kiểu Vauban kết hợp với triết lý âm dương ngũ hành.",
+    "en": "An Hoa Gate is one of the 13 gates of the Hue Citadel, featuring Vauban-style defensive architecture combined with the philosophy of Yin-Yang and Five Elements.",
+    "fr": "La porte An Hoa est l'une des 13 portes de la Citadelle de Hué, présentant une architecture défensive de style Vauban combinée à la philosophie du Yin-Yang et des Cinq Éléments."
+  },
+  "claims": [
+    {
+      "id": "cua-an-hoa-1",
+      "text_en": "An Hoa Gate is also known as the Northwest Gate.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Cửa An Hòa còn gọi là cửa Tây Bắc- Đường Nguyễn Trãi vì mặt trước có làng An Hòa và chợ An Hòa. Cửa An Hoà có tên khác là Tây Bắc Môn, cửa nằm ở góc Tây Bắc của Kinh Thành, nối từ đường Nguyễn Trãi ra thẳng đường Tăng Bạt Hổ.",
+          "matchTerms": [
+            "Cửa An Hòa",
+            "cửa Tây Bắc",
+            "Tây Bắc Môn",
+            "góc Tây Bắc",
+            "đường Nguyễn Trãi",
+            "đường Tăng Bạt Hổ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-an-hoa-2",
+      "text_en": "The gate's arch was built in 1809 during the reign of Emperor Gia Long.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phần vòm cửa được xây dựng năm 1809, dưới thời vua Gia Long, vọng lâu được xây dựng vào năm 1831, thời Minh Mạng.",
+          "matchTerms": [
+            "Phần vòm cửa",
+            "xây dựng năm 1809",
+            "vua Gia Long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-an-hoa-3",
+      "text_en": "The watchtower was constructed in 1831 during the reign of Emperor Minh Mang.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phần vòm cửa được xây dựng năm 1809, dưới thời vua Gia Long, vọng lâu được xây dựng vào năm 1831, thời Minh Mạng.",
+          "matchTerms": [
+            "vọng lâu",
+            "xây dựng vào năm 1831",
+            "thời Minh Mạng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cua-an-hoa-4",
+      "text_en": "The gate is named An Hoa because the An Hoa village and market are located in front of it.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Người dân Huế gọi là cửa An Hòa vì trước mặt cửa thành này là làng An Hòa và chợ An Hòa.",
+          "matchTerms": [
+            "cửa An Hòa",
+            "làng An Hòa",
+            "chợ An Hòa",
+            "trước mặt cửa thành"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa An Hòa, còn gọi là cửa Tây Bắc, nằm ở góc Tây Bắc của Kinh thành Huế. Phần vòm cửa được xây dựng năm 1809 dưới thời vua Gia Long, vọng lâu được xây dựng vào năm 1831, thời vua Minh Mạng. Tên gọi An Hòa xuất phát từ làng và chợ An Hòa nằm trước mặt cửa thành.",
+    "en": "An Hoa Gate, also known as the Northwest Gate, is located at the northwest corner of the Hue Citadel. The gate's arch was built in 1809 during the reign of Emperor Gia Long, and the watchtower was constructed in 1831 during the reign of Emperor Minh Mang. The name An Hoa originates from the An Hoa village and market located in front of the gate.",
+    "fr": "La porte An Hoa, également connue sous le nom de porte Nord-Ouest, est située dans le coin nord-ouest de la Citadelle de Hué. L'arche de la porte a été construite en 1809 sous le règne de l'empereur Gia Long, et la tour de guet a été construite en 1831 sous le règne de l'empereur Minh Mang. Le nom An Hoa provient du village et du marché An Hoa situés devant la porte de la citadelle."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Phần vòm cửa được xây dựng dưới thời vua Gia Long.",
+      "en": "The gate's arch was built during the reign of Emperor Gia Long.",
+      "fr": "L'arche de la porte a été construite sous le règne de l'empereur Gia Long.",
+      "claim": "cua-an-hoa-2"
+    },
+    {
+      "date": "1831",
+      "vi": "Vọng lâu được xây dựng dưới thời vua Minh Mạng.",
+      "en": "The watchtower was constructed during the reign of Emperor Minh Mang.",
+      "fr": "La tour de guet a été construite sous le règne de l'empereur Minh Mang.",
+      "claim": "cua-an-hoa-3"
+    }
+  ],
+  "background": {
+    "vi": "Cửa An Hòa là một trong 11 cửa đường bộ của Kinh thành Huế, được xây dựng theo kiến trúc phòng thủ kiểu Vauban kết hợp với triết lý âm dương ngũ hành. Tên gọi dân gian An Hòa phản ánh mối liên hệ với cộng đồng địa phương.",
+    "en": "An Hoa Gate is one of the 11 land gates of the Hue Citadel, built in Vauban-style defensive architecture combined with the philosophy of Yin-Yang and Five Elements. The folk name An Hoa reflects the connection with the local community.",
+    "fr": "La porte An Hoa est l'une des 11 portes terrestres de la Citadelle de Hué, construite dans un style défensif Vauban combiné à la philosophie du Yin-Yang et des Cinq Éléments. Le nom populaire An Hoa reflète le lien avec la communauté locale."
+  }
+}

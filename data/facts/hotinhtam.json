@@ -1,0 +1,115 @@
+{
+  "id": "ho-tinh-tam",
+  "name": {
+    "vi": "Hồ Tịnh Tâm",
+    "en": "Tinh Tam Lake",
+    "fr": "Lac Tinh Tam"
+  },
+  "coords": {
+    "lat": 16.4685,
+    "lon": 107.5905,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Hồ nước trong khu vực Tử Cấm Thành, Huế",
+    "en": "Lake within the Forbidden Purple City area, Hue",
+    "fr": "Lac situé dans la zone de la Cité Interdite, Hue"
+  },
+  "body": {
+    "vi": "Hồ Tịnh Tâm là một hồ nước nằm trong khu vực Tử Cấm Thành, Hoàng thành Huế. Hồ có hình chữ nhật, được xây dựng thời nhà Nguyễn, phục vụ cho việc cung cấp nước và tạo cảnh quan cho khu vực cung điện. Hồ nằm gần các công trình kiến trúc quan trọng như Điện Thái Hòa và các khu vườn cung đình.",
+    "en": "Tinh Tam Lake is a lake located within the Forbidden Purple City area of the Hue Imperial Citadel. The lake is rectangular in shape, built during the Nguyen Dynasty, serving to supply water and create a landscape for the palace area. The lake is located near important architectural structures such as Thai Hoa Palace and the royal gardens.",
+    "fr": "Le lac Tinh Tam est un lac situé dans la zone de la Cité Interdite de la Citadelle Impériale de Hue. Le lac est de forme rectangulaire, construit pendant la dynastie Nguyen, servant à fournir de l'eau et à créer un paysage pour la zone du palais. Le lac est situé près de structures architecturales importantes telles que le palais Thai Hoa et les jardins royaux."
+  },
+  "wow": {
+    "vi": "Hồ Tịnh Tâm là một trong những hồ nước đẹp nhất trong Hoàng thành Huế, với cảnh quan thanh bình và kiến trúc hài hòa.",
+    "en": "Tinh Tam Lake is one of the most beautiful lakes in the Hue Imperial Citadel, with a peaceful landscape and harmonious architecture.",
+    "fr": "Le lac Tinh Tam est l'un des plus beaux lacs de la Citadelle Impériale de Hue, avec un paysage paisible et une architecture harmonieuse."
+  },
+  "claims": [
+    {
+      "id": "P625",
+      "text_en": "location",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Hồ Tịnh Tâm nằm trong khu vực Tử Cấm Thành, Hoàng thành Huế.",
+          "matchTerms": [
+            "Hồ Tịnh Tâm",
+            "Tử Cấm Thành",
+            "Hoàng thành Huế"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P571",
+      "text_en": "inception",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Hồ được xây dựng thời nhà Nguyễn.",
+          "matchTerms": [
+            "xây dựng",
+            "nhà Nguyễn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P186",
+      "text_en": "function",
+      "appearsIn": [
+        "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_m%E1%BA%ABu:Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Bản mẫu:Quần thể di tích Cố đô Huế",
+          "url": "https://",
+          "tier": 1,
+          "accessed": "2026-12-06",
+          "evidence": "Phục vụ cho việc cung cấp nước và tạo cảnh quan cho khu vực cung điện.",
+          "matchTerms": [
+            "cung cấp nước",
+            "tạo cảnh quan"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Hồ Tịnh Tâm được xây dựng thời nhà Nguyễn, nằm trong khu vực Tử Cấm Thành, phục vụ cung cấp nước và tạo cảnh quan.",
+    "en": "Tinh Tam Lake was built during the Nguyen Dynasty, located in the Forbidden Purple City area, serving to supply water and create a landscape.",
+    "fr": "Le lac Tinh Tam a été construit pendant la dynastie Nguyen, situé dans la zone de la Cité Interdite, servant à fournir de l'eau et à créer un paysage."
+  },
+  "milestones": [
+    {
+      "date": "1805",
+      "vi": "Bắt đầu xây dựng Hoàng thành Huế, bao gồm khu vực Tử Cấm Thành và Hồ Tịnh Tâm.",
+      "en": "Construction of the Hue Imperial Citadel began, including the Forbidden Purple City area and Tinh Tam Lake.",
+      "fr": "La construction de la Citadelle Impériale de Hue a commencé, y compris la zone de la Cité Interdite et le lac Tinh Tam.",
+      "claim": "P571"
+    }
+  ],
+  "background": {
+    "vi": "Hồ Tịnh Tâm là một phần của quần thể di tích Cố đô Huế, được UNESCO công nhận là Di sản Văn hóa Thế giới năm 1993.",
+    "en": "Tinh Tam Lake is part of the Hue Monuments Complex, recognized by UNESCO as a World Cultural Heritage site in 1993.",
+    "fr": "Le lac Tinh Tam fait partie du complexe des monuments de Hue, reconnu par l'UNESCO comme un site du patrimoine culturel mondial en 1993."
+  }
+}

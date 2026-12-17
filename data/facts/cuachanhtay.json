@@ -1,0 +1,86 @@
+{
+  "id": "cua-chanh-tay",
+  "name": {
+    "vi": "Cửa Chánh Tây",
+    "en": "Chanh Tay Gate",
+    "fr": "Porte Chanh Tay"
+  },
+  "coords": {
+    "lat": 16.470231,
+    "lon": 107.577251,
+    "coordsSource": "https://"
+  },
+  "tagline": {
+    "vi": "Cửa phía Tây của Kinh thành Huế",
+    "en": "West Gate of Hue Imperial City",
+    "fr": "Porte Ouest de la Cité Impériale de Hué"
+  },
+  "body": {
+    "vi": "Cửa Chánh Tây nằm ở phía Tây Kinh Thành, trên đường Thái Phiên, thành phố Huế. Phần cửa vòm được xây dựng vào năm 1809, dưới thời vua Gia Long, vọng lầu bên trên được xây dựng năm 1829, dưới thời vua Minh Mạng. Trong chiến sự năm 1968, nơi đây từng là cửa ngõ giao tranh ác liệt, cửa bị tàn phá hoàn toàn phần vọng lầu phía trên, sau đó bị cấm đi lại. Nay cửa đã được tu sửa.",
+    "en": "Chanh Tay Gate is located on the west side of the Imperial City, on Thai Phien Street, Hue City. The archway was built in 1809 under King Gia Long, and the watchtower above was built in 1829 under King Minh Mang. During the 1968 war, this place was a fierce battleground, the gate was completely destroyed the upper watchtower, and then closed to traffic. The gate has now been repaired.",
+    "fr": "La porte Chanh Tay est située sur le côté ouest de la Cité Impériale, sur la rue Thai Phien, ville de Hué. L'arche a été construite en 1809 sous le roi Gia Long, et la tour de guet au-dessus a été construite en 1829 sous le roi Minh Mang. Pendant la guerre de 1968, cet endroit a été un champ de bataille acharné, la porte a été complètement détruite la tour de guet supérieure, puis fermée à la circulation. La porte a maintenant été réparée."
+  },
+  "wow": {
+    "vi": "Cửa Chánh Tây là một trong 13 cửa ra vào của Kinh thành Huế, mang kiến trúc phòng thủ Vauban kết hợp với triết lý phương Đông.",
+    "en": "Chanh Tay Gate is one of the 13 gates of the Hue Imperial City, featuring Vauban defensive architecture combined with Eastern philosophy.",
+    "fr": "La porte Chanh Tay est l'une des 13 portes de la Cité Impériale de Hué, présentant une architecture défensive Vauban combinée à la philosophie orientale."
+  },
+  "claims": [
+    {
+      "id": "cua-chanh-tay-1",
+      "text_en": "Chanh Tay Gate is located on the west side of the Imperial City, on Thai Phien Street, Hue City.",
+      "appearsIn": [
+        "https://dulichhue.biz/13-cua-ra-vao-kinh-thanh-hue.html"
+      ],
+      "sources": [
+        {
+          "publisher": "dulichhue.biz",
+          "title": "13 cửa ra vào Kinh Thành Huế",
+          "url": "https://",
+          "tier": 3,
+          "accessed": "2026-12-06",
+          "evidence": "Cửa Chánh Tây nằm ở phía Tây Kinh Thành, trên đường Thái Phiên, thành phố Huế.",
+          "matchTerms": [
+            "Cửa Chánh Tây",
+            "đường Thái Phiên"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "history": {
+    "date": "2026-12-06",
+    "vi": "Cửa Chánh Tây nằm ở phía Tây Kinh Thành, trên đường Thái Phiên, thành phố Huế. Phần cửa vòm được xây dựng vào năm 1809, dưới thời vua Gia Long, vọng lầu bên trên được xây dựng năm 1829, dưới thời vua Minh Mạng. Trong chiến sự năm 1968, nơi đây từng là cửa ngõ giao tranh ác liệt, cửa bị tàn phá hoàn toàn phần vọng lầu phía trên, sau đó bị cấm đi lại. Nay cửa đã được tu sửa.",
+    "en": "Chanh Tay Gate is located on the west side of the Imperial City, on Thai Phien Street, Hue City. The archway was built in 1809 under King Gia Long, and the watchtower above was built in 1829 under King Minh Mang. During the 1968 war, this place was a fierce battleground, the gate was completely destroyed the upper watchtower, and then closed to traffic. The gate has now been repaired.",
+    "fr": "La porte Chanh Tay est située sur le côté ouest de la Cité Impériale, sur la rue Thai Phien, ville de Hué. L'arche a été construite en 1809 sous le roi Gia Long, et la tour de guet au-dessus a été construite en 1829 sous le roi Minh Mang. Pendant la guerre de 1968, cet endroit a été un champ de bataille acharné, la porte a été complètement détruite la tour de guet supérieure, puis fermée à la circulation. La porte a maintenant été réparée."
+  },
+  "milestones": [
+    {
+      "date": "1809",
+      "vi": "Phần cửa vòm được xây dựng dưới thời vua Gia Long.",
+      "en": "The archway was built under King Gia Long.",
+      "fr": "L'arche a été construite sous le roi Gia Long.",
+      "claim": "cua-chanh-tay-1"
+    },
+    {
+      "date": "1829",
+      "vi": "Vọng lầu bên trên được xây dựng dưới thời vua Minh Mạng.",
+      "en": "The watchtower above was built under King Minh Mang.",
+      "fr": "La tour de guet au-dessus a été construite sous le roi Minh Mang.",
+      "claim": "cua-chanh-tay-1"
+    },
+    {
+      "date": "1968",
+      "vi": "Trong chiến sự, cửa bị tàn phá hoàn toàn phần vọng lầu phía trên và bị cấm đi lại.",
+      "en": "During the war, the gate was completely destroyed the upper watchtower and closed to traffic.",
+      "fr": "Pendant la guerre, la porte a été complètement détruite la tour de guet supérieure et fermée à la circulation.",
+      "claim": "cua-chanh-tay-1"
+    }
+  ],
+  "background": {
+    "vi": "Cửa Chánh Tây là một trong 11 cửa đường bộ của Kinh thành Huế. Tên gọi chính thức do triều Nguyễn đặt. Cửa nằm trên trục đường Thái Phiên.",
+    "en": "Chanh Tay Gate is one of the 11 land gates of the Hue Imperial City. The official name was given by the Nguyen Dynasty. The gate is located on Thai Phien Street.",
+    "fr": "La porte Chanh Tay est l'une des 11 portes terrestres de la Cité Impériale de Hué. Le nom officiel a été donné par la dynastie Nguyen. La porte est située sur la rue Thai Phien."
+  }
+}
