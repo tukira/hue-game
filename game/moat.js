@@ -1,6 +1,6 @@
 import {roundBank} from './water.js'
 import layout from '../data/play-layout-hue-v0.json' with {type:'json'}
-import {city,local,world} from './citadel.js'
+import {city,palace,local,world} from './citadel.js'
 import {insideWater} from './placement.js'
 
 // Hộ Thành Hào follows the outer rampart. Both banks use the same local
@@ -28,10 +28,37 @@ function bank(outer){
  return roundBank(points.map(p=>world(...p)),.16,3)
 }
 export const outerBank=bank(true),innerBank=bank(false)
+// Ngoại Kim Thủy follows the palace wall inside Hộ Thành Hào.
+// Offset both banks at the side gates, the rear terrace and Ngọ Môn.
+function palaceBank(outer){
+ const side=palace.half+(outer?.65:.2)
+ const rear=palace.back-(outer?.62:.18)
+ const fore=outer?.35:.155
+ const apron=outer?1.09:.63
+ const bay=outer?1.46:1.19
+ const points=[]
+ for(const sign of [-1,1]){
+   const flank=[[0,rear-.16],[.83,rear-.16],[.83,rear],[side,rear],
+     [side,-5.7],[side+.23,-5.7],[side+.23,-4.55],[side,-4.55],
+     [side,-3.15],[side+.18,-3.15],[side+.18,-2.16],[side,-2.16],
+     [side,fore],[bay,fore],[bay,apron]]
+   if(sign===1)flank.reverse()
+   for(const [u,v] of flank)points.push([sign*u,v])
+ }
+ points.pop() // the two halves share the rear midpoint
+ return roundBank(points.map(p=>world(...p)),.085,4)
+}
+export const palaceOuter=palaceBank(true),palaceInner=palaceBank(false)
+export const moatRings=[[outerBank,innerBank],[palaceOuter,palaceInner]]
 const outer=[outerBank],inner=[innerBank]
+const palaceWater=[palaceOuter],palaceLand=[palaceInner]
 export function inMoat(x,z){
  const [u,v]=local(x,z)
- if(Math.abs(u)<half&&v>back&&v<front)return false
+ if(Math.abs(u)<half&&v>back&&v<front){
+   if(Math.abs(u)>palace.half+1||v<palace.back-.8||v>1.1)return false
+   if(Math.abs(u)<palace.half&&v>palace.back&&v<0)return false
+   return insideWater(palaceWater,x,z)&&!insideWater(palaceLand,x,z)
+ }
  if(Math.abs(u)>half+1.4||v<back-1.4||v>front+1.2)return false
  return insideWater(outer,x,z)&&!insideWater(inner,x,z)
 }
@@ -48,8 +75,17 @@ export const crossings=Object.entries(layout.sites)
    return {id,x,z,r,c,s,start,end,width}
  })
 
+// A wide central carriageway and two pedestrian decks share a stone landing.
+export const landing={center:world(0,.492),width:2.29,depth:.268,r:layout.sites.ngomon.rotation*Math.PI/180}
+export const palaceBridges=[-1,0,1].map(side=>{
+ const [x,z]=world(side*.81,0),r=landing.r
+ return {id:'ngoai-kim-thuy-'+side,x,z,r,c:Math.cos(r),s:Math.sin(r),
+   start:.61,end:1.11,width:side?.43:.67,footOnly:side!==0}
+})
+export const allBridges=[...crossings,...palaceBridges]
+
 export function crossingAt(x,z){
- return crossings.find(b=>{
+ return allBridges.find(b=>{
    const dx=x-b.x,dz=z-b.z,t=dx*b.s+dz*b.c
    return t>=b.start-.04&&t<=b.end&&Math.abs(dx*b.c-dz*b.s)<=b.width/2-.078
  })
@@ -57,7 +93,9 @@ export function crossingAt(x,z){
 export const blockedMoat=(x,z)=>inMoat(x,z)&&!crossingAt(x,z)
 
 export function buildBridges({add,box,disk}){
- for(const {x,z,c,s,r,start,end,width} of crossings){
+ const [a,b]=landing.center
+ add(box,0xe0bb83,a,.011,b,landing.width,.019,landing.depth,landing.r)
+ for(const {x,z,c,s,r,start,end,width} of allBridges){
    const part=(g,color,u,y,v,w,h,d)=>add(g,color,x+u*c+v*s,y,z-u*s+v*c,w,h,d,r)
    const mid=(end+start)/2,len=end-start
    part(box,0xd4ad76,0,.019,mid,width,.028,len)

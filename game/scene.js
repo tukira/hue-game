@@ -1,18 +1,22 @@
+import {truongTien} from './truong-tien.js'
 import {reserveAccess} from './access.js'
+import {grassMask} from './grass.js'
 import {inRiverPark} from './river-park.js'
 import {cannonRow} from './cannons.js'
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
-import {blossomShader,weather} from './seasons.js'
+import {weather} from './seasons.js'
 import {roadside} from './roadside.js'
 import {buildRoads,junctions} from './road-profiles.js'
 import {waterFeatures} from './water.js'
-import {outerBank,innerBank,inMoat,buildBridges} from './moat.js'
-import {buildCitadel,nearWall,forecourt} from './citadel.js'
-import {blossom,bamboo,lotus,canopy,hat,lanternPaper,patina,fibreShader} from './craft.js'
+import {moatRings,inMoat,buildBridges} from './moat.js'
+import {buildCitadel,nearWall,forecourt,world} from './citadel.js'
+import {createTrees} from './trees.js'
+import {bamboo,lotus,canopy,hat,lanternPaper,patina,fibreShader} from './craft.js'
 import sealURL from './seal.svg?url'
 import {metres,gateModel,openingWidth} from './city-gate.js'
 import {cityGate,flagTower,riverPavilion} from './ky-dai.js'
 import {gateParts,terraceHeight} from './ngo-mon.js'
+import {floorSampler,fitLegs} from './footing.js'
 import {createTerrain} from './terrain.js'
 import {createDuckBoat,createRide} from './transport.js'
 import {bridgeRails,roadRadius,roadSegments,placeLandmarks,clearRoads,nearRoad} from './placement.js'
@@ -28,7 +32,7 @@ const models=import.meta.glob('./models/*.glb',{query:'?url',import:'default',ea
 
 async function loadModels(status){
  const custom=new Map()
- const entries=Object.entries(models)
+ const entries=Object.entries(models).filter(([file])=>file!=='./models/cautruongtien.glb')
  if(!entries.length||new URLSearchParams(location.search).has('lite'))return custom
  const controller=new AbortController()
  let finished=0
@@ -78,7 +82,7 @@ export async function createScene(canvas,status){
  const box=new T.BoxGeometry(),beveled=new RoundedBoxGeometry(1,1,1,2,.054)
  const disk=new T.CylinderGeometry(.5,.5,1,16), cone=new T.CylinderGeometry(.01,.5,1,16)
  const roof=palaceRoof(), crown=new T.SphereGeometry(.5,16,10)
- const blooms=blossom()
+ const trees=createTrees(add)
  const grove=bamboo(),flower=lotus(),leaves=canopy()
  const turned=points=>new T.LatheGeometry(points.map(([r,y])=>new T.Vector2(r,y)),24)
  const lantern=turned([[0,-.5],[.32,-.5],[.423,-.4],[.484,-.23],[.5,0],[.484,.23],[.423,.4],[.32,.5],[0,.5]])
@@ -98,43 +102,64 @@ export async function createScene(canvas,status){
    if(!batches.has(g)) batches.set(g,[])
    batches.get(g).push(unfold.part(dummy.matrix.clone(),new T.Color(c)))
  }
- const ground=new T.Mesh(new T.PlaneGeometry(180,180).rotateX(-Math.PI/2),landscape(false,lighting.calendar.weights))
+ const features=waterFeatures(waters)
+ const ground=new T.Mesh(new T.PlaneGeometry(180,180).rotateX(-Math.PI/2),landscape(false,lighting.calendar.weights,grassMask(features)))
  ground.receiveShadow=true
  scene.add(ground)
  const river=landscape(true,lighting.calendar.weights)
  let seed=711
  const rand=()=> (seed=seed*16807%2147483647)/2147483647
  const contour=points=>points.map(([x,z])=>new T.Vector2(x,-z))
- const features=waterFeatures(waters)
- for(const {rings:[outline,...holes],banks} of features){
+ for(const {id,rings:[outline,...holes],banks} of features){
    const shape=new T.Shape(contour(outline))
    for(const island of holes)shape.holes.push(new T.Path(contour(island)))
    const water=new T.Mesh(new T.ShapeGeometry(shape).rotateX(-Math.PI/2),river)
    water.position.y=.008;water.receiveShadow=true;scene.add(water)
+   if(id==='Sông Hương')continue
    for(const [[a,b],[u,v]] of banks){
      const len=Math.hypot(u-a,v-b), r=Math.atan2(u-a,v-b)
      add(box,0xdec285,(u+a)/2,.01,(b+v)/2,.045,.006,len+.008,r)
    }
  }
- const moatShape=new T.Shape(contour(outerBank))
- moatShape.holes.push(new T.Path(contour(innerBank)))
- const moat=new T.Mesh(new T.ShapeGeometry(moatShape).rotateX(-Math.PI/2),river)
- moat.position.y=.008;moat.receiveShadow=true;scene.add(moat)
- for(const bank of [innerBank,outerBank]){
-   bank.forEach(([x,z],i)=>{
-     const [a,b]=bank[(i+1)%bank.length]
-     const len=Math.hypot(a-x,b-z),r=Math.atan2(a-x,b-z)
-     add(box,0x816143,(x+a)/2,.009,(z+b)/2,.058,.018,len+.012,r)
-     add(box,0xd7b676,(x+a)/2,.019,(z+b)/2,.042,.006,len+.009,r)
-   })
+ for(const [outerBank,innerBank] of moatRings){
+   const moatShape=new T.Shape(contour(outerBank))
+   moatShape.holes.push(new T.Path(contour(innerBank)))
+   const moat=new T.Mesh(new T.ShapeGeometry(moatShape).rotateX(-Math.PI/2),river)
+   moat.position.y=.008;moat.receiveShadow=true;scene.add(moat)
+   for(const bank of [innerBank,outerBank]){
+     bank.forEach(([x,z],i)=>{
+       const [a,b]=bank[(i+1)%bank.length]
+       const len=Math.hypot(a-x,b-z),r=Math.atan2(a-x,b-z)
+       add(box,0x816143,(x+a)/2,.009,(z+b)/2,.058,.018,len+.012,r)
+       add(box,0xd7b676,(x+a)/2,.019,(z+b)/2,.042,.006,len+.009,r)
+     })
+   }
  }
  const wet=(x,z)=>inMoat(x,z)||features.some(f=>f.contains(x,z))
+ // The distant river crossing can stream independently of the city gates.
+ let bridgeURL=!new URLSearchParams(location.search).has('lite')&&models['./models/cautruongtien.glb']
+ let updateBridge,rails,bridgeChanged=false
+ async function streamBridge(url){
+   try{
+     const {GLTFLoader}=await import('three/addons/loaders/GLTFLoader.js')
+     const {scene:model}=await new GLTFLoader().loadAsync(url)
+     updateBridge=truongTien(model,nodes,river,cutaway)
+     river.needsUpdate=true
+     scene.add(model)
+     rails.hidden=true
+     bridgeChanged=true
+   }catch(error){console.warn('Giữ cầu đơn giản',error)}
+ }
  const roads=roadSegments(edges,nodes)
  const links=junctions(edges)
- scene.add(buildRoads(roads,edges,links,profiles))
+ const paving=buildRoads(roads,edges,links,profiles)
+ scene.add(paving)
+ const floor=floorSampler(paving.geometry)
  buildBridges({add,box,disk})
  buildCitadel({begin:unfold.begin,add,box,disk})
  const heights={},occupied=[], anchors={}, gates={}
+ // Keep both side bridge approaches clear of random trees and lamps.
+ for(const side of [-1,1])occupied.push([...world(side*.81,.86),.68])
  // This GLB replaces the artwork on the existing through gate, not its plot.
  const ngoMon=custom.get('ngomon')
  custom.delete('ngomon')
@@ -165,10 +190,15 @@ export async function createScene(canvas,status){
  const layout=placeLandmarks(places,nodes,roads,wet,custom)
  for(const p of places){
    const [x,z]=nodes[p.arrival]
-   unfold.begin(x,z,3.8)
+   const approach=unfold.begin(x,z,3.8)
    if(p.kind==='bridge'&&!custom.has(p.id)){
      for(const beam of bridgeRails(p,nodes,edges,roads,wet))add(box,...beam)
      anchors[p.id]=[x,z]
+     if(bridgeURL&&p.id==='cautruongtien'){
+       rails=approach
+       const [a,b]=nodes['cau-truong-tien-nam']
+       anchors.bridgeHeading=Math.atan2(a-x,b-z)
+     }
      continue
    }
    if(!layout.has(p.id)){
@@ -178,6 +208,8 @@ export async function createScene(canvas,status){
    const {x:X,z:Z,r,size,radius}=layout.get(p.id)
    occupied.push([X,Z,radius])
    const building=unfold.begin(X,Z,3.8,p.kind==='gate')
+   // Store the plot centre and scaled facade axis for the exterior lights.
+   building.flood=new T.Vector4(X,Z,radius*Math.cos(r),-radius*Math.sin(r))
    building.passage=layout.get(p.id).passage
    if(building.gate)gates[p.id]=building
    anchors[p.id]=[X,Z]
@@ -213,6 +245,7 @@ export async function createScene(canvas,status){
      // Keep the rampart fixed as the foreground pole retracts behind the walker.
      const pole=unfold.begin(X,Z,3.8,true)
      gates[p.id]=pole
+     pole.flood=building.flood
      pole.mast=true
      pole.hingeHeight=mast.boundingBox.min.y*size
      heights[p.id]=mast.boundingBox.max.y*size
@@ -287,7 +320,7 @@ export async function createScene(canvas,status){
    for(const a of [-.255,.255])boat(crown,0xff394a,a,.172,.095,.059,.079,.059)
  }
  reserveAccess(footAccess,nodes,occupied)
- roadside({roads,edges,profiles,links,occupied,wet,begin:unfold.begin,add,box,disk,cone,crown,grove,flower,leaves,roof,blooms,pine})
+ roadside({roads,edges,profiles,links,occupied,wet,begin:unfold.begin,add,box,disk,cone,crown,grove,flower,leaves,roof,plant:trees.plant,pine})
  const houses=streets({edges,profiles,begin:unfold.begin,add,roads,wet,occupied,box,disk,roof,crown})
  for(let i=0;i<16000;i++){
    const x=rand()*68-36,z=rand()*64-24
@@ -319,16 +352,7 @@ export async function createScene(canvas,status){
    }else if(c<.55){
      add(grove,0xffffff,x,0,z,s,s*1.24,s,x*3.1)
    }else{
-     add(disk,0x775135,x,.26*s,z,.045,s*.52,.045)
-     const pink=Math.sin(47*x+13*z)>0
-     const light=c>.76?0x8c9859:c>.65?0x47715a:0x326052
-     add(leaves,light,x,.66*s,z,s,s,s,c*6)
-     add(leaves,light,x+.25*s,.47*s,z,.55*s,.62*s,.55*s,c*3)
-     if(c>.66)for(let j=0;j<9;j++){
-       const a=j*2.4
-       const radius=s*(j%2?.21:.386)
-       add(blooms,pink?0xff83ac:0xffce21,x+Math.sin(a)*radius,s*(j%2?1.067:.802),z+Math.cos(a)*radius,s*.18,s*.18,s*.18,a,j%2?.83:1.04)
-     }
+     trees.plant(x,z,s,x*3.1+z,Math.floor(c*100)%4)
    }
  }
  // Soften only geometry between the camera and the walker, in view-space units.
@@ -355,7 +379,7 @@ export async function createScene(canvas,status){
  for(const [g,list] of batches){
    const mesh=new T.InstancedMesh(g,new T.MeshLambertMaterial({vertexColors:g.hasAttribute('color'),side:g.hasAttribute('color')?T.DoubleSide:T.FrontSide}),list.length)
    unfold.register(mesh,list)
-   if(g===blooms||g===leaves||g===grove)seasonMeshes.set(g,mesh)
+   seasonMeshes.set(g,mesh)
    lighting.register(mesh)
    if(g===seal){
      mesh.material.map=inlay
@@ -364,11 +388,10 @@ export async function createScene(canvas,status){
    if(g.userData.light==='lamp')mesh.material.map=paper
    mesh.material.onBeforeCompile=shader=>{
      cutaway(shader)
-     if(g===blooms)blossomShader(shader,calendar.weights)
-     fibreShader(shader,g,lighting.night)
+     fibreShader(shader,g,lighting.night,!!g.attributes.flood)
    }
-   mesh.material.customProgramCacheKey=()=>g===blooms?'blossom':g.userData.palace?'palace':g.userData.edging?'edging':g.userData.light||'fibre'
-   mesh.receiveShadow=true;mesh.castShadow=g!==disk&&g!==blooms
+   mesh.material.customProgramCacheKey=()=>(g.attributes.flood?'lit-':'')+(g.userData.palace?'palace':g.userData.edging?'edging':g.userData.light||'fibre')
+   mesh.receiveShadow=true;mesh.castShadow=g!==disk&&!g.userData.bloom
    scene.add(mesh)
  }
  const player=new T.Group(),walker=new T.Group()
@@ -411,7 +434,7 @@ export async function createScene(canvas,status){
  walker.scale.set(.29,.344,.29)
  const view=createCamera(renderer,anchors)
  player.rotation.y=view.yaw
- let lastX,lastZ,stride=0
+ let lastX,lastZ,legTime=0,lastPose,lastLegYaw
  const reduced=matchMedia('(prefers-reduced-motion: reduce)')
  scene.add(player)
  const trail=new T.Mesh(new T.BufferGeometry(),new T.MeshBasicMaterial({color:0xb32d1d}))
@@ -431,25 +454,34 @@ export async function createScene(canvas,status){
  }
  const drift=weather(scene,calendar,reduced)
  let lastDraw=''
- function draw([x,z],moving,following,dt,manual,focus,transport){
+ function draw([x,z],moving,following,dt,manual,focus,transport,stride){
    const lightChanged=lighting.update(dt)
-   const changed=view.update([x,z],following,dt,manual,focus,transport===3,anchors.kydai)
-   const opening=unfold.update(x,z,dt,view.diorama?view.viewYaw:undefined)
+   const changed=view.update([x,z],following,dt,manual,focus,transport===3,anchors.kydai,stride)
+   if(bridgeURL&&rails){
+     const u=rails.x-x,v=rails.z-z
+     const ahead=u*Math.sin(view.viewYaw)+v*Math.cos(view.viewYaw)
+     if(Math.hypot(u,v)<(ahead>0?10:8)){
+       streamBridge(bridgeURL)
+       bridgeURL=null
+     }
+   }
+   const opening=unfold.update(x,z,dt,view.diorama?view.viewYaw:undefined,view.camera,changed||bridgeChanged)
+   bridgeChanged=false
    const state=[x,z,moving,transport].join()
-   const {x:spring,y:summer,z:autumn,w:winter}=calendar.weights.value
+   const {x:spring,z:autumn,w:winter}=calendar.weights.value
    if(lightChanged){
      // Tint only foliage, leaving lanterns, roofs and stonework untouched.
      seasonMeshes.get(leaves).material.color.setRGB(1+.26*spring+2.25*autumn-.27*winter,1+.12*spring-.34*autumn-.28*winter,1-.34*autumn+.16*winter)
      seasonMeshes.get(grove).material.color.setRGB(1+.33*autumn-.19*winter,1-.16*autumn-.24*winter,1+.14*winter)
-     seasonMeshes.get(blooms).visible=spring+summer>.01
+     trees.update(seasonMeshes,calendar.weights.value)
    }
    const drifting=drift(x,z,lighting.night.value,moving||changed||lightChanged)
-   if(!drifting&&!lightChanged&&!opening&&!changed&&!moving&&lastDraw===state)return
+   const glowing=updateBridge?.(dt,lighting.night.value,x,z)
+   if(!glowing&&!drifting&&!lightChanged&&!opening&&!changed&&!moving&&lastDraw===state)return
    lastDraw=state
    const {x:a,y:b}=view.center
    const dx=x-(lastX??x),dz=z-(lastZ??z)
    lastX=x;lastZ=z
-   if(dx||dz)stride+=Math.hypot(dx,dz)*30
    if(manual||view.diorama)player.rotation.y=view.yaw
    else if(dx||dz){
      const turn=Math.atan2(dx,dz)-player.rotation.y
@@ -461,12 +493,17 @@ export async function createScene(canvas,status){
      const travel=manual?dx*Math.sin(view.yaw)+dz*Math.cos(view.yaw):Math.hypot(dx,dz)
      rides[transport].roll(reduced.matches?0:travel/rides[transport].group.scale.x,!!(dx||dz)&&!reduced.matches)
    }
-   const step=!transport&&moving&&!reduced.matches?Math.sin(stride):0
-   limbs.forEach((leg,i)=>{
-     leg.rotation.x=(i?1:-1)*step*.56
-     leg.position.z=(i?-1:1)*step*.038
-   })
-   player.position.set(x,transport===3?.008:.029+.005*Math.abs(step),z)
+   const phase=reduced.matches?0:stride
+   const height=transport?(transport===3?.008:.029):floor(x,z)+.003*Math.abs(Math.sin(phase))
+   player.position.set(x,height,z)
+   legTime+=dt
+   const pose=transport||view.eyes?'hidden':moving?'walk':'rest'
+   if(pose!=='hidden'&&(pose!==lastPose||(moving||lastLegYaw!==player.rotation.y)&&legTime>=(view.diorama?1/24:1/60))){
+     fitLegs(limbs,walker,floor,x,z,height,player.rotation.y,phase)
+     lastLegYaw=player.rotation.y
+     legTime=0
+   }
+   lastPose=pose
    player.visible=!view.eyes
    // Fog is measured from the lens, so keep the same clear area around the player.
    const depth=view.diorama?view.camera.position.distanceTo(player.position)-.5:0
@@ -479,5 +516,5 @@ export async function createScene(canvas,status){
    renderer.render(scene,view.camera)
    return changed
  }
- return {terrain:createTerrain(layout,houses,wet),groundPoint:view.groundPoint,heights,anchors,gates,houses,draw,get diorama(){return view.diorama},steer:view.steer,get yaw(){return view.yaw},screen:view.screen,route,zoom:view.zoom,pan:view.pan,cycle:view.cycle,reset:view.reset}
+ return {configure:view.configure,terrain:createTerrain(layout,houses,wet),groundPoint:view.groundPoint,heights,anchors,gates,houses,draw,get diorama(){return view.diorama},steer:view.steer,get yaw(){return view.yaw},screen:view.screen,route,zoom:view.zoom,pan:view.pan,cycle:view.cycle,reset:view.reset}
 }

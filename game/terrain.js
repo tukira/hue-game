@@ -7,12 +7,15 @@ import {roadRadius,gateOpening,insideWater} from './placement.js'
 // Keep the walkable area inside the planted part of the world.
 export function createTerrain(layout,houses,wet){
  const cells=new Map()
+ const body=.025 // Horizontal cross section of the walker cylinder.
  function obstacle(x,z,w,d,r,opening=0,outline=null){
-   const c=Math.cos(r),s=Math.sin(r),radius=Math.hypot(w,d)+.04
+   const c=Math.cos(r),s=Math.sin(r),radius=Math.hypot(w,d)+body
    const test=(a,b)=>{
      if(outline)return insideWater(outline,a,b)
      const u=Math.abs((a-x)*c-(b-z)*s),v=Math.abs((a-x)*s+(b-z)*c)
-     return u<w+.025&&v<d+.025&&(!opening||u>opening-.025)
+     // Distance to the nearest solid pier, with round clearance at corners.
+     const du=Math.max(0,u-w,opening-u),dv=Math.max(0,v-d)
+     return du*du+dv*dv<body*body
    }
    for(let i=Math.floor(x-radius);i<=x+radius;i++)for(let j=Math.floor(z-radius);j<=z+radius;j++){
      const key=i*256+j

@@ -42,20 +42,6 @@ export function seasons(){
  return {advance,weights,get elapsed(){return elapsed}}
 }
 
-// The two spring cultivars share a five-petal mesh. In summer the petals
-// spread into red clusters. The entire batch rests during the cold months.
-export function blossomShader(shader,weights){
- shader.uniforms.seasons=weights
- shader.vertexShader='uniform vec4 seasons;\n'+shader.vertexShader.replace('#include <begin_vertex>',`
-   #include <begin_vertex>
-   transformed *= seasons.x + 1.24*seasons.y;
- `).replace('#include <color_vertex>',`
-   #include <color_vertex>
-   vec3 summer=mix(vec3(.94,.035,.012),vec3(1.,.15,.016),instanceColor.g);
-   vColor.rgb=mix(instanceColor,summer,seasons.y/max(.001,seasons.x+seasons.y))*color.rgb;
- `)
-}
-
 // Keep a small, world-anchored patch of drifting petals, leaves or drizzle near the player.
 export function weather(scene,calendar,reduce){
  const petal=new T.CircleGeometry(1,6)

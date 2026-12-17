@@ -3,7 +3,7 @@ import * as T from 'three'
 
 export const modes=[
  {name:'Đi bộ',speed:1},
- {name:'Xích lô',speed:2},
+ {name:'Xích lô',speed:1.75},
  {name:'Xe ôm',speed:3}
 ]
 
@@ -12,7 +12,7 @@ export function transportControls(panel,dialog,initial,onChange){
    const button=document.createElement('button')
    button.textContent=name
    const rate=document.createElement('span')
-   rate.textContent=speed+'×'
+   rate.textContent=String(speed).replace('.',',')+'×'
    button.append(rate)
    button.title=name+' · '+speed+'× (phím '+(i+1)+')'
    button.setAttribute('aria-keyshortcuts',String(i+1))
@@ -35,13 +35,15 @@ export function transportControls(panel,dialog,initial,onChange){
  hint.setAttribute('role','status')
  panel.append(hint)
  let previous
- function updateTransport(surface){
+ function updateTransport(surface,running=false){
+   const label=running?'1,25×':'1×'
+   if(buttons[0].lastChild.textContent!==label)buttons[0].lastChild.textContent=label
    if(surface===previous)return
    previous=surface
    for(const button of buttons.slice(1))button.disabled=surface!=='road'
    const afloat=surface==='water'
    buttons[0].firstChild.textContent=afloat?'Đạp vịt':'Đi bộ'
-   buttons[0].title=afloat?'Tự lên thuyền trên nước':'Đi bộ · 1× (phím 1)'
+   buttons[0].title=afloat?'Tự lên thuyền trên nước':'Đi bộ · 1× (phím 1) · Giữ Shift để chạy'
    hint.textContent=afloat?'Lên bờ để đi bộ':surface==='land'?'Ra đường để lên xe':''
  }
  return {updateTransport,dismount:()=>select(0)}

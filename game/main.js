@@ -1,5 +1,6 @@
-import {blockedMoat} from './moat.js'
+import {blockedMoat,crossingAt} from './moat.js'
 import {modes,transportControls} from './transport.js'
+import {createMotion,walkingOptions} from './motion.js'
 import {movementControls} from './controls.js'
 import {createMinimap} from './minimap.js'
 import '@fontsource-variable/playfair-display'
@@ -39,6 +40,8 @@ let current=Object.hasOwn(nodes,saved.node)?saved.node:spawn
 let pos=[...nodes[current]],queue=[],following=true,goal,near
 const pad=$('#pad')
 const controls=movementControls(pad,dialog)
+const motion=createMotion()
+const footstep=walkingOptions($('#walking'),modal,section,scene)
 let manual=false
 if(saved.layout==='huong-wide'&&Array.isArray(saved.position)&&saved.position.length===2&&saved.position.every(Number.isFinite)){
  if(scene.terrain.clear(saved.position)){
@@ -53,13 +56,14 @@ function arrivalView(){
 }
 let focus=arrivalView()
 let transport=0
-const surfaceAt=point=>scene.terrain.surface(point,street(point).offset)
+const surfaceAt=point=>crossingAt(...point)?.footOnly?'land':scene.terrain.surface(point,street(point).offset)
 const {updateTransport,dismount}=transportControls($('#transport'),dialog,surfaceAt(pos)==='road'?saved.transport:0,index=>{
  if(index){
    // A tapped cross-country path is only valid on foot.
    if(queue.some(Array.isArray))stopRoute()
    pos=street(pos).point
  }
+ motion.reset()
  transport=index
  save()
 })
@@ -71,17 +75,19 @@ function save(){
 }
 function modal(content){
  controls.clear()
+ motion.reset()
  section.innerHTML=content
  if(!dialog.open)dialog.showModal()
  dialog.scrollTop=0
 }
 function dismiss(){
- if(!section.querySelector('.atlas'))itinerary=[]
+ if(!section.querySelector('.atlas,.walking'))itinerary=[]
 }
 $('#close').onclick=()=>{dismiss();dialog.close()}
 dialog.oncancel=dismiss
 function go(stops){
  controls.clear()
+ motion.reset()
  manual=false
  dialog.close()
  following=true
@@ -202,23 +208,37 @@ $('#minus').onclick=()=>scene.zoom(1.25)
 $('#center').onclick=()=>{following=true;scene.reset()}
 const canvas=$('#world')
 canvas.onwheel=e=>scene.zoom(e.deltaY>0?1.12:.89)
-let drag
+let drag,swipeAngle=0
 canvas.onpointerdown=e=>{
+ if(drag)return
  canvas.setPointerCapture(e.pointerId)
- drag={x:e.clientX,y:e.clientY,moved:false}
+ drag={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false,touch:e.pointerType==='touch'}
 }
-canvas.onpointermove=e=>{
- if(!drag)return
+function dragWorld(e){
+ if(!drag||drag.id!==e.pointerId)return
  const dx=e.clientX-drag.x,dy=e.clientY-drag.y
- if(!drag.moved&&Math.hypot(dx,dy)<5)return
- if(!scene.diorama){
+ if(!drag.moved){
+   if(Math.hypot(dx,dy)<(drag.touch?9:5))return
+   drag.moved=true
+   drag.steering=drag.touch&&scene.diorama&&scene.cycle&&Math.abs(dx)>=Math.abs(dy)
+ }
+ if(drag.steering&&scene.diorama){
+   // A swipe across half the short edge turns roughly 90 degrees.
+   swipeAngle-=dx*Math.PI/Math.max(320,Math.min(innerWidth,innerHeight))
+ }else if(!scene.diorama){
    following=false
    scene.pan(drag.x,drag.y,e.clientX,e.clientY)
  }
- drag={x:e.clientX,y:e.clientY,moved:true}
+ drag.x=e.clientX
+ drag.y=e.clientY
 }
-canvas.onpointercancel=()=>drag=null
+canvas.onpointermove=dragWorld
+canvas.onpointercancel=canvas.onlostpointercapture=e=>{
+ if(drag?.id===e.pointerId)drag=null
+}
 canvas.onpointerup=e=>{
+ if(drag?.id!==e.pointerId)return
+ dragWorld(e)
  if(drag&&!drag.moved){
    const click=[e.clientX,e.clientY]
    const target=scene.groundPoint(...click)
@@ -228,6 +248,7 @@ canvas.onpointerup=e=>{
      if(points.length){
        stopRoute()
        queue=points
+       motion.reset()
        manual=false
        following=true
        scene.route([pos,...points])
@@ -252,30 +273,45 @@ function nearbyFacade(){
  if(Math.cos(bearing-scene.yaw)>.7)return target
 }
 let approaching=false
-function move(dt){
- const {forward,turn}=controls.direction()
- const speed=modes[transport].speed
- if(forward||turn){
+function move(dt,{forward,turn},speed){
+ const swipe=scene.diorama?swipeAngle:0
+ swipeAngle=0
+ const steering=turn||swipe||drag?.steering
+ if(forward||steering){
    if(!manual){
      if(queue.length||goal)stopRoute()
+     motion.reset()
      manual=true
    }
    following=false
-   const assist=scene.diorama&&!turn&&forward>0&&surfaceAt(pos)==='road'
-   const yaw=scene.steer(turn,dt,assist?roadHeading(pos,scene.yaw):undefined)
-   approaching=false
-   if(!forward)return false
-   const direction=[Math.sin(yaw)*forward,Math.cos(yaw)*forward]
-   const amount=.49*dt*speed
-   const point=transport
-     ?street([pos[0]+direction[0]*amount,pos[1]+direction[1]*amount]).point
-     :scene.terrain.step(pos,direction,amount)
-   if(transport&&!scene.terrain.clear(point))return false
-   const moved=distance(pos,point)>.000001
-   if(moved){
+ }
+ let targetSpeed=manual?forward*speed:queue.length?speed:0
+ if(!manual&&queue.length===1){
+   // Ease into the final stop without slowing down at intermediate waypoints.
+   targetSpeed=Math.min(speed,Math.max(.06,distance(pos,waypoint(queue[0]))*10))
+ }
+ const drive=motion.advance(dt,targetSpeed,turn)
+ if(manual&&(forward||steering||drive.active)){
+   const assist=scene.diorama&&!steering&&forward>0&&surfaceAt(pos)==='road'
+   const yaw=scene.steer(drive.turn,dt,assist?roadHeading(pos,scene.yaw):undefined,swipe)
+   if(steering||forward<0)approaching=false
+   if(Math.abs(drive.distance)<1e-6)return false
+   const direction=[Math.sin(yaw),Math.cos(yaw)]
+   const start=pos
+   // Bound collision travel even at 3× and after a missed frame.
+   const count=Math.ceil(Math.abs(drive.distance)/.018)
+   const amount=drive.distance/count
+   for(let i=0;i<count;i++){
+     const point=transport
+       ?street([pos[0]+direction[0]*amount,pos[1]+direction[1]*amount]).point
+       :scene.terrain.step(pos,direction,amount)
+     if(transport&&!scene.terrain.clear(point))break
      pos=point
-     current=street(point).anchor
-     approaching=scene.diorama&&forward>0&&!turn
+   }
+   const moved=distance(start,pos)>.000001
+   if(moved){
+     current=street(pos).anchor
+     if(forward)approaching=scene.diorama&&forward>0&&!steering
    }
    return moved
  }
@@ -287,7 +323,7 @@ function move(dt){
    manual=false
    save()
  }
- let step=dt*speed*(queue.length>4?.85:.46)
+ let step=Math.max(0,drive.distance)
  while(queue.length){
    // Keep the ride on the street and finish a courtyard visit on foot.
    if(transport&&Object.hasOwn(footAccess,queue[0])){
@@ -303,7 +339,7 @@ function move(dt){
    pos=[...target];step-=d
    const reached=queue.shift()
    current=Array.isArray(reached)?street(pos).anchor:reached
-   if(!queue.length){scene.route([]);focus=arrivalView();save()}
+   if(!queue.length){motion.reset();scene.route([]);focus=arrivalView();save()}
  }
 }
 const minimap=$('#minimap'),drawMinimap=createMinimap(minimap,scene.houses)
@@ -328,15 +364,28 @@ layoutControls()
 addEventListener('resize',layoutControls)
 addEventListener('pagehide',()=>{if(manual)save()})
 const status=$('#status')
+const boardHint=navigator.maxTouchPoints&&scene.cycle?'Vuốt ngang để xoay · Giữ ↑ để đi':'Giữ ↑ để đi theo đường · Chạm địa danh để đi'
+let stride=0
 let last=performance.now(),message='',previousView=''
 function frame(now){
  requestAnimationFrame(frame)
  const dt=Math.max(0,Math.min(.1,(now-last)/1000));last=now
  if(dialog.open)return
- const walking=move(dt)
+ const input=controls.direction()
+ const running=input.run&&!transport&&surfaceAt(pos)!=='water'&&(input.forward||queue.length)
+ const start=pos
+ move(dt,input,running?1.25:modes[transport].speed)
+ const travel=distance(start,pos)
+ const walking=travel>1e-6
  const surface=transport?'road':surfaceAt(pos)
- updateTransport(surface)
- const cameraChanged=scene.draw(pos,walking||queue.length,following,dt,manual,following?focus:undefined,surface==='water'?3:transport)
+ updateTransport(surface,running)
+ const ride=surface==='water'?3:transport
+ if(walking&&!ride){
+   const before=Math.floor(stride/Math.PI)
+   stride+=travel*16
+   if(Math.floor(stride/Math.PI)!==before)footstep(surface==='road')
+ }else stride=0
+ const cameraChanged=scene.draw(pos,walking,following,dt,manual,following?focus:undefined,ride,stride)
  focus=undefined
  scene.paint?.(pos,queue,visited)
  drawMinimap(pos,scene.yaw,queue,visited)
@@ -363,7 +412,7 @@ function frame(now){
      rects.push([x,y,width]);button.style.transform=`translate(${x}px,${y}px) translate(-50%,-100%)`
    }
  }
- const text=queue.length?'Dừng lại'+(goal?' · Đang đến '+goal.name:''):near?'Khám phá '+near.name+'  →':scene.diorama?'Giữ ↑ để đi theo đường · Chạm địa danh để đi':'Kéo để nhìn quanh · Chạm địa danh để đi'
+ const text=queue.length?'Dừng lại'+(goal?' · Đang đến '+goal.name:''):near?'Khám phá '+near.name+'  →':scene.diorama?boardHint:'Kéo để nhìn quanh · Chạm địa danh để đi'
  if(message!==text){
    message=text
    status.replaceChildren()

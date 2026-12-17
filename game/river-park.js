@@ -8,7 +8,7 @@ const park=[[[-7.7,3.37],[-5.7,3.42],[-2.5,4.22],[2.5,4.42],
  [5.7,8.2],[-2.6,8.2],[-4.5,7.23],[-6,6.12],[-7.7,5]].map(p=>world(...p))]
 export const inRiverPark=(x,z)=>insideWater(park,x,z)
 
-export function plantBank({roads,occupied,wet,begin,add,disk,leaves,blooms}){
+export function plantBank({roads,occupied,wet,begin,plant:tree}){
  // A low pair frames the steps without covering the entrance.
  for(const side of [-1,1])plant(side*1.12,7.26,.46,side<0?4:8)
  // Stagger the trees and keep the pavilion and its steps in full view.
@@ -26,11 +26,6 @@ export function plantBank({roads,occupied,wet,begin,add,disk,leaves,blooms}){
    if(nearRoad(roads,x,z,roadRadius+radius)||occupied.some(([a,b,r])=>Math.hypot(x-a,z-b)<radius+r))return
    occupied.push([x,z,radius])
    begin(x,z,2.85)
-   add(disk,0x775135,x,.32*size,z,.045,.64*size,.045)
-   add(leaves,[0x326052,0x578052,0x839554][phase%3],x,.78*size,z,size,.91*size,size,phase)
-   if(phase%4===0)for(let i=0;i<8;i++){
-     const a=i*2.4,r=size*(i%2?.34:.2)
-     add(blooms,phase%8?0xffcb38:0xff91ad,x+r*Math.cos(a),size*(i%2?1.09:1.2),z+r*Math.sin(a),.09,.09,.09,a,.8)
-   }
+   tree(x,z,size,phase,phase%4)
  }
 }

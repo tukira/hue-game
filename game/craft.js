@@ -2,7 +2,7 @@ import * as T from 'three'
 
 const pi=Math.PI,tau=2*pi
 // Folded sheets with a central crease. Colour is baked once for instancing.
-function sheets(){
+export function sheets(){
  const xyz=[],rgb=[],color=new T.Color()
  function tri(c,a,b,d){
    xyz.push(...a,...b,...d)
@@ -176,7 +176,8 @@ export function patina(g){
 }
 
 // Object-space grain stays attached to each model during the unfolding.
-export function fibreShader(shader,geometry,night){
+export function fibreShader(shader,geometry,night,floodlit=false){
+ if(floodlit)exteriorLights(shader)
  shader.uniforms.dusk=night
  shader.vertexShader='varying vec3 fibrePos;\n'+shader.vertexShader.replace('#include <begin_vertex>',
    '#include <begin_vertex>\nfibrePos=position;'+(geometry.userData.edging?'fibrePos.z*=length(instanceMatrix[2].xyz);':''))
@@ -219,4 +220,40 @@ export function blossom(){
    }
  }
  return finish()
+}
+
+// Work in plot radii so the same soft beams fit a small pavilion and a city gate.
+function exteriorLights(shader){
+ const varyings='varying vec3 plotPos; varying vec2 plotAxis;\n'
+ shader.vertexShader=varyings+'attribute vec4 flood;\n'+shader.vertexShader.replace('#include <project_vertex>',`
+   #include <project_vertex>
+   float radius=length(flood.zw);
+   plotAxis=flood.zw/max(radius,.001);
+   vec3 delta=(instanceMatrix*vec4(transformed,1.)).xyz-vec3(flood.x,0.,flood.y);
+   plotPos=vec3(dot(delta.xz,plotAxis),delta.y,dot(delta.xz,vec2(-plotAxis.y,plotAxis.x)))/max(radius,.001);
+ `)
+ shader.fragmentShader=varyings+`
+   float beam(vec3 lamp,vec3 aim,vec3 n){
+     vec3 toLamp=lamp-plotPos;
+     vec3 dir=normalize(toLamp);
+     float cone=smoothstep(.72,.97,dot(dir,normalize(lamp-aim)));
+     return cone*max(dot(n,dir),0.)/(.55+dot(toLamp,toLamp));
+   }
+ `+shader.fragmentShader.replace('#include <opaque_fragment>',`
+   if(dusk>0. && dot(plotAxis,plotAxis)>.5){
+     vec3 wn=inverseTransformDirection(normal,viewMatrix);
+     vec3 n=vec3(dot(wn.xz,plotAxis),wn.y,dot(wn.xz,vec2(-plotAxis.y,plotAxis.x)));
+     // Low paired uplights on each facade, with higher side lights for the roof.
+     float wash=0.;
+     for(int i=0;i<2;i++){
+       float s=float(i)*2.-1.;
+       vec3 target=vec3(.46*s,.42,0.);
+       wash+=beam(vec3(.78*s,.07,1.35),target,n);
+       wash+=beam(vec3(.78*s,.07,-1.35),target,n);
+       wash+=1.55*beam(vec3(1.48*s,1.72,0.),vec3(0.,.65,0.),n);
+     }
+     outgoingLight+=diffuseColor.rgb*vec3(1.,.72,.42)*dusk*(1.55*wash/(1.+.65*wash));
+   }
+   #include <opaque_fragment>
+ `)
 }

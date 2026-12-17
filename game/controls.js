@@ -1,5 +1,5 @@
 const bindings=new Map([
- ['w','up'],['arrowup','up'],['s','down'],['arrowdown','down'],
+ ['shift','run'],['w','up'],['arrowup','up'],['s','down'],['arrowdown','down'],
  ['a','left'],['arrowleft','left'],['d','right'],['arrowright','right']
 ])
 
@@ -26,7 +26,7 @@ export function movementControls(pad,dialog){
  addEventListener('keydown',e=>{
    const dir=bindings.get(e.key.toLowerCase())
    if(!dir||dialog.open||e.altKey||e.ctrlKey||e.metaKey||e.target.matches('input,textarea,select,[contenteditable]'))return
-   e.preventDefault()
+   if(dir!=='run')e.preventDefault()
    if(!e.repeat)press(e.code||e.key,dir)
  })
  addEventListener('keyup',e=>release(e.code||e.key))
@@ -48,7 +48,7 @@ export function movementControls(pad,dialog){
    taps.clear()
    const forward=Number(active.has('up'))-Number(active.has('down'))
    const turn=Number(active.has('left'))-Number(active.has('right'))
-   return {forward,turn}
+   return {forward,turn,run:active.has('run')}
  }
  return {direction,clear}
 }

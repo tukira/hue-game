@@ -49,10 +49,12 @@ export function streets({edges,profiles,begin,add,roads,wet,occupied,box,disk,ro
           (a-p)**2+(b-q)**2<.96**2:false))continue
        center=s
        lots.push([a,b,index,side])
-       begin(a,b,3.12)
+       const house=begin(a,b,3.12)
        plots.push([a,b,angle])
        const style=i+index*3+side+1
        const h=kind==='walk'||key==='lang_tam'||style%3===0?.34:.59
+       // A sphere wholly inside the solid walls can safely hide small distant details.
+       if(house)house.solid=Math.min(.215,h/2)*scale
        const tile=key==='lang_co'?0x76452f:key==='nha_vuon'?0x37534a:tiles[style%tiles.length]
        put(box,walls[style%walls.length],s,h/2,.565,.53,h,.446)
        put(box,0x3e3224,s,.126,.337,.39,.236,.015)

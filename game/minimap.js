@@ -1,19 +1,22 @@
+import {lawnPaths,paintLawns,mapGround} from './grass.js'
 import {waterFeatures} from './water.js'
-import {outerBank,innerBank,crossings} from './moat.js'
+import {moatRings,allBridges,landing} from './moat.js'
 import {houseScale} from './streets.js'
 import {walls,towerOutline,forecourt} from './citadel.js'
 import {waypoint,nodes,edges,waters,places,pieces,path,distance} from './map.js'
 
 export function createMinimap(button,houses){
  const mini=button.querySelector('canvas')
+ const ground=mapGround()
  const moat=new Path2D()
- for(const bank of [outerBank,innerBank]){
+ for(const bank of moatRings.flat()){
    moat.moveTo(...bank[0])
    for(const p of bank.slice(1))moat.lineTo(...p)
    moat.closePath()
  }
  const roads=new Path2D()
- const rivers=waterFeatures(waters).map(({rings,banks})=>{
+ const features=waterFeatures(waters),lawns=lawnPaths(features)
+ const rivers=features.map(({rings,banks})=>{
    const shape=new Path2D(),shore=new Path2D()
    for(const ring of rings){
      shape.moveTo(...ring[0])
@@ -45,9 +48,11 @@ export function createMinimap(button,houses){
    }
    ctx.setTransform(2,0,0,2,0,0)
    ctx.lineJoin=ctx.lineCap='round'
-   ctx.fillStyle='#ead6ac';ctx.fillRect(0,0,w,h)
+   ctx.fillStyle='#c2ce91';ctx.fillRect(0,0,w,h)
    ctx.save()
    ctx.translate(...xy([0,0]));ctx.scale(scale,scale)
+   ctx.drawImage(ground,-48,-48,96,96)
+   paintLawns(ctx,lawns,'#afc385','#668859')
    for(const river of rivers){
      ctx.fillStyle='#83a18b'
      stroke(river.shore,'#506e5f',.12);ctx.fill(river.shape,'evenodd')
@@ -70,9 +75,15 @@ export function createMinimap(button,houses){
    ctx.fillStyle='#cc996f'
    ctx.fillRect(-forecourt.width/2,-forecourt.depth/2,forecourt.width,forecourt.depth)
    ctx.restore()
+   ctx.save()
+   ctx.translate(...landing.center)
+   ctx.rotate(-landing.r)
+   ctx.fillStyle='#e0bb83'
+   ctx.fillRect(-landing.width/2,-landing.depth/2,landing.width,landing.depth)
+   ctx.restore()
    stroke(roads,'#aa8050',.51)
    stroke(roads,'#fff3cd',.32)
-   for(const {x,z,r,start,end,width} of crossings){
+   for(const {x,z,r,start,end,width} of allBridges){
      ctx.save();ctx.translate(x,z);ctx.rotate(-r)
      ctx.fillStyle='#805b3b';ctx.fillRect(-width/2,start,width,end-start)
      ctx.fillStyle='#ffe2a6';ctx.fillRect(-width/2+.065,start,width-.13,end-start)

@@ -90,8 +90,10 @@ export function placeLandmarks(places,nodes,roads,wet,custom=new Map()){
      const cost=Math.hypot(a-x,b-z)+.6*Math.hypot(a-tx,b-tz)
      if(cost>=score||reserved.some(([id,lot])=>{
        const dx=lot.x-a,dz=lot.z-b
-       // Across the moat the long tower wings share the pavilion's local axes.
-       if(id==='kydai'&&p.id==='phuvanlau'&&r===lot.r){
+       // Use the aligned footprints for the closely spaced rows along the rampart.
+       if(r===lot.r&&((id==='kydai'&&p.id==='phuvanlau')||
+          (id.startsWith('cuuvithancong-')&&p.model===gateModel)||
+          (p.id.startsWith('cuuvithancong-')&&lot.model===gateModel))){
          return Math.abs(dx*Math.cos(r)-dz*Math.sin(r))<lot.w+w+.025&&
            Math.abs(dx*Math.sin(r)+dz*Math.cos(r))<lot.d+d+.025
        }

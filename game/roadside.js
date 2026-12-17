@@ -3,10 +3,12 @@ import {nearWall} from './citadel.js'
 import {inMoat} from './moat.js'
 import {nearRoad,roadRadius} from './placement.js'
 
-export function roadside({roads,edges,profiles,links,occupied,wet,begin,add,box,disk,cone,crown,grove,flower,leaves,roof,blooms,pine}){
+export function roadside({roads,edges,profiles,links,occupied,wet,begin,add,box,disk,cone,crown,grove,flower,leaves,roof,plant,pine}){
  const counts={}
  for(const [index,[x,z,u,v,l2]] of roads.entries()){
    const {profile:key,a,b}=edges[index]
+   // Leave the water clear for the six coloured reflections.
+   if(a==='cau-truong-tien'||b==='cau-truong-tien')continue
    const length=Math.sqrt(l2),dx=u/length,dz=v/length
    const density=profiles[key][2]
    const spacing=['lang_nghe','lang_co','sen','thien_mon'].includes(key)?.74:2.65-density
@@ -39,15 +41,9 @@ export function roadside({roads,edges,profiles,links,occupied,wet,begin,add,box,
        switch(key){
          case 'imperial':
          case 'boulevard':{
-           const red=key==='boulevard'
-           put(disk,0x77513d,0,.29,0,.062,.58,.062)
-           put(leaves,red?0x498059:0x566e3d,0,.58,0,.68,.52,.67)
-           const petals=(j+index)%2?0xff86ac:0xffcd12
-           for(let i=0;i<17;i++){
-             const angle=i*2.4,radius=.07+.21*Math.sqrt(i/16)
-             const y=.836-.147*(i/16)
-             put(blooms,petals,radius*Math.sin(angle),y,radius*Math.cos(angle),.103,.098,.103,angle,.24+.63*i/16)
-           }
+           // The local +Z axis leans over the road on either verge.
+           const facing=yaw+(side*offset<0?Math.PI:0)
+           plant(X,Z,.85+.055*Math.sin(index+j),facing+.19*Math.cos(j+index),(index+j)%4)
            break
          }
          case 'song_huong':
@@ -115,6 +111,6 @@ export function roadside({roads,edges,profiles,links,occupied,wet,begin,add,box,
      }
    }
  }
- plantBank({roads,occupied,wet,begin,add,disk,leaves,blooms})
+ plantBank({roads,occupied,wet,begin,plant})
  return counts
 }

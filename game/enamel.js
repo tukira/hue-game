@@ -22,13 +22,14 @@ export function palaceRoof(){
  return geo
 }
 
-export function landscape(water,weights){
+export function landscape(water,weights,grass){
  const mat=new T.MeshLambertMaterial()
  mat.onBeforeCompile=shader=>{
    shader.uniforms.seasons=weights
+   if(grass)shader.uniforms.lawnMask={value:grass}
    shader.vertexShader='varying vec3 terrain;\n'+shader.vertexShader.replace('#include <begin_vertex>',
     '#include <begin_vertex>\nterrain = position;')
-   shader.fragmentShader='uniform vec4 seasons; varying vec3 terrain;\n'+shader.fragmentShader.replace('#include <color_fragment>',`
+   shader.fragmentShader='uniform sampler2D lawnMask; uniform vec4 seasons; varying vec3 terrain;\n'+shader.fragmentShader.replace('#include <color_fragment>',`
     vec2 p=terrain.xz;
     float t=.5+.19*sin(p.x*1.8+p.y)+.18*cos(p.y*2.7-p.x)+.12*sin(5.*p.x+3.*p.y);
     float grain=fract(sin(dot(floor(p*320.),vec2(12.9898,78.233)))*43758.5453);
@@ -47,10 +48,33 @@ export function landscape(water,weights){
      diffuseColor.rgb+=vec3(.065,.06,.03)*arc*smoothstep(.15,.83,t);
      diffuseColor.rgb+=vec3(.57,.39,.15)*smoothstep(.95,1.,wave)*smoothstep(.56,.9,t);
     `:`
-     diffuseColor.rgb=mix(vec3(.142,.217,.092),vec3(.51,.481,.21),t);
+     diffuseColor.rgb=mix(vec3(.32,.231,.146),vec3(.55,.426,.263),t);
     `}
-    diffuseColor.rgb=mix(diffuseColor.rgb,${water?'vec3(.087,.15,.166)':'vec3(.20,.24,.188)'},.62*seasons.w);
+    diffuseColor.rgb=mix(diffuseColor.rgb,${water?'vec3(.087,.15,.166)':'vec3(.27,.225,.188)'},.62*seasons.w);
     diffuseColor.rgb*=vec3(1.+.18*seasons.z,1.+.08*seasons.x-.23*seasons.z,1.-.25*seasons.z);
+    ${grass?`
+     vec3 lawn=texture2D(lawnMask,p/96.+.5).rgb;
+     float patches=.5+.22*sin(4.3*p.x+sin(3.2*p.y))+.18*cos(6.7*p.y-2.1*p.x)+.1*sin(17.*p.x+12.*p.y);
+     float sunlit=smoothstep(.04,.96,.58*t+.42*patches);
+     float density=lawn.b+.14*(patches-.5)+.07*(grain-.5);
+     float rich=smoothstep(.42,.82,density);
+     float cover=smoothstep(.278,.455,density+.105*lawn.r);
+     vec3 sparse=mix(vec3(.26,.39,.126),vec3(.46,.589,.225),sunlit);
+     vec3 meadow=mix(sparse,vec3(.127,.313,.083),rich*.87);
+     vec3 park=mix(vec3(.062,.202,.054),vec3(.282,.469,.118),sunlit);
+     vec3 grassColor=mix(meadow,park,lawn.r);
+     grassColor=mix(grassColor,vec3(.033,.126,.041),lawn.g);
+     cover=max(cover,lawn.g);
+     grassColor*=vec3(1.+.21*seasons.z,1.+.09*seasons.x-.11*seasons.z,1.);
+     grassColor=mix(grassColor,vec3(.1,.18,.089),.42*seasons.w);
+     // Short strokes break up the turf at walking distance.
+     vec2 tuft=vec2(p.x*135.+sin(p.y*59.),p.y*82.);
+     float seed=fract(sin(dot(floor(tuft),vec2(51.71,91.29)))*31415.9);
+     vec2 f=fract(tuft);
+     float blade=1.-smoothstep(.03,.24,abs(f.x-.5+(seed-.5)*f.y));
+     grassColor*=1.+(blade*.38+seed*.26-.19)*(1.-smoothstep(.24,1.15,length(fwidth(tuft))));
+     diffuseColor.rgb=mix(diffuseColor.rgb,grassColor,cover);
+    `:''}
     float stria=sin(p.x*380.+sin(p.y*18.+p.x*28.)*3.)*(1.-smoothstep(.002,.006,fwidth(p.x)));
     diffuseColor.rgb*=.886+.228*grain+.039*stria;
    `)

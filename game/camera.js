@@ -1,6 +1,6 @@
 import * as T from 'three'
 
-export function createCamera(renderer,{ngomon,kydai}){
+export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}){
  const front=Math.atan2(ngomon[0]-kydai[0],ngomon[1]-kydai[1])
  const eyesMode=2
  // Keep a slight three-quarter angle while leaving forward close to screen up.
@@ -24,9 +24,16 @@ export function createCamera(renderer,{ngomon,kydai}){
    zoomScale=T.MathUtils.clamp(zoomScale*factor,.78,1.22)
  }
  // Manual steering sets the facing directly, including while backing up.
- function steer(turn,dt,guide){
-   let angle=yaw+turn*dt*2.15
-   if(!turn&&guide!==undefined){
+ function steer(turn,dt,guide,swipe=0){
+   const rotation=turn*dt*2.15+swipe
+   // The input already eases in and out. Apply its exact rotation to the board
+   // so holding a turn never builds up camera lag, even while reversing.
+   if(mode===0){
+     boardYaw+=rotation
+     boardGoal+=rotation
+   }
+   let angle=yaw+rotation
+   if(Math.abs(turn)<.01&&guide!==undefined){
      const delta=Math.atan2(Math.sin(guide-yaw),Math.cos(guide-yaw))
      angle+=delta*(1-Math.exp(-dt*5))
    }
@@ -34,8 +41,19 @@ export function createCamera(renderer,{ngomon,kydai}){
    dirty=true
    return yaw
  }
- let afloat=false,towerView=0
- function update([x,z],following,dt,manual=false,focus,boat=false,tower){
+ let fov=64,bob=0,bounce=0
+ function configure(prefs){
+   fov=prefs.fov
+   bob=prefs.bob/100
+   dirty=true
+ }
+ let afloat=false,towerView=0,bridgeView=0
+ function update([x,z],following,dt,manual=false,focus,boat=false,tower,stride=0){
+   const lift=mode===0?0:Math.abs(Math.sin(stride))*.009*bob
+   if(Math.abs(lift-bounce)>.00001){
+     bounce+=(lift-bounce)*(1-Math.exp(-dt*30))
+     dirty=true
+   }
    if(afloat!==boat){afloat=boat;dirty=true}
    const dx=x-center.x,dz=z-center.y
    if(dx||dz){
@@ -48,10 +66,18 @@ export function createCamera(renderer,{ngomon,kydai}){
      if(!initialized)yaw=heading
      dirty=true
    }
-   // Turning on the spot and reversing leave the map steady.
+   // Ease road corrections separately and keep the facing when backing up.
    if(!initialized)boardYaw=boardGoal=heading+offset
    else if(focus||((dx||dz)&&(!manual||dx*Math.sin(yaw)+dz*Math.cos(yaw)>0))){
      boardGoal=heading+offset
+   }
+   // Show the six spans together at the guided stop, leaving manual steering alone.
+   const atBridge=bridgeHeading!==undefined&&following&&!manual&&mode===0&&
+     Math.hypot(x-cautruongtien[0],z-cautruongtien[1])<.001
+   if(atBridge){
+     const side=bridgeHeading+1.23
+     boardGoal=side+(Math.cos(boardYaw-side)<0?Math.PI:0)
+     if(!initialized)boardYaw=boardGoal
    }
    initialized=true
    if(following)desired=heading
@@ -83,14 +109,20 @@ export function createCamera(renderer,{ngomon,kydai}){
      towerView+=(frame-towerView)*ease
      dirty=true
    }
+   const panorama=atBridge?1:0
+   if(Math.abs(panorama-bridgeView)>.001){
+     bridgeView+=(panorama-bridgeView)*(reduce.matches?1:1-Math.exp(-dt*3))
+     dirty=true
+   }
    if(!dirty)return false
    const sx=Math.sin(direction),sz=Math.cos(direction)
    if(mode===0){
      // Frame roughly ten walker heights, with extra width on portrait screens.
-     const span=(2.38+1.58*towerView)*scale*Math.min(1.61,Math.max(1,.86/camera.aspect))
+     const normalSpan=(2.38+1.58*towerView)*scale*Math.min(1.61,Math.max(1,.86/camera.aspect))
+     const span=T.MathUtils.lerp(normalSpan,Math.min(6.6,Math.max(3.1,6.45/camera.aspect))*scale,bridgeView)
      const range=span/(2*Math.tan(T.MathUtils.degToRad(13.5)))
-     const tilt=T.MathUtils.degToRad(34)
-     const ahead=span*.212
+     const tilt=T.MathUtils.degToRad(34-13*bridgeView)
+     const ahead=span*.212*(1-bridgeView)
      const tx=x+sx*ahead,tz=z+sz*ahead
      const h=.236+.87*towerView,back=range*Math.cos(tilt)
      camera.fov=27
@@ -100,9 +132,9 @@ export function createCamera(renderer,{ngomon,kydai}){
    }else{
      const eyes=mode===eyesMode
      const arm=eyes?0:(boat?.67:.46)*scale
-     const height=eyes?.187:.265+.068*scale
+     const height=(eyes?.187:.265+.068*scale)+bounce
      const tilt=eyes?pitch-.285:pitch+(boat?.108:0)
-     camera.fov=eyes?64*scale:60
+     camera.fov=eyes?T.MathUtils.clamp(fov*scale,40,100):60
      camera.near=eyes?.014:arm*(boat?.52:.69)
      camera.position.set(x-arm*sx,height,z-arm*sz)
      camera.lookAt(x+sx,height-(1+arm)*Math.tan(tilt),z+sz)
@@ -143,5 +175,5 @@ export function createCamera(renderer,{ngomon,kydai}){
    if(mode===0)boardYaw=boardGoal=yaw+offset
    return ['Sa bàn','Sau vai','Góc nhìn thứ nhất'][mode]
  }
- return {camera,center,screen,groundPoint,pan,steer,update,cycle,zoom,reset,get viewYaw(){return viewYaw()},get yaw(){return yaw},get eyes(){return mode===eyesMode},get diorama(){return mode===0}}
+ return {configure,camera,center,screen,groundPoint,pan,steer,update,cycle,zoom,reset,get viewYaw(){return viewYaw()},get yaw(){return yaw},get eyes(){return mode===eyesMode},get diorama(){return mode===0}}
 }
