@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 112" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <pattern id="tiles" width="9" height="32" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)">
+   <path fill="#ee8a24" d="M0 0H9V32H0Z"/><path d="M1 0V32" stroke="#ffe2a0" stroke-width="2"/><path d="M8 0V32" stroke="#c53e1e"/>
+  </pattern>
+  <g id="wave" stroke="#17645d" stroke-width="1.25"><path d="M0 0q18-21 36 0M5 0q13-15 26 0M10 0q8-9 16 0M15 0q3-4 6 0"/></g>
+ </defs>
+ <circle cx="78" cy="50" r="44" stroke="#b48b4b" stroke-width=".6"/>
+ <path d="M78 1V99M18 49H137" stroke="#b48b4b" stroke-width=".55"/>
+ <circle cx="78" cy="8" r="2" fill="#ad3023"/>
+ <circle cx="77" cy="48" r="32" fill="#f7ae35"/>
+ <path d="M15 54Q40 73 125 35L107 82Q59 99 33 83Z" fill="#174e4b"/>
+ <path d="M15 54Q32 69 126 36L112 71Q61 94 32 78Z" fill="url(#tiles)" stroke="#fff0bc" stroke-width="2"/>
+ <path d="M17 51Q45 60 126 31L124 43Q38 74 17 51" fill="#a83322" stroke="#fbd489" stroke-width="1.6"/>
+ <path d="M38 57L60 54M65 53L86 48M92 46L119 38" stroke="#256361" stroke-width="4"/>
+ <path d="M15 50Q39 60 125 30" stroke="#e96621" stroke-width="3"/>
+ <path d="M25 51Q7 32 28 29Q15 35 33 42C51 46 37 25 52 24L69 29L65 35L54 33Q53 58 25 51" fill="#f07e26" stroke="#812e1e" stroke-width="1.2"/>
+ <path d="M29 47C51 53 39 29 55 31M44 28L37 19L50 25L47 13L55 24M35 41L29 32L40 38" stroke="#fff1ce" stroke-width="2.6"/>
+ <path d="M45 25L39 18L50 25L47 13L55 24M64 28Q73 29 77 19T89 14M58 34Q66 39 72 33M16 41Q9 23 32 22" stroke="#194d48" stroke-width="1.6"/>
+ <circle cx="57" cy="28" r="2.2" fill="#153e39"/>
+ <path d="M18 54Q25 72 37 67Q46 61 39 58Q34 56 34 61" stroke="#a5311b" stroke-width="3"/>
+ <path d="M28 92Q46 74 65 87Q81 69 99 82Q108 75 119 83L106 101H39Z" fill="#ffeac1"/>
+ <use href="#wave" x="30" y="95"/><use href="#wave" x="61" y="90"/><use href="#wave" x="86" y="92"/>
+</svg>

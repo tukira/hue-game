@@ -297,3 +297,58 @@ dialog:has(.picture) .picture{clear:both}
 .walking input[type=range]{display:block;width:100%;margin:12px 0}
 .walking output{float:right;color:var(--son)}
 @media(max-height:500px){aside button{height:34px}}
+
+/* Keep the brush silhouette independent of the interactive controls. */
+#arrival{
+ position:fixed;top:max(5px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);
+ width:min(518px,100vw);padding:22px 98px 21px 124px;text-align:center;
+ color:#103e39;isolation:isolate;filter:drop-shadow(0 3px 4px #40200859)
+}
+#arrival:before,#arrival:after{content:"";position:absolute;pointer-events:none;z-index:-1}
+#arrival:before{
+ inset:0;background:url(./arrival-eaves.svg) 6% 60%/21% auto no-repeat,url(./fibres.svg),linear-gradient(112deg,#fbd591,#ffedc9 32%,#ffedcb 75%,#f4cb85);
+ mask:url(./arrival-brush.svg) center/100% 100% no-repeat
+}
+#arrival:after{
+ width:26px;height:26px;right:12%;top:54%;transform:rotate(-5deg);
+ border:1px solid #a32d20;padding:2px;
+ background:url(./arrival-seal.svg) center/contain no-repeat content-box
+}
+#arrival-name{font:650 clamp(23px,2.1vw,29px)/1.22 'Playfair Display Variable',serif;text-transform:uppercase;letter-spacing:.035em;text-wrap:balance}
+#arrival-open{color:#922f1e;background:transparent;font-size:17px;line-height:1.15;padding:9px 5px 8px;position:relative}
+#arrival-open:after{content:"";position:absolute;bottom:2px;left:2%;right:2%;height:2px;background:#a43520;mask:url(./arrival-brush.svg) center/100% 100%}
+#arrival-open span{margin-left:5px}
+#arrival-close{position:absolute;right:9%;top:15%;width:36px;height:36px;background:transparent;padding:0;border-radius:50%;font:24px/1 system-ui}
+#arrival-open:hover,#arrival-close:hover{color:#681306;background:#ae482112}
+@media(prefers-reduced-motion:no-preference){
+ #arrival:not([hidden]){animation:arrival-in .35s ease-out}
+ @keyframes arrival-in{from{opacity:0;translate:0 -7px}to{opacity:1;translate:0 0}}
+}
+@media(max-width:1440px){
+ body:has(#arrival:not([hidden])) #transport{top:var(--arrival-bottom)}
+}
+@media(max-width:1180px){
+ body:has(#arrival:not([hidden])) header{visibility:hidden}
+ #arrival{top:4px}
+ body:has(#arrival:not([hidden])) :is(#minimap,#daylight){top:var(--arrival-bottom);bottom:auto}
+ body:has(#arrival:not([hidden])) #bridge-light{top:calc(var(--arrival-bottom) + 56px)}
+}
+@media(max-width:680px){
+ #arrival{padding:19px min(19vw,98px) 19px min(24vw,124px)}
+ #arrival:after{width:23px;height:23px;right:12%}
+ #arrival-name{font-size:clamp(18px,5.6vw,23px)}
+ #arrival-open{font-size:15px;padding:10px 2px}
+ body:has(#arrival:not([hidden])) #transport{top:calc(var(--arrival-bottom) + 46px)}
+ body:has(#arrival:not([hidden])) #bridge-light{top:calc(var(--arrival-bottom) + 110px)}
+}
+@media(max-height:500px){
+ #arrival{width:min(490px,100vw);padding:14px 66px 14px 90px}
+ #arrival:before{background-size:15% auto,auto,auto;background-position:6% 50%,center,center}
+ #arrival:after{display:none}
+ #arrival-name{font-size:18px;display:inline;margin-right:10px}
+ #arrival-open{padding:6px 9px;font-size:14px}
+}
+#pad[hidden]{display:none}
+.atlas-key label{display:flex;align-items:center;gap:4px;cursor:pointer;margin:0;font:inherit;color:var(--ink)}
+.free-point{accent-color:var(--ink);margin:0;width:16px;height:16px}
+.atlas:has(.free-point:checked) canvas{cursor:crosshair}

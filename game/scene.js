@@ -437,15 +437,25 @@ export async function createScene(canvas,status){
  let lastX,lastZ,legTime=0,lastPose,lastLegYaw
  const reduced=matchMedia('(prefers-reduced-motion: reduce)')
  scene.add(player)
- const trail=new T.Mesh(new T.BufferGeometry(),new T.MeshBasicMaterial({color:0xb32d1d}))
+ const trail=new T.Mesh(new T.BufferGeometry(),new T.MeshBasicMaterial({color:0x995640,transparent:true,opacity:.46,depthWrite:false}))
  scene.add(trail)
  function route(points){
-   const verts=[]
+   // Carry the dash spacing through corners, using a single mesh for the route.
+   const verts=[],dash=.079,period=.137,halfWidth=.009
+   let travelled=0,nextDash=0
    for(let i=1;i<points.length;i++){
      const [x,z]=points[i-1],[u,v]=points[i],len=distance(points[i-1],points[i])
      if(!len)continue
-     const a=(v-z)*.016/len,b=(x-u)*.016/len
-     verts.push(x-a,.042,z-b,u-a,.042,v-b,x+a,.042,z+b,x+a,.042,z+b,u-a,.042,v-b,u+a,.042,v+b)
+     const dx=(u-x)/len,dz=(v-z)/len,a=dz*halfWidth,b=-dx*halfWidth
+     while(nextDash<travelled+len){
+       const from=Math.max(0,nextDash-travelled),to=Math.min(len,nextDash+dash-travelled)
+       const x0=x+from*dx,z0=z+from*dz,x1=x+to*dx,z1=z+to*dz
+       verts.push(x0-a,.042,z0-b,x1-a,.042,z1-b,x0+a,.042,z0+b,
+                  x0+a,.042,z0+b,x1-a,.042,z1-b,x1+a,.042,z1+b)
+       if(nextDash+dash>travelled+len)break
+       nextDash+=period
+     }
+     travelled+=len
    }
    lastDraw=''
    trail.geometry.dispose()
@@ -516,5 +526,5 @@ export async function createScene(canvas,status){
    renderer.render(scene,view.camera)
    return changed
  }
- return {configure:view.configure,terrain:createTerrain(layout,houses,wet),groundPoint:view.groundPoint,heights,anchors,gates,houses,draw,get diorama(){return view.diorama},steer:view.steer,get yaw(){return view.yaw},screen:view.screen,route,zoom:view.zoom,pan:view.pan,cycle:view.cycle,reset:view.reset}
+ return {plots:layout,configure:view.configure,terrain:createTerrain(layout,houses,wet),groundPoint:view.groundPoint,heights,anchors,gates,houses,draw,get diorama(){return view.diorama},steer:view.steer,get yaw(){return view.yaw},screen:view.screen,route,zoom:view.zoom,pan:view.pan,cycle:view.cycle,reset:view.reset}
 }

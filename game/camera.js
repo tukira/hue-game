@@ -5,7 +5,33 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
  const eyesMode=2
  // Keep a slight three-quarter angle while leaving forward close to screen up.
  const offset=-Math.PI/12
- let boardYaw=front+offset,boardGoal=boardYaw
+ let boardYaw=front+offset,boardGoal=boardYaw,boardSpeed=0
+ let autoTurn=true,steeringTime=0,framing=false,walkingTurn=false
+ const manualLimit=T.MathUtils.degToRad(44),autoLimit=T.MathUtils.degToRad(24)
+ const walkRate=T.MathUtils.degToRad(80),vehicleRate=T.MathUtils.degToRad(120)
+ const wrap=a=>Math.atan2(Math.sin(a),Math.cos(a))
+ // Keep the response stable across frame rates, including a missed frame.
+ function rotateBoard(dt){
+   const controlled=steeringTime>0
+   const limit=controlled?manualLimit:autoLimit
+   const response=controlled?16:7
+   const before=boardYaw
+   for(let left=dt;left>0;left-=1/120){
+     const step=Math.min(left,1/120)
+     const gap=wrap(boardGoal-boardYaw)
+     if(Math.abs(gap)<.0006){
+       boardYaw+=gap
+       boardSpeed=0
+       break
+     }
+     const target=T.MathUtils.clamp(gap*response*.5,-limit,limit)
+     boardSpeed+=(target-boardSpeed)*(1-Math.exp(-response*2*step))
+     const travel=boardSpeed*step
+     boardYaw+=Math.abs(travel)>Math.abs(gap)&&travel*gap>0?gap:travel
+   }
+   steeringTime=Math.max(0,steeringTime-dt)
+   return boardYaw!==before
+ }
  const viewYaw=()=>mode===0?boardYaw:yaw
  const camera=new T.PerspectiveCamera(27,1,.025,20)
  const center=new T.Vector2()
@@ -24,18 +50,33 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
    zoomScale=T.MathUtils.clamp(zoomScale*factor,.78,1.22)
  }
  // Manual steering sets the facing directly, including while backing up.
- function steer(turn,dt,guide,swipe=0){
-   const rotation=turn*dt*2.15+swipe
-   // The input already eases in and out. Apply its exact rotation to the board
-   // so holding a turn never builds up camera lag, even while reversing.
-   if(mode===0){
-     boardYaw+=rotation
+ function steer(turn,dt,guide,swipe=0,driving=false){
+   if(framing){
+     // Take control from the current view, even halfway through an arrival.
+     if(mode===0&&Math.abs(wrap(boardGoal-boardYaw))>.001){
+       yaw=boardYaw
+       boardGoal=boardYaw
+       boardSpeed=0
+     }
+     framing=false
+   }
+   walkingTurn=!driving
+   const keyRate=driving?vehicleRate:walkRate
+   const rotation=turn*dt*(mode===0?keyRate:2.15)+swipe
+   if(mode===0&&driving&&rotation){
      boardGoal+=rotation
+     steeringTime=swipe?Math.abs(wrap(boardGoal-boardYaw))/manualLimit+.2:.42
    }
    let angle=yaw+rotation
    if(Math.abs(turn)<.01&&guide!==undefined){
      const delta=Math.atan2(Math.sin(guide-yaw),Math.cos(guide-yaw))
      angle+=delta*(1-Math.exp(-dt*5))
+   }
+   if(mode===0&&!driving){
+     // Apply the same angular displacement to both, preserving the current framing.
+     boardYaw+=autoTurn?angle-yaw:rotation
+     boardGoal=boardYaw
+     boardSpeed=steeringTime=0
    }
    heading=desired=yaw=Math.atan2(Math.sin(angle),Math.cos(angle))
    dirty=true
@@ -43,6 +84,11 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
  }
  let fov=64,bob=0,bounce=0
  function configure(prefs){
+   if(autoTurn&&prefs.autoTurn===false){
+     boardGoal=boardYaw
+     boardSpeed=0
+   }
+   autoTurn=prefs.autoTurn!==false
    fov=prefs.fov
    bob=prefs.bob/100
    dirty=true
@@ -54,25 +100,32 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
      bounce+=(lift-bounce)*(1-Math.exp(-dt*30))
      dirty=true
    }
+   if(manual||!following)framing=false
    if(afloat!==boat){afloat=boat;dirty=true}
    const dx=x-center.x,dz=z-center.y
    if(dx||dz){
+     framing=false
      if(initialized&&!manual)heading=Math.atan2(dx,dz)
      center.set(x,z)
      dirty=true
    }
    if(focus){
+     framing=autoTurn
+     steeringTime=0
      heading=desired=Math.atan2(focus[0]-x,focus[1]-z)
      if(!initialized)yaw=heading
      dirty=true
    }
    // Ease road corrections separately and keep the facing when backing up.
-   if(!initialized)boardYaw=boardGoal=heading+offset
-   else if(focus||((dx||dz)&&(!manual||dx*Math.sin(yaw)+dz*Math.cos(yaw)>0))){
-     boardGoal=heading+offset
+   if(!initialized)boardYaw=boardGoal=heading+(focus?0:offset)
+   else if(autoTurn&&(focus||((!manual||!walkingTurn)&&(dx||dz)))){
+     // Ignore small road corrections and alternating headings at junctions.
+     const correction=wrap(heading+offset-boardGoal)
+     if(focus)boardGoal=heading
+     else if(Math.abs(correction)>.13)boardGoal=heading+offset
    }
    // Show the six spans together at the guided stop, leaving manual steering alone.
-   const atBridge=bridgeHeading!==undefined&&following&&!manual&&mode===0&&
+   const atBridge=autoTurn&&bridgeHeading!==undefined&&following&&!manual&&mode===0&&
      Math.hypot(x-cautruongtien[0],z-cautruongtien[1])<.001
    if(atBridge){
      const side=bridgeHeading+1.23
@@ -85,33 +138,26 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
    const delta=Math.atan2(Math.sin(turn),Math.cos(turn))
    const ease=reduce.matches?1:1-Math.exp(-dt*11)
    if(Math.abs(delta)>.0001||Math.abs(scale-zoomScale)>.0001){
-     yaw+=delta*ease
+     const cap=autoLimit*dt
+     yaw+=framing&&mode!==0?T.MathUtils.clamp(delta*ease,-cap,cap):delta*ease
      scale+=(zoomScale-scale)*ease
      dirty=true
    }
-   if(mode===0){
-     const diff=boardGoal-boardYaw
-     const gap=Math.atan2(Math.sin(diff),Math.cos(diff))
-     if(Math.abs(gap)>.001){
-       // Ease through bends and take the short way around the ±π boundary.
-       boardYaw+=reduce.matches?gap:T.MathUtils.clamp(gap*(1-Math.exp(-dt*4)), -dt*2,dt*2)
-       dirty=true
-     }
-   }
+   if(mode===0&&rotateBoard(dt))dirty=true
    // Raise and widen the view only when looking at the tall flagpole.
    const tx=tower[0]-x,tz=tower[1]-z
    const direction=viewYaw()
    const aim=tx*Math.sin(direction)+tz*Math.cos(direction)
    const lateral=Math.abs(tx*Math.cos(direction)-tz*Math.sin(direction))
    const smooth=T.MathUtils.smoothstep
-   const frame=mode===0?smooth(aim,.18,.65)*(1-smooth(aim,1.68,2.8))*(1-smooth(lateral,.55,1.55)):0
+   const frame=mode===0&&autoTurn?smooth(aim,.18,.65)*(1-smooth(aim,1.68,2.8))*(1-smooth(lateral,.55,1.55)):0
    if(Math.abs(frame-towerView)>.001){
-     towerView+=(frame-towerView)*ease
+     towerView+=(frame-towerView)*(1-Math.exp(-dt*2.6))
      dirty=true
    }
    const panorama=atBridge?1:0
    if(Math.abs(panorama-bridgeView)>.001){
-     bridgeView+=(panorama-bridgeView)*(reduce.matches?1:1-Math.exp(-dt*3))
+     bridgeView+=(panorama-bridgeView)*(1-Math.exp(-dt*2.3))
      dirty=true
    }
    if(!dirty)return false
@@ -146,14 +192,16 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
  }
  function pan(x,y,u,v){
    if(mode===0)return
+   if(framing)desired=yaw
+   framing=false
    desired+=(u-x)*.006
    pitch=T.MathUtils.clamp(pitch-(v-y)*.003,-.12,.6)
    dirty=true
  }
- function reset(){
+ function reset(recenter=true){
    pitch=.285
    desired=heading
-   boardGoal=heading+offset
+   if(recenter)boardGoal=heading+offset
    zoomScale=1
    dirty=true
  }
@@ -172,6 +220,7 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
    mode=(mode+1)%(eyesMode+1)
    pitch=.285
    dirty=true
+   boardSpeed=steeringTime=0
    if(mode===0)boardYaw=boardGoal=yaw+offset
    return ['Sa bàn','Sau vai','Góc nhìn thứ nhất'][mode]
  }

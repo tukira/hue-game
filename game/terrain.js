@@ -4,6 +4,8 @@ import {houseScale} from './streets.js'
 import {walls,towerOutline} from './citadel.js'
 import {roadRadius,gateOpening,insideWater} from './placement.js'
 
+export const bounds={left:-35,right:31,top:-23,bottom:38}
+
 // Keep the walkable area inside the planted part of the world.
 export function createTerrain(layout,houses,wet){
  const cells=new Map()
@@ -34,9 +36,23 @@ export function createTerrain(layout,houses,wet){
  }
  for(const [x,z,r] of houses)obstacle(x,z,.265*houseScale,.236*houseScale,r)
  function clear([x,z]){
-   if(x< -35||x>31||z< -23||z>38)return false
+   if(x<bounds.left||x>bounds.right||z<bounds.top||z>bounds.bottom)return false
    if(blockedMoat(x,z))return false
    return !cells.get(Math.floor(x)*256+Math.floor(z))?.some(test=>test(x,z))
+ }
+ // A tap on a roof, rampart or moat lands on its nearest open perimeter.
+ function landing([x,z]){
+   const a=Math.max(bounds.left,Math.min(bounds.right,x))
+   const b=Math.max(bounds.top,Math.min(bounds.bottom,z))
+   if(clear([a,b]))return [a,b]
+   for(let ring=1;ring<=50;ring++){
+     const radius=ring*.04,count=8*ring
+     for(let i=0;i<count;i++){
+       const angle=2*Math.PI*i/count
+       const p=[a+radius*Math.cos(angle),b+radius*Math.sin(angle)]
+       if(clear(p))return p
+     }
+   }
  }
  function step([x,z],[dx,dz],amount){
    const a=x+dx*amount,b=z+dz*amount
@@ -46,8 +62,9 @@ export function createTerrain(layout,houses,wet){
    return [x,z]
  }
  function line(a,b){
-   const n=Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/.045)
-   for(let i=1;i<=n;i++)if(!clear([a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n]))return false
+   if(!clear(b))return false
+   const n=Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/.035)
+   for(let i=1;i<n;i++)if(!clear([a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n]))return false
    return true
  }
  // Short local paths for taps and for rejoining the street graph from the bank.
@@ -71,20 +88,58 @@ export function createTerrain(layout,houses,wet){
        })
      }
    }
-   const grid=.08,queue=[{p:start,i:0,j:0}],seen=new Set([0])
-   for(let k=0;k<queue.length&&k<54000;k++){
-     const node=queue[k]
-     if(Math.hypot(node.p[0]-end[0],node.p[1]-end[1])<.24&&line(node.p,end)){
+   const coarse=gridPath(start,end,.08)
+   // Resolve narrow strips between the ramparts and moat on a finer grid.
+   return coarse.length?coarse:gridPath(start,end,.04)
+ }
+ function gridPath(start,end,grid){
+   // A* for open ground. A heap keeps long approaches from exhausting
+   // the search budget exploring the entire area behind the destination.
+   const open=[],best=new Map()
+   const remaining=p=>Math.hypot(p[0]-end[0],p[1]-end[1])
+   function offer(node){
+     node.rank=node.cost+remaining(node.p)
+     best.set(node.key,node.cost)
+     let i=open.length
+     while(i>0){
+       const parent=(i-1)>>1
+       if(open[parent].rank<=node.rank)break
+       open[i]=open[parent]
+       i=parent
+     }
+     open[i]=node
+   }
+   function pop(){
+     const first=open[0],last=open.pop()
+     if(open.length){
+       let i=0
+       while(i*2+1<open.length){
+         let child=i*2+1
+         if(child+1<open.length&&open[child+1].rank<open[child].rank)child++
+         if(last.rank<=open[child].rank)break
+         open[i]=open[child]
+         i=child
+       }
+       open[i]=last
+     }
+     return first
+   }
+   offer({p:start,i:0,j:0,key:0,cost:0})
+   const steps=[[1,0],[0,1],[-1,0],[0,-1],[1,1],[1,-1],[-1,1],[-1,-1]]
+   while(open.length&&best.size<90000){
+     const node=pop()
+     if(node.cost!==best.get(node.key))continue
+     if(remaining(node.p)<.24&&line(node.p,end)){
        const result=[end]
        for(let n=node;n.prev;n=n.prev)if(!line(n.prev.p,result[0]))result.unshift(n.p)
        return result
      }
-     for(const [di,dj] of [[1,0],[0,1],[-1,0],[0,-1]]){
+     for(const [di,dj] of steps){
        const i=node.i+di,j=node.j+dj,key=i*2048+j
-       if(seen.has(key))continue
-       seen.add(key)
+       const cost=node.cost+grid*(di&&dj?Math.SQRT2:1)
+       if(cost+1e-9>=(best.get(key)??Infinity))continue
        const p=[start[0]+i*grid,start[1]+j*grid]
-       if(clear(p))queue.push({p,i,j,prev:node})
+       if(line(node.p,p))offer({p,i,j,key,cost,prev:node})
      }
    }
    return []
@@ -94,5 +149,5 @@ export function createTerrain(layout,houses,wet){
    if(roadDistance<=roadRadius)return 'road'
    return wet(x,z)?'water':'land'
  }
- return {clear,step,path,surface}
+ return {clear,landing,step,path,line,surface}
 }

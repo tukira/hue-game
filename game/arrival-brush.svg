@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 132" preserveAspectRatio="none">
+ <defs>
+  <filter id="bristle" x="-10%" y="-15%" width="120%" height="130%" color-interpolation-filters="sRGB">
+   <feTurbulence baseFrequency=".025 .48" numOctaves="3" seed="41" result="fibres"/>
+   <feDisplacementMap in="SourceGraphic" in2="fibres" scale="15" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+ </defs>
+ <g fill="#fff" filter="url(#bristle)">
+  <path d="M66 21Q188 5 290 9T505 6L475 11L523 12L502 16L514 17L492 21L528 21L497 25L512 29L499 33L537 32L505 37L527 39L511 45L523 47L511 52L532 54L498 57L519 60L505 64L527 68L505 72L518 77L494 80L535 83L501 86L520 91L495 92L509 97L469 99L504 103L481 106L492 110Q372 110 240 119T42 118L63 115L16 113L43 110L20 107L35 103L8 100L53 98L24 96L32 92L6 91L27 85L13 80L28 75L9 73L23 67L14 64L31 61L4 57L38 53L20 49L45 44L14 43L46 39L24 36L64 32L30 30L55 27L39 26Z"/>
+  <path opacity=".74" d="M20 33Q134 2 408 8Q155 10 20 33M13 68Q78 48 292 57L517 42L523 102Q277 99 88 122L5 104L55 88L5 86Z"/>
+ </g>
+ <g fill="none" stroke="#fff" stroke-linecap="round">
+  <path stroke-width="2" d="M16 40Q135 7 337 7M37 118Q148 132 366 111M393 16L523 9M449 109L519 106"/>
+  <path opacity=".75" d="M56 19Q126 6 244 6M159 5L379 4M20 114L83 123L187 125M197 126L389 114L521 112M3 52L104 32M457 33L535 26M483 71L538 68M10 97L61 94"/>
+ </g>
+</svg>

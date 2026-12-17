@@ -17,11 +17,13 @@ export function createMotion(){
 
 export function walkingOptions(button,modal,section,scene){
  const key='hue-walking'
- const prefs={bob:matchMedia('(prefers-reduced-motion: reduce)').matches?0:35,fov:64,sound:true}
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+ const prefs={bob:reduced?0:35,fov:64,sound:true,autoTurn:!reduced}
  try{
    const stored=JSON.parse(localStorage.getItem(key))
    if(stored?.bob>=0&&stored.bob<=100)prefs.bob=Number(stored.bob)
    if(stored?.fov>=50&&stored.fov<=85)prefs.fov=Number(stored.fov)
+   if(typeof stored?.autoTurn==='boolean')prefs.autoTurn=stored.autoTurn
    if(stored?.sound===false)prefs.sound=false
  }catch{}
  let audio,noise
@@ -59,7 +61,8 @@ export function walkingOptions(button,modal,section,scene){
  button.onclick=()=>{
    modal(`<h2>Di chuyển</h2><div class="walking">
     <p>Giữ Shift khi đi bộ để chạy 1,25×. Xích lô đi 1,75×.</p>
-    ${scene.configure?`<label>Độ nhún khi bước <output></output><input type="range" min="0" max="100" step="5" name="bob" value="${prefs.bob}"></label>
+    ${scene.configure?`<label><input type="checkbox" name="autoTurn" ${prefs.autoTurn?'checked':''}> Sa bàn tự xoay và thu phóng theo cảnh</label>
+    <label>Độ nhún khi bước <output></output><input type="range" min="0" max="100" step="5" name="bob" value="${prefs.bob}"></label>
     <label>Góc nhìn thứ nhất (FOV) <output></output><input type="range" min="50" max="85" name="fov" value="${prefs.fov}"></label>`:''}
     <label><input type="checkbox" name="sound" ${prefs.sound?'checked':''}> Âm thanh bước chân</label>
     </div>`)

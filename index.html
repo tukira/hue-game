@@ -34,6 +34,11 @@
  <button data-dir="right" aria-label="Quay phải" aria-keyshortcuts="D ArrowRight" title="Quay phải (D / →)">→</button>
 </div>
 <div id="status"></div>
+<div id="arrival" hidden role="region" aria-labelledby="arrival-name" aria-live="polite">
+ <div id="arrival-name"></div>
+ <button id="arrival-open" aria-haspopup="dialog">Tìm hiểu địa danh <span aria-hidden="true">→</span></button>
+ <button id="arrival-close" aria-label="Ẩn bảng địa danh">×</button>
+</div>
 <dialog><button id="close" aria-label="Đóng">×</button><section></section></dialog>
 <script type="module" src="/game/main.js" onerror="startupError()"></script>
 </html>

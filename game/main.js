@@ -1,4 +1,4 @@
-import {blockedMoat,crossingAt} from './moat.js'
+import {crossingAt} from './moat.js'
 import {modes,transportControls} from './transport.js'
 import {createMotion,walkingOptions} from './motion.js'
 import {movementControls} from './controls.js'
@@ -6,7 +6,8 @@ import {createMinimap} from './minimap.js'
 import '@fontsource-variable/playfair-display'
 import '@fontsource-variable/source-sans-3'
 import './style.css'
-import {places,byId,routes,pieces,nodes,spawn,path,distance,street,roadHeading,waypoint,footAccess} from './map.js'
+import {places,byId,routes,pieces,nodes,spawn,route,distance,street,roadHeading,waypoint,canRide} from './map.js'
+import {siteDistance} from './proximity.js'
 import {createScene} from './scene.js'
 const $=s=>document.querySelector(s), dialog=$('dialog'), section=$('section')
 const realPoint=p=>{
@@ -37,41 +38,85 @@ let saved={}
 try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
 const visited=new Set(places.filter(p=>saved.visited?.includes(p.id)).map(p=>p.id))
 let current=Object.hasOwn(nodes,saved.node)?saved.node:spawn
-let pos=[...nodes[current]],queue=[],following=true,goal,near
+let pos=[...nodes[current]],queue=[],following=true,goal
 const pad=$('#pad')
 const controls=movementControls(pad,dialog)
 const motion=createMotion()
 const footstep=walkingOptions($('#walking'),modal,section,scene)
-let manual=false
+let manual=false,checkArrival=false
 if(saved.layout==='huong-wide'&&Array.isArray(saved.position)&&saved.position.length===2&&saved.position.every(Number.isFinite)){
  if(scene.terrain.clear(saved.position)){
+   checkArrival=true
    pos=saved.position
    current=street(pos).anchor
  }
 }
-// Only frame the facade on load or at the end of a guided walk.
-function arrivalView(){
- const site=places.find(p=>p.arrival===current&&scene.heights[p.id])
- return site&&distance(pos,scene.anchors[site.id])>.01&&distance(pos,nodes[current])<.001?scene.anchors[site.id]:undefined
-}
-let focus=arrivalView()
-let transport=0
-const surfaceAt=point=>crossingAt(...point)?.footOnly?'land':scene.terrain.surface(point,street(point).offset)
-const {updateTransport,dismount}=transportControls($('#transport'),dialog,surfaceAt(pos)==='road'?saved.transport:0,index=>{
- if(index){
-   // A tapped cross-country path is only valid on foot.
-   if(queue.some(Array.isArray))stopRoute()
-   pos=street(pos).point
+const plaque=$('#arrival')
+let arrival,focus
+const proximity=p=>siteDistance(pos,p,nodes,scene.plots?.get(p.id))
+function clearArrival(){
+ arrival=undefined
+ focus=undefined
+ checkArrival=false
+ if(!plaque.hidden){
+   plaque.hidden=true
+   layoutControls()
  }
+}
+function arrive(site){
+ clearArrival()
+ if(!site)return
+ arrival=site
+ const target=scene.anchors[site.id]??nodes[site.arrival]
+ if(distance(pos,target)>.015){
+   focus=target
+   following=true
+ }
+ $('#arrival-name').textContent=site.name
+ plaque.hidden=false
+ layoutControls()
+}
+function nearestSite(){
+ let closest,range=1
+ for(const p of places){
+   const d=proximity(p)
+   if(d<=range){closest=p;range=d}
+ }
+ return closest
+}
+$('#arrival-open').onclick=()=>visit(arrival,true)
+$('#arrival-close').onclick=clearArrival
+let booked=0,rideLegs=[]
+const surfaceAt=point=>crossingAt(...point)?.footOnly?'land':scene.terrain.surface(point,street(point).offset)
+function legsFor(points){
+ return points.map((point,i)=>{
+   const a=i?waypoint(points[i-1]):pos,b=waypoint(point)
+   return canRide(a,b)&&!crossingAt((a[0]+b[0])/2,(a[1]+b[1])/2)?.footOnly
+ })
+}
+function book(index){
+ rideLegs=index?legsFor(queue):[]
+ booked=rideLegs.some(Boolean)?index:0
+ if(!booked)rideLegs=[]
+ controls.clear()
+ swipeAngle=0
  motion.reset()
- transport=index
- save()
+ manual=false
+ pad.hidden=!!booked
+}
+const updateTransport=transportControls($('#transport'),dialog,index=>{
+ if(!index||queue.length){
+   book(index)
+   return
+ }
+ openMap(index)
 })
-updateTransport(surfaceAt(pos))
+updateTransport(surfaceAt(pos),false,0,0)
+save()
 function save(){
  $('#count').textContent=`Đã ghé ${visited.size} / ${places.length} điểm`
  $('#art b').textContent=pieces.filter(id=>visited.has(id)).length+'/6'
- try{localStorage.setItem(key,JSON.stringify({layout:'huong-wide',node:current,position:pos,transport,visited:[...visited]}))}catch{}
+ try{localStorage.setItem(key,JSON.stringify({layout:'huong-wide',node:current,position:pos,visited:[...visited]}))}catch{}
 }
 function modal(content){
  controls.clear()
@@ -85,42 +130,44 @@ function dismiss(){
 }
 $('#close').onclick=()=>{dismiss();dialog.close()}
 dialog.oncancel=dismiss
-function go(stops){
- controls.clear()
- motion.reset()
- manual=false
+function plan(destination,request=booked){
+ if(Array.isArray(destination)&&!request&&distance(pos,destination)<3){
+   const local=scene.terrain.path(pos,destination)
+   if(local.length)return local
+ }
+ const points=route(pos,destination,scene.terrain,!!request)
+ if(points)return points
+ const walk=scene.terrain.path(pos,waypoint(destination))
+ return walk.length?walk:null
+}
+function go(destination,request=booked,points=plan(destination,request)){
+ if(!points){stopRoute();return}
+ clearArrival()
  dialog.close()
  following=true
- scene.reset()
- queue=[]
- let start=current
- if(distance(pos,nodes[start])){
-   if(!transport){
-     const approach=scene.terrain.path(pos,nodes[start])
-     if(!approach.length){stopRoute();return}
-     queue.push(...approach.slice(0,-1))
-   }else{
-     // Rejoin the centre line before routing through a narrow bridge or arch.
-     const center=street(pos,0).point
-     if(distance(pos,center)>.00001)queue.push(center)
-   }
-   queue.push(start)
- }
- for(const n of stops){
-   queue.push(...path(start,n).slice(1))
-   start=n
- }
+ scene.reset(false)
+ queue=points
+ book(points.length?request:0)
  scene.route([pos,...queue.map(waypoint)])
 }
 let itinerary=[]
 function nextStop(){
  goal=itinerary.shift()
- go([goal.arrival])
+ go(goal.arrival)
 }
-function visit(p){
- if(queue.length||distance(pos,nodes[p.arrival])>.62){
+function visit(p,read=false,request=booked){
+ if(proximity(p)>1){
    itinerary=[];goal=p
-   go([p.arrival])
+   go(p.arrival,request)
+   return
+ }
+ if(!read){
+   if(queue.length||goal)stopRoute()
+   dialog.close()
+   controls.clear()
+   motion.reset()
+   manual=false
+   arrive(p)
    return
  }
  modal(`<small>${pieces.includes(p.id)?'❖ Mảnh trúc chỉ '+(pieces.indexOf(p.id)+1):'Nhật ký khám phá'}</small><h2></h2><strong></strong><p></p><button class="primary">${visited.has(p.id)?'Đã ghé thăm ✓':pieces.includes(p.id)?'Nhận mảnh trúc chỉ':'Ghi vào nhật ký'}</button>`)
@@ -194,6 +241,7 @@ let tipTimer
 angle.onclick=()=>{
  if(!scene.cycle){location.assign('./');return}
  const name=scene.cycle()
+ clearArrival()
  angle.title='Đổi góc nhìn (V) · '+name
  angle.setAttribute('aria-label',angle.title)
  $('#angle-name').textContent=name
@@ -220,12 +268,13 @@ function dragWorld(e){
  if(!drag.moved){
    if(Math.hypot(dx,dy)<(drag.touch?9:5))return
    drag.moved=true
-   drag.steering=drag.touch&&scene.diorama&&scene.cycle&&Math.abs(dx)>=Math.abs(dy)
+   drag.steering=!booked&&drag.touch&&scene.diorama&&scene.cycle&&Math.abs(dx)>=Math.abs(dy)
  }
  if(drag.steering&&scene.diorama){
    // A swipe across half the short edge turns roughly 90 degrees.
    swipeAngle-=dx*Math.PI/Math.max(320,Math.min(innerWidth,innerHeight))
  }else if(!scene.diorama){
+   clearArrival()
    following=false
    scene.pan(drag.x,drag.y,e.clientX,e.clientY)
  }
@@ -242,43 +291,32 @@ canvas.onpointerup=e=>{
  if(drag&&!drag.moved){
    const click=[e.clientX,e.clientY]
    const target=scene.groundPoint(...click)
-   if(target&&blockedMoat(...target)){drag=null;return}
-   if(!transport&&target&&(surfaceAt(target)!=='road'||surfaceAt(pos)!=='road')){
-     const points=scene.terrain.path(pos,target)
-     if(points.length){
-       stopRoute()
-       queue=points
-       motion.reset()
-       manual=false
-       following=true
-       scene.route([pos,...points])
-       drag=null
-       return
+   const point=target&&scene.terrain.landing(target)
+   if(point){
+     const points=plan(point)
+     if(points){
+       itinerary=[]
+       goal=null
+       go(point,booked,points)
      }
    }
-   const closest=Object.keys(nodes).map(n=>[n,distance(scene.screen(nodes[n]),click)]).sort((a,b)=>a[1]-b[1])[0]
-   itinerary=[];goal=null;go([closest[0]])
  }
  drag=null
 }
 function stopRoute(){
+ if(booked)book(0)
+ clearArrival()
  itinerary=[];goal=null;queue=[];scene.route([])
 }
-// Only face a nearby facade when stopping after approaching it on foot.
-function nearbyFacade(){
- if(!near||transport||distance(pos,nodes[near.arrival])>.34)return
- const target=scene.anchors[near.id]
- if(!target||distance(pos,target)<.08)return
- const bearing=Math.atan2(target[0]-pos[0],target[1]-pos[1])
- if(Math.cos(bearing-scene.yaw)>.7)return target
-}
-let approaching=false
+let travelled=false
 function move(dt,{forward,turn},speed){
- const swipe=scene.diorama?swipeAngle:0
+ const swipe=!booked&&scene.diorama?swipeAngle:0
  swipeAngle=0
- const steering=turn||swipe||drag?.steering
+ const steering=!booked&&(turn||swipe||drag?.steering)
  if(forward||steering){
    if(!manual){
+     clearArrival()
+     travelled=false
      if(queue.length||goal)stopRoute()
      motion.reset()
      manual=true
@@ -294,7 +332,6 @@ function move(dt,{forward,turn},speed){
  if(manual&&(forward||steering||drive.active)){
    const assist=scene.diorama&&!steering&&forward>0&&surfaceAt(pos)==='road'
    const yaw=scene.steer(drive.turn,dt,assist?roadHeading(pos,scene.yaw):undefined,swipe)
-   if(steering||forward<0)approaching=false
    if(Math.abs(drive.distance)<1e-6)return false
    const direction=[Math.sin(yaw),Math.cos(yaw)]
    const start=pos
@@ -302,34 +339,22 @@ function move(dt,{forward,turn},speed){
    const count=Math.ceil(Math.abs(drive.distance)/.018)
    const amount=drive.distance/count
    for(let i=0;i<count;i++){
-     const point=transport
-       ?street([pos[0]+direction[0]*amount,pos[1]+direction[1]*amount]).point
-       :scene.terrain.step(pos,direction,amount)
-     if(transport&&!scene.terrain.clear(point))break
-     pos=point
+     pos=scene.terrain.step(pos,direction,amount)
    }
    const moved=distance(start,pos)>.000001
    if(moved){
      current=street(pos).anchor
-     if(forward)approaching=scene.diorama&&forward>0&&!steering
+     travelled=true
    }
    return moved
  }
  if(manual){
-   if(approaching&&scene.diorama){
-     focus=nearbyFacade()
-     if(focus)following=true
-   }
+   checkArrival=travelled
    manual=false
    save()
  }
  let step=Math.max(0,drive.distance)
  while(queue.length){
-   // Keep the ride on the street and finish a courtyard visit on foot.
-   if(transport&&Object.hasOwn(footAccess,queue[0])){
-     dismount()
-     return false
-   }
    const target=waypoint(queue[0]),d=distance(pos,target)
    if(d>step){
      pos=pos.map((v,i)=>v+(target[i]-v)*step/d)
@@ -339,16 +364,28 @@ function move(dt,{forward,turn},speed){
    pos=[...target];step-=d
    const reached=queue.shift()
    current=Array.isArray(reached)?street(pos).anchor:reached
-   if(!queue.length){motion.reset();scene.route([]);focus=arrivalView();save()}
+   if(booked){
+     const riding=rideLegs.shift()
+     // Never spend a vehicle frame's remaining distance on a pedestrian leg.
+     if(queue.length&&riding!==rideLegs[0]){motion.reset();break}
+   }
+   if(!queue.length){book(0);scene.route([]);checkArrival=true;save()}
  }
 }
 const minimap=$('#minimap'),drawMinimap=createMinimap(minimap,scene.houses)
-minimap.onclick=()=>{
- drawMinimap.open({modal,pos,current,visited,queue,yaw:scene.yaw,choose:p=>{
-   itinerary=[]
-   visit(p)
- }})
+function openMap(request=booked){
+ drawMinimap.open({modal,pos,visited,queue,plan:id=>plan(id,request),proximity,yaw:scene.yaw,
+   landing:scene.terrain.landing,choosePoint:(point,points)=>{
+     itinerary=[]
+     goal=null
+     go(point,request,points)
+   },
+   vehicle:request?modes[request].name:'',legsFor,choose:p=>{
+     itinerary=[]
+     visit(p,false,request)
+   }})
 }
+minimap.onclick=()=>openMap()
 addEventListener('keydown',e=>{
  if(e.key.toLowerCase()!=='m'||e.repeat||e.metaKey||e.altKey||e.ctrlKey||e.target.matches('input,select,textarea'))return
  if(!dialog.open)minimap.click()
@@ -356,6 +393,7 @@ addEventListener('keydown',e=>{
 })
 let mapBox,padBox,transportBox
 function layoutControls(){
+ if(!plaque.hidden)document.body.style.setProperty('--arrival-bottom',Math.ceil(plaque.getBoundingClientRect().bottom+12)+'px')
  transportBox=$('#transport').getBoundingClientRect()
  mapBox=minimap.getBoundingClientRect()
  padBox=pad.getBoundingClientRect()
@@ -371,14 +409,28 @@ function frame(now){
  requestAnimationFrame(frame)
  const dt=Math.max(0,Math.min(.1,(now-last)/1000));last=now
  if(dialog.open)return
- const input=controls.direction()
- const running=input.run&&!transport&&surfaceAt(pos)!=='water'&&(input.forward||queue.length)
+ // A passenger can stop or change the booking, but cannot steer the driver.
+ const input=booked?{forward:0,turn:0,run:false}:controls.direction()
+ const running=input.run&&!booked&&surfaceAt(pos)!=='water'&&(input.forward||queue.length)
  const start=pos
- move(dt,input,running?1.25:modes[transport].speed)
+ move(dt,input,running?1.25:modes[rideLegs[0]?booked:0].speed)
  const travel=distance(start,pos)
  const walking=travel>1e-6
+ // Stop a guided walk as soon as its selected site is within reach.
+ if(goal&&queue.length&&proximity(goal)<=1){
+   queue=[]
+   scene.route([])
+   book(0)
+   current=street(pos).anchor
+   save()
+ }
+ if(!manual&&!queue.length&&(goal||checkArrival)){
+   arrive(goal??nearestSite())
+   goal=null
+ }
+ const transport=rideLegs[0]?booked:0
  const surface=transport?'road':surfaceAt(pos)
- updateTransport(surface,running)
+ updateTransport(surface,running,booked,transport)
  const ride=surface==='water'?3:transport
  if(walking&&!ride){
    const before=Math.floor(stride/Math.PI)
@@ -390,16 +442,15 @@ function frame(now){
  scene.paint?.(pos,queue,visited)
  drawMinimap(pos,scene.yaw,queue,visited)
  if(startup.isConnected)startup.remove()
- const view=[...scene.screen(pos,.15),...scene.screen([pos[0]+.05,pos[1]+.05],.15),...pos,queue.length,visited.size,innerWidth,innerHeight].join()
+ const view=[arrival?.id,...scene.screen(pos,.15),...scene.screen([pos[0]+.05,pos[1]+.05],.15),...pos,queue.length,visited.size,innerWidth,innerHeight].join()
+ status.hidden=!!arrival
  if(!cameraChanged&&view===previousView&&!goal)return
  previousView=view
- near=null
  const rects=[]
  const [heroX,heroY]=scene.screen(pos,.12)
  for(const item of labels){
    const {p,button}=item
    const at=nodes[p.arrival],d=distance(at,pos)
-   if(d<=.62&&(!near||d<distance(nodes[near.arrival],pos)))near=p
    const top=scene.heights[p.id]??(p.kind==='river'?.12:p.id==='caunguyenhoang'?.59:.38)
    const [x,y]=scene.screen(scene.anchors[p.id]||at,scene.diorama?top:Math.min(.22+d*.31,top))
    const mark=visited.has(p.id)?'✓':pieces.includes(p.id)?'❖':'•'
@@ -407,25 +458,21 @@ function frame(now){
    if(button.textContent!==title)button.textContent=title
    button.className=pieces.includes(p.id)?'special':''
    const width=title.length*3.8+14
-   button.hidden=(x+width>transportBox.left&&y>transportBox.top&&y-35<transportBox.bottom)||scene.gates[p.id]?.lift<.8||(x-width<padBox.right&&x+width>padBox.left&&y>padBox.top&&y-35<padBox.bottom)||(x-width<mapBox.right+5&&y>mapBox.top&&y-35<mapBox.bottom)||d>3.75||(Math.abs(x-heroX)<width+18&&Math.abs(y-heroY)<55)||x<width||x>innerWidth-width||y<(innerWidth<681?101:x-width>250&&x+width<innerWidth-340?55:130)||(x+width>innerWidth-160&&y<180)||y>innerHeight-80||(x+width>innerWidth-80&&y>innerHeight-260)||rects.some(([a,b,w])=>Math.abs(a-x)<w+width&&Math.abs(b-y)<38)
+   button.hidden=p===arrival||(x+width>transportBox.left&&y>transportBox.top&&y-35<transportBox.bottom)||scene.gates[p.id]?.lift<.8||(x-width<padBox.right&&x+width>padBox.left&&y>padBox.top&&y-35<padBox.bottom)||(x-width<mapBox.right+5&&y>mapBox.top&&y-35<mapBox.bottom)||d>3.75||(Math.abs(x-heroX)<width+18&&Math.abs(y-heroY)<55)||x<width||x>innerWidth-width||y<(innerWidth<681?101:x-width>250&&x+width<innerWidth-340?55:130)||(x+width>innerWidth-160&&y<180)||y>innerHeight-80||(x+width>innerWidth-80&&y>innerHeight-260)||rects.some(([a,b,w])=>Math.abs(a-x)<w+width&&Math.abs(b-y)<38)
    if(!button.hidden){
      rects.push([x,y,width]);button.style.transform=`translate(${x}px,${y}px) translate(-50%,-100%)`
    }
  }
- const text=queue.length?'Dừng lại'+(goal?' · Đang đến '+goal.name:''):near?'Khám phá '+near.name+'  →':scene.diorama?boardHint:'Kéo để nhìn quanh · Chạm địa danh để đi'
+ const text=queue.length?'Dừng lại'+(goal?' · Đang đến '+goal.name:''):scene.diorama?boardHint:'Kéo để nhìn quanh · Chạm địa danh để đi'
  if(message!==text){
    message=text
    status.replaceChildren()
-   const el=document.createElement(queue.length||near?'button':'div')
+   const el=document.createElement(queue.length?'button':'div')
    el.textContent=text
    el.onclick=()=>{
      if(queue.length)stopRoute()
-     else if(near)visit(near)
    }
    status.append(el)
- }
- if(!queue.length&&goal){
-   const p=goal;goal=null;visit(p)
  }
 }
 requestAnimationFrame(frame)
