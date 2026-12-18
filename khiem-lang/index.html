@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Khiêm Lăng · Huế</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head>
+<body>
+<canvas id="scene" aria-label="Không gian 3D Lăng Tự Đức"></canvas>
+<header><div class="brand"><svg width="48" height="42" viewBox="0 0 52 46" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 39h44M8 35h36M13 34V23m7 11V23m12 11V23m7 11V23M2 17q5 6 16-2h16q11 8 16 2l-5 6H7zM20 14V9h12v5M12 5q6 2 10-2h8q4 4 10 2l-4 4H16z"/></svg><div>Khiêm Lăng<small>HUẾ · VIỆT NAM</small></div></div>
+<nav><button id="all">Toàn cảnh</button><button id="walk">Đi bộ</button><button id="light">Nắng chiều</button><button id="help" aria-label="Hướng dẫn">?</button></nav></header>
+<aside id="stats" hidden></aside>
+<div id="touch" hidden><button data-key="KeyW">↑</button><button data-key="KeyA">←</button><button data-key="KeyS">↓</button><button data-key="KeyD">→</button></div>
+<footer><section><button id="list" aria-label="Mở danh sách địa điểm"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5l6-3 6 3 6-3v15l-6 3-6-3-6 3zM8 2v15m6-12v15"/></svg></button>
+<div><small id="number">ĐANG TẢI</small><h1 id="title">Khiêm Lăng</h1></div>
+<button id="info" aria-label="Đọc thuyết minh">i</button><button id="prev" aria-label="Điểm trước">‹</button><button id="next" aria-label="Điểm tiếp theo">›</button></section>
+<div id="progress"></div></footer>
+<dialog id="modal"><button id="close" aria-label="Đóng">×</button><article></article></dialog>
+<div id="load">Đang mở cổng Khiêm Lăng…</div>
+<script type="module">
+try {
+ const response=await fetch('./viewer.bin');
+ const stream=response.body.pipeThrough(new DecompressionStream('gzip'));
+ const url=URL.createObjectURL(new Blob([await new Response(stream).arrayBuffer()],{type:'text/javascript'}))
+ await import(url); URL.revokeObjectURL(url)
+} catch(e){document.querySelector('#load').textContent='Không tải được cảnh 3D. '+e.message;console.error(e)}
+</script></body></html>
