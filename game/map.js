@@ -1,10 +1,12 @@
+import {khiemWaters} from './khiem-plan.js'
 import {createRouter,distance} from './routing.js'
 import {laneLimit} from './city-gate.js'
 import {inPalace} from './citadel.js'
 import layout from '../data/play-layout-hue-v0.json' with {type:'json'}
 import tour from '../data/tour.json'
 const files = import.meta.glob('../data/facts/*.json', {eager:true, import:'default'})
-export const {nodes,ways,waters,spawn,sites,profiles,footAccess} = layout
+export const {nodes,ways,spawn,sites,profiles,footAccess} = layout
+export const waters=[...layout.waters,...khiemWaters]
 export const places = Object.entries(sites).map(([id,s])=>{
   const f = files[`../data/facts/${id}.json`]
   return {...s,id,name:f.name.vi,body:f.body.vi,tag:f.tagline.vi,coords:f.coords}

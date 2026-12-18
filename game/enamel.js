@@ -22,19 +22,24 @@ export function palaceRoof(){
  return geo
 }
 
-export function landscape(water,weights,grass){
+export function landscape(water,weights,grass,tap){
  const mat=new T.MeshLambertMaterial()
  mat.onBeforeCompile=shader=>{
    shader.uniforms.seasons=weights
+   if(tap)shader.uniforms.waterTap=tap
    if(grass)shader.uniforms.lawnMask={value:grass}
    shader.vertexShader='varying vec3 terrain;\n'+shader.vertexShader.replace('#include <begin_vertex>',
     '#include <begin_vertex>\nterrain = position;')
-   shader.fragmentShader='uniform sampler2D lawnMask; uniform vec4 seasons; varying vec3 terrain;\n'+shader.fragmentShader.replace('#include <color_fragment>',`
+   shader.fragmentShader='uniform vec3 waterTap; uniform sampler2D lawnMask; uniform vec4 seasons; varying vec3 terrain;\n'+shader.fragmentShader.replace('#include <color_fragment>',`
     vec2 p=terrain.xz;
     float t=.5+.19*sin(p.x*1.8+p.y)+.18*cos(p.y*2.7-p.x)+.12*sin(5.*p.x+3.*p.y);
     float grain=fract(sin(dot(floor(p*320.),vec2(12.9898,78.233)))*43758.5453);
     ${water?`
      diffuseColor.rgb=mix(vec3(.009,.051,.056),vec3(.09,.26,.21),t);
+     if(waterTap.z<4.){
+       float delta=distance(p,waterTap.xy)*20.-waterTap.z*3.;
+       diffuseColor.rgb+=.12*cos(delta*9.)*exp(-abs(delta)-waterTap.z*.8);
+     }
      vec2 q=vec2(p.x*.92-p.y*.39,p.y*.92+p.x*.39);
      float wave=sin(q.y*52.+sin(q.x*12.)*.95);
      vec2 rings=vec2(q.x*1.25,q.y*2.85);

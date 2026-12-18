@@ -718,6 +718,11 @@
     "nguyen-hue-sau-hai-ba-trung": [
       10.7621652,
       10.2247641
+    ],
+    "duong-khiem-lang": [-12.55, 21.74],
+    "vu-khiem-mon": [
+      -11.64,
+      23.74
     ]
   },
   "profiles": {
@@ -2628,6 +2633,16 @@
         "nguyen-trai-bo-nam",
         "tran-van-ky-bo-nam"
       ]
+    },
+    {
+      "name": "Đường vào Khiêm Lăng",
+      "profile": "lang_co",
+      "district": "lang-tam",
+      "via": [
+        "lang-tam-doan-nhu-hai-01",
+        "duong-khiem-lang",
+        "vu-khiem-mon"
+      ]
     }
   ],
   "sites": {
@@ -3327,16 +3342,16 @@
     },
     "langtuduc": {
       "district": "lang-tam",
-      "arrival": "lang-tu-duc",
+      "arrival": "vu-khiem-mon",
       "facing": 0,
       "context": "hue-v0",
       "kind": "court",
       "center": [
-        -8.9439587,
-        18.1555473
+        -12.5092,
+        24.26285
       ],
-      "rotation": 187.70619465,
-      "scale": 1.36,
+      "rotation": 121,
+      "scale": 1,
       "width": 1,
       "depth": 0.7,
       "apron": 1

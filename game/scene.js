@@ -18,7 +18,9 @@ import sealURL from './seal.svg?url'
 import {metres,gateModel,openingWidth} from './city-gate.js'
 import {cityGate,flagTower,singleMesh} from './ky-dai.js'
 import {gateParts,terraceHeight} from './ngo-mon.js'
-import {deckHeight} from './thanh-long.js'
+import {deckHeight as canalDeck} from './thanh-long.js'
+import {nguyenHoang,reserveNguyenHoang} from './nguyen-hoang.js'
+import {siteDistance} from './proximity.js'
 import {floorSampler,fitLegs} from './footing.js'
 import {createTerrain} from './terrain.js'
 import {createDuckBoat,createRide} from './transport.js'
@@ -26,6 +28,9 @@ import {bridgeRails,roadRadius,roadSegments,placeLandmarks,clearRoads,nearRoad} 
 import {daylight} from './daylight.js'
 import {createUnfolding} from './unfold.js'
 import {streets} from './streets.js'
+import elevation from '../viewer/public/height.bin?url'
+import {buildKhiemTerrain} from './khiem-terrain.js'
+import {origin} from './khiem-plan.js'
 import {createCamera} from './camera.js'
 import {landscape,palaceRoof,pavilion} from './enamel.js'
 import * as T from 'three'
@@ -46,13 +51,24 @@ async function readModel(loader,url,signal){
    const {gunzipSync}=await import('three/addons/libs/fflate.module.js')
    data=gunzipSync(new Uint8Array(await response.arrayBuffer())).buffer
  }
+ if(!import.meta.env.DEV){
+   const {MeshoptDecoder}=await import('meshoptimizer/decoder')
+   loader.setMeshoptDecoder(MeshoptDecoder)
+ }
  return loader.parseAsync(data,'')
 }
 
+// Reserve mapped footprints immediately, but fetch distant static landmarks
+// only while approaching their unfolding radius.
+const streamed=new Set(['quochoc','haibatrung','biaquochoc','phuvanlau','nghenhluongdinh','chotayloc','chodongba','thuongbac'])
 async function loadModels(status){
  const custom=new Map()
  const entries=Object.entries(models).filter(([file])=>file!=='./models/cautruongtien.glb')
  if(!entries.length||new URLSearchParams(location.search).has('lite'))return custom
+ for(const id of streamed){
+   const url=models['./models/'+id+'.glb']
+   if(url)custom.set(id,{url})
+ }
  const controller=new AbortController()
  let finished=0
  const progress=()=>status.textContent='Đang tải công trình · '+finished+' / '+entries.length
@@ -66,6 +82,7 @@ async function loadModels(status){
    if(controller.signal.aborted)return
    const loader=new GLTFLoader()
    await Promise.all(entries.map(async ([file,url])=>{
+     if(custom.has(file.split('/').pop().slice(0,-4))){finished++;progress();return}
      try{
        const {scene:model}=await readModel(loader,url,controller.signal)
        if(!controller.signal.aborted)custom.set(file.split('/').pop().slice(0,-4),model)
@@ -81,7 +98,10 @@ async function loadModels(status){
 
 export async function createScene(canvas,status){
  const renderer=new T.WebGLRenderer({canvas,antialias:true})
- const custom=await loadModels(status)
+ const [custom,height]=await Promise.all([loadModels(status),fetch(elevation).then(res=>{
+   if(!res.ok)throw Error('Khiêm Lăng height '+res.status)
+   return res.arrayBuffer()
+ })])
  status.textContent='Đang dựng cảnh Huế…'
  renderer.setPixelRatio(Math.min(devicePixelRatio,2))
  renderer.shadowMap.enabled=true
@@ -121,18 +141,20 @@ export async function createScene(canvas,status){
    batches.get(g).push(unfold.part(dummy.matrix.clone(),new T.Color(c)))
  }
  const features=waterFeatures(waters)
- const ground=new T.Mesh(new T.PlaneGeometry(180,180).rotateX(-Math.PI/2),landscape(false,lighting.calendar.weights,grassMask(features)))
+ const khiem=buildKhiemTerrain(scene,canvas,features,height)
+ const ground=new T.Mesh(khiem.terrain,landscape(false,lighting.calendar.weights,grassMask(features)))
  ground.receiveShadow=true
- scene.add(ground)
- const river=landscape(true,lighting.calendar.weights)
+ scene.add(ground);khiem.hits.push(ground)
+ const river=landscape(true,lighting.calendar.weights,null,khiem.tap)
  let seed=711
  const rand=()=> (seed=seed*16807%2147483647)/2147483647
  const contour=points=>points.map(([x,z])=>new T.Vector2(x,-z))
- for(const {id,rings:[outline,...holes],banks} of features){
+ for(const {id,level,rings:[outline,...holes],banks} of features){
    const shape=new T.Shape(contour(outline))
    for(const island of holes)shape.holes.push(new T.Path(contour(island)))
    const water=new T.Mesh(new T.ShapeGeometry(shape).rotateX(-Math.PI/2),river)
-   water.position.y=.008;water.receiveShadow=true;scene.add(water)
+   water.position.y=level??.008;water.receiveShadow=true;scene.add(water)
+   if(level!=null){khiem.hits.push(water);continue}
    if(id==='Sông Hương')continue
    for(const [[a,b],[u,v]] of banks){
      const len=Math.hypot(u-a,v-b), r=Math.atan2(u-a,v-b)
@@ -167,13 +189,20 @@ export async function createScene(canvas,status){
      bridgeChanged=true
    }catch(error){console.warn('Giữ cầu đơn giản',error)}
  }
+ const craneModel=custom.get('caunguyenhoang')
+ // This model occupies the existing river crossing, not a vacant land plot.
+ custom.delete('caunguyenhoang')
+ const crane=craneModel&&nguyenHoang(craneModel,nodes,river,cutaway)
+ if(crane)scene.add(craneModel)
+ const deckHeight=(x,z)=>crane?.deck(x,z)||canalDeck(x,z)
  const roads=roadSegments(edges,nodes)
  const links=junctions(edges)
- const paving=buildRoads(roads,edges,links,profiles)
+ const paving=buildRoads(roads,edges,links,profiles,!!crane)
  scene.add(paving)
  buildBridges({add,box,disk})
  buildCitadel({begin:unfold.begin,add,box,disk,westVault:custom.has('taythanhthuyquan')})
  const heights={},occupied=[], anchors={}, gates={}
+ if(crane)reserveNguyenHoang(occupied,nodes)
  // Keep both side bridge approaches clear of random trees and lamps.
  for(const side of [-1,1])occupied.push([...world(side*.81,.86),.68])
  // This GLB replaces the artwork on the existing through gate, not its plot.
@@ -206,11 +235,39 @@ export async function createScene(canvas,status){
  reserveLake(occupied)
  buildLake({begin:unfold.begin,add,box,roof,disk,crown,plant:trees.plant,flower,features})
  const layout=placeLandmarks(places,nodes,roads,wet,custom)
- const floor=floorSampler(paving.geometry,layout.get('thuongbac'),layout.get('biaquochoc'),layout.get('quochoc'),layout.get('haibatrung'))
+ let architecture,loadingKhiem
+ const pending=[]
+ async function streamStatic(item){
+   item.busy=true
+   try{
+     const {GLTFLoader}=await import('three/addons/loaders/GLTFLoader.js')
+     const file=await readModel(new GLTFLoader(),item.url)
+     const geometry=singleMesh(file.scene)
+     const flood=item.g.getAttribute('flood')
+     item.g.dispose()
+     item.g.copy(geometry)
+     if(flood)item.g.setAttribute('flood',flood)
+     heights[item.id]=geometry.boundingBox.max.y/metres
+     item.building.bounds=null
+     bridgeChanged=true
+     item.done=true
+   }catch(error){
+     console.warn('Không tải được công trình',item.id,error)
+     setTimeout(()=>{item.busy=false},10000)
+   }
+ }
+ const baseFloor=floorSampler(paving.geometry,layout.get('thuongbac'),layout.get('biaquochoc'),layout.get('quochoc'),layout.get('haibatrung'))
  const railShapes={phuXuan:phuXuanPanel(),railPost:disk,finial:crown}
  for(const p of places){
    const [x,z]=nodes[p.arrival]
    const approach=unfold.begin(x,z,3.8)
+   if(p.id==='caunguyenhoang'&&crane){
+     anchors[p.id]=[x,z]
+     anchors.craneHeading=Math.atan2(crane.frame.c,crane.frame.s)
+     anchors.craneProximity=pos=>siteDistance(pos,p,nodes)
+     heights[p.id]=1.16
+     continue
+   }
    if(p.kind==='bridge'&&!custom.has(p.id)){
      for(const beam of bridgeRails(p,nodes,edges,roads,wet)){
        const [color,a,y,b,w,h,d,r,tilt,shape]=beam
@@ -236,6 +293,12 @@ export async function createScene(canvas,status){
    }
    const plot=layout.get(p.id)
    const {x:X,z:Z,r,size,radius}=plot
+   if(p.id==='langtuduc'){
+     anchors[p.id]=[X,Z]
+     heights[p.id]=.49
+     occupied.push([...origin,10],[X,Z,1])
+     continue
+   }
    occupied.push([X,Z,radius])
    const building=unfold.begin(X,Z,3.8,p.kind==='gate')
    // Store the plot centre and scaled facade axis for the exterior lights.
@@ -353,7 +416,13 @@ export async function createScene(canvas,status){
      continue
    }
    if((plot.campus||p.id==='biaquochoc'||p.id==='phuvanlau'||p.id==='nghenhluongdinh'||p.id==='chotayloc'||p.id==='chodongba'||p.id==='thuongbac')&&custom.has(p.id)){
-     const g=singleMesh(custom.get(p.id)),k=1/metres
+     const g=new T.BufferGeometry(),k=1/metres
+     g.setAttribute('position',new T.Float32BufferAttribute([],3))
+     g.setAttribute('color',new T.Float32BufferAttribute([],3))
+     g.setAttribute('normal',new T.Float32BufferAttribute([],3))
+     g.boundingSphere=new T.Sphere(new T.Vector3(),radius*metres)
+     g.boundingBox=new T.Box3(new T.Vector3(),new T.Vector3(0,10,0))
+     pending.push({id:p.id,url:custom.get(p.id).url,X,Z,g,building})
      if(plot.campus){
        building.fixedDeck=true
        const front=plot.d+.04
@@ -443,6 +512,8 @@ export async function createScene(canvas,status){
    if(nearWall(x,z,.38)||inMoat(x,z))continue
    unfold.begin(x,z,2.85)
    if(wet(x,z)){
+     if(crane&&Math.hypot(x-crane.frame.a,z-crane.frame.b)<4&&
+        Math.abs((z-crane.frame.b)*crane.frame.c-(x-crane.frame.a)*crane.frame.s)<1.76)continue
      if(Math.hypot(x-anchors.taythanhthuyquan[0],z-anchors.taythanhthuyquan[1])<.9||Math.hypot(x-anchors.dongthanhthuyquan[0],z-anchors.dongthanhthuyquan[1])<.84||nearRoad(roads,x,z,roadRadius+.17)||features.some(f=>f.id.startsWith('Hồ Tịnh Tâm')&&f.contains(x,z)))continue
      if(!wet(x+.38,z)||!wet(x-.38,z)||!wet(x,z+.38)||!wet(x,z-.38)){
        add(disk,0x577049,x,.021,z,.156,.013,.124)
@@ -548,6 +619,7 @@ export async function createScene(canvas,status){
    walker.children.at(-1).position.x=side*.076
  }
  walker.scale.set(.29,.344,.29)
+ const floor=(x,z)=>khiem.sample(x,z)??Math.max(baseFloor(x,z),crane?.deck(x,z)??0)
  const view=createCamera(renderer,anchors)
  player.rotation.y=view.yaw
  let lastX,lastZ,legTime=0,lastPose,lastLegYaw
@@ -566,7 +638,7 @@ export async function createScene(canvas,status){
      while(nextDash<travelled+len){
        const from=Math.max(0,nextDash-travelled),to=Math.min(len,nextDash+dash-travelled)
        const x0=x+from*dx,z0=z+from*dz,x1=x+to*dx,z1=z+to*dz
-       const y0=Math.max(.042,deckHeight(x0,z0)+.014),y1=Math.max(.042,deckHeight(x1,z1)+.014)
+       const y0=Math.max(.042,floor(x0,z0)+.016,deckHeight(x0,z0)+.014),y1=Math.max(.042,floor(x1,z1)+.016,deckHeight(x1,z1)+.014)
        verts.push(x0-a,y0,z0-b,x1-a,y1,z1-b,x0+a,y0,z0+b,
                   x0+a,y0,z0+b,x1-a,y1,z1-b,x1+a,y1,z1+b)
        if(nextDash+dash>travelled+len)break
@@ -584,8 +656,17 @@ export async function createScene(canvas,status){
  function draw([x,z],moving,following,dt,manual,focus,transport,stride){
    const lightChanged=lighting.update(dt)
    const deck=deckHeight(x,z)
-   const rise=Math.max(0,deck-.028)
-   const changed=view.update([x,z],following,dt,manual,focus,transport===3,anchors.kydai,stride,rise)
+   for(const item of pending){
+     if(!item.done&&!item.busy&&Math.hypot(x-item.X,z-item.Z)<5.4)streamStatic(item)
+   }
+   const nearKhiem=Math.hypot(x-origin[0],z-origin[1])<15
+   if(nearKhiem&&!loadingKhiem){
+     loadingKhiem=import('./khiem-lang.js').then(m=>m.buildKhiem(scene)).then(site=>{architecture=site;lastDraw=''}).catch(error=>{console.error(error);setTimeout(()=>{loadingKhiem=null},10000)})
+   }
+   architecture?.(x,z)
+   const inKhiem=khiem.update(x,z,dt,view.camera)
+   const rise=Math.max(0,deck-.028,(khiem.sample(x,z)??0)-.025)
+   const changed=view.update([x,z],following,dt,manual,focus,transport===3,anchors.kydai,stride,rise,view.eyes&&khiem.inTheatre(x,z))
    if(bridgeURL&&rails){
      const u=rails.x-x,v=rails.z-z
      const ahead=u*Math.sin(view.viewYaw)+v*Math.cos(view.viewYaw)
@@ -606,7 +687,8 @@ export async function createScene(canvas,status){
    }
    const drifting=drift(x,z,lighting.night.value,moving||changed||lightChanged)
    const glowing=updateBridge?.(dt,lighting.night.value,x,z)
-   if(!glowing&&!drifting&&!lightChanged&&!opening&&!changed&&!moving&&lastDraw===state)return
+   const craneLit=crane?.update(dt,lighting.night.value,x,z)
+   if(!craneLit&&!inKhiem&&!glowing&&!drifting&&!lightChanged&&!opening&&!changed&&!moving&&lastDraw===state)return
    // Weather particles and bridge lights alone do not move shadow casters.
    sun.shadow.needsUpdate=!!(lightChanged||opening||changed||moving||lastDraw!==state)
    lastDraw=state
@@ -652,5 +734,12 @@ export async function createScene(canvas,status){
    renderer.render(scene,view.camera)
    return changed
  }
- return {plots:layout,configure:view.configure,terrain:createTerrain(layout,houses,wet),groundPoint:view.groundPoint,heights,anchors,gates,houses,draw,get diorama(){return view.diorama},steer:view.steer,get yaw(){return view.yaw},screen:view.screen,route,zoom:view.zoom,pan:view.pan,cycle:view.cycle,reset:view.reset}
+ const tapRay=new T.Raycaster()
+ function pickDeck(x,y){
+   if(!craneModel?.visible)return
+   tapRay.setFromCamera({x:x/innerWidth*2-1,y:1-y/innerHeight*2},view.camera)
+   const hit=tapRay.intersectObjects(crane.parts,false)[0]
+   if(hit)return [hit.point.x,hit.point.z]
+ }
+ return {bridgeWalks:crane?.walks,atKhiem:(x,z)=>!!architecture&&(khiem.sample(x,z)!=null||Math.hypot(x-anchors.langtuduc[0],z-anchors.langtuduc[1])<1.6),plots:layout,configure:view.configure,terrain:createTerrain(layout,houses,wet,(x,z)=>khiem.sample(x,z,true),crane?.deck),groundPoint:(x,y)=>pickDeck(x,y)??khiem.project(x,y)??view.groundPoint(x,y),heights,anchors,gates,houses,draw,get diorama(){return view.diorama},steer:view.steer,get yaw(){return view.yaw},screen:view.screen,route,zoom:view.zoom,pan:view.pan,cycle:view.cycle,reset:view.reset}
 }

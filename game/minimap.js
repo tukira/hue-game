@@ -8,9 +8,10 @@ import {waterFeatures} from './water.js'
 import {bankEdges,moatRings,allBridges,landing} from './moat.js'
 import {houseScale} from './streets.js'
 import {walls,towerOutline,forecourt,waterGates} from './citadel.js'
+import {paintKhiem} from './khiem-plan.js'
 import {waypoint,nodes,edges,waters,places,pieces} from './map.js'
 
-export function createMinimap(button,houses){
+export function createMinimap(button,houses,bridgeWalks=[]){
  const atlasCenter=[(bounds.left+bounds.right)/2,(bounds.top+bounds.bottom)/2]
  const atlasScale=7.5
  const mini=button.querySelector('canvas')
@@ -22,7 +23,11 @@ export function createMinimap(button,houses){
    moat.closePath()
    for(const [a,b] of bankEdges(bank)){rim.moveTo(...a);rim.lineTo(...b)}
  }
- const roads=new Path2D()
+ const roads=new Path2D(),walks=new Path2D()
+ for(const path of bridgeWalks){
+   walks.moveTo(...path[0])
+   for(const p of path.slice(1))walks.lineTo(...p)
+ }
  const features=waterFeatures(waters),lawns=lawnPaths(features)
  const rivers=features.map(({rings,banks})=>{
    const shape=new Path2D(),shore=new Path2D()
@@ -62,6 +67,7 @@ export function createMinimap(button,houses){
    ctx.translate(...xy([0,0]));ctx.scale(scale,scale)
    ctx.drawImage(ground,-48,-48,96,96)
    paintLawns(ctx,lawns,'#afc385','#668859')
+   paintKhiem(ctx)
    for(const river of rivers){
      ctx.fillStyle='#83a18b'
      stroke(river.shore,'#506e5f',.12);ctx.fill(river.shape,'evenodd')
@@ -126,6 +132,8 @@ export function createMinimap(button,houses){
    ctx.restore()
    stroke(roads,'#aa8050',.51)
    stroke(roads,'#fff3cd',.32)
+   stroke(walks,'#965938',.125)
+   stroke(walks,'#ffd9ad',.078)
    for(const waterGate of waterGates){
      ctx.save()
      ctx.translate(...waterGate.center)

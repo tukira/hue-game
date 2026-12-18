@@ -10,7 +10,7 @@ import {roadRadius,gateOpening,insideWater} from './placement.js'
 export const bounds={left:-35,right:31,top:-23,bottom:38}
 
 // Keep the walkable area inside the planted part of the world.
-export function createTerrain(layout,houses,wet){
+export function createTerrain(layout,houses,wet,khiem,bridgeFloor){
  const cells=new Map()
  const body=.025 // Horizontal cross section of the walker cylinder.
  function obstacle(x,z,w,d,r,opening=0,outline=null){
@@ -40,6 +40,7 @@ export function createTerrain(layout,houses,wet){
  }
  for(const [id,{x,z,w,d,r,passage,size,model,solid}] of layout){
    if(id==='dongthanhthuyquan'||id==='taythanhthuyquan')continue
+   if(id==='langtuduc')continue
    if(id==='hotinhtam')continue // open-sided shelters
    if(model==='gahue'){
      const block=(u,v,w,d)=>obstacle(x+(u*Math.cos(r)+v*Math.sin(r))/metres,
@@ -126,7 +127,7 @@ export function createTerrain(layout,houses,wet){
  for(const [x,z,r] of houses)obstacle(x,z,.265*houseScale,.236*houseScale,r)
  function clear([x,z]){
    if(x<bounds.left||x>bounds.right||z<bounds.top||z>bounds.bottom)return false
-   if(blockedMoat(x,z))return false
+   if(blockedMoat(x,z)||khiem?.(x,z)===null)return false
    return !cells.get(Math.floor(x)*256+Math.floor(z))?.some(test=>test(x,z))
  }
  // A tap on a roof, rampart or moat lands on its nearest open perimeter.
@@ -236,7 +237,8 @@ export function createTerrain(layout,houses,wet){
  function surface([x,z],roadDistance){
    if(inMoat(x,z))return blockedMoat(x,z)?'blocked':'road'
    if(roadDistance<=roadRadius)return 'road'
-   return wet(x,z)&&!lakeFloor(x,z)?'water':'land'
+   if(bridgeFloor?.(x,z))return 'land'
+   return wet(x,z)&&!lakeFloor(x,z)&&khiem?.(x,z)==null?'water':'land'
  }
  return {clear,landing,step,path,line,surface}
 }

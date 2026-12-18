@@ -1,6 +1,6 @@
 # Huế du ký
 
-[Chơi trên GitHub Pages](https://roa212003.github.io/hue-game/) bằng trình duyệt hỗ trợ WebGL 2.
+[Chơi trên GitHub Pages](https://tukira.github.io/hue-game/) bằng trình duyệt hỗ trợ WebGL 2.
 
 Dùng WASD hoặc phím mũi tên để di chuyển, M để mở bản đồ, V để đổi góc nhìn và N để đổi ánh sáng.
 

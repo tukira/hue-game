@@ -284,13 +284,13 @@ dialog:has(.picture) .picture{clear:both}
  #daylight{grid-template-columns:18px auto;padding:4px 8px;gap:0 5px}
 }
 
-#bridge-light{
+:is(#bridge-light,#nguyen-light){
  position:fixed;right:20px;top:151px;background:#203d39;color:var(--paper);
  border:1px solid var(--gold);font-size:14px;padding:7px 11px;box-shadow:0 2px 4px #17272555
 }
-#bridge-light::before{content:"";display:inline-block;width:11px;height:11px;margin-right:7px;border-radius:50%;background:conic-gradient(#ff4762,#ffc362,#48f5b2,#47cdff,#ab83ff,#ff4762)}
-@media(max-width:680px){#bridge-light{right:9px;top:180px;font-size:13px}}
-@media(max-height:500px){#bridge-light{top:138px}}
+:is(#bridge-light,#nguyen-light)::before{content:"";display:inline-block;width:11px;height:11px;margin-right:7px;border-radius:50%;background:conic-gradient(#ff4762,#ffc362,#48f5b2,#47cdff,#ab83ff,#ff4762)}
+@media(max-width:680px){:is(#bridge-light,#nguyen-light){right:9px;top:180px;font-size:13px}}
+@media(max-height:500px){:is(#bridge-light,#nguyen-light){top:138px}}
 .walking{text-align:left;max-width:390px;margin:auto}
 .walking label{display:block;margin:20px 0;font-weight:600}
 .walking input{accent-color:var(--ink);vertical-align:middle}
@@ -331,7 +331,7 @@ dialog:has(.picture) .picture{clear:both}
  body:has(#arrival:not([hidden])) header{visibility:hidden}
  #arrival{top:4px}
  body:has(#arrival:not([hidden])) :is(#minimap,#daylight){top:var(--arrival-bottom);bottom:auto}
- body:has(#arrival:not([hidden])) #bridge-light{top:calc(var(--arrival-bottom) + 56px)}
+ body:has(#arrival:not([hidden])) :is(#bridge-light,#nguyen-light){top:calc(var(--arrival-bottom) + 56px)}
 }
 @media(max-width:680px){
  #arrival{padding:19px min(19vw,98px) 19px min(24vw,124px)}
@@ -339,7 +339,7 @@ dialog:has(.picture) .picture{clear:both}
  #arrival-name{font-size:clamp(18px,5.6vw,23px)}
  #arrival-open{font-size:15px;padding:10px 2px}
  body:has(#arrival:not([hidden])) #transport{top:calc(var(--arrival-bottom) + 46px)}
- body:has(#arrival:not([hidden])) #bridge-light{top:calc(var(--arrival-bottom) + 110px)}
+ body:has(#arrival:not([hidden])) :is(#bridge-light,#nguyen-light){top:calc(var(--arrival-bottom) + 110px)}
 }
 @media(max-height:500px){
  #arrival{width:min(490px,100vw);padding:14px 66px 14px 90px}
@@ -352,3 +352,9 @@ dialog:has(.picture) .picture{clear:both}
 .atlas-key label{display:flex;align-items:center;gap:4px;cursor:pointer;margin:0;font:inherit;color:var(--ink)}
 .free-point{accent-color:var(--ink);margin:0;width:16px;height:16px}
 .atlas:has(.free-point:checked) canvas{cursor:crosshair}
+
+#khiem-tour{position:fixed;bottom:91px;left:50%;transform:translateX(-50%);border:1px solid #e8c67f;background:#164a3e;color:var(--paper);font:600 16px 'Source Sans 3 Variable',sans-serif;padding:9px 18px;border-radius:20px;white-space:nowrap;box-shadow:0 3px 12px #15392642}
+.khiem-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.khiem-list button{font-size:16px;padding:11px 6px;border:1px solid #a48b56;border-radius:10px;color:#164a3e;background:#fff8df}
+.khiem-list button:hover{background:#ffdf99}
+@media(max-width:680px){#khiem-tour{bottom:auto;top:143px;font-size:13px;padding:7px 12px}}

@@ -1,6 +1,6 @@
 import * as T from 'three'
 
-export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,lakeStop,waterGateStop,westGateStop}){
+export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,caunguyenhoang,craneHeading,craneProximity,lakeStop,waterGateStop,westGateStop}){
  const front=Math.atan2(ngomon[0]-kydai[0],ngomon[1]-kydai[1])
  const eyesMode=2
  // Keep a slight three-quarter angle while leaving forward close to screen up.
@@ -32,7 +32,9 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
    steeringTime=Math.max(0,steeringTime-dt)
    return boardYaw!==before
  }
- const viewYaw=()=>mode===0?boardYaw:yaw
+ // Keep movement heading independent of the side view across the river.
+ let craneView=0,craneSide=0,craneNear=false,craneDismissed=false
+ const viewYaw=()=>mode===0?boardYaw+craneView*wrap(craneSide-boardYaw):yaw
  const camera=new T.PerspectiveCamera(27,1,.025,20)
  const center=new T.Vector2()
  const reduce=matchMedia('(prefers-reduced-motion: reduce)')
@@ -51,6 +53,7 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
  }
  // Manual steering sets the facing directly, including while backing up.
  function steer(turn,dt,guide,swipe=0,driving=false){
+   if(mode===0&&craneNear&&(turn||swipe))craneDismissed=true
    if(framing){
      // Take control from the current view, even halfway through an arrival.
      if(mode===0&&Math.abs(wrap(boardGoal-boardYaw))>.001){
@@ -94,7 +97,10 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
    dirty=true
  }
  let afloat=false,towerView=0,bridgeView=0,lakeView=0
- function update([x,z],following,dt,manual=false,focus,boat=false,tower,stride=0,rise=0){
+ let lastRise=0
+ function update(pos,following,dt,manual=false,focus,boat=false,tower,stride=0,rise=0,inTheatre=false){
+   const [x,z]=pos
+   if(Math.abs(rise-lastRise)>.0005){dirty=true;lastRise=rise}
    const lift=mode===0?0:Math.abs(Math.sin(stride))*.009*bob
    if(Math.abs(lift-bounce)>.00001){
      bounce+=(lift-bounce)*(1-Math.exp(-dt*30))
@@ -127,6 +133,23 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
    // Show the six spans together at the guided stop, leaving manual steering alone.
    const atBridge=autoTurn&&bridgeHeading!==undefined&&following&&!manual&&mode===0&&
      Math.hypot(x-cautruongtien[0],z-cautruongtien[1])<.001
+   // Guided trips end anywhere within the interaction zone, including either bank.
+   // Hold the shot past its edge so small position corrections cannot retrigger it.
+   if(craneProximity){
+     craneNear=craneProximity(pos)<=(craneNear?1.25:1)
+     if(!craneNear)craneDismissed=false
+     const active=craneNear&&!craneDismissed&&autoTurn&&mode===0&&!boat
+     if(active){
+       const side=craneHeading+Math.min(1.07,camera.aspect*.92)
+       const previous=craneView?craneSide:boardYaw
+       craneSide=side+(Math.cos(previous-side)<0?Math.PI:0)
+       if(craneView!==1){craneView=1;dirty=true}
+     }else if(craneView){
+       craneView*=Math.exp(-dt*6)
+       if(craneView<.001||mode!==0||reduce.matches||!autoTurn)craneView=0
+       dirty=true
+     }
+   }
    const atLake=autoTurn&&lakeStop&&following&&!manual&&mode===0&&
      Math.hypot(x-lakeStop[0],z-lakeStop[1])<.001
    if(waterGateStop&&autoTurn&&following&&!manual&&mode===0&&
@@ -183,16 +206,21 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
    }
    if(!dirty)return false
    const sx=Math.sin(direction),sz=Math.cos(direction)
+   camera.far=20+4*craneView
    if(mode===0){
      // Frame roughly ten walker heights, with extra width on portrait screens.
      const normalSpan=(2.38+1.58*towerView)*scale*Math.min(1.61,Math.max(1,.86/camera.aspect))
-     const landscapeSpan=T.MathUtils.lerp(normalSpan,Math.min(6.6,Math.max(3.1,6.45/camera.aspect))*scale,bridgeView)
+     const panoramaView=Math.max(bridgeView,craneView)
+     const panoramaSpan=craneView?Math.min(7.45,Math.max(3.1,7/camera.aspect)):Math.min(6.6,Math.max(3.1,6.45/camera.aspect))
+     const landscapeSpan=T.MathUtils.lerp(normalSpan,panoramaSpan*scale,panoramaView)
      const span=T.MathUtils.lerp(landscapeSpan,Math.min(6.6,Math.max(3.42,4.7/camera.aspect))*scale,lakeView)
      const range=span/(2*Math.tan(T.MathUtils.degToRad(13.5)))
-     const tilt=T.MathUtils.degToRad(34-13*bridgeView+20*lakeView)
-     const ahead=T.MathUtils.lerp(span*.212*(1-bridgeView)*(1-2.2*rise),.46,lakeView)
-     const tx=x+sx*ahead,tz=z+sz*ahead
-     const h=.236+.87*towerView+rise*.65,back=range*Math.cos(tilt)
+     const tilt=T.MathUtils.degToRad(34-13*panoramaView+20*lakeView)
+     const ahead=T.MathUtils.lerp(span*.212*(1-panoramaView)*Math.max(.5,1-2.2*rise),.46,lakeView)
+     // Keep the walker in frame at the abutments while showing both arches.
+     const tx=x+sx*ahead+(craneView?(caunguyenhoang[0]-x)*.86*craneView:0)
+     const tz=z+sz*ahead+(craneView?(caunguyenhoang[1]-z)*.86*craneView:0)
+     const h=T.MathUtils.lerp(.236+.87*towerView+rise*.65,.36,craneView),back=range*Math.cos(tilt)
      camera.fov=27
      camera.near=.12
      camera.position.set(tx-back*sx,h+range*Math.sin(tilt),tz-back*sz)
@@ -200,7 +228,7 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
    }else{
      const eyes=mode===eyesMode
      const arm=eyes?0:(boat?.67:.46)*scale
-     const height=(eyes?.187:.265+.068*scale)+bounce+rise
+     const height=(eyes?(inTheatre?.131:.187):.265+.068*scale)+bounce+rise
      const tilt=eyes?pitch-.285:pitch+(boat?.108:0)
      camera.fov=eyes?T.MathUtils.clamp(fov*scale,40,100):60
      camera.near=eyes?.014:arm*(boat?.52:.69)
@@ -221,6 +249,7 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
    dirty=true
  }
  function reset(recenter=true){
+   if(recenter)craneDismissed=false
    pitch=.285
    desired=heading
    if(recenter)boardGoal=heading+offset
@@ -238,9 +267,11 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
    if(p.z>1||p.z< -1)return [-1e6,-1e6]
    return [(1+p.x)*innerWidth/2,(1-p.y)*innerHeight/2]
  }
- function cycle(){
-   mode=(mode+1)%(eyesMode+1)
-   pitch=.285
+ function cycle(interiorHeading){
+   const interior=Number.isFinite(interiorHeading)
+   mode=interior?eyesMode:(mode+1)%(eyesMode+1)
+   if(interior)heading=desired=yaw=interiorHeading
+   pitch=interior?.206:.285
    dirty=true
    boardSpeed=steeringTime=0
    if(mode===0)boardYaw=boardGoal=yaw+offset

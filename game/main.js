@@ -1,3 +1,4 @@
+import {khiemStops} from './khiem-plan.js'
 import {crossingAt} from './moat.js'
 import {modes,transportControls} from './transport.js'
 import {createMotion,walkingOptions} from './motion.js'
@@ -51,10 +52,19 @@ if(saved.layout==='huong-wide'&&Array.isArray(saved.position)&&saved.position.le
    current=street(pos).anchor
  }
 }
+// Legacy shared links arrive at the actual gate, without replacing the saved journey.
+const sharedPlace=new URLSearchParams(location.search).get('place')
+if(['langtuduc','caunguyenhoang'].includes(sharedPlace)){
+ current=byId[sharedPlace].arrival
+ pos=[...nodes[current]]
+ checkArrival=true
+ history.replaceState(null,'',location.pathname)
+}
 const plaque=$('#arrival')
-let arrival,focus
+let arrival,focus,localStop
 const proximity=p=>siteDistance(pos,p,nodes,scene.plots?.get(p.id))
 function clearArrival(){
+ localStop=null
  arrival=undefined
  focus=undefined
  checkArrival=false
@@ -84,7 +94,13 @@ function nearestSite(){
  }
  return closest
 }
-$('#arrival-open').onclick=()=>visit(arrival,true)
+$('#arrival-open').onclick=()=>{
+ if(!arrival?.look)return visit(arrival,true)
+ modal('<small>Khiêm Lăng</small><h2></h2><p></p><button class="primary">Chọn công trình khác</button>')
+ $('section h2').textContent=arrival.name
+ $('section p').textContent=arrival.body
+ $('.primary').onclick=explore.onclick
+}
 $('#arrival-close').onclick=clearArrival
 let booked=0,rideLegs=[]
 const surfaceAt=point=>crossingAt(...point)?.footOnly?'land':scene.terrain.surface(point,street(point).offset)
@@ -131,7 +147,7 @@ function dismiss(){
 $('#close').onclick=()=>{dismiss();dialog.close()}
 dialog.oncancel=dismiss
 function plan(destination,request=booked){
- if(Array.isArray(destination)&&!request&&distance(pos,destination)<3){
+ if(Array.isArray(destination)&&!request&&(distance(pos,destination)<3||scene.atKhiem?.(...pos)&&scene.atKhiem?.(...destination))){
    const local=scene.terrain.path(pos,destination)
    if(local.length)return local
  }
@@ -236,12 +252,36 @@ const labels=[...places].sort((a,b)=>Number(pieces.includes(b.id))-Number(pieces
  $('#labels').append(button)
  return {p,button}
 })
+const explore=document.createElement('button')
+explore.id='khiem-tour'
+explore.textContent='Khám phá Khiêm Lăng'
+explore.hidden=true
+document.body.append(explore)
+explore.onclick=()=>{
+ modal('<small>Huế du ký · Đi bộ</small><h2>Khiêm Lăng</h2><p>Chọn công trình để đi tới trong bản đồ.</p><div class="khiem-list"></div>')
+ for(const stop of khiemStops){
+   const b=document.createElement('button')
+   b.textContent=stop.name
+   b.onclick=()=>{
+     const point=scene.terrain.landing(stop.point)
+     const path=point&&scene.terrain.path(pos,point)
+     if(!path?.length){$('section p').textContent='Chưa tìm được lối đi. Hãy thử từ đường ven hồ.';return}
+     stopRoute()
+     manual=false
+     go(point,0,path)
+     localStop=stop
+   }
+   $('.khiem-list').append(b)
+ }
+}
 const angle=$('#angle')
 let tipTimer
 angle.onclick=()=>{
  if(!scene.cycle){location.assign('./');return}
- const name=scene.cycle()
  clearArrival()
+ showAngle(scene.cycle())
+}
+function showAngle(name){
  angle.title='Đổi góc nhìn (V) · '+name
  angle.setAttribute('aria-label',angle.title)
  $('#angle-name').textContent=name
@@ -372,7 +412,7 @@ function move(dt,{forward,turn},speed){
    if(!queue.length){book(0);scene.route([]);checkArrival=true;save()}
  }
 }
-const minimap=$('#minimap'),drawMinimap=createMinimap(minimap,scene.houses)
+const minimap=$('#minimap'),drawMinimap=createMinimap(minimap,scene.houses,scene.bridgeWalks)
 function openMap(request=booked){
  drawMinimap.open({modal,pos,visited,queue,plan:id=>plan(id,request),proximity,yaw:scene.yaw,
    landing:scene.terrain.landing,choosePoint:(point,points)=>{
@@ -425,7 +465,16 @@ function frame(now){
    save()
  }
  if(!manual&&!queue.length&&(goal||checkArrival)){
-   arrive(goal??nearestSite())
+   if(localStop){
+     const stop=localStop
+     clearArrival()
+     if(stop.interior)showAngle(scene.cycle(Math.atan2(stop.look[0]-pos[0],stop.look[1]-pos[1])))
+     arrival=stop
+     focus=stop.look
+     $('#arrival-name').textContent=stop.name
+     plaque.hidden=false
+     layoutControls()
+   }else arrive(goal??nearestSite())
    goal=null
  }
  const transport=rideLegs[0]?booked:0
@@ -437,6 +486,7 @@ function frame(now){
    stride+=travel*16
    if(Math.floor(stride/Math.PI)!==before)footstep(surface==='road')
  }else stride=0
+ explore.hidden=!scene.atKhiem?.(...pos)||queue.length>0
  const cameraChanged=scene.draw(pos,walking,following,dt,manual,following?focus:undefined,ride,stride)
  focus=undefined
  scene.paint?.(pos,queue,visited)
@@ -453,7 +503,7 @@ function frame(now){
    const at=nodes[p.arrival],d=distance(at,pos)
    const top=scene.heights[p.id]??(p.kind==='river'?.12:p.id==='caunguyenhoang'?.59:.38)
    // Leave the school inscription readable in the street-level view.
-   const labelBase=p.id==='gahue'?.56:p.id==='quochoc'?.34:.22
+   const labelBase=p.id==='langtuduc'?.49:p.id==='gahue'?.56:p.id==='quochoc'?.34:.22
    const [x,y]=scene.screen(scene.anchors[p.id]||at,scene.diorama?top:Math.min(labelBase+d*.31,top))
    const mark=visited.has(p.id)?'✓':pieces.includes(p.id)?'❖':'•'
    const title=mark+' '+p.name+(p.id.endsWith('-left')?' · Trái':p.id.endsWith('-right')?' · Phải':'')

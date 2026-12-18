@@ -5,9 +5,20 @@ import {crossingAt} from './moat.js'
 import {forecourt} from './citadel.js'
 
 // Index only walkable triangles. A vertical sample then visits one local cell.
-export function floorSampler(geometry,park,stele,school,haiBaTrung){
- const cells=new Map(),vertices=geometry.attributes.position.array,indices=geometry.index.array
- for(let i=0;i<indices.length;i+=3){
+export function triangleSampler(parts){
+ const cells=new Map()
+ for(const {geometry,matrixWorld} of parts){
+  const position=geometry.attributes.position
+  const vertices=matrixWorld?new Float64Array(position.count*3):position.array
+  if(matrixWorld){
+   // A narrow, skew end triangle must still cover the exact bank node.
+   for(let i=0;i<position.count;i++){
+    const x=position.getX(i),y=position.getY(i),z=position.getZ(i),m=matrixWorld.elements
+    for(let k=0;k<3;k++)vertices[i*3+k]=m[k]*x+m[k+4]*y+m[k+8]*z+m[k+12]
+   }
+  }
+  const indices=geometry.index.array
+  for(let i=0;i<indices.length;i+=3){
    const a=indices[i]*3,b=indices[i+1]*3,c=indices[i+2]*3
    const x=vertices[a],z=vertices[a+2],u=vertices[b]-x,v=vertices[b+2]-z,s=vertices[c]-x,t=vertices[c+2]-z
    const det=u*t-v*s
@@ -20,18 +31,28 @@ export function floorSampler(geometry,park,stele,school,haiBaTrung){
        cells.get(key).push(tri)
      }
    }
+  }
  }
+ return (x,z)=>{
+   let y=0
+   for(const p of cells.get(Math.floor(x)*256+Math.floor(z))||[]){
+     const a=((x-p.x)*p.t-(z-p.z)*p.s)/p.det
+     const b=((z-p.z)*p.u-(x-p.x)*p.v)/p.det
+     if(a>=-1e-6&&b>=-1e-6&&a+b<=1.000001)y=Math.max(y,p.y+a*p.dy+b*p.dz)
+   }
+   return y
+ }
+}
+
+export function floorSampler(geometry,park,stele,school,haiBaTrung){
+ const paving=triangleSampler([{geometry}])
  const {center:[cx,cz],angle,width,depth}=forecourt
  const cos=Math.cos(angle),sin=Math.sin(angle)
  return (x,z)=>{
    if(crossingAt(x,z))return .036
    const dx=x-cx,dz=z-cz
    let y=Math.abs(dx*cos-dz*sin)<width/2&&Math.abs(dx*sin+dz*cos)<depth/2?.013:0
-   for(const p of cells.get(Math.floor(x)*256+Math.floor(z))||[]){
-     const a=((x-p.x)*p.t-(z-p.z)*p.s)/p.det
-     const b=((z-p.z)*p.u-(x-p.x)*p.v)/p.det
-     if(a>=-1e-6&&b>=-1e-6&&a+b<=1.000001)y=Math.max(y,p.y+a*p.dy+b*p.dz)
-   }
+   y=Math.max(y,paving(x,z))
    if(park?.model==='thuongbac'&&Math.abs(x-park.x)<1&&Math.abs(z-park.z)<1){
      const u=Math.abs(((x-park.x)*Math.cos(park.r)-(z-park.z)*Math.sin(park.r))*metres)
      const v=-((x-park.x)*Math.sin(park.r)+(z-park.z)*Math.cos(park.r))*metres

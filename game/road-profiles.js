@@ -31,7 +31,7 @@ export function junctions(edges){
  return links
 }
 
-export function buildRoads(roads,edges,links,profiles){
+export function buildRoads(roads,edges,links,profiles,nguyenHoang=false){
  const styles={}
  for(const [key,[,width]] of Object.entries(profiles)){
    const f=finishes[key],core=.337+.041*width
@@ -63,6 +63,7 @@ export function buildRoads(roads,edges,links,profiles){
  const throat=(openingWidth-.004)/(2*roadRadius)
  for(const [index,[x,z,dx,dz,l2]] of roads.entries()){
    const len=Math.sqrt(l2),{a,b,profile}=edges[index],style=styles[profile]
+   if(nguyenHoang&&(a==='cau-nguyen-hoang'||b==='cau-nguyen-hoang'))continue
    const [,,,,step,tiles]=finishes[profile]
    const start=approachDistance(x,z)<.001,end=approachDistance(x+dx,z+dz)<.001
    const bridge=(start||end)&&crossings.find(p=>Math.hypot((end?x+dx:x)-p.x,(end?z+dz:z)-p.z)<.001

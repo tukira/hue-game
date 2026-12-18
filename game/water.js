@@ -17,10 +17,10 @@ export function roundBank(points,radius,steps=6){
 
 // One definition for the river, its islands and the shared edge at a confluence.
 export function waterFeatures(waters){
- const rounded=waters.map(({id,outline,holes})=>{
+ const rounded=waters.map(({id,outline,holes,level})=>{
    // The river already has detailed contours and shared confluence edges.
    const radius=id==='Sông Ngự Hà'?.32:id==='Hồ Tịnh Tâm'?.18:id==='Hồ Thủy Tiên'?.48:.14
-   return {id,outline:id==='Sông Hương'?outline:roundBank(outline,radius,6),holes}
+   return {id,level,outline:id==='Sông Hương'||level!=null?outline:roundBank(outline,radius,6),holes}
  })
  const edges=new Map()
  const key=([x,z],[a,b])=>x<a||(x===a&&z<b)?[x,z,a,b].join():[a,b,x,z].join()
@@ -30,7 +30,7 @@ export function waterFeatures(waters){
      edges.set(id,(edges.get(id)??0)+1)
    })
  }
- return rounded.map(({id,outline,holes=[]})=>{
+ return rounded.map(({id,level,outline,holes=[]})=>{
    const rings=[outline,...holes]
    const banks=[]
    for(const ring of rings)ring.forEach((p,i)=>{
@@ -42,6 +42,6 @@ export function waterFeatures(waters){
    const exterior=[outline]
    const contains=(x,z)=>x>=left&&x<=right&&z>=top&&z<=bottom&&
      insideWater(exterior,x,z)&&!insideWater(holes,x,z)
-   return {id,rings,banks,contains}
+   return {id,level,rings,banks,contains}
  })
 }
