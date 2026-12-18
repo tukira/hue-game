@@ -1,7 +1,10 @@
+import haiBaTrungBlocks from './hai-ba-trung-blocks.json' with {type:'json'}
+import campusBlocks from './quoc-hoc-blocks.json' with {type:'json'}
+import {lakeFloor} from './tinh-tam.js'
 import {blockedMoat,inMoat,crossingAt} from './moat.js'
 import {metres,gateModel,openingWidth,gateDepth} from './city-gate.js'
 import {houseScale} from './streets.js'
-import {walls,towerOutline} from './citadel.js'
+import {walls,towerOutline,waterGates,westWaterGate} from './citadel.js'
 import {roadRadius,gateOpening,insideWater} from './placement.js'
 
 export const bounds={left:-35,right:31,top:-23,bottom:38}
@@ -26,7 +29,93 @@ export function createTerrain(layout,houses,wet){
    }
  }
  for(const {x,z,w,d,r} of walls)obstacle(x,z,w,d,r)
- for(const [id,{x,z,w,d,r,passage,size,model}] of layout){
+ // Follow the road over the arch. The two parapets keep walkers on deck.
+ for(const gate of waterGates){
+   const angle=gate.rotation*Math.PI/180,[x,z]=gate.center
+   for(const sign of [-1,1]){
+     obstacle(x+sign*.302*Math.sin(angle),z+sign*.302*Math.cos(angle),
+       gate.width/2-.04,.05,angle)
+   }
+   if(gate===westWaterGate)obstacle(x-.56*Math.sin(angle),z-.56*Math.cos(angle),.59,.23,angle)
+ }
+ for(const [id,{x,z,w,d,r,passage,size,model,solid}] of layout){
+   if(id==='dongthanhthuyquan'||id==='taythanhthuyquan')continue
+   if(id==='hotinhtam')continue // open-sided shelters
+   if(model==='gahue'){
+     const block=(u,v,w,d)=>obstacle(x+(u*Math.cos(r)+v*Math.sin(r))/metres,
+       z+(v*Math.cos(r)-u*Math.sin(r))/metres,w/(2*metres),d/(2*metres),r)
+     block(0,0,14.6,6.32)
+     for(const s of [-1,1]){
+       block(s*11.94,0,9.54,5.55)
+       for(const u of [1.34,4.13,7.87])block(s*u,5.55,.33,.33)
+       for(const u of [10.47,14.93])block(s*u,5.48,1.31,1.14)
+       for(const u of [7.49,11.94,16.39])block(s*u,4,.14,.14)
+     }
+     continue
+   }
+   if(model==='quochoc'||model==='haibatrung'){
+     // Local Blender footprints leave the gate, covered walks and pitch open.
+     const blocks=model==='quochoc'?campusBlocks:haiBaTrungBlocks
+     for(const [u,v,width,depth] of blocks){
+       obstacle(x+(u*Math.cos(r)-v*Math.sin(r))/metres,
+         z-(u*Math.sin(r)+v*Math.cos(r))/metres,width/(2*metres),depth/(2*metres),r)
+     }
+     continue
+   }
+   if(model==='biaquochoc'){
+     // Front and rear stairs open onto a narrow walk around the stele.
+     const solid=(u,v,width,depth)=>obstacle(x+(u*Math.cos(r)-v*Math.sin(r))/metres,
+       z-(u*Math.sin(r)+v*Math.cos(r))/metres,width/(2*metres),depth/(2*metres),r)
+     solid(0,0,14.9,3.55)
+     for(const side of [-1,1]){
+       solid(11.3*side,0,.4,6)
+       solid(14.25*side,-4.15,2.1,2.1)
+       for(const end of [-1,1]){
+         solid(7.5*side,3.47*end,8.2,.82)
+         solid(3.52*side,4.2*end,.43,2)
+       }
+     }
+     continue
+   }
+   if(model==='chodongba'){
+     // Two banks of stalls under the awnings, with a 3.6 m through aisle.
+     for(const side of [-1,1]){
+       const u=side*9/metres
+       obstacle(x+u*Math.cos(r),z-u*Math.sin(r),7.3/metres,7.24/metres,r)
+     }
+     continue
+   }
+   if(model==='thuongbac'){
+     // Use the Blender ground plan so the central walk and the pavilion stay open.
+     const solid=(u,v,w,d)=>obstacle(x+(u*Math.cos(r)-v*Math.sin(r))/metres,
+       z-(u*Math.sin(r)+v*Math.cos(r))/metres,w/(2*metres),d/(2*metres),r)
+     for(const i of [-1,1]){
+       for(const u of [3.94,8.15])solid(i*u,-10.25,1.34,1.34)
+       solid(i*5.6,-2.95,2.52,3.32)
+       for(const j of [-1,1]){
+         solid(i*3.85,5.52+j*5.62,3.58,.19)
+         solid(i*5.62,5.52+j*3.85,.19,3.58)
+         for(const [a,b] of [[1.84,4.05],[4.05,1.84],[1.84,1.84]])solid(i*a,5.52+j*b,.64,.64)
+       }
+     }
+     continue
+   }
+   if(model==='chotayloc'){
+     // Distances in Blender metres. Positive v points towards Nguyễn Trãi.
+     const stall=(u,v,width,depth)=>obstacle(x+(u*Math.cos(r)+v*Math.sin(r))/metres,
+       z+(v*Math.cos(r)-u*Math.sin(r))/metres,width/(2*metres),depth/(2*metres),r)
+     for(const side of [-1,1]){
+       stall(side*3.35,13.5,1.28,1.28)
+       stall(side*8.76,9.37,13.74,9.4)
+       stall(side*8.76,-2.85,13.74,11.8)
+     }
+     stall(0,-11.9,30.2,5.25)
+     continue
+   }
+   if(solid){
+     obstacle(x,z,...solid,r)
+     continue
+   }
    if(model===gateModel){
      obstacle(x,z,8.9/metres,gateDepth/2,r,openingWidth/2-.039)
      obstacle(x,z,14.7/metres,2.65/metres,r,openingWidth/2-.039)
@@ -147,7 +236,7 @@ export function createTerrain(layout,houses,wet){
  function surface([x,z],roadDistance){
    if(inMoat(x,z))return blockedMoat(x,z)?'blocked':'road'
    if(roadDistance<=roadRadius)return 'road'
-   return wet(x,z)?'water':'land'
+   return wet(x,z)&&!lakeFloor(x,z)?'water':'land'
  }
  return {clear,landing,step,path,line,surface}
 }

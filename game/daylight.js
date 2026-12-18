@@ -66,7 +66,7 @@ export function daylight(scene,sun){
    }`
  }))
  scene.add(sky,fill,lantern,sun,sun.target)
- const bulbs=[],windows=[]
+ const bulbs=[],windows=[],stationSigns=[]
  const lights=Array.from({length:3},()=>{
    const light=new T.PointLight(0xff9a36,0,.89,1.4)
    scene.add(light)
@@ -92,6 +92,7 @@ export function daylight(scene,sun){
  function register(mesh){
    if(mesh.geometry.userData.light==='lamp')bulbs.push(mesh)
    if(mesh.geometry.userData.light==='glass')windows.push(mesh)
+   if(['stationSign','neonRim'].includes(mesh.geometry.userData.light))stationSigns.push(mesh)
  }
  function illuminate(x,z){
    const n=night.value
@@ -189,6 +190,10 @@ export function daylight(scene,sun){
    sun.intensity=direct*(1+day*(.12*summer-.32*autumn-.62*winter))
    fill.intensity=ambient*(1+day*(.04*spring+.09*winter))
    for(const mesh of bulbs)mesh.material.emissive.setHex(0xffce84).multiplyScalar(2.6*night.value)
+   for(const mesh of stationSigns){
+     const rim=mesh.geometry.userData.light==='neonRim'
+     mesh.material.emissive.setHex(rim?0xff1520:0xffc7ba).multiplyScalar((rim?1.5:2.5)*night.value)
+   }
    for(const mesh of windows)mesh.material.emissive.setHex(0xffac45).multiplyScalar(.67*night.value)
    return true
  }

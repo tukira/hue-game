@@ -109,7 +109,7 @@ export function createUnfolding(){
        if(!entry.bounds)bounds(entry)
        if(!frustum.intersectsSphere(entry.bounds))continue
      }
-     const t=entry.progress=reduced.matches?1:Math.min(1,entry.progress+dt/.74)
+     const t=entry.progress=entry.fixedDeck||reduced.matches?1:Math.min(1,entry.progress+dt/.74)
      // Lower a foreground gate only while it crosses the sightline.
      let lift=1
      if(entry.gate&&yaw!==undefined){

@@ -1,8 +1,11 @@
+import {metres} from './city-gate.js'
+import {deckHeight} from './thanh-long.js'
+import {lakeFloor} from './tinh-tam.js'
 import {crossingAt} from './moat.js'
 import {forecourt} from './citadel.js'
 
 // Index only walkable triangles. A vertical sample then visits one local cell.
-export function floorSampler(geometry){
+export function floorSampler(geometry,park,stele,school,haiBaTrung){
  const cells=new Map(),vertices=geometry.attributes.position.array,indices=geometry.index.array
  for(let i=0;i<indices.length;i+=3){
    const a=indices[i]*3,b=indices[i+1]*3,c=indices[i+2]*3
@@ -29,7 +32,42 @@ export function floorSampler(geometry){
      const b=((z-p.z)*p.u-(x-p.x)*p.v)/p.det
      if(a>=-1e-6&&b>=-1e-6&&a+b<=1.000001)y=Math.max(y,p.y+a*p.dy+b*p.dz)
    }
-   return y
+   if(park?.model==='thuongbac'&&Math.abs(x-park.x)<1&&Math.abs(z-park.z)<1){
+     const u=Math.abs(((x-park.x)*Math.cos(park.r)-(z-park.z)*Math.sin(park.r))*metres)
+     const v=-((x-park.x)*Math.sin(park.r)+(z-park.z)*Math.cos(park.r))*metres
+     if(u<5.83&&Math.abs(v-5.52)<5.83)y=.77/metres
+     else if(u<2&&v>=-1.81&&v<-.31)y=(.07+.14*Math.min(4,1+Math.floor((v+1.81)/.37)))/metres
+   }
+   if(stele?.model==='biaquochoc'&&Math.abs(x-stele.x)<2.2&&Math.abs(z-stele.z)<2.2){
+     const lateral=((x-stele.x)*Math.cos(stele.r)-(z-stele.z)*Math.sin(stele.r))*metres
+     const u=Math.abs(lateral)
+     const v=-((x-stele.x)*Math.sin(stele.r)+(z-stele.z)*Math.cos(stele.r))*metres
+     if(u<11.5&&Math.abs(v)<3.35)y=1.74/metres
+     else if(u<3.5&&Math.abs(v)<5.2)y=(.06+1.68*Math.ceil((5.2-Math.abs(v))/.21)/9)/metres
+     else if(u<16&&v>=-6.1-lateral*1.4/32&&v<8)y=Math.max(y,.061/metres)
+     else if(u<32&&v>=8+Math.max(0,u-17)/3&&v<=22+4.4*Math.cos(Math.min(1,u/11)*Math.PI/2)**2)y=.072/metres
+   }
+   if(school?.model==='quochoc'&&Math.abs(x-school.x)<1.5&&Math.abs(z-school.z)<1.5){
+     const u=Math.abs(((x-school.x)*Math.cos(school.r)-(z-school.z)*Math.sin(school.r))*metres)
+     const v=-((x-school.x)*Math.sin(school.r)+(z-school.z)*Math.cos(school.r))*metres+school.d*metres
+     if(u<20.8&&v>.15&&v<39.85){
+       const lawn=u>.64&&u<6.48&&v>3.03&&v<21.87&&Math.abs(v-14.38)>.59&&Math.hypot(u,v-14.38)>3.8
+       const covered=u>5.5&&u<12.77&&Math.abs(v-23.74)<1.07
+       const pitch=u<7&&Math.abs(v-35.67)<3.05
+       y=(covered?.127:pitch?.105:lawn?.102:.054)/metres
+     }
+   }
+   if(haiBaTrung?.model==='haibatrung'&&Math.abs(x-haiBaTrung.x)<1.5&&Math.abs(z-haiBaTrung.z)<1.5){
+     const {x:a,z:b,r}=haiBaTrung
+     const u=Math.abs(((x-a)*Math.cos(r)-(z-b)*Math.sin(r))*metres)
+     const v=-((x-a)*Math.sin(r)+(z-b)*Math.cos(r))*metres+haiBaTrung.d*metres
+     if(u<17.825&&v>.15&&v<39.85){
+       const lawn=Math.abs(u-5.35)<3.06&&Math.abs(v-9.93)<7
+       const pitch=u<7&&Math.abs(v-36.83)<2.275
+       y=(pitch?.1:lawn?.102:.056)/metres
+     }
+   }
+   return Math.max(y,lakeFloor(x,z),deckHeight(x,z))
  }
 }
 

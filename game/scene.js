@@ -1,3 +1,5 @@
+import {phuXuanPanel} from './phu-xuan.js'
+import {buildLake,reserveLake} from './tinh-tam.js'
 import {truongTien} from './truong-tien.js'
 import {reserveAccess} from './access.js'
 import {grassMask} from './grass.js'
@@ -8,14 +10,15 @@ import {weather} from './seasons.js'
 import {roadside} from './roadside.js'
 import {buildRoads,junctions} from './road-profiles.js'
 import {waterFeatures} from './water.js'
-import {moatRings,inMoat,buildBridges} from './moat.js'
+import {bankEdges,moatRings,inMoat,buildBridges} from './moat.js'
 import {buildCitadel,nearWall,forecourt,world} from './citadel.js'
 import {createTrees} from './trees.js'
 import {bamboo,lotus,canopy,hat,lanternPaper,patina,fibreShader} from './craft.js'
 import sealURL from './seal.svg?url'
 import {metres,gateModel,openingWidth} from './city-gate.js'
-import {cityGate,flagTower,riverPavilion} from './ky-dai.js'
+import {cityGate,flagTower,singleMesh} from './ky-dai.js'
 import {gateParts,terraceHeight} from './ngo-mon.js'
+import {deckHeight} from './thanh-long.js'
 import {floorSampler,fitLegs} from './footing.js'
 import {createTerrain} from './terrain.js'
 import {createDuckBoat,createRide} from './transport.js'
@@ -28,7 +31,23 @@ import {landscape,palaceRoof,pavilion} from './enamel.js'
 import * as T from 'three'
 import {nodes,edges,waters,places,distance,profiles,footAccess} from './map.js'
 
-const models=import.meta.glob('./models/*.glb',{query:'?url',import:'default',eager:true})
+const models=import.meta.glob('./models/*.glb',{query:'?url&packed',import:'default',eager:true})
+
+async function readModel(loader,url,signal){
+ const response=await fetch(url,{signal})
+ if(!response.ok)throw Error(String(response.status))
+ // Vite serves the original GLB in development.
+ let data
+ if(import.meta.env.DEV)data=await response.arrayBuffer()
+ else if(typeof DecompressionStream==='function'){
+   const stream=response.body.pipeThrough(new DecompressionStream('gzip'))
+   data=await new Response(stream).arrayBuffer()
+ }else{
+   const {gunzipSync}=await import('three/addons/libs/fflate.module.js')
+   data=gunzipSync(new Uint8Array(await response.arrayBuffer())).buffer
+ }
+ return loader.parseAsync(data,'')
+}
 
 async function loadModels(status){
  const custom=new Map()
@@ -48,9 +67,7 @@ async function loadModels(status){
    const loader=new GLTFLoader()
    await Promise.all(entries.map(async ([file,url])=>{
      try{
-       const response=await fetch(url,{signal:controller.signal})
-       if(!response.ok)throw Error(String(response.status))
-       const {scene:model}=await loader.parseAsync(await response.arrayBuffer(),'')
+       const {scene:model}=await readModel(loader,url,controller.signal)
        if(!controller.signal.aborted)custom.set(file.split('/').pop().slice(0,-4),model)
      }catch(error){console.warn('Không tải được mô hình',file,error)}
      if(!controller.signal.aborted){finished++;progress()}
@@ -73,6 +90,7 @@ export async function createScene(canvas,status){
  const unfold=createUnfolding()
  const sun=new T.DirectionalLight(0xfff2d9,1.95)
  sun.castShadow=true
+ sun.shadow.autoUpdate=false
  Object.assign(sun.shadow.camera,{left:-8,right:8,top:8,bottom:-8,near:.1,far:40})
  sun.shadow.mapSize.set(2048,2048)
  sun.shadow.radius=2.2
@@ -127,8 +145,7 @@ export async function createScene(canvas,status){
    const moat=new T.Mesh(new T.ShapeGeometry(moatShape).rotateX(-Math.PI/2),river)
    moat.position.y=.008;moat.receiveShadow=true;scene.add(moat)
    for(const bank of [innerBank,outerBank]){
-     bank.forEach(([x,z],i)=>{
-       const [a,b]=bank[(i+1)%bank.length]
+     bankEdges(bank).forEach(([[x,z],[a,b]])=>{
        const len=Math.hypot(a-x,b-z),r=Math.atan2(a-x,b-z)
        add(box,0x816143,(x+a)/2,.009,(z+b)/2,.058,.018,len+.012,r)
        add(box,0xd7b676,(x+a)/2,.019,(z+b)/2,.042,.006,len+.009,r)
@@ -142,7 +159,7 @@ export async function createScene(canvas,status){
  async function streamBridge(url){
    try{
      const {GLTFLoader}=await import('three/addons/loaders/GLTFLoader.js')
-     const {scene:model}=await new GLTFLoader().loadAsync(url)
+     const {scene:model}=await readModel(new GLTFLoader(),url)
      updateBridge=truongTien(model,nodes,river,cutaway)
      river.needsUpdate=true
      scene.add(model)
@@ -154,9 +171,8 @@ export async function createScene(canvas,status){
  const links=junctions(edges)
  const paving=buildRoads(roads,edges,links,profiles)
  scene.add(paving)
- const floor=floorSampler(paving.geometry)
  buildBridges({add,box,disk})
- buildCitadel({begin:unfold.begin,add,box,disk})
+ buildCitadel({begin:unfold.begin,add,box,disk,westVault:custom.has('taythanhthuyquan')})
  const heights={},occupied=[], anchors={}, gates={}
  // Keep both side bridge approaches clear of random trees and lamps.
  for(const side of [-1,1])occupied.push([...world(side*.81,.86),.68])
@@ -187,12 +203,25 @@ export async function createScene(canvas,status){
        cz-u*Math.sin(cr)+v*Math.cos(cr),cw/16-.003,.004,cd/14-.003,cr)
    }
  }
+ reserveLake(occupied)
+ buildLake({begin:unfold.begin,add,box,roof,disk,crown,plant:trees.plant,flower,features})
  const layout=placeLandmarks(places,nodes,roads,wet,custom)
+ const floor=floorSampler(paving.geometry,layout.get('thuongbac'),layout.get('biaquochoc'),layout.get('quochoc'),layout.get('haibatrung'))
+ const railShapes={phuXuan:phuXuanPanel(),railPost:disk,finial:crown}
  for(const p of places){
    const [x,z]=nodes[p.arrival]
    const approach=unfold.begin(x,z,3.8)
    if(p.kind==='bridge'&&!custom.has(p.id)){
-     for(const beam of bridgeRails(p,nodes,edges,roads,wet))add(box,...beam)
+     for(const beam of bridgeRails(p,nodes,edges,roads,wet)){
+       const [color,a,y,b,w,h,d,r,tilt,shape]=beam
+       add(railShapes[shape]??box,color,a,y,b,w,h,d,r,tilt)
+       if(shape==='curb'){
+         // Extend the foot below the sidewalk surface, up to the raised kerb.
+         const side=Math.sign((a-x)*Math.cos(r)-(b-z)*Math.sin(r))
+         const inset=side*.038
+         add(box,0xb7aa91,a-inset*Math.cos(r),.009,b+inset*Math.sin(r),.043,.0138,d,r)
+       }
+     }
      anchors[p.id]=[x,z]
      if(bridgeURL&&p.id==='cautruongtien'){
        rails=approach
@@ -205,7 +234,8 @@ export async function createScene(canvas,status){
      anchors[p.id]=[x+.45,z+.68]
      continue
    }
-   const {x:X,z:Z,r,size,radius}=layout.get(p.id)
+   const plot=layout.get(p.id)
+   const {x:X,z:Z,r,size,radius}=plot
    occupied.push([X,Z,radius])
    const building=unfold.begin(X,Z,3.8,p.kind==='gate')
    // Store the plot centre and scaled facade axis for the exterior lights.
@@ -213,6 +243,34 @@ export async function createScene(canvas,status){
    building.passage=layout.get(p.id).passage
    if(building.gate)gates[p.id]=building
    anchors[p.id]=[X,Z]
+   if(p.kind==='watergate'){
+     building.fixedDeck=true
+     const west=p.id==='taythanhthuyquan'
+     if(west)anchors.westGateStop=[x,z]
+     else anchors.waterGateStop=[x,z]
+     if(west&&custom.has(p.id)){
+       const g=singleMesh(custom.get(p.id)),k=1/metres
+       g.userData.waterGate=true
+       add(g,0xffffff,X,0,Z,k,k,k,r)
+       heights[p.id]=g.boundingBox.max.y*k
+       continue
+     }
+     // Plant outside the parapets, leaving the full road open.
+     if(!west)for(const side of [-1,1]){
+       for(let i=0;i<9;i++){
+         const u=side*(.51+.078*i),v=-.52-.12*Math.sin(i*1.7)**2
+         const a=X+u*Math.cos(r)+v*Math.sin(r),b=Z-u*Math.sin(r)+v*Math.cos(r)
+         const h=.09+.09*Math.sin(i*2.7)**2
+         add(leaves,[0x456036,0x697b40,0x819351][i%3],a,h*.36,b,.21,h,.18,i)
+         if(i===7)add(grove,0xffffff,a,0,b,.3,.44,.3,i)
+       }
+     }
+   }
+   if(p.id==='hotinhtam'){
+     heights[p.id]=.31
+     anchors.lakeStop=[x,z]
+     continue
+   }
    const row=cannonRow(p.id,layout.get(p.id))
    if(row&&cannonParts.length){
      const {guns,yaw,width,depth}=row,k=1/metres
@@ -269,11 +327,69 @@ export async function createScene(canvas,status){
      }
      continue
    }
-   if((p.id==='phuvanlau'||p.id==='nghenhluongdinh')&&custom.has(p.id)){
-     const g=riverPavilion(custom.get(p.id)),k=1/metres
+   if(plot.model==='gahue'&&custom.has(p.id)){
+     const station=custom.get(p.id),k=1/metres
+     building.fixedDeck=true
+     const apron=(u,v,width,depth,h,color)=>add(box,color,
+       X+k*(u*Math.cos(r)+v*Math.sin(r)),h/2,Z+k*(v*Math.cos(r)-u*Math.sin(r)),width*k,h,depth*k,r)
+     apron(0,13,22,12.3,.004,0x9c9490)
+     apron(0,19.5,6,1,.005,0xb6aca1)
+     for(const side of [-1,1]){
+       for(let j=0;j<4;j++)apron(side*(4+j*2.15),10,.085,4.4,.0047,0xf6ebd0)
+       apron(side*7.24,7.85,6.53,.1,.0047,0xf6ebd0)
+     }
+     occupied.push([X+.65*Math.sin(r),Z+.65*Math.cos(r),.65])
+     for(const [name,light] of [['GA_HUẾ','stationSign'],['NeonRim','neonRim'],['Kính','glass']]){
+       const part=station.getObjectByName(name)
+       if(!part)continue
+       const g=singleMesh(part)
+       g.userData.light=light
+       add(g,0xffffff,X,0,Z,k,k,k,r)
+       part.removeFromParent()
+     }
+     const g=singleMesh(station)
      add(g,0xffffff,X,0,Z,k,k,k,r)
      heights[p.id]=g.boundingBox.max.y*k
      continue
+   }
+   if((plot.campus||p.id==='biaquochoc'||p.id==='phuvanlau'||p.id==='nghenhluongdinh'||p.id==='chotayloc'||p.id==='chodongba'||p.id==='thuongbac')&&custom.has(p.id)){
+     const g=singleMesh(custom.get(p.id)),k=1/metres
+     if(plot.campus){
+       building.fixedDeck=true
+       const front=plot.d+.04
+       add(box,0x67696b,X+front*Math.sin(r),.004,Z+front*Math.cos(r),.215,.008,.102,r)
+     }
+     if(p.id==='biaquochoc'){
+       building.fixedDeck=true
+       for(const side of [-1,1])for(const [u,v,height,kind] of [[19,-2,.54,2],[19,5,.47,1],[26,5,.59,3],[33,7,.55,2]]){
+         const a=X+k*(side*u*Math.cos(r)-v*Math.sin(r))
+         const b=Z-k*(side*u*Math.sin(r)+v*Math.cos(r))
+         if(wet(a,b)||nearRoad(roads,a,b,.42))continue
+         occupied.push([a,b,height*.46])
+         trees.plant(a,b,height,u*side,kind)
+       }
+       // Keep both wings of the riverside lawn clear of generated trees and stalls.
+       for(const u of [-25,-12,0,12,25]){
+         occupied.push([X+k*(u*Math.cos(r)-16*Math.sin(r)),Z-k*(u*Math.sin(r)+16*Math.cos(r)),.61])
+       }
+     }
+     if(p.id==='chodongba'||p.id==='thuongbac')building.fixedDeck=true
+     if(p.id==='chotayloc'){
+       building.fixedDeck=true
+       anchors[p.id]=[X+13.5*k*Math.sin(r),Z+13.5*k*Math.cos(r)]
+       add(box,0xb5a087,X+.788*Math.sin(r),.004,Z+.788*Math.cos(r),.255,.008,.09,r)
+     }
+     add(g,0xffffff,X,0,Z,k,k,k,r)
+     heights[p.id]=g.boundingBox.max.y*k
+     continue
+   }
+   if(plot.campus){
+     const {width,depth}=p
+     const paving=(c,v,w,d,h)=>add(box,c,X+v*Math.sin(r),h/2,Z+v*Math.cos(r),w,h,d,r)
+     paving(0xdac096,0,width,depth,.009)
+     paving(0x9abb73,0,width-.075,depth-.075,.012)
+     paving(0xe4c89e,0,1.18*size,.7*size,.016)
+     paving(0xe4c89e,depth/4+.04,.29,depth/2+.08,.017)
    }
    if(custom.has(p.id)){
      const model=custom.get(p.id)
@@ -327,7 +443,7 @@ export async function createScene(canvas,status){
    if(nearWall(x,z,.38)||inMoat(x,z))continue
    unfold.begin(x,z,2.85)
    if(wet(x,z)){
-     if(nearRoad(roads,x,z,roadRadius+.17))continue
+     if(Math.hypot(x-anchors.taythanhthuyquan[0],z-anchors.taythanhthuyquan[1])<.9||Math.hypot(x-anchors.dongthanhthuyquan[0],z-anchors.dongthanhthuyquan[1])<.84||nearRoad(roads,x,z,roadRadius+.17)||features.some(f=>f.id.startsWith('Hồ Tịnh Tâm')&&f.contains(x,z)))continue
      if(!wet(x+.38,z)||!wet(x-.38,z)||!wet(x,z+.38)||!wet(x,z-.38)){
        add(disk,0x577049,x,.021,z,.156,.013,.124)
        add(disk,0x8e9854,x+.08,.023,z+.086,.108,.011,.094)
@@ -387,10 +503,10 @@ export async function createScene(canvas,status){
    }
    if(g.userData.light==='lamp')mesh.material.map=paper
    mesh.material.onBeforeCompile=shader=>{
-     cutaway(shader)
+     if(!g.userData.waterGate)cutaway(shader)
      fibreShader(shader,g,lighting.night,!!g.attributes.flood)
    }
-   mesh.material.customProgramCacheKey=()=>(g.attributes.flood?'lit-':'')+(g.userData.palace?'palace':g.userData.edging?'edging':g.userData.light||'fibre')
+   mesh.material.customProgramCacheKey=()=>g.userData.waterGate?'waterGate':(g.attributes.flood?'lit-':'')+(g.userData.palace?'palace':g.userData.edging?'edging':g.userData.light||'fibre')
    mesh.receiveShadow=true;mesh.castShadow=g!==disk&&!g.userData.bloom
    scene.add(mesh)
  }
@@ -450,8 +566,9 @@ export async function createScene(canvas,status){
      while(nextDash<travelled+len){
        const from=Math.max(0,nextDash-travelled),to=Math.min(len,nextDash+dash-travelled)
        const x0=x+from*dx,z0=z+from*dz,x1=x+to*dx,z1=z+to*dz
-       verts.push(x0-a,.042,z0-b,x1-a,.042,z1-b,x0+a,.042,z0+b,
-                  x0+a,.042,z0+b,x1-a,.042,z1-b,x1+a,.042,z1+b)
+       const y0=Math.max(.042,deckHeight(x0,z0)+.014),y1=Math.max(.042,deckHeight(x1,z1)+.014)
+       verts.push(x0-a,y0,z0-b,x1-a,y1,z1-b,x0+a,y0,z0+b,
+                  x0+a,y0,z0+b,x1-a,y1,z1-b,x1+a,y1,z1+b)
        if(nextDash+dash>travelled+len)break
        nextDash+=period
      }
@@ -466,7 +583,9 @@ export async function createScene(canvas,status){
  let lastDraw=''
  function draw([x,z],moving,following,dt,manual,focus,transport,stride){
    const lightChanged=lighting.update(dt)
-   const changed=view.update([x,z],following,dt,manual,focus,transport===3,anchors.kydai,stride)
+   const deck=deckHeight(x,z)
+   const rise=Math.max(0,deck-.028)
+   const changed=view.update([x,z],following,dt,manual,focus,transport===3,anchors.kydai,stride,rise)
    if(bridgeURL&&rails){
      const u=rails.x-x,v=rails.z-z
      const ahead=u*Math.sin(view.viewYaw)+v*Math.cos(view.viewYaw)
@@ -488,6 +607,8 @@ export async function createScene(canvas,status){
    const drifting=drift(x,z,lighting.night.value,moving||changed||lightChanged)
    const glowing=updateBridge?.(dt,lighting.night.value,x,z)
    if(!glowing&&!drifting&&!lightChanged&&!opening&&!changed&&!moving&&lastDraw===state)return
+   // Weather particles and bridge lights alone do not move shadow casters.
+   sun.shadow.needsUpdate=!!(lightChanged||opening||changed||moving||lastDraw!==state)
    lastDraw=state
    const {x:a,y:b}=view.center
    const dx=x-(lastX??x),dz=z-(lastZ??z)
@@ -504,8 +625,13 @@ export async function createScene(canvas,status){
      rides[transport].roll(reduced.matches?0:travel/rides[transport].group.scale.x,!!(dx||dz)&&!reduced.matches)
    }
    const phase=reduced.matches?0:stride
-   const height=transport?(transport===3?.008:.029):floor(x,z)+.003*Math.abs(Math.sin(phase))
+   const height=transport?(transport===3?.008:.029+rise):floor(x,z)+.003*Math.abs(Math.sin(phase))
    player.position.set(x,height,z)
+   if(transport===1||transport===2){
+     const u=.07*Math.sin(player.rotation.y),v=.07*Math.cos(player.rotation.y)
+     const slope=deck?Math.max(.028,deckHeight(x+u,z+v))-Math.max(.028,deckHeight(x-u,z-v)):0
+     rides[transport].group.rotation.x=-Math.atan2(slope,.14)
+   }
    legTime+=dt
    const pose=transport||view.eyes?'hidden':moving?'walk':'rest'
    if(pose!=='hidden'&&(pose!==lastPose||(moving||lastLegYaw!==player.rotation.y)&&legTime>=(view.diorama?1/24:1/60))){
@@ -520,8 +646,8 @@ export async function createScene(canvas,status){
    scene.fog.near=depth+1.94-.22*autumn-.38*winter
    scene.fog.far=depth+5.27-.56*autumn-1.08*winter
    lighting.position(view.camera,a,b)
-   walkerEye.set(x,.182,z).applyMatrix4(view.camera.matrixWorldInverse)
-   walkerFoot.set(x,.045,z).applyMatrix4(view.camera.matrixWorldInverse)
+   walkerEye.set(x,.182+rise,z).applyMatrix4(view.camera.matrixWorldInverse)
+   walkerFoot.set(x,.045+rise,z).applyMatrix4(view.camera.matrixWorldInverse)
    if(view.eyes)walkerFoot.z=1
    renderer.render(scene,view.camera)
    return changed

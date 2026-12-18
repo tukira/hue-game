@@ -50,6 +50,9 @@ function palaceBank(outer){
 }
 export const palaceOuter=palaceBank(true),palaceInner=palaceBank(false)
 export const moatRings=[[outerBank,innerBank],[palaceOuter,palaceInner]]
+export function bankEdges(bank){
+ return bank.map((p,i)=>[p,bank[(i+1)%bank.length]])
+}
 const outer=[outerBank],inner=[innerBank]
 const palaceWater=[palaceOuter],palaceLand=[palaceInner]
 export function inMoat(x,z){

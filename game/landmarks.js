@@ -1,4 +1,6 @@
 import * as T from 'three'
+import {westWaterGate} from './citadel.js'
+import {thanhLong} from './thanh-long.js'
 import {gateOpening} from './placement.js'
 
 const ball=new T.SphereGeometry(.5,12,8)
@@ -140,7 +142,11 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    }
    return
  }
- if(gates[id]||id.endsWith('thuyquan')){
+ if(id==='dongthanhthuyquan'||id==='taythanhthuyquan'){
+   part(thanhLong(id==='taythanhthuyquan'?westWaterGate:undefined),0xffffff,0,-.03,0,1,1,1)
+   return
+ }
+ if(gates[id]){
    const canal=id.endsWith('thuyquan'),[brick,levels]=gates[id]??[stone,0]
    const span=canal?.49:gateOpening+.04,wall=(1.1-span)/2
    if(canal)block(water,0,.012,0,span,.024,.61)
@@ -329,7 +335,7 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    tree(0,-.08,.56)
    return
  }
- if(['hotinhtam','vuoncoha','langtuduc'].includes(id)){
+ if(['vuoncoha','langtuduc'].includes(id)){
    const tomb=id==='langtuduc',garden=id==='vuoncoha'
    pond()
    const x=garden?.186:-.15
@@ -337,7 +343,6 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    block(wood,x,.049,.19,.115,.029,.22)
    if(tomb)cap(x,.337,-.057,.51,.23,clay,.083)
    if(garden)for(let i=0;i<5;i++)part(ball,stone,-.29+.048*i,.085,.09-.043*i,.196,i===2?.494:.29,.156)
-   if(id==='hotinhtam')block(cream,0,.043,.19,.96,.027,.049)
    for(const s of sides)tree(.45*s,-.183,s===1?.438:.35)
    return
  }

@@ -1,9 +1,13 @@
+import haiBaTrungBlocks from './hai-ba-trung-blocks.json' with {type:'json'}
+import campusBlocks from './quoc-hoc-blocks.json' with {type:'json'}
+import {metres} from './city-gate.js'
+import {paintLake} from './tinh-tam.js'
 import {bounds} from './terrain.js'
 import {lawnPaths,paintLawns,mapGround} from './grass.js'
 import {waterFeatures} from './water.js'
-import {moatRings,allBridges,landing} from './moat.js'
+import {bankEdges,moatRings,allBridges,landing} from './moat.js'
 import {houseScale} from './streets.js'
-import {walls,towerOutline,forecourt} from './citadel.js'
+import {walls,towerOutline,forecourt,waterGates} from './citadel.js'
 import {waypoint,nodes,edges,waters,places,pieces} from './map.js'
 
 export function createMinimap(button,houses){
@@ -11,11 +15,12 @@ export function createMinimap(button,houses){
  const atlasScale=7.5
  const mini=button.querySelector('canvas')
  const ground=mapGround()
- const moat=new Path2D()
+ const moat=new Path2D(),rim=new Path2D()
  for(const bank of moatRings.flat()){
    moat.moveTo(...bank[0])
    for(const p of bank.slice(1))moat.lineTo(...p)
    moat.closePath()
+   for(const [a,b] of bankEdges(bank)){rim.moveTo(...a);rim.lineTo(...b)}
  }
  const roads=new Path2D()
  const features=waterFeatures(waters),lawns=lawnPaths(features)
@@ -34,7 +39,7 @@ export function createMinimap(button,houses){
    roads.lineTo(...nodes[b])
  }
  const arrow=new Path2D('M0 -10 L7 7 L0 4 L-7 7 Z')
- const axisSites=new Set(['ngomon','kydai','phuvanlau','nghenhluongdinh'])
+ const axisSites=new Set(['quochoc','haibatrung','biaquochoc','chodongba','thuongbac','taythanhthuyquan','dongthanhthuyquan','ngomon','kydai','phuvanlau','nghenhluongdinh'])
  const freePoint=Symbol()
  const ordered=[...places].sort((a,b)=>Number(axisSites.has(b.id))-Number(axisSites.has(a.id))||Number(pieces.includes(b.id))-Number(pieces.includes(a.id)))
  function paint(canvas,pos,yaw,route,visited,center,selected,worldScale){
@@ -61,8 +66,9 @@ export function createMinimap(button,houses){
      ctx.fillStyle='#83a18b'
      stroke(river.shore,'#506e5f',.12);ctx.fill(river.shape,'evenodd')
    }
+   paintLake(ctx)
    ctx.fillStyle='#639b94'
-   ctx.fill(moat,'evenodd');stroke(moat,'#456e61',.065)
+   ctx.fill(moat,'evenodd');stroke(rim,'#456e61',.065)
    ctx.fillStyle='#87513a'
    for(const {x,z,w,d,r} of walls){
      ctx.save();ctx.translate(x,z);ctx.rotate(-r)
@@ -74,6 +80,39 @@ export function createMinimap(button,houses){
    ctx.fillStyle='#d9bf96'
    for(const [x,z] of houses)ctx.fillRect(x-.23*houseScale,z-.21*houseScale,.46*houseScale,.42*houseScale)
    ctx.save()
+   for(const p of places)if(p.kind==='school'){
+     ctx.save()
+     ctx.translate(...p.center)
+     ctx.rotate(-p.rotation*Math.PI/180)
+     ctx.fillStyle='#a5bd7f'
+     ctx.fillRect(-p.width/2,-p.depth/2,p.width,p.depth)
+     if(p.id==='haibatrung'){
+       ctx.scale(1/metres,-1/metres)
+       ctx.fillStyle='#85817a'
+       ctx.fillRect(-2.1,-20,4.2,18.85)
+       ctx.fillRect(-10,-3.18,20,3.98)
+       ctx.fillStyle='#b23129'
+       ctx.beginPath();ctx.arc(0,-2.25,.68,0,Math.PI*2);ctx.fill()
+       ctx.fillStyle='#5e9452'
+       ctx.fillRect(-7,14.555,14,4.55)
+       ctx.fillStyle='#ad5856'
+       for(const [u,v,w,d] of haiBaTrungBlocks)if(w>3&&d>3)ctx.fillRect(u-w/2,v-d/2,w,d)
+     }
+     if(p.id==='quochoc'){
+       ctx.scale(1/metres,-1/metres)
+       ctx.fillStyle='#787b6f'
+       for(const s of [-1,1])ctx.fillRect(s*8-1.5,-17.5,3,33.2)
+       ctx.fillRect(-.65,-20,1.3,22)
+       ctx.fillRect(-8,-6.22,16,1.2)
+       ctx.beginPath();ctx.arc(0,-5.62,3.8,0,Math.PI*2);ctx.fill()
+       ctx.fillStyle='#5e9452'
+       ctx.fillRect(-7,12.62,14,6.1)
+       ctx.fillStyle='#a34735'
+       ctx.fillRect(-13,2.67,26,2.14)
+       for(const [u,v,w,d] of campusBlocks)if(w>3&&d>3)ctx.fillRect(u-w/2,v-d/2,w,d)
+     }
+     ctx.restore()
+   }
    ctx.translate(...forecourt.center)
    ctx.rotate(-forecourt.angle)
    ctx.fillStyle='#cc996f'
@@ -87,6 +126,16 @@ export function createMinimap(button,houses){
    ctx.restore()
    stroke(roads,'#aa8050',.51)
    stroke(roads,'#fff3cd',.32)
+   for(const waterGate of waterGates){
+     ctx.save()
+     ctx.translate(...waterGate.center)
+     ctx.rotate(-waterGate.rotation*Math.PI/180)
+     ctx.fillStyle='#59463b'
+     ctx.fillRect(-waterGate.width/2,-.34,waterGate.width,.68)
+     ctx.fillStyle='#e9bc85'
+     ctx.fillRect(-waterGate.width/2,-.235,waterGate.width,.47)
+     ctx.restore()
+   }
    for(const {x,z,r,start,end,width} of allBridges){
      ctx.save();ctx.translate(x,z);ctx.rotate(-r)
      ctx.fillStyle='#805b3b';ctx.fillRect(-width/2,start,width,end-start)

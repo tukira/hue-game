@@ -14,6 +14,9 @@ export function inPalace([x,z],pad=0){
 // Carve the actual gate locations out of each wall. The remaining lengths
 // drive rendering, minimap, collision and setbacks for street furniture.
 export const walls=[]
+export const waterGate=layout.sites.dongthanhthuyquan
+export const westWaterGate=layout.sites.taythanhthuyquan
+export const waterGates=[waterGate,westWaterGate]
 const gates=Object.values(layout.sites).filter(p=>p.kind==='gate')
  .map(p=>[...local(...p.center),p===layout.sites.ngomon?.77:.71])
 // The two wings replace the middle stretch of rampart.
@@ -26,10 +29,20 @@ function side(vertical,fixed,from,to,inner){
  const openings=gates.map(([u,v,gap])=>vertical?[v,u,gap]:[u,v,gap])
    .filter(([a,b])=>Math.abs(b-fixed)<.001&&a>from&&a<to)
    .sort((a,b)=>a[0]-b[0])
- function span(a,b){
+ function span(a,b,vault=false){
+   // The Blender vault replaces this section visually. Keep the collision line intact.
+   if(vertical&&fixed===-city.half&&!vault){
+     const [,mid]=local(...westWaterGate.center)
+     if(a<mid-.55&&b>mid+.55){
+       span(a,mid-.55)
+       span(mid-.55,mid+.55,true)
+       span(mid+.55,b)
+       return
+     }
+   }
    const mid=(a+b)/2
    const [x,z]=vertical?world(fixed,mid):world(mid,fixed)
-   walls.push({x,z,r:angle+(vertical?Math.PI/2:0),w:(b-a)/2,d:.095,inner})
+   walls.push({x,z,r:angle+(vertical?Math.PI/2:0),w:(b-a)/2,d:.095,inner,vault})
  }
  for(const [a,,gap] of openings){span(from,a-gap);from=a+gap}
  span(from,to)
@@ -46,8 +59,9 @@ export function nearWall(x,z,pad){
  })
 }
 
-export function buildCitadel({begin,add,box,disk}){
- for(const {x,z,r,w,d,inner} of walls){
+export function buildCitadel({begin,add,box,disk,westVault}){
+ for(const {x,z,r,w,d,inner,vault} of walls){
+   if(vault&&westVault)continue
    const count=Math.ceil(2*w),length=2*w/count,h=inner?.34:.29
    for(let i=0;i<count;i++){
      const off=(i+.5)*length-w,a=x+off*Math.cos(r),b=z-off*Math.sin(r)

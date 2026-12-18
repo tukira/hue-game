@@ -19,8 +19,8 @@ export function roundBank(points,radius,steps=6){
 export function waterFeatures(waters){
  const rounded=waters.map(({id,outline,holes})=>{
    // The river already has detailed contours and shared confluence edges.
-   const radius=id==='Sông Ngự Hà'?.32:id==='Hồ Tịnh Tâm'?.36:id==='Hồ Thủy Tiên'?.48:.14
-   return {id,outline:id==='Sông Hương'?outline:roundBank(outline,radius),holes}
+   const radius=id==='Sông Ngự Hà'?.32:id==='Hồ Tịnh Tâm'?.18:id==='Hồ Thủy Tiên'?.48:.14
+   return {id,outline:id==='Sông Hương'?outline:roundBank(outline,radius,6),holes}
  })
  const edges=new Map()
  const key=([x,z],[a,b])=>x<a||(x===a&&z<b)?[x,z,a,b].join():[a,b,x,z].join()

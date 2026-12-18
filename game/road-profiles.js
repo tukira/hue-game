@@ -1,7 +1,10 @@
 import * as T from 'three'
+import {waterGates} from './citadel.js'
 import {approachDistance,openingWidth} from './city-gate.js'
 import {crossings} from './moat.js'
 import {roadRadius} from './placement.js'
+
+const deckEnds=new Map(waterGates.map(g=>[g.arrival,g.width/2]))
 
 // Kerb, pavement, inlay, running surface, course length and tiles across.
 const finishes={
@@ -66,13 +69,17 @@ export function buildRoads(roads,edges,links,profiles){
      &&(dx*p.s+dz*p.c)*(end?-1:1)>0)
    const cut=bridge?bridge.end:.24,reach=bridge?cut+.24:.67
    const blend=Math.min(len*.48,1.15),flat=Math.min(.32,blend*.45)
-   const stops=new Set([0,len])
+   // Stop the flat paving at the two feet of the arched bridge.
+   const from=deckEnds.get(a)??0
+   const to=len-(deckEnds.get(b)??0)
+   const stops=new Set([from,to])
    for(let j=0;j<=4;j++){
      const d=flat+(blend-flat)*j/4
      stops.add(d);stops.add(len-d)
    }
    if(start||end)for(const d of [cut,reach])if(d<len)stops.add(start?d:len-d)
    for(const t of [...stops].sort((a,b)=>a-b)){
+     if(t<from||t>to)continue
      const joint=joints.get(t<len/2?a:b)
      const f=T.MathUtils.smoothstep(Math.min(t,len-t),flat,blend)
      const distance=start?t:len-t
@@ -84,11 +91,11 @@ export function buildRoads(roads,edges,links,profiles){
        const color=joint.colors[k].clone().lerp(style.colors[k],f),y=.016+.004*k
        const i=vertex(X-dz*w/len,y,Z+dx*w/len,color,0,t/step,k===3?f:k===1?-f:0,tiles)
        vertex(X+dz*w/len,y,Z-dx*w/len,color,1,t/step,k===3?f:k===1?-f:0,tiles)
-       if(t>0)indices.push(i-8,i,i-7,i-7,i,i+1)
+       if(t>from)indices.push(i-8,i,i-7,i-7,i,i+1)
      }
    }
    for(const [id,X,Z,gate] of [[a,x,z,start],[b,x+dx,z+dz,end]]){
-     if(caps.has(id))continue
+     if(deckEnds.has(id)||caps.has(id))continue
      caps.add(id)
      const joint=joints.get(id)
      joint.colors.forEach((c,k)=>{

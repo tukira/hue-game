@@ -452,7 +452,9 @@ function frame(now){
    const {p,button}=item
    const at=nodes[p.arrival],d=distance(at,pos)
    const top=scene.heights[p.id]??(p.kind==='river'?.12:p.id==='caunguyenhoang'?.59:.38)
-   const [x,y]=scene.screen(scene.anchors[p.id]||at,scene.diorama?top:Math.min(.22+d*.31,top))
+   // Leave the school inscription readable in the street-level view.
+   const labelBase=p.id==='gahue'?.56:p.id==='quochoc'?.34:.22
+   const [x,y]=scene.screen(scene.anchors[p.id]||at,scene.diorama?top:Math.min(labelBase+d*.31,top))
    const mark=visited.has(p.id)?'✓':pieces.includes(p.id)?'❖':'•'
    const title=mark+' '+p.name+(p.id.endsWith('-left')?' · Trái':p.id.endsWith('-right')?' · Phải':'')
    if(button.textContent!==title)button.textContent=title

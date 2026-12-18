@@ -1,6 +1,6 @@
 import * as T from 'three'
 
-export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}){
+export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,lakeStop,waterGateStop,westGateStop}){
  const front=Math.atan2(ngomon[0]-kydai[0],ngomon[1]-kydai[1])
  const eyesMode=2
  // Keep a slight three-quarter angle while leaving forward close to screen up.
@@ -93,8 +93,8 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
    bob=prefs.bob/100
    dirty=true
  }
- let afloat=false,towerView=0,bridgeView=0
- function update([x,z],following,dt,manual=false,focus,boat=false,tower,stride=0){
+ let afloat=false,towerView=0,bridgeView=0,lakeView=0
+ function update([x,z],following,dt,manual=false,focus,boat=false,tower,stride=0,rise=0){
    const lift=mode===0?0:Math.abs(Math.sin(stride))*.009*bob
    if(Math.abs(lift-bounce)>.00001){
      bounce+=(lift-bounce)*(1-Math.exp(-dt*30))
@@ -127,6 +127,22 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
    // Show the six spans together at the guided stop, leaving manual steering alone.
    const atBridge=autoTurn&&bridgeHeading!==undefined&&following&&!manual&&mode===0&&
      Math.hypot(x-cautruongtien[0],z-cautruongtien[1])<.001
+   const atLake=autoTurn&&lakeStop&&following&&!manual&&mode===0&&
+     Math.hypot(x-lakeStop[0],z-lakeStop[1])<.001
+   if(waterGateStop&&autoTurn&&following&&!manual&&mode===0&&
+      Math.hypot(x-waterGateStop[0],z-waterGateStop[1])<.001){
+     boardGoal=front-Math.PI/2+.28
+     if(!initialized)boardYaw=boardGoal
+   }
+   if(westGateStop&&autoTurn&&following&&!manual&&mode===0&&
+      Math.hypot(x-westGateStop[0],z-westGateStop[1])<.001){
+     boardGoal=front+Math.PI/2+.31
+     if(!initialized)boardYaw=boardGoal
+   }
+   if(atLake){
+     boardGoal=-Math.PI/4
+     if(!initialized)boardYaw=boardGoal
+   }
    if(atBridge){
      const side=bridgeHeading+1.23
      boardGoal=side+(Math.cos(boardYaw-side)<0?Math.PI:0)
@@ -155,6 +171,11 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
      towerView+=(frame-towerView)*(1-Math.exp(-dt*2.6))
      dirty=true
    }
+   const garden=atLake?1:0
+   if(Math.abs(garden-lakeView)>.001){
+     lakeView+=(garden-lakeView)*(1-Math.exp(-dt*2.6))
+     dirty=true
+   }
    const panorama=atBridge?1:0
    if(Math.abs(panorama-bridgeView)>.001){
      bridgeView+=(panorama-bridgeView)*(1-Math.exp(-dt*2.3))
@@ -165,12 +186,13 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
    if(mode===0){
      // Frame roughly ten walker heights, with extra width on portrait screens.
      const normalSpan=(2.38+1.58*towerView)*scale*Math.min(1.61,Math.max(1,.86/camera.aspect))
-     const span=T.MathUtils.lerp(normalSpan,Math.min(6.6,Math.max(3.1,6.45/camera.aspect))*scale,bridgeView)
+     const landscapeSpan=T.MathUtils.lerp(normalSpan,Math.min(6.6,Math.max(3.1,6.45/camera.aspect))*scale,bridgeView)
+     const span=T.MathUtils.lerp(landscapeSpan,Math.min(6.6,Math.max(3.42,4.7/camera.aspect))*scale,lakeView)
      const range=span/(2*Math.tan(T.MathUtils.degToRad(13.5)))
-     const tilt=T.MathUtils.degToRad(34-13*bridgeView)
-     const ahead=span*.212*(1-bridgeView)
+     const tilt=T.MathUtils.degToRad(34-13*bridgeView+20*lakeView)
+     const ahead=T.MathUtils.lerp(span*.212*(1-bridgeView)*(1-2.2*rise),.46,lakeView)
      const tx=x+sx*ahead,tz=z+sz*ahead
-     const h=.236+.87*towerView,back=range*Math.cos(tilt)
+     const h=.236+.87*towerView+rise*.65,back=range*Math.cos(tilt)
      camera.fov=27
      camera.near=.12
      camera.position.set(tx-back*sx,h+range*Math.sin(tilt),tz-back*sz)
@@ -178,7 +200,7 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading}
    }else{
      const eyes=mode===eyesMode
      const arm=eyes?0:(boat?.67:.46)*scale
-     const height=(eyes?.187:.265+.068*scale)+bounce
+     const height=(eyes?.187:.265+.068*scale)+bounce+rise
      const tilt=eyes?pitch-.285:pitch+(boat?.108:0)
      camera.fov=eyes?T.MathUtils.clamp(fov*scale,40,100):60
      camera.near=eyes?.014:arm*(boat?.52:.69)

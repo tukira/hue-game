@@ -37,6 +37,6 @@ export function cityGate(model){
  return [base,upper]
 }
 
-export function riverPavilion(model){
+export function singleMesh(model){
  return splitModel(model,Infinity,1)[0]
 }
