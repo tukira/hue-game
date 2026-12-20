@@ -3,6 +3,10 @@
 export function siteDistance([px,pz],site,nodes,plot){
  const [x,z]=nodes[site.arrival]
  let score=Math.hypot(px-x,pz-z)/.72
+ if(plot?.model==='hothuytien'){
+   // Arrivals on the shore and visitors inside the rotunda can open the same card.
+   return Math.min(score,Math.hypot(px-plot.x,pz-plot.z)/(plot.radius+.36))
+ }
  if(site.kind==='bridge'){
    const north=nodes[site.arrival+'-bac'],south=nodes[site.arrival+'-nam']
    if(north&&south){

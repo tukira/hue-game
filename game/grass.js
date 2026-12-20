@@ -1,4 +1,3 @@
-import * as T from 'three'
 import {palace,world} from './citadel.js'
 
 // Use the same inner walls for the ground, minimap and flat map.
@@ -79,7 +78,8 @@ export function mapGround(){
  const pixels=image.data
  for(let i=0;i<pixels.length;i+=4){
    const density=pixels[i+2]/255
-   const cover=T.MathUtils.smoothstep(density,.278,.455)
+   const t=Math.max(0,Math.min(1,(density-.278)/(.455-.278)))
+   const cover=t*t*(3-2*t)
    pixels[i]=234-37*cover-26*density
    pixels[i+1]=211-12*density
    pixels[i+2]=172-25*cover-12*density
@@ -106,7 +106,5 @@ export function grassMask(features){
  // Store the independent density field in the unused blue channel.
  ctx.globalCompositeOperation='lighter'
  ctx.drawImage(groundField(),-48,-48,96,96)
- const map=new T.CanvasTexture(canvas)
- map.flipY=false
- return map
+ return canvas
 }

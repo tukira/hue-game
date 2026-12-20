@@ -6,106 +6,59 @@
     "fr": "Tombeau de Thiệu Trị"
   },
   "coords": {
-    "lat": 16.4486,
-    "lon": 107.5636,
-    "coordsSource": "https://"
+    "lat": 16.41653,
+    "lon": 107.57202,
+    "coordsSource": "https://www.openstreetmap.org/way/264285105"
   },
   "tagline": {
-    "vi": "Lăng Thiệu Trị là nơi an nghỉ của vua Thiệu Trị, vị hoàng đế thứ ba của triều Nguyễn, nổi tiếng với kiến trúc đơn giản, gần gũi với thiên nhiên và mang đậm dấu ấn của một vị vua tiết kiệm, nghiêm khắc.",
-    "en": "Thieu Tri Tomb is the resting place of Emperor Thieu Tri, the third emperor of the Nguyen Dynasty, renowned for its simple architecture, closeness to nature, and the distinct mark of a frugal and strict ruler.",
-    "fr": "Le tombeau de Thiệu Trị est le lieu de repos de l'empereur Thiệu Trị, le troisième empereur de la dynastie Nguyen, célèbre pour son architecture simple, sa proximité avec la nature et la marque distincte d'un souverain économe et strict."
+    "vi": "Xương Lăng quay về hướng Tây Bắc. Hai lối dọc hồ dẫn tới khu mộ và khu điện thờ.",
+    "en": "Xương Lăng faces northwest. Two paths lead to the burial grounds and the temple.",
+    "fr": "Xương Lăng est orienté au nord-ouest. Deux chemins mènent au tombeau et au temple."
   },
   "body": {
-    "vi": "Lăng Thiệu Trị (tên chữ là Khiêm Lăng) nằm ở thôn Dương Xuân Thượng, xã Thủy Xuân, thành phố Huế. Đây là lăng tẩm của vua Thiệu Trị (triều đại 1841-1847), vị hoàng đế thứ ba của nhà Nguyễn. Khác với các lăng vua Nguyễn khác thường được xây dựng trên những khu đất rộng lớn, bằng phẳng hoặc có địa thế núi non hùng vĩ, Khiêm Lăng được xây dựng trên một khu đất tương đối nhỏ, nằm giữa hai dòng sông: sông Ngự Hà và sông Hương. Kiến trúc của lăng mang đậm dấu ấn của vua Thiệu Trị, một vị vua nổi tiếng tiết kiệm, nghiêm khắc và ít quan tâm đến việc xây dựng những công trình đồ sộ. Lăng có quy mô nhỏ gọn, bố cục đơn giản nhưng vẫn đảm bảo đầy đủ các nghi thức phong thủy và kiến trúc cung đình. Điểm nhấn của lăng là khu vực điện Khiêm, nơi đặt bài vị của vua, được xây dựng trên một nền đất cao, xung quanh là những hàng cây xanh mát. Lăng Thiệu Trị là một trong những lăng tẩm ít được du khách quốc tế biết đến nhưng lại mang một vẻ đẹp trầm mặc, thanh tịnh, phản ánh đúng tính cách và quan niệm sống của vị hoàng đế thứ ba của triều Nguyễn.",
-    "en": "Thieu Tri Tomb (formally known as Khiem Tomb) is located in Duong Xuan Thuong hamlet, Thuy Xuan commune, Hue City. This is the tomb of Emperor Thieu Tri (reigned 1841-1847), the third emperor of the Nguyen Dynasty. Unlike other Nguyen imperial tombs, which are often built on large, flat areas or majestic mountainous terrains, Khiem Tomb is constructed on a relatively small plot of land situated between two rivers: the Ngự River and the Perfume River. The architecture of the tomb bears the distinct mark of Emperor Thieu Tri, a ruler known for his frugality, strictness, and lack of interest in building grandiose structures. The tomb is compact in scale, with a simple layout, yet it fully complies with feng shui rituals and court architecture. The highlight of the tomb is the Khiem Hall area, where the emperor's spirit tablet is placed, built on a raised earthen platform surrounded by rows of cool green trees. Thieu Tri Tomb is one of the lesser-known imperial tombs to international tourists, yet it possesses a quiet, serene beauty that accurately reflects the personality and life philosophy of the third emperor of the Nguyen Dynasty.",
-    "fr": "Le tombeau de Thiệu Trị (nom officiel Khiem Tomb) est situé dans le hameau de Duong Xuan Thuong, commune de Thuy Xuan, ville de Hue. C'est le tombeau de l'empereur Thiệu Trị (règne 1841-1847), le troisième empereur de la dynastie Nguyen. Contrairement aux autres tombeaux impériaux Nguyen, souvent construits sur de vastes terrains plats ou des sites montagneux majestueux, le tombeau Khiem est édifié sur un terrain relativement petit, situé entre deux rivières : la rivière Ngự et la rivière Perfume. L'architecture du tombeau porte la marque distincte de l'empereur Thiệu Trị, un souverain connu pour son économie, sa rigueur et son manque d'intérêt pour la construction de structures grandioses. Le tombeau est de taille compacte, avec une disposition simple, mais respecte pleinement les rituels du feng shui et l'architecture de la cour. Le point fort du tombeau est la zone de la salle Khiem, où se trouve la tablette spirituelle de l'empereur, construite sur une plateforme en terre surélevée, entourée de rangées d'arbres verts frais. Le tombeau de Thiệu Trị est l'un des tombeaux impériaux les moins connus des touristes internationaux, mais il possède une beauté calme et sereine qui reflète fidèlement la personnalité et la philosophie de vie du troisième empereur de la dynastie Nguyen."
+    "vi": "Vua Tự Đức cho xây Xương Lăng năm 1848 để an táng vua Thiệu Trị, vị hoàng đế thứ ba của triều Nguyễn. Từ hồ Nhuận Trạch, đi qua hai hàng tượng chầu đến Bi Đình và lầu Đức Hinh. Xa hơn, ba cây cầu bắc qua hồ Ngưng Thúy dẫn đến Bửu Thành. Trên trục song song, đi từ hồ Điện qua Hồng Trạch Môn để tới điện Biểu Đức.",
+    "en": "In 1848 Tự Đức commissioned Xương Lăng for Thiệu Trị, the third Nguyễn emperor. From Nhuận Trạch Lake, walk between the stone guards to the stele pavilion and Đức Hinh tower. Three bridges cross Ngưng Thúy Lake to the burial enclosure. The parallel avenue leads through Hồng Trạch gate to Biểu Đức temple.",
+    "fr": "En 1848, Tự Đức fit construire Xương Lăng pour Thiệu Trị, troisième empereur des Nguyễn. Depuis le lac Nhuận Trạch, passez entre les statues de pierre vers la stèle et la tour Đức Hinh. Trois ponts franchissent le lac Ngưng Thúy. Une allée parallèle mène au temple Biểu Đức par la porte Hồng Trạch."
   },
   "wow": {
-    "vi": "Lăng Thiệu Trị là nơi an nghỉ của vua Thiệu Trị, vị hoàng đế thứ ba của triều Nguyễn, nổi tiếng với kiến trúc đơn giản, gần gũi với thiên nhiên và mang đậm dấu ấn của một vị vua tiết kiệm, nghiêm khắc.",
-    "en": "Thieu Tri Tomb is the resting place of Emperor Thieu Tri, the third emperor of the Nguyen Dynasty, renowned for its simple architecture, closeness to nature, and the distinct mark of a frugal and strict ruler.",
-    "fr": "Le tombeau de Thiệu Trị est le lieu de repos de l'empereur Thiệu Trị, le troisième empereur de la dynastie Nguyen, célèbre pour son architecture simple, sa proximité avec la nature et la marque distincte d'un souverain économe et strict."
+    "vi": "Ba cây cầu cùng dẫn tới Bửu Thành.",
+    "en": "Three bridges lead to the burial enclosure.",
+    "fr": "Trois ponts mènent à l’enceinte funéraire."
   },
   "claims": [
     {
       "id": "claim-1",
-      "text_en": "Thieu Tri Tomb is the resting place of Emperor Thieu Tri, the third emperor of the Nguyen Dynasty.",
+      "text_en": "In 1848 Tự Đức commissioned Xương Lăng after the death of his father Thiệu Trị.",
       "appearsIn": [
         "body"
       ],
       "sources": [
         {
-          "publisher": "Khampha Hue",
-          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
-          "url": "https://",
-          "tier": 1,
-          "accessed": "2026-12-06",
-          "evidence": "Lăng Thiệu Trị (tên chữ là Khiêm Lăng) nằm ở thôn Dương Xuân Thượng, xã Thủy Xuân, thành phố Huế. Đây là lăng tẩm của vua Thiệu Trị (triều đại 1841-1847), vị hoàng đế thứ ba của nhà Nguyễn.",
+          "publisher": "Wikipedia tiếng Việt",
+          "title": "Lăng Thiệu Trị",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_Thi%E1%BB%87u_Tr%E1%BB%8B",
+          "tier": 2,
+          "evidence": "Năm 1848, Tự Đức cho xây Xương Lăng sau khi vua cha Thiệu Trị băng hà.",
           "matchTerms": [
-            "Lăng Thiệu Trị",
-            "vua Thiệu Trị",
-            "vị hoàng đế thứ ba của nhà Nguyễn"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "claim-2",
-      "text_en": "The tomb is located between the Ngự River and the Perfume River.",
-      "appearsIn": [
-        "body"
-      ],
-      "sources": [
-        {
-          "publisher": "Khampha Hue",
-          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
-          "url": "https://",
-          "tier": 1,
-          "accessed": "2026-12-06",
-          "evidence": "Khiêm Lăng được xây dựng trên một khu đất tương đối nhỏ, nằm giữa hai dòng sông: sông Ngự Hà và sông Hương.",
-          "matchTerms": [
-            "nằm giữa hai dòng sông",
-            "sông Ngự Hà",
-            "sông Hương"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "claim-3",
-      "text_en": "The architecture reflects the frugal and strict nature of Emperor Thieu Tri.",
-      "appearsIn": [
-        "body"
-      ],
-      "sources": [
-        {
-          "publisher": "Khampha Hue",
-          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
-          "url": "https://",
-          "tier": 1,
-          "accessed": "2026-12-06",
-          "evidence": "Kiến trúc của lăng mang đậm dấu ấn của vua Thiệu Trị, một vị vua nổi tiếng tiết kiệm, nghiêm khắc và ít quan tâm đến việc xây dựng những công trình đồ sộ.",
-          "matchTerms": [
-            "mang đậm dấu ấn của vua Thiệu Trị",
-            "tiết kiệm",
-            "nghiêm khắc"
+            "1848",
+            "Tự Đức"
           ]
         }
       ]
     }
   ],
-  "reviewed": true,
+  "reviewed": false,
   "history": {
-    "date": "2026-12-06",
-    "vi": "Lăng Thiệu Trị (Khiêm Lăng) được xây dựng năm 1847, sau khi vua Thiệu Trị băng hà. Đây là lăng tẩm của vị hoàng đế thứ ba của triều Nguyễn, nổi tiếng với kiến trúc đơn giản, tiết kiệm và gần gũi với thiên nhiên. Lăng nằm giữa hai dòng sông Ngự Hà và sông Hương, phản ánh tính cách nghiêm khắc và ít quan tâm đến sự xa hoa của vị vua.",
-    "en": "Thieu Tri Tomb (Khiem Tomb) was built in 1847 after the death of Emperor Thieu Tri. This is the tomb of the third emperor of the Nguyen Dynasty, known for its simple, frugal architecture and closeness to nature. Located between the Ngự River and the Perfume River, the tomb reflects the strict personality and lack of interest in luxury of the emperor.",
-    "fr": "Le tombeau de Thiệu Trị (tombeau Khiem) a été construit en 1847 après la mort de l'empereur Thiệu Trị. C'est le tombeau du troisième empereur de la dynastie Nguyen, connu pour son architecture simple, économe et sa proximité avec la nature. Situé entre la rivière Ngự et la rivière Perfume, le tombeau reflète la personnalité stricte et le manque d'intérêt pour le luxe de l'empereur."
+    "vi": "Năm 1848, Tự Đức cho xây Xương Lăng sau khi vua cha Thiệu Trị băng hà.",
+    "en": "In 1848 Tự Đức commissioned Xương Lăng after the death of his father Thiệu Trị.",
+    "fr": "En 1848, Tự Đức fit construire Xương Lăng après la mort de son père Thiệu Trị."
   },
   "milestones": [
     {
-      "date": "1847",
-      "vi": "Lăng Thiệu Trị được xây dựng sau khi vua Thiệu Trị băng hà.",
-      "en": "Thieu Tri Tomb was built after the death of Emperor Thieu Tri.",
-      "fr": "Le tombeau de Thiệu Trị a été construit après la mort de l'empereur Thiệu Trị.",
+      "date": "1848",
+      "vi": "Năm 1848, Tự Đức cho xây Xương Lăng sau khi vua cha Thiệu Trị băng hà.",
+      "en": "In 1848 Tự Đức commissioned Xương Lăng after the death of his father Thiệu Trị.",
+      "fr": "En 1848, Tự Đức fit construire Xương Lăng après la mort de son père Thiệu Trị.",
       "claim": "claim-1"
     }
   ],

@@ -7,7 +7,7 @@ import {houseScale} from './streets.js'
 import {walls,towerOutline,waterGates,westWaterGate} from './citadel.js'
 import {roadRadius,gateOpening,insideWater} from './placement.js'
 
-export const bounds={left:-35,right:31,top:-23,bottom:38}
+export const bounds={left:-35,right:31,top:-23,bottom:51}
 
 // Keep the walkable area inside the planted part of the world.
 export function createTerrain(layout,houses,wet,khiem,bridgeFloor){
@@ -40,6 +40,10 @@ export function createTerrain(layout,houses,wet,khiem,bridgeFloor){
  }
  for(const [id,{x,z,w,d,r,passage,size,model,solid}] of layout){
    if(id==='dongthanhthuyquan'||id==='taythanhthuyquan')continue
+   if(model==='hothuytien'){
+     for(const block of layout.get(id).obstacles)obstacle(...block)
+     continue
+   }
    if(id==='langtuduc')continue
    if(id==='hotinhtam')continue // open-sided shelters
    if(model==='gahue'){

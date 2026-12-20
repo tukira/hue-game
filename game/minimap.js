@@ -1,6 +1,13 @@
+import {paintCam} from './phu-cam.js'
+import {paintTu} from './tu-lang.js'
+import {paintGiao} from './nam-giao.js'
+import {paintXuong} from './xuong-lang.js'
+import {paintTho} from './thien-tho.js'
+import {paintUng} from './ung-plan.js'
 import haiBaTrungBlocks from './hai-ba-trung-blocks.json' with {type:'json'}
 import campusBlocks from './quoc-hoc-blocks.json' with {type:'json'}
 import {metres} from './city-gate.js'
+import aquarium from './thuy-tien-plan.json' with {type:'json'}
 import {paintLake} from './tinh-tam.js'
 import {bounds} from './terrain.js'
 import {lawnPaths,paintLawns,mapGround} from './grass.js'
@@ -8,6 +15,7 @@ import {waterFeatures} from './water.js'
 import {bankEdges,moatRings,allBridges,landing} from './moat.js'
 import {houseScale} from './streets.js'
 import {walls,towerOutline,forecourt,waterGates} from './citadel.js'
+import {paintHieu} from './hieu-plan.js'
 import {paintKhiem} from './khiem-plan.js'
 import {waypoint,nodes,edges,waters,places,pieces} from './map.js'
 
@@ -47,34 +55,31 @@ export function createMinimap(button,houses,bridgeWalks=[]){
  const axisSites=new Set(['quochoc','haibatrung','biaquochoc','chodongba','thuongbac','taythanhthuyquan','dongthanhthuyquan','ngomon','kydai','phuvanlau','nghenhluongdinh'])
  const freePoint=Symbol()
  const ordered=[...places].sort((a,b)=>Number(axisSites.has(b.id))-Number(axisSites.has(a.id))||Number(pieces.includes(b.id))-Number(pieces.includes(a.id)))
- function paint(canvas,pos,yaw,route,visited,center,selected,worldScale){
-   const small=canvas===mini
-   const ctx=canvas.getContext('2d')
-   const w=canvas.width/2,h=canvas.height/2
-   const scale=worldScale??(small?12:atlasScale)
-   const xy=([x,z])=>[w/2+(x-center[0])*scale,h/2+(z-center[1])*scale]
-   function dot(x,y,r,color){
-     ctx.fillStyle=color
-     ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill()
-   }
-   function stroke(shape,color,width){
-     ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke(shape)
-   }
-   ctx.setTransform(2,0,0,2,0,0)
-   ctx.lineJoin=ctx.lineCap='round'
-   ctx.fillStyle='#c2ce91';ctx.fillRect(0,0,w,h)
-   ctx.save()
-   ctx.translate(...xy([0,0]));ctx.scale(scale,scale)
+ function stroke(ctx,shape,color,width){
+   ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke(shape)
+ }
+ function paintBase(ctx){
    ctx.drawImage(ground,-48,-48,96,96)
+   // Continue the same mirrored southern strip as the world grass mask.
+   ctx.save();ctx.translate(0,96);ctx.scale(1,-1)
+   ctx.drawImage(ground,-48,-48,96,96)
+   ctx.restore()
    paintLawns(ctx,lawns,'#afc385','#668859')
    paintKhiem(ctx)
    for(const river of rivers){
      ctx.fillStyle='#83a18b'
-     stroke(river.shore,'#506e5f',.12);ctx.fill(river.shape,'evenodd')
+     stroke(ctx,river.shore,'#506e5f',.12);ctx.fill(river.shape,'evenodd')
    }
+   paintHieu(ctx)
+   paintUng(ctx)
+   paintTho(ctx)
+   paintXuong(ctx)
+   paintGiao(ctx)
+   paintTu(ctx)
+   paintCam(ctx)
    paintLake(ctx)
    ctx.fillStyle='#639b94'
-   ctx.fill(moat,'evenodd');stroke(rim,'#456e61',.065)
+   ctx.fill(moat,'evenodd');stroke(ctx,rim,'#456e61',.065)
    ctx.fillStyle='#87513a'
    for(const {x,z,w,d,r} of walls){
      ctx.save();ctx.translate(x,z);ctx.rotate(-r)
@@ -130,10 +135,18 @@ export function createMinimap(button,houses,bridgeWalks=[]){
    ctx.fillStyle='#e0bb83'
    ctx.fillRect(-landing.width/2,-landing.depth/2,landing.width,landing.depth)
    ctx.restore()
-   stroke(roads,'#aa8050',.51)
-   stroke(roads,'#fff3cd',.32)
-   stroke(walks,'#965938',.125)
-   stroke(walks,'#ffd9ad',.078)
+   stroke(ctx,roads,'#aa8050',.51)
+   stroke(ctx,roads,'#fff3cd',.32)
+   stroke(ctx,walks,'#965938',.125)
+   stroke(ctx,walks,'#ffd9ad',.078)
+   if(bridgeWalks.some(path=>path[0]===aquarium.center)){
+     ctx.beginPath()
+     ctx.arc(...aquarium.center,aquarium.radius/metres,0,Math.PI*2)
+     ctx.fillStyle='#d3ab82';ctx.fill()
+     ctx.beginPath()
+     ctx.arc(...aquarium.center,10/metres,0,Math.PI*2)
+     ctx.fillStyle='#466960';ctx.fill()
+   }
    for(const waterGate of waterGates){
      ctx.save()
      ctx.translate(...waterGate.center)
@@ -150,12 +163,54 @@ export function createMinimap(button,houses,bridgeWalks=[]){
      ctx.fillStyle='#ffe2a6';ctx.fillRect(-width/2+.065,start,width-.13,end-start)
      ctx.restore()
    }
+ }
+ // Keep a margin around the minimap so turns and short walks reuse the same terrain.
+ const pad=96
+ let layer,originX,originY
+ function paintMiniBase(ctx,ox,oy,scale){
+   const dx=Math.round(ox*2),dy=Math.round(oy*2)
+   if(!layer){
+     layer=document.createElement('canvas')
+     layer.width=mini.width+2*pad
+     layer.height=mini.height+2*pad
+   }
+   if(originX===undefined||Math.abs(dx-originX)>pad||Math.abs(dy-originY)>pad){
+     originX=dx;originY=dy
+     const base=layer.getContext('2d')
+     base.setTransform(1,0,0,1,0,0)
+     base.fillStyle='#c2ce91';base.fillRect(0,0,layer.width,layer.height)
+     base.lineJoin=base.lineCap='round'
+     base.setTransform(2*scale,0,0,2*scale,dx+pad,dy+pad)
+     paintBase(base)
+   }
+   ctx.drawImage(layer,(dx-originX-pad)/2,(dy-originY-pad)/2,layer.width/2,layer.height/2)
+ }
+ function paint(canvas,pos,yaw,route,visited,center,selected,worldScale){
+   const small=canvas===mini
+   const ctx=canvas.getContext('2d')
+   const w=canvas.width/2,h=canvas.height/2
+   const scale=worldScale??(small?12:atlasScale)
+   const xy=([x,z])=>[w/2+(x-center[0])*scale,h/2+(z-center[1])*scale]
+   function dot(x,y,r,color){
+     ctx.fillStyle=color
+     ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill()
+   }
+   ctx.setTransform(2,0,0,2,0,0)
+   ctx.lineJoin=ctx.lineCap='round'
+   const [ox,oy]=xy([0,0])
+   if(small)paintMiniBase(ctx,ox,oy,scale)
+   else{
+     ctx.fillStyle='#c2ce91';ctx.fillRect(0,0,w,h)
+   }
+   ctx.save()
+   ctx.translate(ox,oy);ctx.scale(scale,scale)
+   if(!small)paintBase(ctx)
    if(route.length){
      const line=new Path2D()
      line.moveTo(...pos)
      for(const id of route)line.lineTo(...waypoint(id))
      ctx.setLineDash(small?[3/scale,3/scale]:[5/scale,4/scale])
-     stroke(line,'rgba(138,66,47,.56)',(small?1.6:1.9)/scale)
+     stroke(ctx,line,'rgba(138,66,47,.56)',(small?1.6:1.9)/scale)
    }
    ctx.restore()
    const [px,py]=xy(pos)
@@ -203,7 +258,7 @@ export function createMinimap(button,houses,bridgeWalks=[]){
    ctx.translate(px,py);ctx.rotate(Math.PI-yaw)
    ctx.fillStyle='#203f3933'
    ctx.beginPath();ctx.moveTo(0,0);ctx.arc(0,0,26,-2.14,-1);ctx.fill()
-   stroke(arrow,'#412913',5);stroke(arrow,'#fff',3)
+   stroke(ctx,arrow,'#412913',5);stroke(ctx,arrow,'#fff',3)
    ctx.fillStyle='#b7311f';ctx.fill(arrow)
    ctx.restore()
    if(worldScale)return pins

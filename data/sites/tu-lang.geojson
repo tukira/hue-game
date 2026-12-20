@@ -1,0 +1,1772 @@
+{
+ "type": "FeatureCollection",
+ "frame": {
+  "temple": {
+   "origin": [
+    107.569739,
+    16.430247
+   ],
+   "angle": 34
+  },
+  "tomb": {
+   "origin": [
+    107.568707,
+    16.429616
+   ],
+   "angle": 84.5
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        107.56889,
+        16.4297384
+       ],
+       [
+        107.568864,
+        16.4294708
+       ],
+       [
+        107.5681553,
+        16.429534
+       ],
+       [
+        107.5681812,
+        16.4298016
+       ],
+       [
+        107.56889,
+        16.4297384
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        107.5699824,
+        16.4299189
+       ],
+       [
+        107.5697403,
+        16.4297603
+       ],
+       [
+        107.5695644,
+        16.4300073
+       ],
+       [
+        107.5693064,
+        16.4303696
+       ],
+       [
+        107.5697475,
+        16.4306586
+       ],
+       [
+        107.5701814,
+        16.4300493
+       ],
+       [
+        107.5699824,
+        16.4299189
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 17953191
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5700088,
+       16.4299475
+      ],
+      [
+       107.5699078,
+       16.4298786
+      ],
+      [
+       107.5698523,
+       16.4299535
+      ],
+      [
+       107.5699533,
+       16.4300224
+      ],
+      [
+       107.5700088,
+       16.4299475
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 264285403
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5697763,
+       16.4300117
+      ],
+      [
+       107.5696919,
+       16.4299541
+      ],
+      [
+       107.5696074,
+       16.4300682
+      ],
+      [
+       107.5696917,
+       16.4301257
+      ],
+      [
+       107.5697763,
+       16.4300117
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 264285404
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5699823,
+       16.4301336
+      ],
+      [
+       107.5698902,
+       16.4302577
+      ],
+      [
+       107.5699916,
+       16.4303268
+      ],
+      [
+       107.5700836,
+       16.4302027
+      ],
+      [
+       107.5699823,
+       16.4301336
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 264285405
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5696464,
+       16.4301122
+      ],
+      [
+       107.5695305,
+       16.4302685
+      ],
+      [
+       107.5694446,
+       16.4302099
+      ],
+      [
+       107.5693397,
+       16.4303514
+      ],
+      [
+       107.5694521,
+       16.4304281
+      ],
+      [
+       107.5694795,
+       16.4303911
+      ],
+      [
+       107.5696731,
+       16.4305232
+      ],
+      [
+       107.5698665,
+       16.4302624
+      ],
+      [
+       107.5696464,
+       16.4301122
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 264285407
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5686545,
+       16.4295728
+      ],
+      [
+       107.5686631,
+       16.4296699
+      ],
+      [
+       107.5687598,
+       16.429662
+      ],
+      [
+       107.5687512,
+       16.4295649
+      ],
+      [
+       107.5686545,
+       16.4295728
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 627391948
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5703227,
+       16.4298277
+      ],
+      [
+       107.570253,
+       16.4298324
+      ],
+      [
+       107.5699241,
+       16.4296317
+      ],
+      [
+       107.5698839,
+       16.4295847
+      ],
+      [
+       107.5698804,
+       16.4295319
+      ],
+      [
+       107.5700014,
+       16.4292769
+      ],
+      [
+       107.5700908,
+       16.4291965
+      ],
+      [
+       107.5702031,
+       16.4291442
+      ],
+      [
+       107.570382,
+       16.429148
+      ],
+      [
+       107.5704666,
+       16.4291872
+      ],
+      [
+       107.5705183,
+       16.4292567
+      ],
+      [
+       107.5705209,
+       16.4293275
+      ],
+      [
+       107.5703694,
+       16.4297747
+      ],
+      [
+       107.5703227,
+       16.4298277
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 251679817
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "boundary",
+    "zone": "temple"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.569497449,
+       16.430253257,
+       14.555
+      ],
+      [
+       107.569823475,
+       16.430465455,
+       12.337
+      ],
+      [
+       107.570069561,
+       16.430113406,
+       10.172
+      ],
+      [
+       107.569743535,
+       16.429901208,
+       10.944
+      ],
+      [
+       107.569497449,
+       16.430253257,
+       14.555
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "zone": "temple"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.569500048,
+       16.430252769,
+       14.535
+      ],
+      [
+       107.569822969,
+       16.430462947,
+       12.331
+      ],
+      [
+       107.570066962,
+       16.430113894,
+       10.191
+      ],
+      [
+       107.569744041,
+       16.429903717,
+       10.959
+      ],
+      [
+       107.569500048,
+       16.430252769,
+       14.535
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "dien_ngung_hy",
+    "name": "Điện Ngưng Hy",
+    "scale": 1,
+    "yaw": 0,
+    "blocks": [
+     [
+      -6.94,
+      0,
+      11.12,
+      24
+     ],
+     [
+      6.94,
+      0,
+      11.12,
+      24
+     ],
+     [
+      0,
+      -4,
+      3,
+      16
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569739,
+     16.430247,
+     12.762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "vac_dong",
+    "name": "Vạc đồng",
+    "scale": 1,
+    "yaw": 0,
+    "blocks": [
+     [
+      0,
+      0,
+      3.55,
+      3.55
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569843718,
+     16.430097192,
+     11.655
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "cung_mon",
+    "name": "Cung Môn",
+    "scale": 1,
+    "yaw": 0,
+    "blocks": [
+     [
+      0,
+      0,
+      4.35,
+      7
+     ],
+     [
+      -6.26,
+      0,
+      1.4,
+      7
+     ],
+     [
+      6.26,
+      0,
+      1.4,
+      7
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569906548,
+     16.430007307,
+     10.522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "dich_mon",
+    "name": "Cửa hậu",
+    "scale": 0.85,
+    "yaw": 180,
+    "blocks": [
+     [
+      -1.85,
+      0,
+      1.1,
+      1.8
+     ],
+     [
+      1.85,
+      0,
+      1.1,
+      1.8
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569660462,
+     16.430359356,
+     13.345
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "dich_mon",
+    "name": "Cửa phía lăng",
+    "scale": 0.85,
+    "yaw": -90,
+    "blocks": [
+     [
+      -1.85,
+      0,
+      1.1,
+      1.8
+     ],
+     [
+      1.85,
+      0,
+      1.1,
+      1.8
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569628346,
+     16.430065997,
+     13.186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "phoi_dien",
+    "name": "Nhà phụ phía sau",
+    "scale": 0.82,
+    "yaw": 90,
+    "blocks": [
+     [
+      0,
+      0,
+      15,
+      7
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569586482,
+     16.430191324,
+     13.894
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "phoi_dien",
+    "name": "Phối điện",
+    "scale": 0.82,
+    "yaw": 90,
+    "blocks": [
+     [
+      0,
+      0,
+      15,
+      7
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569717379,
+     16.430004064,
+     11.902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "zone": "temple",
+    "width": 0.55,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.569644937,
+      16.430349251,
+      13.46
+     ],
+     [
+      107.569497449,
+      16.430253257,
+      14.555
+     ],
+     [
+      107.569617874,
+      16.430080978,
+      13.36
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "zone": "temple",
+    "width": 0.55,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.569638818,
+      16.430051016,
+      13.003
+     ],
+     [
+      107.569743535,
+      16.429901208,
+      10.944
+     ],
+     [
+      107.569853298,
+      16.429972648,
+      10.66
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden",
+    "zone": "temple"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.569732729,
+       16.430068546,
+       12.266
+      ],
+      [
+       107.569751359,
+       16.430080672,
+       12.218
+      ],
+      [
+       107.569803718,
+       16.430005768,
+       11.273
+      ],
+      [
+       107.569785088,
+       16.429993642,
+       11.322
+      ],
+      [
+       107.569732729,
+       16.430068546,
+       12.266
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "zone": "temple",
+    "width": 1.7,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.569855331,
+      16.430017565,
+      10.978
+     ],
+     [
+      107.569834387,
+      16.430047526,
+      11.356
+     ],
+     [
+      107.569827995,
+      16.43007606,
+      11.615
+     ],
+     [
+      107.569812287,
+      16.430098531,
+      11.898
+     ],
+     [
+      107.569817538,
+      16.430134644,
+      12.127
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "dich_mon",
+    "name": "Cửa phía đông",
+    "scale": 0.85,
+    "yaw": 90,
+    "blocks": [
+     [
+      -1.85,
+      0,
+      1.1,
+      1.8
+     ],
+     [
+      1.85,
+      0,
+      1.1,
+      1.8
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569954372,
+     16.430278195,
+     11.164
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "phoi_dien",
+    "name": "Nhà phụ phía sau",
+    "scale": 0.82,
+    "yaw": -90,
+    "blocks": [
+     [
+      0,
+      0,
+      15,
+      7
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569849631,
+     16.430362599,
+     11.941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "temple",
+    "asset": "phoi_dien",
+    "name": "Phối điện",
+    "scale": 0.82,
+    "yaw": -90,
+    "blocks": [
+     [
+      0,
+      0,
+      15,
+      7
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569980528,
+     16.430175339,
+     10.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "zone": "temple",
+    "width": 0.55,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.569675987,
+      16.430369461,
+      13.23
+     ],
+     [
+      107.569823475,
+      16.430465455,
+      12.337
+     ],
+     [
+      107.5699439,
+      16.430293176,
+      11.241
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "zone": "temple",
+    "width": 0.55,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.569964844,
+      16.430263214,
+      11.086
+     ],
+     [
+      107.570069561,
+      16.430113406,
+      10.172
+     ],
+     [
+      107.569959799,
+      16.430041966,
+      10.384
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden",
+    "zone": "temple"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.569894189,
+       16.430173635,
+       11.61
+      ],
+      [
+       107.569912819,
+       16.430185761,
+       11.472
+      ],
+      [
+       107.569965178,
+       16.430110857,
+       10.855
+      ],
+      [
+       107.569946548,
+       16.430098731,
+       10.903
+      ],
+      [
+       107.569894189,
+       16.430173635,
+       11.61
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "zone": "temple",
+    "width": 1.7,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.569915879,
+      16.430056973,
+      10.821
+     ],
+     [
+      107.569894935,
+      16.430086935,
+      11.199
+     ],
+     [
+      107.569869912,
+      16.430103343,
+      11.506
+     ],
+     [
+      107.569854205,
+      16.430125814,
+      11.79
+     ],
+     [
+      107.569817538,
+      16.430134644,
+      12.127
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "zone": "temple",
+    "width": 2.5,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.569581771,
+      16.430035683,
+      13.508
+     ],
+     [
+      107.569791359,
+      16.430172096,
+      12.373
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "zone": "temple",
+    "width": 3,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.569589533,
+      16.430040735,
+      13.449
+     ],
+     [
+      107.569733429,
+      16.429851037,
+      10.725
+     ],
+     [
+      107.56980871,
+      16.429856442,
+      10.186
+     ],
+     [
+      107.569948436,
+      16.429947384,
+      9.766
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "lake",
+    "zone": "temple",
+    "name": "Hồ bán nguyệt Tư Lăng"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.569801039,
+       16.429835102,
+       10.164
+      ],
+      [
+       107.570010627,
+       16.429971515,
+       9.644
+      ],
+      [
+       107.570013245,
+       16.42996777,
+       9.613
+      ],
+      [
+       107.570017542,
+       16.429959756,
+       9.551
+      ],
+      [
+       107.570019973,
+       16.429950712,
+       9.489
+      ],
+      [
+       107.570020496,
+       16.429940793,
+       9.426
+      ],
+      [
+       107.570019102,
+       16.429930168,
+       9.362
+      ],
+      [
+       107.570015814,
+       16.42991902,
+       9.297
+      ],
+      [
+       107.570010689,
+       16.429907539,
+       9.229
+      ],
+      [
+       107.570003815,
+       16.429895921,
+       9.159
+      ],
+      [
+       107.569995309,
+       16.429884366,
+       9.084
+      ],
+      [
+       107.569985318,
+       16.429873071,
+       9.007
+      ],
+      [
+       107.56997401,
+       16.429862229,
+       8.981
+      ],
+      [
+       107.569961582,
+       16.429852026,
+       9.036
+      ],
+      [
+       107.569948244,
+       16.429842636,
+       9.1
+      ],
+      [
+       107.569934225,
+       16.42983422,
+       9.172
+      ],
+      [
+       107.569919765,
+       16.429826922,
+       9.253
+      ],
+      [
+       107.569905112,
+       16.429820868,
+       9.339
+      ],
+      [
+       107.569890515,
+       16.429816159,
+       9.43
+      ],
+      [
+       107.569876226,
+       16.429812878,
+       9.524
+      ],
+      [
+       107.569862488,
+       16.42981108,
+       9.619
+      ],
+      [
+       107.569849536,
+       16.429810796,
+       9.714
+      ],
+      [
+       107.569837593,
+       16.429812031,
+       9.807
+      ],
+      [
+       107.569826862,
+       16.429814763,
+       9.897
+      ],
+      [
+       107.569817527,
+       16.429818947,
+       9.982
+      ],
+      [
+       107.569809747,
+       16.429824509,
+       10.06
+      ],
+      [
+       107.569801039,
+       16.429835102,
+       10.164
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "zone": "temple",
+    "name": "Hồ bán nguyệt",
+    "look": [
+     107.569857264,
+     16.429997026,
+     10.811
+    ],
+    "body": "Hồ nằm trước khu thờ tự. Từ bờ hồ có thể nhìn lên Cung Môn và mái ngói điện Ngưng Hy.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569824235,
+     16.429866547,
+     10.109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "zone": "temple",
+    "name": "Cung Môn",
+    "look": [
+     107.569906548,
+     16.430007307,
+     10.522
+    ],
+    "body": "Tam quan gỗ hai tầng trên thềm đá. Hai lối bên mở vào sân, cánh cửa giữa trang trí hoa văn.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569951053,
+     16.429943639,
+     9.719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "zone": "temple",
+    "name": "Điện Ngưng Hy",
+    "look": [
+     107.569739,
+     16.430247,
+     12.762
+    ],
+    "body": "Ba khối nhà nối liền trên một nền chung. Dải gốm men dưới mái và cửa kính màu thể hiện sự giao thoa Đông Tây.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569849745,
+     16.43013381,
+     11.882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "zone": "temple",
+    "name": "Gian thờ",
+    "look": [
+     107.569707585,
+     16.430291942,
+     12.995
+    ],
+    "body": "Các hàng cột sơn son dẫn vào không gian thờ. Nội thất trong game chỉ gợi lại nhịp cột, kính màu và án thờ.",
+    "interior": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.569775651,
+     16.430194567,
+     12.49
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "boundary",
+    "zone": "tomb"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.568339371,
+       16.429514005,
+       18.746
+      ],
+      [
+       107.568366294,
+       16.429783809,
+       19.638
+      ],
+      [
+       107.568906865,
+       16.429733582,
+       17.965
+      ],
+      [
+       107.568879942,
+       16.429463779,
+       18.52
+      ],
+      [
+       107.568339371,
+       16.429514005,
+       18.746
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "zone": "tomb"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.568340393,
+       16.429514818,
+       18.745
+      ],
+      [
+       107.568367137,
+       16.429782823,
+       19.63
+      ],
+      [
+       107.568905844,
+       16.42973277,
+       17.978
+      ],
+      [
+       107.5688791,
+       16.429464765,
+       18.525
+      ],
+      [
+       107.568340393,
+       16.429514818,
+       18.745
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "tomb",
+    "asset": "nghi_mon",
+    "name": "Nghi Môn",
+    "scale": 1,
+    "yaw": 0,
+    "blocks": [
+     [
+      -4.87,
+      0,
+      0.84,
+      0.84
+     ],
+     [
+      -2.11,
+      0,
+      0.84,
+      0.84
+     ],
+     [
+      2.11,
+      0,
+      0.84,
+      0.84
+     ],
+     [
+      4.87,
+      0,
+      0.84,
+      0.84
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.568874763,
+     16.429600413,
+     18.992
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "tomb",
+    "asset": "bai_dinh",
+    "name": "Bái Đình",
+    "scale": 0.9,
+    "yaw": 0,
+    "blocks": [
+     [
+      -13.8,
+      0,
+      4.7,
+      29
+     ],
+     [
+      13.8,
+      0,
+      4.7,
+      29
+     ]
+    ],
+    "offsetM": 0.08,
+    "depthScale": 0.9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.56872564,
+     16.429614268,
+     18.941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "tomb",
+    "asset": "bi_dinh",
+    "name": "Bi Đình",
+    "scale": 1,
+    "yaw": 0,
+    "blocks": [
+     [
+      0,
+      0,
+      11,
+      10
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.568707,
+     16.429616,
+     18.936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "tomb",
+    "asset": "buu_thanh",
+    "name": "Bửu Thành",
+    "scale": 1,
+    "yaw": 0,
+    "blocks": [
+     [
+      0,
+      0,
+      24.8,
+      25.3
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.568473995,
+     16.429637649,
+     19.019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "tomb",
+    "asset": "tru_bieu",
+    "name": "Trụ biểu",
+    "scale": 1,
+    "yaw": 0,
+    "blocks": [
+     [
+      0,
+      0,
+      2.7,
+      2.7
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.568661059,
+     16.429532677,
+     18.969
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "zone": "tomb",
+    "width": 1.9,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.568832098,
+      16.429549916,
+      18.853
+     ],
+     [
+      107.568737999,
+      16.429549582,
+      18.92
+     ],
+     [
+      107.568626156,
+      16.429559974,
+      18.998
+     ],
+     [
+      107.568613798,
+      16.42962466,
+      18.927
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "zone": "tomb",
+    "asset": "tru_bieu",
+    "name": "Trụ biểu",
+    "scale": 1,
+    "yaw": 0,
+    "blocks": [
+     [
+      0,
+      0,
+      2.7,
+      2.7
+     ]
+    ],
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.568678379,
+     16.429706251,
+     18.545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "zone": "tomb",
+    "width": 1.9,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.568842867,
+      16.429657837,
+      18.633
+     ],
+     [
+      107.568750563,
+      16.42967549,
+      18.608
+     ],
+     [
+      107.568638721,
+      16.429685882,
+      18.68
+     ],
+     [
+      107.568613798,
+      16.42962466,
+      18.927
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "zone": "tomb",
+    "width": 4,
+    "heightM": 3
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.568940005,
+      16.429594351,
+      18.511
+     ],
+     [
+      107.568837483,
+      16.429603876,
+      18.992
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "zone": "tomb",
+    "name": "Nghi Môn",
+    "look": [
+     107.568818842,
+     16.429605608,
+     18.981
+    ],
+    "body": "Qua hàng thông là cổng trụ dẫn vào sân chầu ở đồi Hộ Thuận Sơn.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.568921364,
+     16.429596083,
+     18.723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "zone": "tomb",
+    "name": "Bái Đình",
+    "look": [
+     107.568752152,
+     16.429502883,
+     18.831
+    ],
+    "body": "Voi, ngựa và hàng quan viên dáng cao đứng dọc sân lát gạch ca rô.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.568833893,
+     16.429567903,
+     18.902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "zone": "tomb",
+    "name": "Bi Đình",
+    "look": [
+     107.568707,
+     16.429616,
+     18.936
+    ],
+    "body": "Nhà bia có cửa vòm cuốn bốn phía, trụ nổi và mái xám gợi ngói đá ardoise.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.568800202,
+     16.42960734,
+     18.971
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "zone": "tomb",
+    "name": "Bửu Thành",
+    "look": [
+     107.568473995,
+     16.429637649,
+     19.019
+    ],
+    "body": "Ba lớp thành bao quanh bửu phong. Khu mộ nằm về phía tây điện Ngưng Hy.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.568623118,
+     16.429623794,
+     18.925
+    ]
+   }
+  }
+ ]
+}

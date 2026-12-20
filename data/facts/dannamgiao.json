@@ -6,9 +6,9 @@
     "fr": "Dan Nam Giao"
   },
   "coords": {
-    "lat": 16.4635,
-    "lon": 107.5947,
-    "coordsSource": "https://"
+    "lat": 16.4387437,
+    "lon": 107.5821913,
+    "coordsSource": "https://www.openstreetmap.org/node/13515921104"
   },
   "tagline": {
     "vi": "Nơi vua Nguyễn tế trời đất",
@@ -21,9 +21,9 @@
     "fr": "Dan Nam Giao est l'endroit où les empereurs Nguyen sacrifiaient au Ciel et à la Terre, priant pour la paix et la prospérité nationales. C'est l'une des œuvres architecturales les plus importantes de la dynastie Nguyen, reflétant le respect pour la nature et l'univers."
   },
   "wow": {
-    "vi": "Kiến trúc độc đáo với ba tầng đàn hình chữ nhật, thể hiện triết lý âm dương và ngũ hành.",
-    "en": "Unique architecture with three rectangular altar levels, embodying the philosophy of Yin-Yang and Five Elements.",
-    "fr": "Architecture unique avec trois niveaux d'autels rectangulaires, incarnant la philosophie du Yin-Yang et des Cinq Éléments."
+    "vi": "Hai tầng vuông tượng trưng cho Người và Đất. Viên đàn hình tròn ở trên cùng tượng trưng cho Trời.",
+    "en": "Two square terraces represent humanity and Earth. The circular upper terrace represents Heaven.",
+    "fr": "Les deux terrasses carrées symbolisent les humains et la Terre. La terrasse circulaire au sommet représente le Ciel."
   },
   "claims": [
     {
@@ -34,16 +34,16 @@
       ],
       "sources": [
         {
-          "publisher": "Khampha Hue",
-          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
-          "url": "https://",
-          "tier": 3,
-          "accessed": "2026-12-06",
-          "evidence": "Đàn Nam Giao là nơi các vua Nguyễn tế trời đất, cầu cho quốc thái dân an.",
+          "publisher": "Bảo tàng Lịch sử Quốc gia",
+          "title": "Đàn Nam Giao triều Nguyễn – Nơi hội tụ khí thiêng Trời Đất",
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/17533/djan-nam-giao-trieu-nguyen-noi-hoi-tu-khi-thieng-troi-djat.html",
+          "tier": 1,
+          "evidence": "Nơi triều Nguyễn tổ chức lễ tế Trời và Đất.",
           "matchTerms": [
             "Đàn Nam Giao",
-            "vua Nguyễn",
-            "tế trời đất"
+            "triều Nguyễn",
+            "Trời",
+            "Đất"
           ]
         }
       ]

@@ -1,0 +1,4657 @@
+{
+ "type": "FeatureCollection",
+ "frame": {
+  "origin": [
+   107.58998535,
+   16.398658
+  ],
+  "axis": [
+   107.59069315,
+   16.39937675
+  ],
+  "east": 106800,
+  "north": 110680,
+  "startM": -7,
+  "lengthM": 117,
+  "playLength": 125,
+  "width": 48.5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "survey",
+    "osm": 175035807
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5899277,
+       16.3987102
+      ],
+      [
+       107.5898246,
+       16.3988037
+      ],
+      [
+       107.5905324,
+       16.3995224
+      ],
+      [
+       107.5908539,
+       16.3992311
+      ],
+      [
+       107.5901461,
+       16.3985123
+      ],
+      [
+       107.5900408,
+       16.3986078
+      ],
+      [
+       107.5899277,
+       16.3987102
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "survey",
+    "osm": 242940960
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5903877,
+       16.3993051
+      ],
+      [
+       107.5904151,
+       16.3993329
+      ],
+      [
+       107.5905556,
+       16.3994755
+      ],
+      [
+       107.5907944,
+       16.399259
+      ],
+      [
+       107.5906566,
+       16.3991191
+      ],
+      [
+       107.5906265,
+       16.3990886
+      ],
+      [
+       107.5903877,
+       16.3993051
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "survey",
+    "osm": 242940961
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590236,
+       16.3989583
+      ],
+      [
+       107.590235,
+       16.3989772
+      ],
+      [
+       107.5902593,
+       16.3989997
+      ],
+      [
+       107.5902799,
+       16.3989966
+      ],
+      [
+       107.590335,
+       16.3989423
+      ],
+      [
+       107.5903369,
+       16.3989219
+      ],
+      [
+       107.5903126,
+       16.3988994
+      ],
+      [
+       107.5902927,
+       16.3989014
+      ],
+      [
+       107.590236,
+       16.3989583
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "survey",
+    "osm": 242940962
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5898815,
+       16.3988315
+      ],
+      [
+       107.5899908,
+       16.3989424
+      ],
+      [
+       107.5900493,
+       16.3988894
+      ],
+      [
+       107.58994,
+       16.3987785
+      ],
+      [
+       107.5898815,
+       16.3988315
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "survey",
+    "osm": 242940963
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5901087,
+       16.3986108
+      ],
+      [
+       107.590218,
+       16.3987217
+      ],
+      [
+       107.5902765,
+       16.3986687
+      ],
+      [
+       107.5901672,
+       16.3985578
+      ],
+      [
+       107.5901087,
+       16.3986108
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "boundary"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.589775603,
+       16.398763078,
+       17.696
+      ],
+      [
+       107.590530233,
+       16.399529383,
+       41.865
+      ],
+      [
+       107.59085943,
+       16.399227532,
+       43.254
+      ],
+      [
+       107.590104799,
+       16.398461227,
+       19.265
+      ],
+      [
+       107.589775603,
+       16.398763078,
+       17.696
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.589854214,
+       16.398655999,
+       17.974
+      ],
+      [
+       107.589872326,
+       16.39867439,
+       18.176
+      ],
+      [
+       107.590008077,
+       16.398549915,
+       18.796
+      ],
+      [
+       107.589989966,
+       16.398531524,
+       18.388
+      ],
+      [
+       107.589854214,
+       16.398655999,
+       17.974
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 7.8
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.589885868,
+      16.398556979,
+      17.502
+     ],
+     [
+      107.58992209,
+      16.398593761,
+      17.919
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "flight",
+    "lanes": [
+     [
+      -6,
+      6
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      6,
+      6
+     ]
+    ],
+    "steps": 37,
+    "offsetM": 0,
+    "riseM": 6.105
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.589940201,
+      16.398612153,
+      18.325
+     ],
+     [
+      107.59001168,
+      16.398684737,
+      19.924
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_37",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589899476,
+     16.398649495,
+     18.184
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.589775603,
+       16.398763078,
+       17.696
+      ],
+      [
+       107.589847081,
+       16.398835662,
+       18.734
+      ],
+      [
+       107.589950592,
+       16.398740751,
+       19.433
+      ],
+      [
+       107.589879113,
+       16.398668166,
+       18.183
+      ],
+      [
+       107.589775603,
+       16.398763078,
+       17.696
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     3.8125,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589898837,
+     16.398788207,
+     19.094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_37",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589940201,
+     16.398612153,
+     18.325
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_37",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589980927,
+     16.39857481,
+     18.621
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590001289,
+       16.398556139,
+       18.754
+      ],
+      [
+       107.590072768,
+       16.398628724,
+       20.415
+      ],
+      [
+       107.590176278,
+       16.398533812,
+       20.975
+      ],
+      [
+       107.590104799,
+       16.398461227,
+       19.265
+      ],
+      [
+       107.590001289,
+       16.398556139,
+       18.754
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     3.8125,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590124523,
+     16.398581268,
+     20.748
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_37",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589879113,
+     16.398668166,
+     18.183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_37",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589919838,
+     16.398630824,
+     18.161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_37",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589960564,
+     16.398593482,
+     18.478
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_37",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590001289,
+     16.398556139,
+     18.754
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.589847081,
+       16.398835662,
+       18.734
+      ],
+      [
+       107.589962751,
+       16.398953122,
+       21.774
+      ],
+      [
+       107.590291948,
+       16.398651271,
+       23.567
+      ],
+      [
+       107.590176278,
+       16.398533812,
+       20.975
+      ],
+      [
+       107.589847081,
+       16.398835662,
+       18.734
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     7.11,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589934625,
+     16.398921281,
+     20.849
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     7.11,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590260428,
+     16.398622542,
+     22.911
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "nghi_mon",
+    "name": "Nghi Môn",
+    "blocks": [
+     [
+      -9,
+      0,
+      1.42,
+      1.42
+     ],
+     [
+      -3,
+      0,
+      1.42,
+      1.42
+     ],
+     [
+      3,
+      0,
+      1.42,
+      1.42
+     ],
+     [
+      9,
+      0,
+      1.42,
+      1.42
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590015423,
+     16.398688538,
+     20.008
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "truc_phong",
+    "name": "Trực phòng bên trái",
+    "blocks": [
+     [
+      0,
+      0,
+      16.5,
+      8.4
+     ]
+    ],
+    "yaw": 90,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589947518,
+     16.39885043,
+     20.202
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "truc_phong",
+    "name": "Trực phòng bên phải",
+    "blocks": [
+     [
+      0,
+      0,
+      16.5,
+      8.4
+     ]
+    ],
+    "yaw": -90,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59018644,
+     16.398631354,
+     22.122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "flight",
+    "lanes": [
+     [
+      -6,
+      6
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      6,
+      6
+     ]
+    ],
+    "steps": 29,
+    "offsetM": 6.105,
+    "riseM": 4.785
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.59012735,
+      16.398802196,
+      22.513
+     ],
+     [
+      107.590183373,
+      16.398859087,
+      23.767
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_29",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590086624,
+     16.398839539,
+     22.185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.589962751,
+       16.398953122,
+       21.774
+      ],
+      [
+       107.590018775,
+       16.399010012,
+       23.585
+      ],
+      [
+       107.590122285,
+       16.3989151,
+       23.632
+      ],
+      [
+       107.590066261,
+       16.39885821,
+       22.022
+      ],
+      [
+       107.589962751,
+       16.398953122,
+       21.774
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     3.8125,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59007053,
+     16.398962556,
+     23.642
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_29",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59012735,
+     16.398802196,
+     22.513
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_29",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590168075,
+     16.398764854,
+     22.84
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590188438,
+       16.398746183,
+       23.004
+      ],
+      [
+       107.590244461,
+       16.398803073,
+       24.346
+      ],
+      [
+       107.590347972,
+       16.398708161,
+       24.926
+      ],
+      [
+       107.590291948,
+       16.398651271,
+       23.567
+      ],
+      [
+       107.590188438,
+       16.398746183,
+       23.004
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     3.8125,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590296216,
+     16.398755617,
+     24.704
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_29",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590066261,
+     16.39885821,
+     22.022
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_29",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590106987,
+     16.398820868,
+     22.349
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_29",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590147712,
+     16.398783525,
+     22.676
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_29",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 6.105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590188438,
+     16.398746183,
+     23.004
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590018775,
+       16.399010012,
+       23.585
+      ],
+      [
+       107.590125751,
+       16.399118644,
+       27.285
+      ],
+      [
+       107.590454948,
+       16.398816793,
+       28.007
+      ],
+      [
+       107.590347972,
+       16.398708161,
+       24.926
+      ],
+      [
+       107.590018775,
+       16.399010012,
+       23.585
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     5.789999999999999,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590090381,
+     16.399079447,
+     25.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     5.789999999999999,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590416184,
+     16.398780708,
+     26.861
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "nghi_mon",
+    "name": "Nghi Môn sân chầu",
+    "blocks": [
+     [
+      -9,
+      0,
+      1.42,
+      1.42
+     ],
+     [
+      -3,
+      0,
+      1.42,
+      1.42
+     ],
+     [
+      3,
+      0,
+      1.42,
+      1.42
+     ],
+     [
+      9,
+      0,
+      1.42,
+      1.42
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590187116,
+     16.398862888,
+     23.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bi_dinh",
+    "name": "Bi Đình",
+    "blocks": [
+     [
+      0,
+      0,
+      13.4,
+      8.9
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590260164,
+     16.398937066,
+     26.383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "tru_bieu",
+    "name": "Trụ biểu",
+    "blocks": [
+     [
+      0,
+      0,
+      4.9,
+      4.9
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590139881,
+     16.39907069,
+     26.684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "tuong_chau",
+    "name": "Tượng chầu",
+    "blocks": [
+     [
+      0,
+      0,
+      10.4,
+      8.6
+     ]
+    ],
+    "yaw": 90,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590119257,
+     16.398977607,
+     24.685
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "tru_bieu",
+    "name": "Trụ biểu",
+    "blocks": [
+     [
+      0,
+      0,
+      4.9,
+      4.9
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590404596,
+     16.398827964,
+     27.31
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "tuong_chau",
+    "name": "Tượng chầu",
+    "blocks": [
+     [
+      0,
+      0,
+      10.4,
+      8.6
+     ]
+    ],
+    "yaw": -90,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590309309,
+     16.398803342,
+     25.414
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "flight",
+    "lanes": [
+     [
+      -11.8,
+      5.8
+     ],
+     [
+      11.8,
+      5.8
+     ]
+    ],
+    "steps": 17,
+    "offsetM": 10.89,
+    "riseM": 2.805
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.59029035,
+      16.398967718,
+      27.512
+     ],
+     [
+      107.590323191,
+      16.399001068,
+      28.74
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_17",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     5.8,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590210256,
+     16.399041158,
+     27.389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590125751,
+       16.399118644,
+       27.285
+      ],
+      [
+       107.590158593,
+       16.399151993,
+       28.508
+      ],
+      [
+       107.590223414,
+       16.399092557,
+       28.586
+      ],
+      [
+       107.590190573,
+       16.399059207,
+       27.358
+      ],
+      [
+       107.590125751,
+       16.399118644,
+       27.285
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     2.3874999999999997,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590191003,
+     16.399122275,
+     28.536
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_17",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     5.8,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590370443,
+     16.398894278,
+     27.635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.59022994,
+       16.399023109,
+       27.419
+      ],
+      [
+       107.590262782,
+       16.399056459,
+       28.647
+      ],
+      [
+       107.5903836,
+       16.398945677,
+       28.833
+      ],
+      [
+       107.590350759,
+       16.398912327,
+       27.605
+      ],
+      [
+       107.59022994,
+       16.399023109,
+       27.419
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     4.45,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590323191,
+     16.399001068,
+     28.74
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590390127,
+       16.398876229,
+       27.688
+      ],
+      [
+       107.590422968,
+       16.398909579,
+       28.894
+      ],
+      [
+       107.59048779,
+       16.398850142,
+       29.105
+      ],
+      [
+       107.590454948,
+       16.398816793,
+       28.007
+      ],
+      [
+       107.590390127,
+       16.398876229,
+       27.688
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     2.3874999999999997,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590455379,
+     16.398879861,
+     28.945
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_17",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590190573,
+     16.399059207,
+     27.358
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_17",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59022994,
+     16.399023109,
+     27.419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_17",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590350759,
+     16.398912327,
+     27.605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_17",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 10.89
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590390127,
+     16.398876229,
+     27.688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590158593,
+       16.399151993,
+       28.508
+      ],
+      [
+       107.590186122,
+       16.399179948,
+       29.848
+      ],
+      [
+       107.590515318,
+       16.398878097,
+       30.031
+      ],
+      [
+       107.59048779,
+       16.398850142,
+       29.105
+      ],
+      [
+       107.590158593,
+       16.399151993,
+       28.508
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     2.2600000000000016,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590187577,
+     16.399178147,
+     29.824
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     2.2600000000000016,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59051338,
+     16.398879408,
+     30.015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5902908,
+     16.399057367,
+     29.184
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590246681,
+     16.399097821,
+     29.116
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590383111,
+     16.398972724,
+     29.326
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59042723,
+     16.39893227,
+     29.394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "flight",
+    "lanes": [
+     [
+      -19,
+      4.6
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      19,
+      4.6
+     ]
+    ],
+    "steps": 14,
+    "offsetM": 13.695,
+    "riseM": 2.31
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.59035072,
+      16.399029023,
+      29.769
+     ],
+     [
+      107.590377766,
+      16.399056487,
+      30.781
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_14",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     4.6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590221756,
+     16.399147273,
+     29.571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590186122,
+       16.399179948,
+       29.848
+      ],
+      [
+       107.590213168,
+       16.399207412,
+       31.11
+      ],
+      [
+       107.590233191,
+       16.399189052,
+       30.923
+      ],
+      [
+       107.590206145,
+       16.399161588,
+       29.67
+      ],
+      [
+       107.590186122,
+       16.399179948,
+       29.848
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     0.7374999999999998,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590223179,
+     16.399198232,
+     31.013
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_14",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59035072,
+     16.399029023,
+     29.769
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590237368,
+       16.399132959,
+       29.595
+      ],
+      [
+       107.590264414,
+       16.399160423,
+       30.691
+      ],
+      [
+       107.590357403,
+       16.399075158,
+       30.749
+      ],
+      [
+       107.590330357,
+       16.399047694,
+       29.738
+      ],
+      [
+       107.590237368,
+       16.399132959,
+       29.595
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     3.425,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590310909,
+     16.399117791,
+     30.678
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_14",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     4.6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590479684,
+     16.398910772,
+     29.977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590371083,
+       16.399010351,
+       29.801
+      ],
+      [
+       107.590398129,
+       16.399037816,
+       30.812
+      ],
+      [
+       107.590491118,
+       16.398952551,
+       30.988
+      ],
+      [
+       107.590464072,
+       16.398925086,
+       29.948
+      ],
+      [
+       107.590371083,
+       16.399010351,
+       29.801
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     3.425,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590444624,
+     16.398995183,
+     30.884
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590495295,
+       16.398896457,
+       30.001
+      ],
+      [
+       107.590522341,
+       16.398923922,
+       31.042
+      ],
+      [
+       107.590542364,
+       16.398905562,
+       31.064
+      ],
+      [
+       107.590515318,
+       16.398878097,
+       30.031
+      ],
+      [
+       107.590495295,
+       16.398896457,
+       30.001
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     0.7374999999999998,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590532353,
+     16.398914742,
+     31.054
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590206145,
+     16.399161588,
+     29.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590237368,
+     16.399132959,
+     29.595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590330357,
+     16.399047694,
+     29.738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590371083,
+     16.399010351,
+     29.801
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590464072,
+     16.398925086,
+     29.948
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 13.695
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590495295,
+     16.398896457,
+     30.001
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590213168,
+       16.399207412,
+       31.11
+      ],
+      [
+       107.590240455,
+       16.399235122,
+       32.315
+      ],
+      [
+       107.590569652,
+       16.398933271,
+       32.136
+      ],
+      [
+       107.590542364,
+       16.398905562,
+       31.064
+      ],
+      [
+       107.590213168,
+       16.399207412,
+       31.11
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     2.25,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590242031,
+     16.399233443,
+     32.292
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     2.25,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590567834,
+     16.398934704,
+     32.13
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590345254,
+     16.399112663,
+     31.22
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590301135,
+     16.399153117,
+     31.174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590437565,
+     16.39902802,
+     31.362
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590481684,
+     16.398987566,
+     31.465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "flight",
+    "lanes": [
+     [
+      -19,
+      4.6
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      19,
+      4.6
+     ]
+    ],
+    "steps": 14,
+    "offsetM": 16.005,
+    "riseM": 2.31
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.590405054,
+      16.399084197,
+      31.801
+     ],
+     [
+      107.590432099,
+      16.399111661,
+      32.813
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_14",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     4.6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59027609,
+     16.399202447,
+     31.998
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590240455,
+       16.399235122,
+       32.315
+      ],
+      [
+       107.590267501,
+       16.399262586,
+       33.447
+      ],
+      [
+       107.590287524,
+       16.399244226,
+       33.255
+      ],
+      [
+       107.590260479,
+       16.399216762,
+       32.125
+      ],
+      [
+       107.590240455,
+       16.399235122,
+       32.315
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     0.7374999999999998,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590277513,
+     16.399253406,
+     33.347
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_14",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590405054,
+     16.399084197,
+     31.801
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590291701,
+       16.399188133,
+       31.89
+      ],
+      [
+       107.590318747,
+       16.399215597,
+       33.017
+      ],
+      [
+       107.590411737,
+       16.399130332,
+       32.781
+      ],
+      [
+       107.590384691,
+       16.399102868,
+       31.77
+      ],
+      [
+       107.590291701,
+       16.399188133,
+       31.89
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     3.425,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590365242,
+     16.399172965,
+     32.798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_14",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     4.6,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590534017,
+     16.398965946,
+     32.09
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590425416,
+       16.399065525,
+       31.833
+      ],
+      [
+       107.590452462,
+       16.39909299,
+       32.844
+      ],
+      [
+       107.590545452,
+       16.399007725,
+       33.141
+      ],
+      [
+       107.590518406,
+       16.39898026,
+       32.059
+      ],
+      [
+       107.590425416,
+       16.399065525,
+       31.833
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     3.425,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590498957,
+     16.399050357,
+     33.011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590549629,
+       16.398951631,
+       32.114
+      ],
+      [
+       107.590576674,
+       16.398979096,
+       33.197
+      ],
+      [
+       107.590596698,
+       16.398960736,
+       33.22
+      ],
+      [
+       107.590569652,
+       16.398933271,
+       32.136
+      ],
+      [
+       107.590549629,
+       16.398951631,
+       32.114
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     0.7374999999999998,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590586686,
+     16.398969916,
+     33.21
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590260479,
+     16.399216762,
+     32.125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590291701,
+     16.399188133,
+     31.89
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590384691,
+     16.399102868,
+     31.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590425416,
+     16.399065525,
+     31.833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590518406,
+     16.39898026,
+     32.059
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_14",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 16.005
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590549629,
+     16.398951631,
+     32.114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590267501,
+       16.399262586,
+       33.447
+      ],
+      [
+       107.590324974,
+       16.399320948,
+       35.649
+      ],
+      [
+       107.59065417,
+       16.399019097,
+       35.59
+      ],
+      [
+       107.590596698,
+       16.398960736,
+       33.22
+      ],
+      [
+       107.590267501,
+       16.399262586,
+       33.447
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     3.66,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590313389,
+     16.399305905,
+     35.147
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     3.66,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590639192,
+     16.399007166,
+     35.033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59041468,
+     16.399183163,
+     33.876
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590370561,
+     16.399223617,
+     34.015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590506991,
+     16.39909852,
+     34.105
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bon_cay",
+    "name": "Bồn cây",
+    "blocks": [
+     [
+      0,
+      0,
+      2.4,
+      2.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.59055111,
+     16.399058066,
+     34.254
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "flight",
+    "lanes": [
+     [
+      -20,
+      4
+     ],
+     [
+      0,
+      20
+     ],
+     [
+      20,
+      4
+     ]
+    ],
+    "steps": 16,
+    "offsetM": 18.315,
+    "riseM": 2.64
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.590489572,
+      16.399170023,
+      35.07
+     ],
+     [
+      107.590520482,
+      16.399201411,
+      36.305
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_16",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     4,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590353821,
+     16.399294497,
+     35.375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590324974,
+       16.399320948,
+       35.649
+      ],
+      [
+       107.590355883,
+       16.399352336,
+       36.718
+      ],
+      [
+       107.590371155,
+       16.399338333,
+       36.564
+      ],
+      [
+       107.590340246,
+       16.399306945,
+       35.496
+      ],
+      [
+       107.590324974,
+       16.399320948,
+       35.649
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     0.5625,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590363519,
+     16.399345334,
+     36.639
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_16",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     20,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590489572,
+     16.399170023,
+     35.07
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590367396,
+       16.39928205,
+       35.269
+      ],
+      [
+       107.590398306,
+       16.399313438,
+       36.333
+      ],
+      [
+       107.590452606,
+       16.399263648,
+       36.038
+      ],
+      [
+       107.590421697,
+       16.39923226,
+       34.981
+      ],
+      [
+       107.590367396,
+       16.39928205,
+       35.269
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     2,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590425456,
+     16.399288543,
+     36.158
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "bac_16",
+    "name": "Bậc đá",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     4,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590625323,
+     16.399045548,
+     35.552
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590557448,
+       16.399107785,
+       35.378
+      ],
+      [
+       107.590588357,
+       16.399139173,
+       36.687
+      ],
+      [
+       107.590642658,
+       16.399089383,
+       36.837
+      ],
+      [
+       107.590611748,
+       16.399057996,
+       35.526
+      ],
+      [
+       107.590557448,
+       16.399107785,
+       35.378
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     2,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590615508,
+     16.399114278,
+     36.771
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590638898,
+       16.399033101,
+       35.572
+      ],
+      [
+       107.590669808,
+       16.399064489,
+       36.885
+      ],
+      [
+       107.59068508,
+       16.399050485,
+       36.903
+      ],
+      [
+       107.59065417,
+       16.399019097,
+       35.59
+      ],
+      [
+       107.590638898,
+       16.399033101,
+       35.572
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     0.5625,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590677444,
+     16.399057487,
+     36.895
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_16",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590340246,
+     16.399306945,
+     35.496
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_16",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590367396,
+     16.39928205,
+     35.269
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_16",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590421697,
+     16.39923226,
+     34.981
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_16",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590557448,
+     16.399107785,
+     35.378
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_16",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590611748,
+     16.399057996,
+     35.526
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "rong_16",
+    "name": "Rồng chầu",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 18.315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590638898,
+     16.399033101,
+     35.572
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.590355883,
+       16.399352336,
+       36.718
+      ],
+      [
+       107.590530233,
+       16.399529383,
+       41.865
+      ],
+      [
+       107.59085943,
+       16.399227532,
+       43.254
+      ],
+      [
+       107.59068508,
+       16.399050485,
+       36.903
+      ],
+      [
+       107.590355883,
+       16.399352336,
+       36.718
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     7.219999999999999,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590444755,
+     16.399439304,
+     39.196
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can biên",
+    "blocks": [],
+    "yaw": 90,
+    "scale": [
+     7.219999999999999,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590770558,
+     16.399140565,
+     40.434
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "cung_thien_dinh",
+    "name": "Cung Thiên Định",
+    "blocks": [
+     [
+      0,
+      12.85,
+      35,
+      0.4
+     ],
+     [
+      0,
+      4,
+      6,
+      5.8
+     ],
+     [
+      -17.4,
+      0,
+      0.4,
+      26
+     ],
+     [
+      -13.2,
+      -12.8,
+      8.6,
+      0.6
+     ],
+     [
+      -3.3,
+      -12.8,
+      2.5,
+      0.75
+     ],
+     [
+      -4,
+      2.77,
+      2.75,
+      1.29
+     ],
+     [
+      -9.5,
+      0,
+      1.44,
+      16
+     ],
+     [
+      -4.5,
+      -4,
+      1,
+      1
+     ],
+     [
+      -4.5,
+      4,
+      1,
+      1
+     ],
+     [
+      -4.5,
+      10,
+      1,
+      1
+     ],
+     [
+      17.4,
+      0,
+      0.4,
+      26
+     ],
+     [
+      13.2,
+      -12.8,
+      8.6,
+      0.6
+     ],
+     [
+      3.3,
+      -12.8,
+      2.5,
+      0.75
+     ],
+     [
+      4,
+      2.77,
+      2.75,
+      1.29
+     ],
+     [
+      9.5,
+      0,
+      1.44,
+      16
+     ],
+     [
+      4.5,
+      -4,
+      1,
+      1
+     ],
+     [
+      4.5,
+      4,
+      1,
+      1
+     ],
+     [
+      4.5,
+      10,
+      1,
+      1
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590598963,
+     16.399281106,
+     39.32
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "buu_tan",
+    "name": "Bửu tán và tượng đồng",
+    "blocks": [],
+    "yaw": 0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590623112,
+     16.399305628,
+     40.213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "lan_can",
+    "name": "Lan can đá",
+    "blocks": [
+     [
+      0,
+      0,
+      4,
+      0.46
+     ]
+    ],
+    "yaw": 0,
+    "scale": [
+     12.125,
+     1,
+     1
+    ],
+    "elevationMode": "terrace",
+    "offsetM": 20.955
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590693021,
+     16.399376618,
+     42.707
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Nghi Môn",
+    "look": [
+     107.590012646,
+     16.398685718,
+     19.946
+    ],
+    "body": "Ba lối lên núi được chia bằng những đôi rồng. Hãy nhìn lên các trụ cuốn long vân và mặt nhật trên xà ngang.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.589928127,
+     16.398599892,
+     18.053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Sân Trực Phòng",
+    "look": [
+     107.590182368,
+     16.398635089,
+     22.089
+    ],
+    "body": "Hai dãy nhà lợp ngói nằm đối diện nhau hai bên sân, dưới lớp sân chầu.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590048868,
+     16.398722501,
+     20.756
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Sân Bái Đình",
+    "look": [
+     107.590306894,
+     16.39880089,
+     25.349
+    ],
+    "body": "Các hàng quan văn, quan võ và lính hầu quay vào thần đạo. Hãy tìm voi và ngựa đá ở hai bên sân.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590220157,
+     16.39885709,
+     24.395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Bi Đình",
+    "look": [
+     107.590260164,
+     16.398937066,
+     26.383
+    ],
+    "body": "Trong nhà bia bát giác là bia đá cao 3,1 m ghi công vua Khải Định. Hai cầu thang bên hông dẫn tiếp lên các sân trên.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590195568,
+     16.39887147,
+     24.064
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Trụ biểu",
+    "look": [
+     107.590404596,
+     16.398827964,
+     27.31
+    ],
+    "body": "Hai trụ biểu vươn lên khỏi sân chầu như đôi nến, với phần đỉnh thu nhỏ dần qua nhiều tầng.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590336635,
+     16.398859948,
+     26.515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Cung Thiên Định",
+    "look": [
+     107.590519757,
+     16.399200675,
+     36.276
+    ],
+    "body": "Nhìn từ dưới thềm, các vòm cửa sáng màu nổi bật giữa hàng trụ quấn rồng và viền mái sẫm. Đi qua gian giữa để vào nội điện.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590446105,
+     16.399125884,
+     33.336
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Điện Khải Thành",
+    "look": [
+     107.590622387,
+     16.399304892,
+     40.187
+    ],
+    "body": "Dưới bửu tán là tượng đồng nhà vua ngồi trên ngai. Những mảng màu trên tường gợi kỹ thuật khảm sành sứ. Ngước nhìn trần lấy cảm hứng từ Cửu Long Ẩn Vân.",
+    "interior": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.590549943,
+     16.399231327,
+     37.457
+    ]
+   }
+  }
+ ]
+}

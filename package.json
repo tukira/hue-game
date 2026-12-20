@@ -26,12 +26,17 @@
     "reduce:world": "node tools/reduce_world.mjs",
     "build:pages": "vite build --base /hue-game/",
     "build:khiem": "node viewer/pack.mjs && node viewer/build.mjs",
-    "site:khiem": "node viewer/build.mjs"
+    "site:khiem": "node viewer/build.mjs",
+    "dev:terrain": "vite --config terrain/vite.config.mjs --host 127.0.0.1 --port 5186",
+    "check:terrain": "tsc -p terrain && vitest run terrain/",
+    "build:terrain": "tsc -p terrain && vite build --config terrain/vite.config.mjs"
   },
   "dependencies": {
     "@fontsource-variable/playfair-display": "^5.3.0",
     "@fontsource-variable/source-sans-3": "^5.3.1",
+    "@kninnug/constrainautor": "^4.1.0",
     "delaunator": "^5.1.0",
+    "geotiff": "^3.0.5",
     "three": "^0.183.0"
   },
   "devDependencies": {

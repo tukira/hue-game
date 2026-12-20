@@ -1,50 +1,49 @@
 {
   "id": "nha-tho-chinh-toa-phu-cam",
   "name": {
-    "vi": "Nhà thờ Chính tòa Phú Cam",
+    "vi": "Nhà thờ Chính tòa Phủ Cam",
     "en": "Phu Cam Cathedral",
-    "fr": "Cathédrale de Phú Cam"
+    "fr": "Cathédrale de Phủ Cam"
   },
   "coords": {
-    "lat": 16.4637,
-    "lon": 107.5908,
-    "coordsSource": "https://"
+    "lat": 16.45262,
+    "lon": 107.58774,
+    "coordsSource": "https://www.openstreetmap.org/way/118792054"
   },
   "tagline": {
-    "vi": "Kiến trúc Gothic độc đáo giữa lòng thành phố Huế",
-    "en": "Unique Gothic architecture in the heart of Hue city",
-    "fr": "Architecture gothique unique au cœur de la ville de Huế"
+    "vi": "Đôi tháp chuông trên đồi Phước Quả",
+    "en": "Twin towers on Phước Quả Hill",
+    "fr": "Deux clochers sur la colline de Phước Quả"
   },
   "body": {
-    "vi": "Nhà thờ Chính tòa Phú Cam là một công trình kiến trúc tôn giáo nổi tiếng tại Huế, được xây dựng theo phong cách Gothic với những nét đẹp cổ kính và trang nghiêm. Nhà thờ là biểu tượng của cộng đồng Công giáo tại Thừa Thiên Huế và là điểm đến thu hút nhiều du khách trong và ngoài nước.",
-    "en": "Phu Cam Cathedral is a famous religious architectural work in Hue, built in the Gothic style with ancient and solemn beauty. The cathedral is a symbol of the Catholic community in Thua Thien Hue and is a destination that attracts many domestic and international tourists.",
-    "fr": "La cathédrale de Phú Cam est une œuvre architecturale religieuse célèbre à Huế, construite dans le style gothique avec une beauté ancienne et solennelle. La cathédrale est le symbole de la communauté catholique à Thừa Thiên Huế et est une destination qui attire de nombreux touristes nationaux et internationaux."
+    "vi": "Kiến trúc sư Ngô Viết Thụ thiết kế thánh đường hiện nay. Hai tháp chuông cao 43,5 m ôm lấy mặt tiền cong lõm. Bên trong, các sườn bê tông vươn lên từ hai bên và gặp nhau phía trên lối đi giữa.",
+    "en": "Designed by Ngô Viết Thụ, the cathedral has two 43.5 m bell towers framing a concave façade. Inside, concrete ribs meet above the central aisle.",
+    "fr": "Conçue par Ngô Viết Thụ, la cathédrale présente deux clochers de 43,5 m encadrant une façade concave. Les arcs en béton se rejoignent au-dessus de la nef."
   },
   "wow": {
-    "vi": "Kiến trúc Gothic độc đáo, không gian trang nghiêm và cổ kính",
-    "en": "Unique Gothic architecture, solemn and ancient space",
-    "fr": "Architecture gothique unique, espace solennel et ancien"
+    "vi": "Ánh sáng xanh lọc qua những ô kính màu hai bên lòng nhà thờ.",
+    "en": "Blue light filters through the stained glass along the nave.",
+    "fr": "La lumière bleue traverse les vitraux de la nef."
   },
   "claims": [
     {
       "id": "claim-1",
-      "text_en": "Phu Cam Cathedral is a famous religious architectural work in Hue.",
+      "text_en": "Construction began in 1963 and the cathedral was inaugurated in 2000.",
       "appearsIn": [
-        "https://hue.gov.vn/Trang-chu/Tin-so-nganh/tb/Nganh-Du-lich-Thua-Thien-Hue-dieu-hanh-xe-may-co-ky-niem-Ngay-thanh-lap-nganh-Du-lich-Viet-Nam-350117"
+        "history",
+        "body"
       ],
       "sources": [
         {
-          "publisher": "hue.gov.vn",
-          "title": "Ngành Du lịch Thừa Thiên Huế điều hành xe máy cổ kỷ niệm Ngày thành lập ngành Du lịch Việt Nam",
-          "url": "https://",
+          "publisher": "Tiền Phong",
+          "title": "Toàn cảnh hai nhà thờ lớn ở Huế trong dịp Giáng sinh",
+          "url": "https://tienphong.vn/toan-canh-hai-nha-tho-lon-o-hue-trong-dip-giang-sinh-post1158767.tpo",
           "tier": 1,
-          "accessed": "2026-12-06",
-          "evidence": "Nhà thờ Chính tòa Phú Cam là một công trình kiến trúc tôn giáo nổi tiếng tại Huế, được xây dựng theo phong cách Gothic với những nét đẹp cổ kính và trang nghiêm.",
+          "evidence": "Thánh đường hiện nay khởi công năm 1963 và khánh thành năm 2000.",
           "matchTerms": [
-            "Nhà thờ Chính tòa Phú Cam",
-            "công trình kiến trúc tôn giáo nổi tiếng",
-            "Huế",
-            "phong cách Gothic"
+            "Phủ Cam",
+            "1963",
+            "2000"
           ]
         }
       ]
@@ -52,23 +51,23 @@
   ],
   "reviewed": true,
   "history": {
-    "date": "2026-12-06",
-    "vi": "Nhà thờ Chính tòa Phú Cam là một công trình kiến trúc tôn giáo nổi tiếng tại Huế, được xây dựng theo phong cách Gothic với những nét đẹp cổ kính và trang nghiêm.",
-    "en": "Phu Cam Cathedral is a famous religious architectural work in Hue, built in the Gothic style with ancient and solemn beauty.",
-    "fr": "La cathédrale de Phú Cam est une œuvre architecturale religieuse célèbre à Huế, construite dans le style gothique avec une beauté ancienne et solennelle."
+    "date": "1963",
+    "vi": "Thánh đường hiện nay khởi công năm 1963 và khánh thành năm 2000.",
+    "en": "Construction began in 1963 and the cathedral was inaugurated in 2000.",
+    "fr": "Le chantier débuta en 1963 et la cathédrale fut inaugurée en 2000."
   },
   "milestones": [
     {
-      "date": "1959",
-      "vi": "Nhà thờ Chính tòa Phú Cam được xây dựng.",
-      "en": "Phu Cam Cathedral was built.",
-      "fr": "La cathédrale de Phú Cam a été construite.",
+      "date": "1963",
+      "vi": "Thánh đường hiện nay khởi công năm 1963 và khánh thành năm 2000.",
+      "en": "Construction began in 1963 and the cathedral was inaugurated in 2000.",
+      "fr": "Le chantier débuta en 1963 et la cathédrale fut inaugurée en 2000.",
       "claim": "claim-1"
     }
   ],
   "background": {
-    "vi": "Nhà thờ Chính tòa Phú Cam là một biểu tượng của cộng đồng Công giáo tại Thừa Thiên Huế và là điểm đến thu hút nhiều du khách trong và ngoài nước.",
-    "en": "Phu Cam Cathedral is a symbol of the Catholic community in Thua Thien Hue and is a destination that attracts many domestic and international tourists.",
-    "fr": "La cathédrale de Phú Cam est le symbole de la communauté catholique à Thừa Thiên Huế et est une destination qui attire de nombreux touristes nationaux et internationaux."
+    "vi": "Đôi tháp chuông trên đồi Phước Quả",
+    "en": "Twin towers on Phước Quả Hill",
+    "fr": "Deux clochers sur la colline de Phước Quả"
   }
 }

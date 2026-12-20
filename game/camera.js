@@ -1,6 +1,6 @@
 import * as T from 'three'
 
-export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,caunguyenhoang,craneHeading,craneProximity,lakeStop,waterGateStop,westGateStop}){
+export function createCamera(renderer,{cathedralShot,ngomon,kydai,cautruongtien,bridgeHeading,caunguyenhoang,craneHeading,craneProximity,hothuytien,aquariumStop,lakeStop,waterGateStop,westGateStop}){
  const front=Math.atan2(ngomon[0]-kydai[0],ngomon[1]-kydai[1])
  const eyesMode=2
  // Keep a slight three-quarter angle while leaving forward close to screen up.
@@ -97,8 +97,8 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
    dirty=true
  }
  let afloat=false,towerView=0,bridgeView=0,lakeView=0
- let lastRise=0
- function update(pos,following,dt,manual=false,focus,boat=false,tower,stride=0,rise=0,inTheatre=false){
+ let facadeView=0,lastRise=0,aquariumView=0
+ function update(pos,following,dt,manual=false,focus,boat=false,tower,stride=0,rise=0,inTheatre=false,terrainY=0){
    const [x,z]=pos
    if(Math.abs(rise-lastRise)>.0005){dirty=true;lastRise=rise}
    const lift=mode===0?0:Math.abs(Math.sin(stride))*.009*bob
@@ -149,6 +149,34 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
        if(craneView<.001||mode!==0||reduce.matches||!autoTurn)craneView=0
        dirty=true
      }
+   }
+   // Keep the spires below the title plaque at the street and forecourt stops.
+   const church=cathedralShot
+   const nearStop=p=>Math.hypot(x-p[0],z-p[1])<.055
+   const frameChurch=church&&mode===0&&following&&autoTurn&&!manual&&
+     (nearStop(church.entry)||nearStop(church.court))
+   if(frameChurch){
+     const [a,b]=church.court,[u,v]=church.target
+     boardGoal=Math.atan2(u-a,v-b)+(nearStop(church.entry)?.73:0)
+     if(!initialized||reduce.matches){boardYaw=boardGoal;boardSpeed=0}
+   }
+   const goal=frameChurch?1:0
+   if(Math.abs(goal-facadeView)>.001){
+     facadeView+=(goal-facadeView)*(!initialized||reduce.matches?1:1-Math.exp(-dt*4))
+     if(Math.abs(goal-facadeView)<.001)facadeView=goal
+     dirty=true
+   }
+   const atAquarium=aquariumStop&&autoTurn&&mode===0&&following&&!manual&&
+     Math.hypot(x-aquariumStop[0],z-aquariumStop[1])<.76
+   if(atAquarium){
+     boardGoal=Math.atan2(hothuytien[0]-aquariumStop[0],hothuytien[1]-aquariumStop[1])-Math.min(.46,camera.aspect*.72)
+     if(!initialized)boardYaw=boardGoal
+   }
+   const target=atAquarium?1:0
+   if(Math.abs(target-aquariumView)>.001){
+     aquariumView+=(!initialized||reduce.matches?1:1-Math.exp(-dt*4))*(target-aquariumView)
+     if(Math.abs(target-aquariumView)<.001)aquariumView=target
+     dirty=true
    }
    const atLake=autoTurn&&lakeStop&&following&&!manual&&mode===0&&
      Math.hypot(x-lakeStop[0],z-lakeStop[1])<.001
@@ -213,14 +241,27 @@ export function createCamera(renderer,{ngomon,kydai,cautruongtien,bridgeHeading,
      const panoramaView=Math.max(bridgeView,craneView)
      const panoramaSpan=craneView?Math.min(7.45,Math.max(3.1,7/camera.aspect)):Math.min(6.6,Math.max(3.1,6.45/camera.aspect))
      const landscapeSpan=T.MathUtils.lerp(normalSpan,panoramaSpan*scale,panoramaView)
-     const span=T.MathUtils.lerp(landscapeSpan,Math.min(6.6,Math.max(3.42,4.7/camera.aspect))*scale,lakeView)
+     const baseSpan=T.MathUtils.lerp(landscapeSpan,Math.min(6.6,Math.max(3.42,4.7/camera.aspect))*scale,lakeView)
+     const sceneSpan=T.MathUtils.lerp(baseSpan,Math.min(6.6,Math.max(3.54,2.72/camera.aspect))*scale,aquariumView)
+     const span=T.MathUtils.lerp(sceneSpan,Math.max(2.56,1.9/camera.aspect)*scale,facadeView)
      const range=span/(2*Math.tan(T.MathUtils.degToRad(13.5)))
-     const tilt=T.MathUtils.degToRad(34-13*panoramaView+20*lakeView)
-     const ahead=T.MathUtils.lerp(span*.212*(1-panoramaView)*Math.max(.5,1-2.2*rise),.46,lakeView)
+     const tilt=T.MathUtils.degToRad(34-13*panoramaView+20*lakeView-10*aquariumView-17*facadeView)
+     const ahead=T.MathUtils.lerp(span*.212*(1-panoramaView)*Math.max(.5,1-2.2*(rise-terrainY)),.46,lakeView)
      // Keep the walker in frame at the abutments while showing both arches.
-     const tx=x+sx*ahead+(craneView?(caunguyenhoang[0]-x)*.86*craneView:0)
-     const tz=z+sz*ahead+(craneView?(caunguyenhoang[1]-z)*.86*craneView:0)
-     const h=T.MathUtils.lerp(.236+.87*towerView+rise*.65,.36,craneView),back=range*Math.cos(tilt)
+     let tx=x+sx*ahead+(craneView?(caunguyenhoang[0]-x)*.86*craneView:0)
+     let tz=z+sz*ahead+(craneView?(caunguyenhoang[1]-z)*.86*craneView:0)
+     const back=range*Math.cos(tilt)
+     let h=T.MathUtils.lerp(.236+.87*towerView+terrainY+(rise-terrainY)*.65,.36,craneView)
+     if(facadeView){
+       tx=T.MathUtils.lerp(tx,church.target[0],facadeView)
+       tz=T.MathUtils.lerp(tz,church.target[1],facadeView)
+       h=T.MathUtils.lerp(h,.79+terrainY,facadeView)
+     }
+     if(aquariumView){
+       tx=T.MathUtils.lerp(tx,hothuytien[0]*.79+x*.21,aquariumView)
+       tz=T.MathUtils.lerp(tz,hothuytien[1]*.79+z*.21,aquariumView)
+       h=T.MathUtils.lerp(h,.37,aquariumView)
+     }
      camera.fov=27
      camera.near=.12
      camera.position.set(tx-back*sx,h+range*Math.sin(tilt),tz-back*sz)

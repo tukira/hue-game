@@ -94,9 +94,9 @@ export function daylight(scene,sun){
    if(mesh.geometry.userData.light==='glass')windows.push(mesh)
    if(['stationSign','neonRim'].includes(mesh.geometry.userData.light))stationSigns.push(mesh)
  }
- function illuminate(x,z){
+ function illuminate(x,z,groundY){
    const n=night.value
-   lantern.position.set(x,.26,z)
+   lantern.position.set(x,groundY+.26,z)
    lantern.intensity=.047*n
    glow.opacity=.78*n
    let count=0
@@ -197,11 +197,11 @@ export function daylight(scene,sun){
    for(const mesh of windows)mesh.material.emissive.setHex(0xffac45).multiplyScalar(.67*night.value)
    return true
  }
- function position(camera,x,z){
+ function position(camera,x,z,groundY=0){
    sky.position.copy(camera.position)
-   sun.target.position.set(x,0,z)
+   sun.target.position.set(x,groundY,z)
    sun.position.copy(sun.target.position).add(offset)
-   illuminate(x,z)
+   illuminate(x,z,groundY)
  }
  return {geometry,register,update,position,night,calendar}
 }

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Địa hình Huế · Bản đồ độ cao</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main>
+    <canvas aria-label="Mô hình địa hình 3D, kéo để xoay và cuộn để thu phóng"></canvas>
+    <header>
+      <div class="label"><svg viewBox="0 0 36 22"><path d="M1 20 13 3l7 10 5-7 10 14Z M8 20l5-7 5 7m3 0 4-6 4 6"/></svg>BẢN ĐỒ ĐỘ CAO</div>
+      <h1>Địa hình Huế</h1>
+      <span id="metadata"></span>
+    </header>
+    <div id="compass" aria-label="Hướng Bắc"><b>N</b><svg viewBox="0 0 40 56"><path fill="#f3b667" d="M20 2 31 34 20 28 9 34Z"/><path fill="#77928e" d="M20 54 28 34 20 30 12 34Z"/></svg></div>
+    <div id="loading" role="status">Đang đọc dữ liệu độ cao…</div>
+    <div id="tip" hidden></div>
+    <section class="legend">
+      <div class="label">CAO ĐỘ <span>m</span></div>
+      <div id="ramp"></div><div id="ticks"></div>
+    </section>
+    <nav>
+      <button id="plus" aria-label="Phóng to" title="Phóng to">+</button>
+      <button id="minus" aria-label="Thu nhỏ" title="Thu nhỏ">−</button>
+      <button id="plan" title="Nhìn từ trên xuống" aria-label="Nhìn từ trên xuống"><svg viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15m6-12v15"/></svg></button>
+      <button id="reset" title="Góc nhìn ban đầu" aria-label="Góc nhìn ban đầu"><svg viewBox="0 0 24 24"><path d="M3 4v6h6 M4 10a8.3 8.3 0 1 1 1 7"/></svg></button>
+    </nav>
+  </main>
+  <aside>
+    <div class="tabs"><button id="dem" aria-pressed="true">DEM Huế</button><button id="sample" aria-pressed="false">Mô phỏng</button></div>
+    <div id="info"><span id="source"></span><span id="extent"></span></div>
+    <div class="stats"><div>Thấp nhất<strong id="low">—</strong></div><div>Cao nhất<strong id="high">—</strong></div></div>
+    <details open>
+      <summary>Hiển thị địa hình</summary>
+      <div class="panel">
+        <label for="scale">Phóng đại chiều cao<output id="scaleValue"></output></label>
+        <input id="scale" type="range" min="1" max="16" value="1.5" step=".5">
+        <label for="water">Mực nước<output id="waterValue"></output></label>
+        <input id="water" type="range" min="-10" max="25" value="1" step=".5">
+        <label>Làm mượt bề mặt<input id="filter" type="checkbox" checked></label>
+      </div>
+    </details>
+    <details open>
+      <summary>Đường đồng mức</summary>
+      <div class="panel">
+        <label>Hiện đường đồng mức<input id="lines" type="checkbox" checked></label>
+        <label>Đường phụ<select id="minor"><option value="5">5 m</option><option value="10" selected>10 m</option><option value="20">20 m</option></select></label>
+        <label>Đường chính<select id="major"><option value="20">20 m</option><option value="50" selected>50 m</option><option value="100">100 m</option></select></label>
+        <label>Màu đường<input id="ink" type="color" value="#142f28"></label>
+        <label for="opacity">Độ đậm<output id="opacityValue"></output></label>
+        <input id="opacity" type="range" min="0" max="100" value="60">
+      </div>
+    </details>
+    <footer>Kéo để xoay · Cuộn để thu phóng<br>Nhấp vào địa hình để đo cao độ</footer>
+  </aside>
+  <script type="module" src="/terrain/demo.ts"></script>
+</body>
+</html>

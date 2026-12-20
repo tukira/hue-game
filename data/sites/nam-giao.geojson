@@ -1,0 +1,1864 @@
+{
+ "type": "FeatureCollection",
+ "frame": {
+  "origin": [
+   107.5821913,
+   16.4387437
+  ],
+  "east": 106800,
+  "north": 110680,
+  "unit": 0.024
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "survey",
+    "osm": 13515921104
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.4387437
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "boundary"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.580665083,
+       16.439692381,
+       22.25
+      ],
+      [
+       107.583408528,
+       16.439692381,
+       26.528
+      ],
+      [
+       107.583408528,
+       16.437795019,
+       23.506
+      ],
+      [
+       107.581386057,
+       16.437795019,
+       24.269
+      ],
+      [
+       107.581264334,
+       16.438038966,
+       24.155
+      ],
+      [
+       107.580665083,
+       16.438038966,
+       23.034
+      ],
+      [
+       107.580665083,
+       16.439692381,
+       22.25
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "nhan_dan",
+    "name": "Tầng Nhân",
+    "blocks": [],
+    "yaw": 0,
+    "scale": 1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.4387437,
+     29.376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "phuong_dan",
+    "name": "Phương đàn",
+    "blocks": [],
+    "yaw": 0,
+    "scale": 1,
+    "offsetM": 0.84
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.4387437,
+     29.376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "vien_dan",
+    "name": "Viên đàn",
+    "blocks": [],
+    "yaw": 0,
+    "scale": 1,
+    "offsetM": 1.94
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.4387437,
+     29.376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "heightM": 1.5,
+    "width": 0.52
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.582097667,
+      16.439692381,
+      23.965
+     ],
+     [
+      107.580665083,
+      16.439692381,
+      22.25
+     ],
+     [
+      107.580665083,
+      16.439114137,
+      22.324
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "heightM": 1.5,
+    "width": 0.52
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.582097667,
+      16.437795019,
+      25.377
+     ],
+     [
+      107.581386057,
+      16.437795019,
+      24.269
+     ],
+     [
+      107.581264334,
+      16.438038966,
+      24.155
+     ],
+     [
+      107.580665083,
+      16.438038966,
+      23.034
+     ],
+     [
+      107.580665083,
+      16.438933436,
+      22.828
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "heightM": 1.5,
+    "width": 0.52
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.582284933,
+      16.439692381,
+      25.345
+     ],
+     [
+      107.583408528,
+      16.439692381,
+      26.528
+     ],
+     [
+      107.583408528,
+      16.438834051,
+      24.413
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "heightM": 1.5,
+    "width": 0.52
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.582284933,
+      16.437795019,
+      27.148
+     ],
+     [
+      107.583408528,
+      16.437795019,
+      23.506
+     ],
+     [
+      107.583408528,
+      16.438653349,
+      23.808
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "cong_ngoai",
+    "name": "Cửa Bắc",
+    "blocks": [
+     [
+      -6.58,
+      0,
+      6.6,
+      1.4
+     ],
+     [
+      6.58,
+      0,
+      6.6,
+      1.4
+     ]
+    ],
+    "yaw": 180,
+    "scale": 1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.439692381,
+     24.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "binh_phong",
+    "name": "Bình phong Bắc",
+    "blocks": [
+     [
+      0,
+      0,
+      12.5,
+      0.8
+     ]
+    ],
+    "yaw": 180,
+    "scale": 1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.4396201,
+     24.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 2.5,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.5821913,
+      16.439701416,
+      24.65
+     ],
+     [
+      107.5821913,
+      16.439665276,
+      24.65
+     ],
+     [
+      107.58227557,
+      16.439638171,
+      25.276
+     ],
+     [
+      107.58227557,
+      16.43960203,
+      25.276
+     ],
+     [
+      107.5821913,
+      16.439556855,
+      24.779
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 2.5,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.5821913,
+      16.439701416,
+      24.65
+     ],
+     [
+      107.5821913,
+      16.439665276,
+      24.65
+     ],
+     [
+      107.58210703,
+      16.439638171,
+      24.025
+     ],
+     [
+      107.58210703,
+      16.43960203,
+      24.025
+     ],
+     [
+      107.5821913,
+      16.439556855,
+      24.779
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 4,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.5821913,
+      16.439556855,
+      24.779
+     ],
+     [
+      107.5821913,
+      16.43951168,
+      25.118
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "cong_ngoai",
+    "name": "Cửa Nam",
+    "blocks": [
+     [
+      -6.58,
+      0,
+      6.6,
+      1.4
+     ],
+     [
+      6.58,
+      0,
+      6.6,
+      1.4
+     ]
+    ],
+    "yaw": 0,
+    "scale": 1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.437795019,
+     26.245
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "binh_phong",
+    "name": "Bình phong Nam",
+    "blocks": [
+     [
+      0,
+      0,
+      12.5,
+      0.8
+     ]
+    ],
+    "yaw": 0,
+    "scale": 1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.4378673,
+     26.426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 2.5,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.5821913,
+      16.437785984,
+      26.222
+     ],
+     [
+      107.5821913,
+      16.437822124,
+      26.313
+     ],
+     [
+      107.58210703,
+      16.437849229,
+      25.63
+     ],
+     [
+      107.58210703,
+      16.43788537,
+      25.762
+     ],
+     [
+      107.5821913,
+      16.437930545,
+      26.584
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 2.5,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.5821913,
+      16.437785984,
+      26.222
+     ],
+     [
+      107.5821913,
+      16.437822124,
+      26.313
+     ],
+     [
+      107.58227557,
+      16.437849229,
+      27.131
+     ],
+     [
+      107.58227557,
+      16.43788537,
+      27.179
+     ],
+     [
+      107.5821913,
+      16.437930545,
+      26.584
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 4,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.5821913,
+      16.437930545,
+      26.584
+     ],
+     [
+      107.5821913,
+      16.43797572,
+      26.767
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "cong_ngoai",
+    "name": "Cửa Tây",
+    "blocks": [
+     [
+      -6.58,
+      0,
+      6.6,
+      1.4
+     ],
+     [
+      6.58,
+      0,
+      6.6,
+      1.4
+     ]
+    ],
+    "yaw": -90,
+    "scale": 1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.580665083,
+     16.439023787,
+     22.379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "binh_phong",
+    "name": "Bình phong Tây",
+    "blocks": [
+     [
+      0,
+      0,
+      12.5,
+      0.8
+     ]
+    ],
+    "yaw": -90,
+    "scale": 1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.580739989,
+     16.439023787,
+     22.924
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 2.5,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.580655719,
+      16.439023787,
+      22.311
+     ],
+     [
+      107.580693173,
+      16.439023787,
+      22.583
+     ],
+     [
+      107.580721263,
+      16.439105102,
+      22.741
+     ],
+     [
+      107.580758716,
+      16.439105102,
+      23.009
+     ],
+     [
+      107.580805532,
+      16.439023787,
+      23.217
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 2.5,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.580655719,
+      16.439023787,
+      22.311
+     ],
+     [
+      107.580693173,
+      16.439023787,
+      22.583
+     ],
+     [
+      107.580721263,
+      16.438942471,
+      23.128
+     ],
+     [
+      107.580758716,
+      16.438942471,
+      23.349
+     ],
+     [
+      107.580805532,
+      16.439023787,
+      23.217
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "cong_ngoai",
+    "name": "Cửa Đông",
+    "blocks": [
+     [
+      -6.58,
+      0,
+      6.6,
+      1.4
+     ],
+     [
+      6.58,
+      0,
+      6.6,
+      1.4
+     ]
+    ],
+    "yaw": 90,
+    "scale": 1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.583408528,
+     16.4387437,
+     24.09
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "binh_phong",
+    "name": "Bình phong Đông",
+    "blocks": [
+     [
+      0,
+      0,
+      12.5,
+      0.8
+     ]
+    ],
+    "yaw": 90,
+    "scale": 1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.583333622,
+     16.4387437,
+     24.391
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 2.5,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.583417892,
+      16.4387437,
+      24.053
+     ],
+     [
+      107.583380439,
+      16.4387437,
+      24.203
+     ],
+     [
+      107.583352349,
+      16.438662384,
+      24.124
+     ],
+     [
+      107.583314896,
+      16.438662384,
+      24.317
+     ],
+     [
+      107.583268079,
+      16.4387437,
+      24.653
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 2.5,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.583417892,
+      16.4387437,
+      24.053
+     ],
+     [
+      107.583380439,
+      16.4387437,
+      24.203
+     ],
+     [
+      107.583352349,
+      16.438825016,
+      24.588
+     ],
+     [
+      107.583314896,
+      16.438825016,
+      24.727
+     ],
+     [
+      107.583268079,
+      16.4387437,
+      24.653
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 4,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.583268079,
+      16.4387437,
+      24.653
+     ],
+     [
+      107.58298718,
+      16.4387437,
+      25.78
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 4.3,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.581660307,
+      16.43991898,
+      22.816
+     ],
+     [
+      107.581910401,
+      16.439800802,
+      23.169
+     ],
+     [
+      107.5821913,
+      16.439746591,
+      24.65
+     ],
+     [
+      107.5821913,
+      16.439692381,
+      24.65
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 3,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.580805532,
+      16.439023787,
+      23.217
+     ],
+     [
+      107.58131115,
+      16.439023787,
+      22.987
+     ],
+     [
+      107.58131115,
+      16.4387437,
+      24.064
+     ],
+     [
+      107.58131115,
+      16.438075106,
+      24.557
+     ],
+     [
+      107.580983435,
+      16.438075106,
+      22.931
+     ],
+     [
+      107.580983435,
+      16.438147386,
+      22.889
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 3,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.5821913,
+      16.43793958,
+      26.607
+     ],
+     [
+      107.581376693,
+      16.43793958,
+      24.566
+     ],
+     [
+      107.58131115,
+      16.438075106,
+      24.557
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 3,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.58131115,
+      16.4387437,
+      24.064
+     ],
+     [
+      107.58139542,
+      16.4387437,
+      24.402
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "path",
+    "width": 3,
+    "heightM": 2.1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.583183809,
+      16.4387437,
+      24.991
+     ],
+     [
+      107.583183809,
+      16.439466504,
+      26.593
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "nen_phu",
+    "name": "Dấu nền Thần Khố",
+    "blocks": [
+     [
+      0,
+      0,
+      15,
+      7
+     ]
+    ],
+    "yaw": 0,
+    "scale": 1.1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.583286806,
+     16.439385189,
+     25.909
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "nen_phu",
+    "name": "Dấu nền Thần Trù",
+    "blocks": [
+     [
+      0,
+      0,
+      15,
+      7
+     ]
+    ],
+    "yaw": 0,
+    "scale": 1.1,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.583286806,
+     16.439123172,
+     25.61
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.580772761,
+       16.438441026,
+       22.061
+      ],
+      [
+       107.581194109,
+       16.438441026,
+       23.752
+      ],
+      [
+       107.581194109,
+       16.438142869,
+       24.056
+      ],
+      [
+       107.580772761,
+       16.438142869,
+       22.353
+      ],
+      [
+       107.580772761,
+       16.438441026,
+       22.061
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.580833622,
+       16.438752735,
+       23.919
+      ],
+      [
+       107.581133248,
+       16.438752735,
+       23.972
+      ],
+      [
+       107.581133248,
+       16.438481683,
+       23.42
+      ],
+      [
+       107.580833622,
+       16.438481683,
+       22.287
+      ],
+      [
+       107.580833622,
+       16.438752735,
+       23.919
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "heightM": 2.25,
+    "width": 0.52
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.580889802,
+      16.438147386,
+      22.644
+     ],
+     [
+      107.580711899,
+      16.438147386,
+      22.458
+     ],
+     [
+      107.580711899,
+      16.438870191,
+      23.383
+     ],
+     [
+      107.580953004,
+      16.438870191,
+      23.895
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "heightM": 1.25,
+    "width": 0.52
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.580824259,
+      16.438562999,
+      22.687
+     ],
+     [
+      107.580824259,
+      16.438825016,
+      23.835
+     ],
+     [
+      107.580936618,
+      16.438825016,
+      23.927
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "ta_huu_duong",
+    "name": "Tả đường",
+    "blocks": [
+     [
+      0,
+      0,
+      20,
+      8
+     ]
+    ],
+    "yaw": -90,
+    "scale": 1.31,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.580777442,
+     16.438346158,
+     22.079
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "nha_sau",
+    "name": "Nhà phụ phía sau",
+    "blocks": [
+     [
+      0,
+      0,
+      9,
+      7
+     ]
+    ],
+    "yaw": -90,
+    "scale": 1.23,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.580777442,
+     16.438752735,
+     23.909
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.580861244,
+       16.438427925,
+       22.39
+      ],
+      [
+       107.580880907,
+       16.438427925,
+       22.463
+      ],
+      [
+       107.580880907,
+       16.438408951,
+       22.463
+      ],
+      [
+       107.580861244,
+       16.438408951,
+       22.39
+      ],
+      [
+       107.580861244,
+       16.438427925,
+       22.39
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.580861244,
+       16.438346609,
+       22.39
+      ],
+      [
+       107.580880907,
+       16.438346609,
+       22.463
+      ],
+      [
+       107.580880907,
+       16.438327636,
+       22.463
+      ],
+      [
+       107.580861244,
+       16.438327636,
+       22.39
+      ],
+      [
+       107.580861244,
+       16.438346609,
+       22.39
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.580861244,
+       16.438265294,
+       22.39
+      ],
+      [
+       107.580880907,
+       16.438265294,
+       22.463
+      ],
+      [
+       107.580880907,
+       16.43824632,
+       22.463
+      ],
+      [
+       107.580861244,
+       16.43824632,
+       22.39
+      ],
+      [
+       107.580861244,
+       16.438265294,
+       22.39
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "heightM": 2.25,
+    "width": 0.52
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.581077068,
+      16.438147386,
+      23.325
+     ],
+     [
+      107.58125497,
+      16.438147386,
+      24.452
+     ],
+     [
+      107.58125497,
+      16.438870191,
+      23.669
+     ],
+     [
+      107.581013866,
+      16.438870191,
+      23.983
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "wall",
+    "heightM": 1.25,
+    "width": 0.52
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.581142611,
+      16.438562999,
+      23.575
+     ],
+     [
+      107.581142611,
+      16.438825016,
+      23.904
+     ],
+     [
+      107.581030251,
+      16.438825016,
+      23.996
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "ta_huu_duong",
+    "name": "Hữu đường",
+    "blocks": [
+     [
+      0,
+      0,
+      20,
+      8
+     ]
+    ],
+    "yaw": 90,
+    "scale": 1.31,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.581189427,
+     16.438346158,
+     23.945
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "nha_sau",
+    "name": "Nhà phụ phía sau",
+    "blocks": [
+     [
+      0,
+      0,
+      9,
+      7
+     ]
+    ],
+    "yaw": 90,
+    "scale": 1.23,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.581189427,
+     16.438752735,
+     23.981
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.581085963,
+       16.438427925,
+       23.28
+      ],
+      [
+       107.581105626,
+       16.438427925,
+       23.371
+      ],
+      [
+       107.581105626,
+       16.438408951,
+       23.392
+      ],
+      [
+       107.581085963,
+       16.438408951,
+       23.296
+      ],
+      [
+       107.581085963,
+       16.438427925,
+       23.28
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.581085963,
+       16.438346609,
+       23.348
+      ],
+      [
+       107.581105626,
+       16.438346609,
+       23.461
+      ],
+      [
+       107.581105626,
+       16.438327636,
+       23.482
+      ],
+      [
+       107.581085963,
+       16.438327636,
+       23.363
+      ],
+      [
+       107.581085963,
+       16.438346609,
+       23.348
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.581085963,
+       16.438265294,
+       23.415
+      ],
+      [
+       107.581105626,
+       16.438265294,
+       23.55
+      ],
+      [
+       107.581105626,
+       16.43824632,
+       23.571
+      ],
+      [
+       107.581085963,
+       16.43824632,
+       23.431
+      ],
+      [
+       107.581085963,
+       16.438265294,
+       23.415
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "cung_mon",
+    "name": "Cung Môn",
+    "blocks": [
+     [
+      -4.64,
+      0,
+      6.35,
+      2.65
+     ],
+     [
+      4.64,
+      0,
+      6.35,
+      2.65
+     ]
+    ],
+    "yaw": 0,
+    "scale": 1.26,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.580983435,
+     16.438147386,
+     22.889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "hau_mon",
+    "name": "Cửa sau Trai Cung",
+    "blocks": [
+     [
+      0,
+      0,
+      5,
+      3
+     ]
+    ],
+    "yaw": 180,
+    "scale": 1.3,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.580983435,
+     16.438870191,
+     23.939
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "trai_cung",
+    "name": "Chính điện Trai Cung",
+    "blocks": [
+     [
+      0,
+      0,
+      20,
+      15
+     ]
+    ],
+    "yaw": 0,
+    "scale": 1.36,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.580983435,
+     16.438553964,
+     23.092
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Cửa Bắc",
+    "look": [
+     107.5821913,
+     16.43951168,
+     25.118
+    ],
+    "body": "Lối từ đường Điện Biên Phủ. Đi vòng qua bình phong để vào đường gạch giữa hai hàng thông."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.439791766,
+     24.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Tầng Nhân",
+    "look": [
+     107.5821913,
+     16.4387437,
+     29.376
+    ],
+    "body": "Nền vuông dưới cùng tượng trưng cho con người. Bốn thềm dẫn lên đàn từ bốn hướng."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.439349049,
+     26.34
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Phương đàn",
+    "look": [
+     107.5821913,
+     16.4387437,
+     29.376
+    ],
+    "body": "Tầng vuông tượng trưng cho Đất. Trong lễ tế, người ta dựng Hoàng ốc bằng vải vàng."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.439050892,
+     26.675
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Viên đàn",
+    "look": [
+     107.5821913,
+     16.438427473,
+     29.332
+    ],
+    "body": "Tầng tròn tượng trưng cho Trời. Những bệ đá quanh tâm đàn từng đỡ khung Thanh ốc trong kỳ tế Giao."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.4387437,
+     29.376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Cửa Nam",
+    "look": [
+     107.5821913,
+     16.4387437,
+     29.376
+    ],
+    "body": "Cửa chính của Giao đàn ở hướng nam. Từ đây có thể nhìn dọc ba tầng thềm."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5821913,
+     16.43792151,
+     26.561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Cung Môn",
+    "look": [
+     107.580983435,
+     16.438219667,
+     22.847
+    ],
+    "body": "Cổng ba vòm dẫn vào Trai Cung ở phía tây nam. Qua vòm giữa để vào sân gạch."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.580983435,
+     16.438075106,
+     22.931
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Trai Cung",
+    "look": [
+     107.580983435,
+     16.438553964,
+     23.092
+    ],
+    "body": "Nơi vua trai giới trước khi tế Giao. Hai dãy nhà phụ đối diện nhau qua sân gạch."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.580983435,
+     16.438337122,
+     22.843
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Thần Trù và Thần Khố",
+    "look": [
+     107.583296169,
+     16.439258698,
+     25.575
+    ],
+    "body": "Khu đông bắc từng có bếp chuẩn bị lễ vật và kho tế khí. Hai dấu nền ở đây là minh họa vị trí tương đối."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.583165083,
+     16.439231593,
+     26
+    ]
+   }
+  }
+ ]
+}

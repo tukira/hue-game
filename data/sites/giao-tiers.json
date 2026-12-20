@@ -1,0 +1,5 @@
+[
+ {"asset":"nhan_dan","name":"Tầng Nhân","span":165,"rise":0.84,"steps":4,"run":2.4,"width":9,"rail":0.93},
+ {"asset":"phuong_dan","name":"Phương đàn","span":83,"rise":1.1,"steps":6,"run":3,"width":8,"rail":0.9},
+ {"asset":"vien_dan","name":"Viên đàn","span":40.5,"rise":2.8,"steps":15,"run":7,"width":7,"rail":0.85,"round":true}
+]

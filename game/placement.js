@@ -82,7 +82,7 @@ export function placeLandmarks(places,nodes,roads,wet,custom=new Map()){
    let size=(p.scale??1)*(p.id==='ngomon'?1.32:p.kind==='gate'?.93:.85)
    const passage=p.kind==='gate'&&!custom.has(p.id)
    let [w,d]=custom.has(p.id)?[.5*size,.5*size]:
-     passage?[.69*size,.315*size]:p.id==='doithienan'?[.97,.97]:
+     passage?[.69*size,.315*size]:
      p.id==='kydai'?[.502*size,.22*size]:p.id==='chuathienmu'?[.28*size,.28*size]:
      [.57*size,.31*size]
    if(p.id==='phuvanlau'||p.id==='nghenhluongdinh'){
@@ -128,7 +128,7 @@ export function placeLandmarks(places,nodes,roads,wet,custom=new Map()){
      // Face the entrance toward the arrival point, preferring the shortest approach.
      for(const factor of [1,.88,.76]){
        if(factor!==1){
-         if(p.id==='doithienan'||(best&&Math.hypot(best.x-x,best.z-z)<1.23))break
+         if(best&&Math.hypot(best.x-x,best.z-z)<1.23)break
          const ratio=factor===.88?.88:.76/.88
          size*=ratio;w*=ratio;d*=ratio;radius*=ratio
        }

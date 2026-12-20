@@ -28,7 +28,8 @@ export function streets({edges,profiles,begin,add,roads,wet,occupied,box,disk,ro
        // Two adjacent streets can nominate the same rounded corner.
        if(lamps.some(([p,q])=>(p-a)**2+(q-b)**2<.46**2))continue
        lamps.push([a,b])
-       begin(a,b,2.65)
+       const lamp=begin(a,b,2.65)
+       if(lamp?.base>0)put(disk,0x493227,s,.006,lampOffset,.041,.045,.041)
        put(disk,0x654120,s,.163,lampOffset,.017,.302,.017)
        for(let j=1;j<=3;j++)put(disk,0xb38b48,s,.074*j,lampOffset,.022,.009,.022)
        put(disk,0x493227,s,.065,lampOffset,.041,.09,.041)
@@ -53,6 +54,7 @@ export function streets({edges,profiles,begin,add,roads,wet,occupied,box,disk,ro
        plots.push([a,b,angle])
        const style=i+index*3+side+1
        const h=kind==='walk'||key==='lang_tam'||style%3===0?.34:.59
+       if(house?.base>0)put(box,0x896947,s,-.048,.565,.53,.11,.446)
        // A sphere wholly inside the solid walls can safely hide small distant details.
        if(house)house.solid=Math.min(.215,h/2)*scale
        const tile=key==='lang_co'?0x76452f:key==='nha_vuon'?0x37534a:tiles[style%tiles.length]

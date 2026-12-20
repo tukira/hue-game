@@ -1,19 +1,23 @@
+import {tuWaters} from './tu-lang.js'
+import {xuongWaters} from './xuong-lang.js'
+import {thoWaters} from './thien-tho.js'
+import {hieuWaters} from './hieu-plan.js'
 import {khiemWaters} from './khiem-plan.js'
 import {createRouter,distance} from './routing.js'
 import {laneLimit} from './city-gate.js'
 import {inPalace} from './citadel.js'
 import layout from '../data/play-layout-hue-v0.json' with {type:'json'}
 import tour from '../data/tour.json'
-const files = import.meta.glob('../data/facts/*.json', {eager:true, import:'default'})
+const files = import.meta.glob(['../data/facts/*.json','!../data/facts/doithienan*.json'], {eager:true, import:'default'})
 export const {nodes,ways,spawn,sites,profiles,footAccess} = layout
-export const waters=[...layout.waters,...khiemWaters]
+export const waters=[...layout.waters,...khiemWaters,...hieuWaters,...thoWaters,...xuongWaters,...tuWaters]
 export const places = Object.entries(sites).map(([id,s])=>{
   const f = files[`../data/facts/${id}.json`]
   return {...s,id,name:f.name.vi,body:f.body.vi,tag:f.tagline.vi,coords:f.coords}
 }).concat(tour.places)
 export const byId = Object.fromEntries(places.map(p=>[p.id,p]))
 export const routes = tour.routes
-export const pieces = ['ngomon','dienthaihoa','kydai','cautruongtien','chuathienmu','doithienan']
+export const pieces = ['ngomon','dienthaihoa','kydai','cautruongtien','chuathienmu','hothuytien']
 export {distance}
 export const edges=[]
 for(const {via,name,profile} of ways)for(let i=1;i<via.length;i++){
@@ -41,6 +45,18 @@ export function roadHeading([px,pz],yaw){
    guide=Math.atan2(.58*ux-side*uz,.58*uz+side*ux)
  }
  return guide
+}
+
+// Road geometry is static. Reuse the last distance while the player stands still.
+let lastX,lastZ,lastOffset
+export function roadDistance(point){
+ const [x,z]=point
+ if(x!==lastX||z!==lastZ){
+   lastOffset=project(point).offset
+   lastX=x
+   lastZ=z
+ }
+ return lastOffset
 }
 
 export function street([px,pz],limit=.146){

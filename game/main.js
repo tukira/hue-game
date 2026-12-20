@@ -1,15 +1,21 @@
+import {stops as camStops} from './phu-cam.js'
+import {stops as tuStops} from './tu-lang.js'
+import {stops as giaoStops} from './nam-giao.js'
+import {stops as xuongStops} from './xuong-lang.js'
+import {stops as thoStops} from './thien-tho.js'
+import {stops as ungStops} from './ung-plan.js'
+import {hieuStops} from './hieu-plan.js'
 import {khiemStops} from './khiem-plan.js'
 import {crossingAt} from './moat.js'
-import {modes,transportControls} from './transport.js'
+import {modes,transportControls} from './transport-controls.js'
 import {createMotion,walkingOptions} from './motion.js'
 import {movementControls} from './controls.js'
 import {createMinimap} from './minimap.js'
 import '@fontsource-variable/playfair-display'
 import '@fontsource-variable/source-sans-3'
 import './style.css'
-import {places,byId,routes,pieces,nodes,spawn,route,distance,street,roadHeading,waypoint,canRide} from './map.js'
+import {places,byId,routes,pieces,nodes,spawn,route,distance,street,roadDistance,roadHeading,waypoint,canRide} from './map.js'
 import {siteDistance} from './proximity.js'
-import {createScene} from './scene.js'
 const $=s=>document.querySelector(s), dialog=$('dialog'), section=$('section')
 const realPoint=p=>{
  const coords=p.coords
@@ -22,6 +28,7 @@ const flat=new URLSearchParams(location.search).has('2d')
 let scene
 if(!flat){
  try{
+   const {createScene}=await import('./scene.js')
    scene=await createScene($('#world'),startup.querySelector('[role=status]'))
    $('#world').addEventListener('webglcontextlost',()=>location.replace('?2d'),{once:true})
  }catch(error){console.warn('Chuyển sang bản đồ 2D',error)}
@@ -38,6 +45,9 @@ const key='hue-v0-journey'
 let saved={}
 try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
 const visited=new Set(places.filter(p=>saved.visited?.includes(p.id)).map(p=>p.id))
+// Keep previously earned artwork without recording a visit to a different site.
+const collected=new Set(pieces.filter(id=>visited.has(id)||saved.pieces?.includes(id)))
+if(saved.visited?.includes('doithienan'))collected.add('hothuytien')
 let current=Object.hasOwn(nodes,saved.node)?saved.node:spawn
 let pos=[...nodes[current]],queue=[],following=true,goal
 const pad=$('#pad')
@@ -54,7 +64,7 @@ if(saved.layout==='huong-wide'&&Array.isArray(saved.position)&&saved.position.le
 }
 // Legacy shared links arrive at the actual gate, without replacing the saved journey.
 const sharedPlace=new URLSearchParams(location.search).get('place')
-if(['langtuduc','caunguyenhoang'].includes(sharedPlace)){
+if(['langtuduc','caunguyenhoang','hothuytien','langminhmang','langkhaidinh','langgialong','langthieutri','dannamgiao','langdongkhanh','nhathophucam'].includes(sharedPlace)){
  current=byId[sharedPlace].arrival
  pos=[...nodes[current]]
  checkArrival=true
@@ -96,14 +106,14 @@ function nearestSite(){
 }
 $('#arrival-open').onclick=()=>{
  if(!arrival?.look)return visit(arrival,true)
- modal('<small>Khiêm Lăng</small><h2></h2><p></p><button class="primary">Chọn công trình khác</button>')
+ modal('<small>'+(arrival.site??'Khiêm Lăng')+'</small><h2></h2><p></p><button class="primary">Chọn công trình khác</button>')
  $('section h2').textContent=arrival.name
  $('section p').textContent=arrival.body
  $('.primary').onclick=explore.onclick
 }
 $('#arrival-close').onclick=clearArrival
 let booked=0,rideLegs=[]
-const surfaceAt=point=>crossingAt(...point)?.footOnly?'land':scene.terrain.surface(point,street(point).offset)
+const surfaceAt=point=>crossingAt(...point)?.footOnly?'land':scene.terrain.surface(point,roadDistance(point))
 function legsFor(points){
  return points.map((point,i)=>{
    const a=i?waypoint(points[i-1]):pos,b=waypoint(point)
@@ -131,8 +141,8 @@ updateTransport(surfaceAt(pos),false,0,0)
 save()
 function save(){
  $('#count').textContent=`Đã ghé ${visited.size} / ${places.length} điểm`
- $('#art b').textContent=pieces.filter(id=>visited.has(id)).length+'/6'
- try{localStorage.setItem(key,JSON.stringify({layout:'huong-wide',node:current,position:pos,visited:[...visited]}))}catch{}
+ $('#art b').textContent=collected.size+'/'+pieces.length
+ try{localStorage.setItem(key,JSON.stringify({layout:'huong-wide',node:current,position:pos,visited:[...visited],pieces:[...collected]}))}catch{}
 }
 function modal(content){
  controls.clear()
@@ -147,7 +157,7 @@ function dismiss(){
 $('#close').onclick=()=>{dismiss();dialog.close()}
 dialog.oncancel=dismiss
 function plan(destination,request=booked){
- if(Array.isArray(destination)&&!request&&(distance(pos,destination)<3||scene.atKhiem?.(...pos)&&scene.atKhiem?.(...destination))){
+ if(Array.isArray(destination)&&!request&&(distance(pos,destination)<3||scene.atKhiem?.(...pos)&&scene.atKhiem?.(...destination)||scene.atTho?.(...pos)&&scene.atTho?.(...destination)||scene.atUng?.(...pos)&&scene.atUng?.(...destination)||scene.atHieu?.(...pos)&&scene.atHieu?.(...destination))){
    const local=scene.terrain.path(pos,destination)
    if(local.length)return local
  }
@@ -186,26 +196,27 @@ function visit(p,read=false,request=booked){
    arrive(p)
    return
  }
- modal(`<small>${pieces.includes(p.id)?'❖ Mảnh trúc chỉ '+(pieces.indexOf(p.id)+1):'Nhật ký khám phá'}</small><h2></h2><strong></strong><p></p><button class="primary">${visited.has(p.id)?'Đã ghé thăm ✓':pieces.includes(p.id)?'Nhận mảnh trúc chỉ':'Ghi vào nhật ký'}</button>`)
+ const reward=pieces.includes(p.id)&&!collected.has(p.id)
+ modal(`<small>${pieces.includes(p.id)?'❖ Mảnh trúc chỉ '+(pieces.indexOf(p.id)+1):'Nhật ký khám phá'}</small><h2></h2><strong></strong><p></p><button class="primary">${visited.has(p.id)?'Đã ghé thăm ✓':reward?'Nhận mảnh trúc chỉ':'Ghi vào nhật ký'}</button>`)
  $('h2').textContent=p.name
  $('strong').textContent=p.tag||''
  $('section p').textContent=p.body
- if(itinerary.length)$('.primary').textContent=(pieces.includes(p.id)&&!visited.has(p.id)?'Nhận mảnh · ':'Ghi nhận · ')+'Đi tiếp đến '+itinerary[0].name
+ if(itinerary.length)$('.primary').textContent=(reward?'Nhận mảnh · ':'Ghi nhận · ')+'Đi tiếp đến '+itinerary[0].name
  $('.primary').onclick=()=>{
-   const reward=!visited.has(p.id)&&pieces.includes(p.id)
+   if(reward)collected.add(p.id)
    visited.add(p.id);save();dialog.close()
    if(itinerary.length)nextStop()
    else if(reward)art()
  }
 }
 function art(){
- const complete=pieces.every(id=>visited.has(id))
+ const complete=pieces.every(id=>collected.has(id))
  modal(`<small>Bộ sưu tập · ${$('#art b').textContent}</small><h2>Sen trên sông Hương</h2>
- <div class="picture">${pieces.map((id,i)=>`<button class="${visited.has(id)?'found':''}" style="background-position:${i%3*50}% ${Math.floor(i/3)*100}%" aria-label="${byId[id].name}">${visited.has(id)?'':i+1}</button>`).join('')}</div>
+ <div class="picture">${pieces.map((id,i)=>`<button class="${collected.has(id)?'found':''}" style="background-position:${i%3*50}% ${Math.floor(i/3)*100}%" aria-label="${byId[id].name}">${collected.has(id)?'':i+1}</button>`).join('')}</div>
  <p>${complete?'Bạn đã ghép trọn bức tranh trúc chỉ!':'Chọn địa danh để đi tìm từng mảnh tranh.'}</p><div class="list"></div>`)
  pieces.forEach((id,i)=>{
    const b=document.createElement('button')
-   b.textContent=(visited.has(id)?'✓ ':i+1+'. ')+byId[id].name
+   b.textContent=(collected.has(id)?'✓ ':i+1+'. ')+byId[id].name
    b.onclick=$('.picture').children[i].onclick=()=>visit(byId[id])
    $('.list').append(b)
  })
@@ -224,7 +235,7 @@ function guide(){
  for(const p of [...places].sort((a,b)=>a.name.localeCompare(b.name,'vi'))){
    for(const el of [a,b])el.add(new Option((visited.has(p.id)?'✓ ':'')+p.name,p.id))
  }
- b.value=pieces.find(id=>!visited.has(id))||'ngomon'
+ b.value=pieces.find(id=>!collected.has(id))||'ngomon'
  function update(){
    const ids=preset.value?routes[preset.value].stops:[a.value,b.value].filter(Boolean)
    a.disabled=b.disabled=!!preset.value
@@ -248,9 +259,12 @@ function guide(){
 $('#guide').onclick=guide
 const labels=[...places].sort((a,b)=>Number(pieces.includes(b.id))-Number(pieces.includes(a.id))).map(p=>{
  const button=document.createElement('button')
+ const special=pieces.includes(p.id)
+ if(special)button.className='special'
+ button.hidden=true
  button.onclick=()=>visit(p)
  $('#labels').append(button)
- return {p,button}
+ return {p,button,mark:special?'❖':'•'}
 })
 const explore=document.createElement('button')
 explore.id='khiem-tour'
@@ -258,14 +272,21 @@ explore.textContent='Khám phá Khiêm Lăng'
 explore.hidden=true
 document.body.append(explore)
 explore.onclick=()=>{
- modal('<small>Huế du ký · Đi bộ</small><h2>Khiêm Lăng</h2><p>Chọn công trình để đi tới trong bản đồ.</p><div class="khiem-list"></div>')
- for(const stop of khiemStops){
+ const cam=scene.atCam?.(...pos)
+ const tu=scene.atTu?.(...pos)
+ const giao=scene.atGiao?.(...pos)
+ const xuong=scene.atXuong?.(...pos)
+ const tho=scene.atTho?.(...pos)
+ const ung=scene.atUng?.(...pos)
+ const hieu=scene.atHieu?.(...pos)
+ modal('<small>Huế du ký · Đi bộ</small><h2>'+(cam?'Nhà thờ Phủ Cam':tu?'Tư Lăng':giao?'Đàn Nam Giao':xuong?'Xương Lăng':tho?'Thiên Thọ Lăng':ung?'Ứng Lăng':hieu?'Hiếu Lăng':'Khiêm Lăng')+'</h2><p>Chọn công trình để đi tới trong bản đồ.</p><div class="khiem-list"></div>')
+ for(const stop of cam?camStops:tu?tuStops:giao?giaoStops:xuong?xuongStops:tho?thoStops:ung?ungStops:hieu?hieuStops:khiemStops){
    const b=document.createElement('button')
    b.textContent=stop.name
    b.onclick=()=>{
      const point=scene.terrain.landing(stop.point)
      const path=point&&scene.terrain.path(pos,point)
-     if(!path?.length){$('section p').textContent='Chưa tìm được lối đi. Hãy thử từ đường ven hồ.';return}
+     if(!path?.length){$('section p').textContent='Chưa tìm được lối đi. Hãy thử lại từ lối vào.';return}
      stopRoute()
      manual=false
      go(point,0,path)
@@ -412,7 +433,7 @@ function move(dt,{forward,turn},speed){
    if(!queue.length){book(0);scene.route([]);checkArrival=true;save()}
  }
 }
-const minimap=$('#minimap'),drawMinimap=createMinimap(minimap,scene.houses,scene.bridgeWalks)
+const minimap=$('#minimap'),drawMinimap=scene.drawMinimap??createMinimap(minimap,scene.houses,scene.bridgeWalks)
 function openMap(request=booked){
  drawMinimap.open({modal,pos,visited,queue,plan:id=>plan(id,request),proximity,yaw:scene.yaw,
    landing:scene.terrain.landing,choosePoint:(point,points)=>{
@@ -468,8 +489,9 @@ function frame(now){
    if(localStop){
      const stop=localStop
      clearArrival()
-     if(stop.interior)showAngle(scene.cycle(Math.atan2(stop.look[0]-pos[0],stop.look[1]-pos[1])))
+     if(stop.interior&&scene.cycle)showAngle(scene.cycle(Math.atan2(stop.look[0]-pos[0],stop.look[1]-pos[1])))
      arrival=stop
+     following=true
      focus=stop.look
      $('#arrival-name').textContent=stop.name
      plaque.hidden=false
@@ -486,7 +508,16 @@ function frame(now){
    stride+=travel*16
    if(Math.floor(stride/Math.PI)!==before)footstep(surface==='road')
  }else stride=0
- explore.hidden=!scene.atKhiem?.(...pos)||queue.length>0
+ const cam=scene.atCam?.(...pos)
+ const tu=scene.atTu?.(...pos)
+ const giao=scene.atGiao?.(...pos)
+ const xuong=scene.atXuong?.(...pos)
+ const tho=scene.atTho?.(...pos)
+ const ung=scene.atUng?.(...pos)
+ const hieu=scene.atHieu?.(...pos)
+ explore.hidden=(!cam&&!tu&&!giao&&!xuong&&!tho&&!ung&&!hieu&&!scene.atKhiem?.(...pos))||queue.length>0
+ const title=cam?'Khám phá Phủ Cam':tu?'Khám phá Tư Lăng':giao?'Khám phá Đàn Nam Giao':xuong?'Khám phá Xương Lăng':tho?'Khám phá Thiên Thọ Lăng':ung?'Khám phá Ứng Lăng':hieu?'Khám phá Hiếu Lăng':'Khám phá Khiêm Lăng'
+ if(explore.textContent!==title)explore.textContent=title
  const cameraChanged=scene.draw(pos,walking,following,dt,manual,following?focus:undefined,ride,stride)
  focus=undefined
  scene.paint?.(pos,queue,visited)
@@ -501,17 +532,21 @@ function frame(now){
  for(const item of labels){
    const {p,button}=item
    const at=nodes[p.arrival],d=distance(at,pos)
+   if(d>3.75||cam&&p.id==='nhathophucam'&&arrival?.look||tu&&p.id==='langdongkhanh'&&arrival?.look||giao&&p.id==='dannamgiao'&&arrival?.look||xuong&&p.id==='langthieutri'&&arrival?.look||tho&&p.id==='langgialong'&&arrival?.look||ung&&p.id==='langkhaidinh'&&arrival?.look||hieu&&p.id==='langminhmang'&&arrival?.look||p===arrival||scene.gates[p.id]?.lift<.8){
+     if(!button.hidden)button.hidden=true
+     continue
+   }
    const top=scene.heights[p.id]??(p.kind==='river'?.12:p.id==='caunguyenhoang'?.59:.38)
    // Leave the school inscription readable in the street-level view.
    const labelBase=p.id==='langtuduc'?.49:p.id==='gahue'?.56:p.id==='quochoc'?.34:.22
    const [x,y]=scene.screen(scene.anchors[p.id]||at,scene.diorama?top:Math.min(labelBase+d*.31,top))
-   const mark=visited.has(p.id)?'✓':pieces.includes(p.id)?'❖':'•'
+   const mark=visited.has(p.id)?'✓':item.mark
    const title=mark+' '+p.name+(p.id.endsWith('-left')?' · Trái':p.id.endsWith('-right')?' · Phải':'')
    if(button.textContent!==title)button.textContent=title
-   button.className=pieces.includes(p.id)?'special':''
    const width=title.length*3.8+14
-   button.hidden=p===arrival||(x+width>transportBox.left&&y>transportBox.top&&y-35<transportBox.bottom)||scene.gates[p.id]?.lift<.8||(x-width<padBox.right&&x+width>padBox.left&&y>padBox.top&&y-35<padBox.bottom)||(x-width<mapBox.right+5&&y>mapBox.top&&y-35<mapBox.bottom)||d>3.75||(Math.abs(x-heroX)<width+18&&Math.abs(y-heroY)<55)||x<width||x>innerWidth-width||y<(innerWidth<681?101:x-width>250&&x+width<innerWidth-340?55:130)||(x+width>innerWidth-160&&y<180)||y>innerHeight-80||(x+width>innerWidth-80&&y>innerHeight-260)||rects.some(([a,b,w])=>Math.abs(a-x)<w+width&&Math.abs(b-y)<38)
-   if(!button.hidden){
+   const hidden=(x+width>transportBox.left&&y>transportBox.top&&y-35<transportBox.bottom)||(x-width<padBox.right&&x+width>padBox.left&&y>padBox.top&&y-35<padBox.bottom)||(x-width<mapBox.right+5&&y>mapBox.top&&y-35<mapBox.bottom)||(Math.abs(x-heroX)<width+18&&Math.abs(y-heroY)<55)||x<width||x>innerWidth-width||y<(innerWidth<681?101:x-width>250&&x+width<innerWidth-340?55:130)||(x+width>innerWidth-160&&y<180)||y>innerHeight-80||(x+width>innerWidth-80&&y>innerHeight-260)||rects.some(([a,b,w])=>Math.abs(a-x)<w+width&&Math.abs(b-y)<38)
+   if(button.hidden!==hidden)button.hidden=hidden
+   if(!hidden){
      rects.push([x,y,width]);button.style.transform=`translate(${x}px,${y}px) translate(-50%,-100%)`
    }
  }

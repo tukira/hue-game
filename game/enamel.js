@@ -78,7 +78,12 @@ export function landscape(water,weights,grass,tap){
      vec2 f=fract(tuft);
      float blade=1.-smoothstep(.03,.24,abs(f.x-.5+(seed-.5)*f.y));
      grassColor*=1.+(blade*.38+seed*.26-.19)*(1.-smoothstep(.24,1.15,length(fwidth(tuft))));
-     diffuseColor.rgb=mix(diffuseColor.rgb,grassColor,cover);
+     // Keep the park and season palette, shifting the southern hills to forest and stone.
+     float hill=smoothstep(.08,.72,terrain.y);
+     grassColor=mix(grassColor,grassColor*vec3(.48,.75,.66),hill*.88);
+     diffuseColor.rgb=mix(diffuseColor.rgb,grassColor,max(cover,.78*hill));
+     diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.23,.159,.103),smoothstep(.85,1.9,terrain.y)*.65);
+     diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.34,.32,.29),smoothstep(1.9,2.8,terrain.y)*.68);
     `:''}
     float stria=sin(p.x*380.+sin(p.y*18.+p.x*28.)*3.)*(1.-smoothstep(.002,.006,fwidth(p.x)));
     diffuseColor.rgb*=.886+.228*grain+.039*stria;

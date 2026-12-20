@@ -1,3 +1,15 @@
+import {camSite,atCam,point as camPoint} from './phu-cam.js'
+import {tuSite,atTu,withinTu} from './tu-lang.js'
+import {giaoSite,atGiao,withinGiao,point as giaoPoint} from './nam-giao.js'
+import {xuongSite,atXuong,withinXuong,point as xuongPoint} from './xuong-lang.js'
+import {thoSite,atTho,withinTho,point as thoPoint} from './thien-tho.js'
+import {atUng,withinUng,ungSurface,point as ungPoint} from './ung-plan.js'
+import {ungPark} from './ung-park.js'
+import {siteRelief} from './site-relief.js'
+import {atHieu,within,siteSurface} from './hieu-plan.js'
+import {hieuPark,maskLakeBeds} from './hieu-park.js'
+import {readHue} from '../terrain/hueDem.ts'
+import {buildGameRelief} from '../terrain/gameRelief.ts'
 import {phuXuanPanel} from './phu-xuan.js'
 import {buildLake,reserveLake} from './tinh-tam.js'
 import {truongTien} from './truong-tien.js'
@@ -20,6 +32,7 @@ import {cityGate,flagTower,singleMesh} from './ky-dai.js'
 import {gateParts,terraceHeight} from './ngo-mon.js'
 import {deckHeight as canalDeck} from './thanh-long.js'
 import {nguyenHoang,reserveNguyenHoang} from './nguyen-hoang.js'
+import {buildAquarium,pineBank} from './thuy-tien.js'
 import {siteDistance} from './proximity.js'
 import {floorSampler,fitLegs} from './footing.js'
 import {createTerrain} from './terrain.js'
@@ -98,7 +111,10 @@ async function loadModels(status){
 
 export async function createScene(canvas,status){
  const renderer=new T.WebGLRenderer({canvas,antialias:true})
- const [custom,height]=await Promise.all([loadModels(status),fetch(elevation).then(res=>{
+ const [custom,dem,height]=await Promise.all([loadModels(status),readHue().catch(error=>{
+   console.warn('Không tải được địa hình Huế, giữ nền dự phòng',error)
+   return null
+ }),fetch(elevation).then(res=>{
    if(!res.ok)throw Error('Khiêm Lăng height '+res.status)
    return res.arrayBuffer()
  })])
@@ -107,7 +123,8 @@ export async function createScene(canvas,status){
  renderer.shadowMap.enabled=true
  renderer.shadowMap.type=T.PCFShadowMap
  const scene=new T.Scene()
- const unfold=createUnfolding()
+ let groundAt=()=>0
+ const unfold=createUnfolding((x,z)=>groundAt(x,z))
  const sun=new T.DirectionalLight(0xfff2d9,1.95)
  sun.castShadow=true
  sun.shadow.autoUpdate=false
@@ -142,7 +159,11 @@ export async function createScene(canvas,status){
  }
  const features=waterFeatures(waters)
  const khiem=buildKhiemTerrain(scene,canvas,features,height)
- const ground=new T.Mesh(khiem.terrain,landscape(false,lighting.calendar.weights,grassMask(features)))
+ const grassTexture=new T.CanvasTexture(grassMask(features))
+ grassTexture.flipY=false
+ // Extend the turf beyond the original +48 edge, without moving the city UVs.
+ grassTexture.wrapT=T.MirroredRepeatWrapping
+ const ground=new T.Mesh(khiem.terrain,landscape(false,lighting.calendar.weights,grassTexture))
  ground.receiveShadow=true
  scene.add(ground);khiem.hits.push(ground)
  const river=landscape(true,lighting.calendar.weights,null,khiem.tap)
@@ -194,11 +215,10 @@ export async function createScene(canvas,status){
  custom.delete('caunguyenhoang')
  const crane=craneModel&&nguyenHoang(craneModel,nodes,river,cutaway)
  if(crane)scene.add(craneModel)
- const deckHeight=(x,z)=>crane?.deck(x,z)||canalDeck(x,z)
+ const dragon=custom.get('hothuytien')
+ custom.delete('hothuytien')
  const roads=roadSegments(edges,nodes)
  const links=junctions(edges)
- const paving=buildRoads(roads,edges,links,profiles,!!crane)
- scene.add(paving)
  buildBridges({add,box,disk})
  buildCitadel({begin:unfold.begin,add,box,disk,westVault:custom.has('taythanhthuyquan')})
  const heights={},occupied=[], anchors={}, gates={}
@@ -234,7 +254,72 @@ export async function createScene(canvas,status){
  }
  reserveLake(occupied)
  buildLake({begin:unfold.begin,add,box,roof,disk,crown,plant:trees.plant,flower,features})
- const layout=placeLandmarks(places,nodes,roads,wet,custom)
+ const layout=placeLandmarks(places.filter(p=>p.id!=='langminhmang'&&p.id!=='nhathophucam'&&p.id!=='langdongkhanh'&&p.id!=='dannamgiao'&&p.id!=='langthieutri'&&p.id!=='langgialong'&&p.id!=='langkhaidinh'&&(!dragon||p.id!=='hothuytien')),nodes,roads,wet,custom)
+ if(dem){
+   const relief=buildGameRelief(dem,khiem.terrain,layout,features,undefined,siteRelief)
+   ground.geometry=relief.geometry
+   groundAt=relief.sample
+   khiem.terrain.dispose()
+ }
+ const cam=camSite(groundAt)
+ const tu=tuSite(groundAt)
+ const giao=giaoSite(groundAt)
+ const xuong=xuongSite(groundAt,!!dem)
+ const tho=thoSite(groundAt,!!dem)
+ const ung=ungSurface(!!dem)
+ const hieu=siteSurface(groundAt,!!dem)
+ maskLakeBeds(ground.material,hieu.cuts)
+ maskLakeBeds(ground.material,[],tho.lakes,"thoBed")
+ maskLakeBeds(ground.material,[],xuong.lakes,"xuongBed")
+ maskLakeBeds(ground.material,[],tu.lakes,"tuBed")
+ function siteClearance(x,z){
+   if(atCam(x,z))return cam.sample(x,z)
+   if(withinTu(x,z))return tu.sample(x,z)
+   if(withinGiao(x,z))return giao.sample(x,z)
+   if(withinXuong(x,z))return xuong.sample(x,z)
+   if(withinTho(x,z))return tho.sample(x,z)
+   const terrace=ung.sample(x,z)
+   if(terrace!==undefined)return terrace
+   const value=hieu.sample(x,z)
+   return value===undefined?khiem.sample(x,z,true):value
+ }
+ const park=hieuPark(scene,hieu,groundAt,khiem.hits,readModel,()=>{lastDraw=''},cutaway)
+ const cathedral=hieuPark(scene,cam,groundAt,khiem.hits,readModel,()=>{lastDraw=''},cutaway)
+ for(let v=-35;v<60;v+=14)for(const u of [-15,0,15])occupied.push([...camPoint(u,v),.45])
+ const tuLang=hieuPark(scene,tu,groundAt,khiem.hits,readModel,()=>{lastDraw=''},cutaway)
+ for(const a of tu.objects)occupied.push([a.x,a.z,.87])
+ occupied.push([...nodes['lang-dong-khanh'],1.15])
+ const namGiao=hieuPark(scene,giao,groundAt,khiem.hits,readModel,()=>{lastDraw=''},cutaway)
+ for(let i=-159;i<=130;i+=16)for(let j=-102;j<=105;j+=16)occupied.push([...giaoPoint(i,j),.42])
+ const xuongLang=hieuPark(scene,xuong,groundAt,khiem.hits,readModel,()=>{lastDraw=''},cutaway)
+ for(const a of xuong.objects)occupied.push([a.x,a.z,1])
+ occupied.push([...nodes['lang-thieu-tri'],1.2])
+ const thienTho=hieuPark(scene,tho,groundAt,khiem.hits,readModel,()=>{lastDraw=''},cutaway)
+ for(const a of tho.objects)occupied.push([a.x,a.z,1])
+ occupied.push([...nodes['lang-gia-long'],1.2])
+ const updateUng=ungPark(scene,ung,khiem.hits,readModel,()=>{lastDraw=''},cutaway,groundAt)
+ for(let d=0;d<=125;d+=12)occupied.push([...ungPoint(d),1.58])
+ occupied.push([...nodes['lang-khai-dinh'],1.32])
+ for(const a of hieu.objects)occupied.push([a.x,a.z,.64])
+ // Keep the road approach visible in the diorama camera.
+ occupied.push([...nodes['lang-minh-mang'],1.32])
+ const aquarium=dragon&&buildAquarium(dragon,nodes['ho-thuy-tien'],groundAt,cutaway)
+ if(aquarium){
+   const {site}=aquarium
+   scene.add(dragon,aquarium.apron)
+   layout.set(site.model,site)
+   occupied.push([site.x,site.z,1.24])
+   for(const [,end] of site.walks)occupied.push([...end,.54])
+   occupied.push([...nodes['ho-thuy-tien'],1.42])
+   const [ring]=features.find(f=>f.id==='Hồ Thủy Tiên').rings
+   const blocked=(x,z)=>wet(x,z)||nearRoad(roads,x,z,.55)||occupied.some(([a,b,r])=>Math.hypot(x-a,z-b)<r+.13)
+   pineBank({site,ring,blocked,begin:unfold.begin,add,disk,pine})
+ }
+ const bridgeFloor=(x,z)=>crane?.deck(x,z)||aquarium?.walk(x,z)||0
+ const deckHeight=(x,z)=>bridgeFloor(x,z)||canalDeck(x,z)
+ const paving=buildRoads(roads,edges,links,profiles,!!crane,dem?groundAt:undefined)
+ scene.add(paving)
+ khiem.hits.push(paving)
  let architecture,loadingKhiem
  const pending=[]
  async function streamStatic(item){
@@ -261,6 +346,49 @@ export async function createScene(canvas,status){
  for(const p of places){
    const [x,z]=nodes[p.arrival]
    const approach=unfold.begin(x,z,3.8)
+   if(p.id==='nhathophucam'){
+     anchors[p.id]=camPoint(0,35)
+     heights[p.id]=1.05
+     continue
+   }
+   if(p.id==='langdongkhanh'){
+     const gate=tu.objects.find(a=>a.asset==='cung_mon')
+     anchors[p.id]=[gate.x,gate.z]
+     heights[p.id]=.48
+     continue
+   }
+   if(p.id==='dannamgiao'){
+     anchors[p.id]=giaoPoint(0,-105)
+     heights[p.id]=.34
+     continue
+   }
+   if(p.id==='langthieutri'){
+     anchors[p.id]=xuongPoint(2,0)
+     heights[p.id]=.42
+     continue
+   }
+   if(p.id==='langgialong'){
+     anchors[p.id]=thoPoint(0,0)
+     heights[p.id]=.37
+     continue
+   }
+   if(p.id==='langkhaidinh'){
+     anchors[p.id]=ungPoint(12)
+     heights[p.id]=.74
+     continue
+   }
+   if(p.id==='langminhmang'){
+     const gate=hieu.objects.find(o=>o.asset==='dai_hong_mon')
+     anchors[p.id]=[gate.x,gate.z]
+     heights[p.id]=.56
+     continue
+   }
+   if(p.id==='hothuytien'&&aquarium){
+     anchors[p.id]=[aquarium.site.x,aquarium.site.z]
+     anchors.aquariumStop=[x,z]
+     heights[p.id]=1.59
+     continue
+   }
    if(p.id==='caunguyenhoang'&&crane){
      anchors[p.id]=[x,z]
      anchors.craneHeading=Math.atan2(crane.frame.c,crane.frame.s)
@@ -471,7 +599,7 @@ export async function createScene(canvas,status){
      group.add(model)
      group.scale.setScalar(size/Math.max(extent.x,extent.z,.001))
      group.rotation.y=r
-     group.position.set(X,.03,Z)
+     group.position.set(X,.03+groundAt(X,Z),Z)
      scene.add(group)
      continue
    }
@@ -510,8 +638,10 @@ export async function createScene(canvas,status){
  for(let i=0;i<16000;i++){
    const x=rand()*68-36,z=rand()*64-24
    if(nearWall(x,z,.38)||inMoat(x,z))continue
+   if(atCam(x,z)||withinTu(x,z)||withinGiao(x,z)||withinXuong(x,z)||withinTho(x,z)||within(x,z)||withinUng(x,z))continue
    unfold.begin(x,z,2.85)
    if(wet(x,z)){
+     if(aquarium?.walk(x,z))continue
      if(crane&&Math.hypot(x-crane.frame.a,z-crane.frame.b)<4&&
         Math.abs((z-crane.frame.b)*crane.frame.c-(x-crane.frame.a)*crane.frame.s)<1.76)continue
      if(Math.hypot(x-anchors.taythanhthuyquan[0],z-anchors.taythanhthuyquan[1])<.9||Math.hypot(x-anchors.dongthanhthuyquan[0],z-anchors.dongthanhthuyquan[1])<.84||nearRoad(roads,x,z,roadRadius+.17)||features.some(f=>f.id.startsWith('Hồ Tịnh Tâm')&&f.contains(x,z)))continue
@@ -619,8 +749,10 @@ export async function createScene(canvas,status){
    walker.children.at(-1).position.x=side*.076
  }
  walker.scale.set(.29,.344,.29)
- const floor=(x,z)=>khiem.sample(x,z)??Math.max(baseFloor(x,z),crane?.deck(x,z)??0)
- const view=createCamera(renderer,anchors)
+ const floor=(x,z)=>cam.sample(x,z)??tu.sample(x,z)??giao.sample(x,z)??xuong.sample(x,z)??tho.sample(x,z)??ung.sample(x,z)??khiem.sample(x,z)??Math.max(hieu.land(x,z),baseFloor(x,z),bridgeFloor(x,z),hieu.sample(x,z)??0)
+ const view=createCamera(renderer,{...anchors,cathedralShot:{
+   entry:nodes['nha-tho-chinh-toa-phu-cam'],court:camPoint(0,55),target:camPoint(0,33)
+ }})
  player.rotation.y=view.yaw
  let lastX,lastZ,legTime=0,lastPose,lastLegYaw
  const reduced=matchMedia('(prefers-reduced-motion: reduce)')
@@ -659,14 +791,23 @@ export async function createScene(canvas,status){
    for(const item of pending){
      if(!item.done&&!item.busy&&Math.hypot(x-item.X,z-item.Z)<5.4)streamStatic(item)
    }
+   park.update(x,z)
+   cathedral.update(x,z)
+   tuLang.update(x,z)
+   namGiao.update(x,z)
+   xuongLang.update(x,z)
+   thienTho.update(x,z)
+   updateUng(x,z)
    const nearKhiem=Math.hypot(x-origin[0],z-origin[1])<15
    if(nearKhiem&&!loadingKhiem){
      loadingKhiem=import('./khiem-lang.js').then(m=>m.buildKhiem(scene)).then(site=>{architecture=site;lastDraw=''}).catch(error=>{console.error(error);setTimeout(()=>{loadingKhiem=null},10000)})
    }
    architecture?.(x,z)
    const inKhiem=khiem.update(x,z,dt,view.camera)
-   const rise=Math.max(0,deck-.028,(khiem.sample(x,z)??0)-.025)
-   const changed=view.update([x,z],following,dt,manual,focus,transport===3,anchors.kydai,stride,rise,view.eyes&&khiem.inTheatre(x,z))
+   const localY=khiem.sample(x,z)
+   const terrainY=localY==null?(cam.sample(x,z)??tu.sample(x,z)??giao.sample(x,z)??xuong.sample(x,z)??tho.sample(x,z)??ung.sample(x,z)??hieu.land(x,z)):0
+   const rise=Math.max(terrainY,hieu.sample(x,z)??0,deck-.028,(localY??0)-.025)
+   const changed=view.update([x,z],following,dt,manual,focus,transport===3,anchors.kydai,stride,rise,view.eyes&&(khiem.inTheatre(x,z)||withinUng(x,z)||withinTu(x,z)||atCam(x,z)),terrainY)
    if(bridgeURL&&rails){
      const u=rails.x-x,v=rails.z-z
      const ahead=u*Math.sin(view.viewYaw)+v*Math.cos(view.viewYaw)
@@ -687,6 +828,7 @@ export async function createScene(canvas,status){
    }
    const drifting=drift(x,z,lighting.night.value,moving||changed||lightChanged)
    const glowing=updateBridge?.(dt,lighting.night.value,x,z)
+   aquarium?.update(x,z,view.diorama)
    const craneLit=crane?.update(dt,lighting.night.value,x,z)
    if(!craneLit&&!inKhiem&&!glowing&&!drifting&&!lightChanged&&!opening&&!changed&&!moving&&lastDraw===state)return
    // Weather particles and bridge lights alone do not move shadow casters.
@@ -707,11 +849,12 @@ export async function createScene(canvas,status){
      rides[transport].roll(reduced.matches?0:travel/rides[transport].group.scale.x,!!(dx||dz)&&!reduced.matches)
    }
    const phase=reduced.matches?0:stride
-   const height=transport?(transport===3?.008:.029+rise):floor(x,z)+.003*Math.abs(Math.sin(phase))
+   const height=transport?(transport===3?.008:Math.max(floor(x,z),.028+rise)+.001):floor(x,z)+.003*Math.abs(Math.sin(phase))
    player.position.set(x,height,z)
    if(transport===1||transport===2){
      const u=.07*Math.sin(player.rotation.y),v=.07*Math.cos(player.rotation.y)
-     const slope=deck?Math.max(.028,deckHeight(x+u,z+v))-Math.max(.028,deckHeight(x-u,z-v)):0
+     const slope=deck?Math.max(.028,deckHeight(x+u,z+v))-Math.max(.028,deckHeight(x-u,z-v)):
+       groundAt(x+u,z+v)-groundAt(x-u,z-v)
      rides[transport].group.rotation.x=-Math.atan2(slope,.14)
    }
    legTime+=dt
@@ -725,9 +868,10 @@ export async function createScene(canvas,status){
    player.visible=!view.eyes
    // Fog is measured from the lens, so keep the same clear area around the player.
    const depth=view.diorama?view.camera.position.distanceTo(player.position)-.5:0
-   scene.fog.near=depth+1.94-.22*autumn-.38*winter
-   scene.fog.far=depth+5.27-.56*autumn-1.08*winter
-   lighting.position(view.camera,a,b)
+   const lakeAir=aquarium?1-T.MathUtils.smoothstep(Math.hypot(x-aquarium.site.x,z-aquarium.site.z),3.1,5):0
+   scene.fog.near=depth+1.94+1.38*lakeAir-.22*autumn-.38*winter
+   scene.fog.far=depth+5.27+2.42*lakeAir-.56*autumn-1.08*winter
+   lighting.position(view.camera,a,b,terrainY)
    walkerEye.set(x,.182+rise,z).applyMatrix4(view.camera.matrixWorldInverse)
    walkerFoot.set(x,.045+rise,z).applyMatrix4(view.camera.matrixWorldInverse)
    if(view.eyes)walkerFoot.z=1
@@ -736,10 +880,11 @@ export async function createScene(canvas,status){
  }
  const tapRay=new T.Raycaster()
  function pickDeck(x,y){
-   if(!craneModel?.visible)return
+   const parts=aquarium?.model.visible?aquarium.parts:craneModel?.visible?crane.parts:null
+   if(!parts)return
    tapRay.setFromCamera({x:x/innerWidth*2-1,y:1-y/innerHeight*2},view.camera)
-   const hit=tapRay.intersectObjects(crane.parts,false)[0]
+   const hit=tapRay.intersectObjects(parts,false)[0]
    if(hit)return [hit.point.x,hit.point.z]
  }
- return {bridgeWalks:crane?.walks,atKhiem:(x,z)=>!!architecture&&(khiem.sample(x,z)!=null||Math.hypot(x-anchors.langtuduc[0],z-anchors.langtuduc[1])<1.6),plots:layout,configure:view.configure,terrain:createTerrain(layout,houses,wet,(x,z)=>khiem.sample(x,z,true),crane?.deck),groundPoint:(x,y)=>pickDeck(x,y)??khiem.project(x,y)??view.groundPoint(x,y),heights,anchors,gates,houses,draw,get diorama(){return view.diorama},steer:view.steer,get yaw(){return view.yaw},screen:view.screen,route,zoom:view.zoom,pan:view.pan,cycle:view.cycle,reset:view.reset}
+ return {atCam,atTu,atGiao,atXuong,atTho,atUng,atHieu,bridgeWalks:[...(crane?.walks??[]),...(aquarium?.site.walks??[])],atKhiem:(x,z)=>!!architecture&&(khiem.sample(x,z)!=null||Math.hypot(x-anchors.langtuduc[0],z-anchors.langtuduc[1])<1.6),plots:layout,configure:view.configure,terrain:{...createTerrain(layout,houses,wet,siteClearance,bridgeFloor),getHeightAt:floor,groundAt},groundPoint:(x,y)=>pickDeck(x,y)??khiem.project(x,y)??view.groundPoint(x,y),heights,anchors,gates,houses,draw,get diorama(){return view.diorama},steer:view.steer,get yaw(){return view.yaw},screen:([x,z],h=0)=>view.screen([x,z],h+groundAt(x,z)),route,zoom:view.zoom,pan:view.pan,cycle:view.cycle,reset:view.reset}
 }

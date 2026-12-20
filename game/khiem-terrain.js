@@ -2,11 +2,10 @@ import * as T from 'three'
 import {metres} from './city-gate.js'
 import plan from '../viewer/public/layout.json' with {type:'json'}
 import {surface,instances} from './khiem-materials.js'
-import {origin,step,local} from './khiem-plan.js'
+import {origin,step,local,khiemWaters} from './khiem-plan.js'
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js'
 
-// Keep the rest of Huế planar. The dense part of the same mesh follows
-// Khiêm Lăng and returns to street level just beyond its enclosing wall.
+// The dense inner survey is also the central patch copied into the regional DEM.
 const N=84, pitch=480/N, datum=.011
 export function buildKhiemTerrain(parent,canvas,features,bytes){
  const height=new Uint8Array(bytes)
@@ -47,7 +46,7 @@ for(let i=0;i<height.length;i++){
  for(const f of layout.yards)if(rect(x,z,f,2.7))height[i]=min(height[i],floor((f[2]+.83)*255/11))
 }
 
-const pools=features.filter(f=>f.level!=null)
+const pools=features.filter(f=>khiemWaters.some(w=>w.id===f.id))
 const terrain=new T.PlaneGeometry(1,1,N+2,N+2).rotateX(-PI/2)
 const pos=terrain.attributes.position
 const axis=(i,c)=>i===0?-90:i===N+2?90:c+((i-1)*pitch-240)*step
@@ -236,10 +235,10 @@ function sample(X,Z,check=false){
 return {sample,terrain,hits,tap,
  inTheatre:(X,Z)=>rect(...local(X,Z),theatre),
  project(x,y){
-  if(!camera||!scene.visible)return
+  if(!camera)return
   ray.setFromCamera({x:x/innerWidth*2-1,y:1-y/innerHeight*2},camera)
   const hit=ray.intersectObjects(hits,false)[0]
-  if(hit&&hit.distance<camera.far&&sample(hit.point.x,hit.point.z)!==undefined)return [hit.point.x,hit.point.z]
+  if(hit&&hit.distance<camera.far&&(hit.point.z>14||sample(hit.point.x,hit.point.z)!==undefined))return [hit.point.x,hit.point.z]
  },
  update(x,z,dt,view){
   camera=view

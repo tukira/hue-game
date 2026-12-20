@@ -179,21 +179,6 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    }
    return
  }
- if(id==='dannamgiao'){
-   for(let i=0;i<3;i++){
-     const g=i===2?disk:box,w=[1.06,.73,.407][i],d=.55-i*.07
-     part(g,[stone,0xe5bc62,slate][i],0,.045+i*.09,0,w,.09,d)
-     part(g,cream,0,.09+i*.09,0,w+.022,.014,d+.02)
-   }
-   steps(.27,.296,.14,7)
-   return
- }
- if(id==='doithienan'){
-   part(ball,0x548c55,0,.01,0,1.96,.58,1.83)
-   hall(0,.265,-.14,.65,.38,.24,clay)
-   for(let i=0;i<22;i++)tree(.82*Math.cos(i*2.4),.65*Math.sin(i*2.4),.34+.09*(i%4),.14)
-   return
- }
  if(id==='hothuytien'){
    part(disk,stone,0,.026,0,.71,.052,.485)
    part(ball,0x527a81,0,.167,0,.555,.443,.48)
@@ -268,24 +253,7 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    }
    return
  }
- if(id==='nhathophucam'){
-   block(stone,0,.244,-.073,.72,.488,.38)
-   for(let i=-6;i<=6;i++){
-     const h=.68-.031*Math.abs(i)
-     block(cream,i*.047,h/2,.132,.036,h,.057)
-     block(ink,i*.047,h*.59,.164,.017,h*.64,.014)
-   }
-   for(const s of sides){
-     const x=s*.367
-     block(0xf1dfbd,x,.502,.087,.132,1.004,.225)
-     for(let j=-1;j<=1;j++)block(slate,x+j*.029,.836,.204,.016,.301,.02)
-     block(wood,x,1.063,.09,.015,.135,.015)
-     block(wood,x,1.078,.09,.08,.012,.015)
-   }
-   block(wood,0,.102,.181,.261,.204,.03)
-   steps(.054,.288,.59,5)
-   return
- }
+
  if(id.startsWith('cho')){
    const east=id==='chodongba'
    facade(0,0,-.09,1,.215,1,9,east?0xd4a652:0xefcc92)
@@ -351,44 +319,6 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    for(const a of [0,.16,.89,1])block(cream,x,y+h*a,z,.081,.027,.081)
    part(cone,stone,x,y+h+.053,z,.069,.086,.069)
  }
- if(id==='langkhaidinh'){
-   for(let i=0;i<3;i++){
-     const z=.178-i*.156
-     block(slate,0,.058+i*.116,-.053-i*.078,1.04-i*.105,.116,.462-i*.156)
-     block(stone,0,.116+i*.116,z,.994-i*.105,.023,.024)
-     for(let j=0;j<5;j++)block(0xc3b7ab,0,.116*i+.023*j+.012,z+.103-.023*j,.204,.025,.025)
-     for(const s of sides)for(let j=0;j<5;j++)block(cream,s*(.13+j*.062),.14+i*.116,z,.017,.067,.017)
-   }
-   facade(0,.348,-.146,.699,.209,1,7,stone)
-   cap(0,.556,-.146,.766,.315,slate,.083)
-   for(const s of sides){
-     pylon(s*.406,.027,.232,.389)
-     for(let j=0;j<4;j++){
-       const x=s*(.198+j*.067)
-       part(eave,stone,x,.172,.122,.052,.11,.05)
-       part(ball,stone,x,.247,.122,.045,.052,.045)
-     }
-   }
-   return
- }
- if(id==='langgialong'||id==='langthieutri'||id==='langminhmang'){
-   const gia=id==='langgialong',minh=id==='langminhmang'
-   if(minh)pond()
-   for(let i=0;i<3;i++)block(i%2?cream:stone,0,.032+i*.064,-.09,.799-i*.078,.064,.412-i*.044)
-   steps(.192,.272,.207,10)
-   for(const s of sides)pylon(s*.462,-.082,0,minh?.447:.556)
-   if(gia){
-     for(const s of sides){
-       block(stone,s*.132,.257,-.083,.22,.134,.238)
-       block(cream,s*.132,.332,-.083,.237,.018,.261)
-     }
-   }else{
-     hall(0,.192,-.09,.579,.352,.164,minh?gold:slate,3,!minh)
-     if(minh)hall(0,.442,-.09,.401,.289,.147,clay,3)
-     else block(stone,0,.282,-.095,.141,.184,.076)
-   }
-   return
- }
  if(id==='chuatudam'||id==='chuaquangminh'){
    const dam=id==='chuatudam'
    hall(.101,.043,-.055,.759,.446,.238,clay)
@@ -411,7 +341,6 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    phuvanlau:[.666,.272,gold,3,true,.488],
    nghenhluongdinh:[.775,.203,gold,5,true,0],
    langducduc:[.693,.192,slate,3,false,.451],
-   langdongkhanh:[.976,.219,clay,7,false,.78],
    'cuuvithancong-left':[1.096,.154,clay,7,true,0],
    'cuuvithancong-right':[1.096,.154,clay,7,true,0]
  }
@@ -427,5 +356,4 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
  }
  if(id==='nghenhluongdinh'||id==='cungtruongsanh')for(const s of sides)hall(s*.437,.044,.058,.239,.293,.156,c,2,true)
  if(id==='langducduc')for(const s of sides)pylon(.451*s,.086,0,.316)
- if(id==='langdongkhanh')for(const s of sides)part(ball,jade,.39*s,y+.161,-.047,.062,.074,.062)
 }

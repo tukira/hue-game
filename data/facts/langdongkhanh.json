@@ -1,24 +1,24 @@
 {
   "id": "lang-dong-khanh",
   "name": {
-    "vi": "Lang Đông Khánh",
-    "en": "Dong Khanh Tomb",
-    "fr": "Tombe de Dong Khanh"
+    "vi": "Lăng Đồng Khánh",
+    "en": "Đồng Khánh Tomb",
+    "fr": "Tombeau de Đồng Khánh"
   },
   "coords": {
-    "lat": 16.4635,
-    "lon": 107.5905,
-    "coordsSource": "https://"
+    "lat": 16.430247,
+    "lon": 107.569739,
+    "coordsSource": "https://www.openstreetmap.org/relation/17953191"
   },
   "tagline": {
-    "vi": "Lang vua cuối cùng của triều Nguyễn",
-    "en": "The last royal tomb of the Nguyen Dynasty",
-    "fr": "La dernière tombe royale de la dynastie Nguyen"
+    "vi": "Tư Lăng · Từ mái ngói điện Ngưng Hy đến những vòm cuốn nhà bia",
+    "en": "Tư Lăng · From Ngưng Hy Hall to the vaulted stele pavilion",
+    "fr": "Tư Lăng · Du temple Ngưng Hy au pavillon de la stèle"
   },
   "body": {
-    "vi": "Lang Đông Khánh là lăng mộ của vua Đông Khánh, vị vua thứ 12 của triều Nguyễn. Lăng được xây dựng năm 1907, nằm ở xã Thủy Bằng, thành phố Huế. Đây là lăng vua cuối cùng được xây dựng theo kiến trúc truyền thống của triều Nguyễn, với quy mô nhỏ gọn nhưng tinh xảo, thể hiện sự suy tàn của vương triều.",
-    "en": "Dong Khanh Tomb is the mausoleum of Emperor Dong Khanh, the 12th emperor of the Nguyen Dynasty. Built in 1907, it is located in Thuy Byong Commune, Hue City. This is the last royal tomb built in the traditional architecture of the Nguyen Dynasty, with a compact but exquisite scale, reflecting the decline of the dynasty.",
-    "fr": "La tombe de Dong Khanh est le mausolée de l'empereur Dong Khanh, le 12e empereur de la dynastie Nguyen. Construite en 1907, elle se trouve dans la commune de Thuy Byong, ville de Hue. C'est la dernière tombe royale construite selon l'architecture traditionnelle de la dynastie Nguyen, avec une échelle compacte mais exquise, reflétant le déclin de la dynastie."
+    "vi": "Tư Lăng là nơi an nghỉ của vua Đồng Khánh. Quần thể được xây dựng và tu sửa qua bốn đời vua, từ 1888 đến 1923. Điện Ngưng Hy hướng đông nam, nhìn ra hồ bán nguyệt. Theo lối thông về phía tây là khu mộ với sân lát gạch ca rô, tượng quan viên và nhà bia mái xám.",
+    "en": "Tư Lăng is the tomb of Emperor Đồng Khánh. Work spanned four reigns from 1888 to 1923. Ngưng Hy Hall faces southeast across the pond. A pine-lined path leads west to the burial grounds.",
+    "fr": "Tư Lăng abrite le tombeau de Đồng Khánh. Les travaux se sont étendus sur quatre règnes de 1888 à 1923. Le temple Ngưng Hy fait face au lac au sud-est. Une allée de pins mène au tombeau à l’ouest."
   },
   "wow": {
     "vi": "Kiến trúc nhỏ gọn nhưng tinh xảo, thể hiện sự chuyển giao giữa truyền thống và hiện đại.",
@@ -28,88 +28,43 @@
   "claims": [
     {
       "id": "1",
-      "text_en": "Dong Khanh Tomb is the last royal tomb of the Nguyen Dynasty.",
+      "text_en": "Work at Tư Lăng spanned four reigns, from 1888 to 1923.",
       "appearsIn": [
-        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
+        "body"
       ],
       "sources": [
         {
-          "publisher": "Khampha Hue",
-          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
-          "url": "https://",
-          "tier": 3,
-          "accessed": "2026-12-06",
-          "evidence": "Lang Đông Khánh là lăng vua cuối cùng của triều Nguyễn.",
+          "publisher": "Báo Ảnh Việt Nam",
+          "title": "Một thoáng Tư Lăng",
+          "url": "https://vietnam.vnanet.vn/vietnamese/long-form/mot-thoang-tu-lang-367081.html",
+          "tier": 1,
+          "evidence": "Công việc xây dựng và tu sửa kéo dài qua bốn đời vua.",
           "matchTerms": [
-            "lang-dong-khanh",
-            "lăng vua cuối cùng",
-            "triều Nguyễn"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2",
-      "text_en": "The tomb was built in 1907.",
-      "appearsIn": [
-        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
-      ],
-      "sources": [
-        {
-          "publisher": "Khampha Hue",
-          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
-          "url": "https://",
-          "tier": 3,
-          "accessed": "2026-12-06",
-          "evidence": "Lăng được xây dựng năm 1907.",
-          "matchTerms": [
-            "xây dựng",
-            "1907"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3",
-      "text_en": "It is located in Thuy Byong Commune, Hue City.",
-      "appearsIn": [
-        "https://khamphahue.com.vn/Tin-tuc/tid/Kham-pha-7-lang-tam-vua-trieu-Nguyen-noi-bat-nhat-tai-Hue.html/pid/16494/cid/598"
-      ],
-      "sources": [
-        {
-          "publisher": "Khampha Hue",
-          "title": "Khám phá 7 lăng tẩm vua triều Nguyễn nổi bật nhất tại Huế",
-          "url": "https://",
-          "tier": 3,
-          "accessed": "2026-12-06",
-          "evidence": "Nằm ở xã Thủy Bằng, thành phố Huế.",
-          "matchTerms": [
-            "xã Thủy Bằng",
-            "thành phố Huế"
+            "Tư Lăng",
+            "1923"
           ]
         }
       ]
     }
   ],
-  "reviewed": true,
+  "reviewed": false,
   "history": {
-    "date": "2026-12-06",
-    "vi": "Lang Đông Khánh được xây dựng năm 1907, là lăng mộ của vua Đông Khánh, vị vua thứ 12 của triều Nguyễn. Lăng nằm ở xã Thủy Bằng, thành phố Huế, thể hiện kiến trúc truyền thống cuối cùng của vương triều.",
-    "en": "Dong Khanh Tomb was built in 1907, the mausoleum of Emperor Dong Khanh, the 12th emperor of the Nguyen Dynasty. Located in Thuy Byong Commune, Hue City, it represents the last traditional architecture of the dynasty.",
-    "fr": "La tombe de Dong Khanh a été construite en 1907, le mausolée de l'empereur Dong Khanh, le 12e empereur de la dynastie Nguyen. Située dans la commune de Thuy Byong, ville de Hue, elle représente la dernière architecture traditionnelle de la dynastie."
+    "vi": "Vua Khải Định tiếp tục tu sửa điện và xây dựng khu mộ cho cha mình.",
+    "en": "Khải Định continued work on the temple and his father’s tomb.",
+    "fr": "Khải Định poursuivit les travaux du temple et du tombeau de son père."
   },
   "milestones": [
     {
-      "date": "1907",
-      "vi": "Lăng Đông Khánh được xây dựng.",
-      "en": "Dong Khanh Tomb was built.",
-      "fr": "La tombe de Dong Khanh a été construite.",
+      "date": "1923",
+      "vi": "Hoàn tất công việc tu sửa.",
+      "en": "Restoration completed.",
+      "fr": "Fin des travaux.",
       "claim": "1"
     }
   ],
   "background": {
-    "vi": "Vua Đông Khánh trị vì ngắn ngủi từ năm 1907 đến 1907. Lăng của ông được xây dựng trong bối cảnh triều Nguyễn đang suy tàn, thể hiện sự chuyển giao giữa kiến trúc truyền thống và ảnh hưởng phương Tây.",
-    "en": "Emperor Dong Khanh reigned briefly from 1907 to 1907. His tomb was built in the context of the declining Nguyen Dynasty, reflecting the transition between traditional architecture and Western influence.",
-    "fr": "L'empereur Dong Khanh a régné brièvement de 1907 à 1907. Sa tombe a été construite dans le contexte de la dynastie Nguyen en déclin, reflétant la transition entre l'architecture traditionnelle et l'influence occidentale."
+    "vi": "Vua Khải Định tiếp tục tu sửa điện và xây dựng khu mộ cho cha mình.",
+    "en": "Khải Định continued work on the temple and his father’s tomb.",
+    "fr": "Khải Định poursuivit les travaux du temple et du tombeau de son père."
   }
 }

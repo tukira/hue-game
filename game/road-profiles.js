@@ -31,7 +31,7 @@ export function junctions(edges){
  return links
 }
 
-export function buildRoads(roads,edges,links,profiles,nguyenHoang=false){
+export function buildRoads(roads,edges,links,profiles,nguyenHoang=false,groundAt){
  const styles={}
  for(const [key,[,width]] of Object.entries(profiles)){
    const f=finishes[key],core=.337+.041*width
@@ -47,7 +47,7 @@ export function buildRoads(roads,edges,links,profiles,nguyenHoang=false){
  }
  const pos=[],rgb=[],pattern=[],indices=[],caps=new Set()
  function vertex(x,y,z,c,u=0,v=0,fade=0,tiles=1){
-   pos.push(x,y,z);rgb.push(c.r,c.g,c.b);pattern.push(u,v,fade,tiles)
+   pos.push(x,y+(groundAt?.(x,z)??0),z);rgb.push(c.r,c.g,c.b);pattern.push(u,v,fade,tiles)
    return pos.length/3-1
  }
  // Sort the outgoing directions once so each inside corner gets one fillet.
@@ -74,6 +74,11 @@ export function buildRoads(roads,edges,links,profiles,nguyenHoang=false){
    const from=deckEnds.get(a)??0
    const to=len-(deckEnds.get(b)??0)
    const stops=new Set([from,to])
+   // Short cross sections follow the hillside even on long uninterrupted roads.
+   if(groundAt&&Math.max(z,z+dz)>14){
+     const n=Math.ceil(len/.16)
+     for(let i=1;i<n;i++)stops.add(len*i/n)
+   }
    for(let j=0;j<=4;j++){
      const d=flat+(blend-flat)*j/4
      stops.add(d);stops.add(len-d)

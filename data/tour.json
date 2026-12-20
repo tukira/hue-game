@@ -13,6 +13,6 @@
   "routes": [
     {"name":"Dạo Hoàng thành","stops":["ngomon","dienthaihoa","duyetthiduong","vuoncoha"]},
     {"name":"Bên dòng Hương","stops":["kydai","phuvanlau","nghenhluongdinh","cautruongtien","chodongba"]},
-    {"name":"Đồi thông và lăng tẩm","stops":["doithienan","hothuytien","langkhaidinh"]}
+    {"name":"Từ hồ Thủy Tiên đến lăng Khải Định","stops":["hothuytien","chuaquangminh","langkhaidinh"]}
   ]
 }

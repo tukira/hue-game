@@ -1,0 +1,666 @@
+{
+ "type": "FeatureCollection",
+ "frame": {
+  "origin": [
+   107.58774,
+   16.45262
+  ],
+  "angle": 200
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5875013,
+       16.4528622
+      ],
+      [
+       107.5875244,
+       16.4529148
+      ],
+      [
+       107.5875897,
+       16.45289
+      ],
+      [
+       107.5876924,
+       16.4529222
+      ],
+      [
+       107.587719,
+       16.4529773
+      ],
+      [
+       107.5877763,
+       16.4529523
+      ],
+      [
+       107.5877504,
+       16.4528942
+      ],
+      [
+       107.5878427,
+       16.452633
+      ],
+      [
+       107.5879243,
+       16.4526605
+      ],
+      [
+       107.5879853,
+       16.4525016
+      ],
+      [
+       107.5878885,
+       16.452469
+      ],
+      [
+       107.5879217,
+       16.452375
+      ],
+      [
+       107.5878974,
+       16.4523348
+      ],
+      [
+       107.587852,
+       16.4523104
+      ],
+      [
+       107.5877938,
+       16.452306
+      ],
+      [
+       107.5877596,
+       16.4523219
+      ],
+      [
+       107.5877209,
+       16.4524144
+      ],
+      [
+       107.5876273,
+       16.4523822
+      ],
+      [
+       107.5875692,
+       16.4525408
+      ],
+      [
+       107.5876584,
+       16.4525707
+      ],
+      [
+       107.5875616,
+       16.4528354
+      ],
+      [
+       107.5875013,
+       16.4528622
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 118792054
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "thanh_duong",
+    "scale": 1,
+    "yaw": 0,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.58774,
+     16.45262,
+     20.676
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "mat_tien",
+    "scale": 1,
+    "yaw": 0,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.58774,
+     16.45262,
+     20.676
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.587756692,
+       16.452971999,
+       18.576
+      ],
+      [
+       107.587492733,
+       16.452879294,
+       19.882
+      ],
+      [
+       107.587441494,
+       16.453015137,
+       18.325
+      ],
+      [
+       107.587705453,
+       16.453107842,
+       17.341
+      ],
+      [
+       107.587756692,
+       16.452971999,
+       18.576
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.587705453,
+       16.453107842,
+       17.341
+      ],
+      [
+       107.587503084,
+       16.453036768,
+       18.131
+      ],
+      [
+       107.58748387,
+       16.453087709,
+       17.56
+      ],
+      [
+       107.587686238,
+       16.453158783,
+       16.774
+      ],
+      [
+       107.587705453,
+       16.453107842,
+       17.341
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "tuong",
+    "scale": 1,
+    "yaw": 14,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587707879,
+     16.45302216,
+     18.217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.587769485,
+       16.452990914,
+       18.381
+      ],
+      [
+       107.587751888,
+       16.452984734,
+       18.484
+      ],
+      [
+       107.587697447,
+       16.453129067,
+       17.105
+      ],
+      [
+       107.587715044,
+       16.453135247,
+       17.036
+      ],
+      [
+       107.587769485,
+       16.452990914,
+       18.381
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.587881166,
+       16.452708039,
+       19.272
+      ],
+      [
+       107.58785477,
+       16.452698768,
+       19.516
+      ],
+      [
+       107.587784317,
+       16.452885552,
+       19.053
+      ],
+      [
+       107.587810713,
+       16.452894823,
+       18.788
+      ],
+      [
+       107.587881166,
+       16.452708039,
+       19.272
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.587863181,
+       16.452663262,
+       19.527
+      ],
+      [
+       107.587845583,
+       16.452657082,
+       19.702
+      ],
+      [
+       107.587730296,
+       16.452962728,
+       18.677
+      ],
+      [
+       107.587747893,
+       16.452968909,
+       18.609
+      ],
+      [
+       107.587863181,
+       16.452663262,
+       19.527
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587982447,
+     16.452426318,
+     18.249
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587943177,
+     16.452662513,
+     18.807
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587857552,
+     16.452757435,
+     19.351
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587812718,
+     16.452876297,
+     18.911
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587726252,
+     16.453105532,
+     17.367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "tuong",
+    "scale": 1,
+    "yaw": -14,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587496712,
+     16.452947995,
+     19.116
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "garden"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.58759961,
+       16.452609153,
+       21.237
+      ],
+      [
+       107.587573214,
+       16.452599883,
+       21.37
+      ],
+      [
+       107.587502761,
+       16.452786667,
+       20.883
+      ],
+      [
+       107.587529157,
+       16.452795937,
+       20.69
+      ],
+      [
+       107.58759961,
+       16.452609153,
+       21.237
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.587634417,
+       16.452582918,
+       21.206
+      ],
+      [
+       107.587616819,
+       16.452576738,
+       21.294
+      ],
+      [
+       107.587501532,
+       16.452882384,
+       19.833
+      ],
+      [
+       107.587519129,
+       16.452888564,
+       19.726
+      ],
+      [
+       107.587634417,
+       16.452582918,
+       21.206
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587683294,
+     16.452321252,
+     20.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587556038,
+     16.452526546,
+     21.706
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587558399,
+     16.452652369,
+     21.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587513565,
+     16.452771231,
+     20.955
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Sân nhà thờ",
+    "look": [
+     107.58763432,
+     16.452900176,
+     19.365
+    ],
+    "body": "Từ sân nhìn lên, hai tháp chuông cao 43,5 m ôm lấy mặt đứng cong lõm.",
+    "interior": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587563866,
+     16.45308696,
+     17.574
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Cửa chính",
+    "look": [
+     107.587647129,
+     16.452866215,
+     19.645
+    ],
+    "body": "Bậc đá dẫn tới ba cửa dưới ban công và dải kính màu giữa mặt tiền.",
+    "interior": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587586283,
+     16.453027528,
+     18.208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Gian giữa",
+    "look": [
+     107.587804049,
+     16.452450196,
+     20.323
+    ],
+    "body": "Các sườn bê tông uốn vào giữa lòng nhà thờ. Cửa kính màu chạy dọc hai bên.",
+    "interior": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587663142,
+     16.452823764,
+     19.979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Cung thánh",
+    "look": [
+     107.587829668,
+     16.452382275,
+     19.786
+    ],
+    "body": "Các bậc tròn nâng bàn thờ đá cẩm thạch lên cao ở cuối lối giữa.",
+    "interior": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.587778429,
+     16.452518118,
+     20.799
+    ]
+   }
+  }
+ ]
+}

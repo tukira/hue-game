@@ -1,20 +1,22 @@
 import * as T from 'three'
 
 // Parts of each building share one hinge. Batch only local scenery, including shadows.
-export function createUnfolding(){
+export function createUnfolding(groundAt=()=>0){
  const cells=new Map(),fixed=[],meshes=[]
  const reduced=matchMedia('(prefers-reduced-motion: reduce)')
  let group,visible=[],previousX,previousZ,previousYaw,animating=false
  const key=(x,z)=>Math.floor(x)*256+Math.floor(z)
  function begin(x,z,reach=3.35,gate=false){
    // Start opening scenery earlier as the clear foreground extends.
-   group={x,z,reach:reach+.42,gate,parts:[],progress:0}
+   group={x,z,base:groundAt(x,z),reach:reach+.42,gate,parts:[],progress:0}
    const cell=key(x,z)
    if(!cells.has(cell))cells.set(cell,[])
    cells.get(cell).push(group)
    return group
  }
  function part(matrix,color){
+   // Translate the assembly as a whole so windows, roofs and trunks stay aligned.
+   if(group)matrix.elements[13]+=group.base
    const item={matrix,color,flood:group?.flood}
    if(group)group.parts.push(item)
    else fixed.push(item)
@@ -92,7 +94,7 @@ export function createUnfolding(){
          entry.open=d<entry.reach+(ahead>0?.4:0)||entry.progress>0
          entry.distance=d
          if(camera&&entry.solid&&entry.progress===1&&d<2.8){
-           const u=entry.x-camera.position.x,v=entry.solid-camera.position.y,w=entry.z-camera.position.z
+           const u=entry.x-camera.position.x,v=entry.base+entry.solid-camera.position.y,w=entry.z-camera.position.z
            const distance=Math.hypot(u,v,w)
            if(distance>.3)blockers.push({u:u/distance,v:v/distance,w:w/distance,distance,slope:entry.solid/distance})
          }
@@ -120,7 +122,7 @@ export function createUnfolding(){
        lift-=.95*smooth(behind,-.19,.25)*(1-smooth(behind,1.3,2.1))*(1-smooth(side,.48,.95))
      }
      // Keep the passage at full width and height, retract only the upper floors.
-     const bottom=entry.hingeHeight??(entry.passage?.318:.012)
+     const bottom=entry.base+(entry.hingeHeight??(entry.passage?.318:.012))
      entry.lift=lift
      // A compressed flag looks like a stripe. Hide it on the camera side.
      if(entry.mast&&lift<.72)continue

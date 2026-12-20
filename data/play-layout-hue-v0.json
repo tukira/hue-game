@@ -23,14 +23,8 @@
       -0.2783662,
       27.7430558
     ],
-    "thuan-hoa-duong-tran-phu-02": [
-      11.6972323,
-      12.9574479
-    ],
-    "nha-tho-chinh-toa-phu-cam": [
-      11.9657632,
-      11.0570796
-    ],
+    "thuan-hoa-duong-tran-phu-02": [11.71, 13.2],
+    "nha-tho-chinh-toa-phu-cam": [11.93, 10.75],
     "chua-tu-dam": [
       4.5569321,
       13.3540301
@@ -135,25 +129,22 @@
       -14.0160824,
       15.6824024
     ],
-    "thuan-hoa-duong-tran-phu-01": [
-      14.0761632,
-      12.6712231
-    ],
+    "thuan-hoa-duong-tran-phu-01": [14.57, 12.9],
     "lang-tam-doan-nhu-hai-02": [
       -5.2170503,
       17.8198468
     ],
     "chua-quang-minh": [
       6.0324643,
-      20.9887687
+      25.0887687
     ],
     "lang-tam-dai-nam-03": [
       13.3675856,
       27.2128026
     ],
     "lang-tam-le-ngo-cat-03": [
-      0.4372736,
-      16.5458303
+      0.68,
+      16.51
     ],
     "lang-tam-huyen-tran-cong-chua": [
       -7.2310276,
@@ -180,8 +171,8 @@
       20.086373
     ],
     "lang-tam-dai-nam-04": [
-      3.3625365,
-      28.0354228
+      4.95,
+      29.45
     ],
     "lang-tam-doan-nhu-hai-01": [
       -10.8322501,
@@ -196,8 +187,8 @@
       21.9160046
     ],
     "lang-tam-dai-nam-02": [
-      10.2533085,
-      22.1557326
+      10.64,
+      25.85
     ],
     "thuan-hoa-bung-binh-hung-vuong": [
       19.4234185,
@@ -222,6 +213,18 @@
     "thuan-hoa-vo-van-kiet": [
       18.3287536,
       17.1642001
+    ],
+    "ung-lang-vong-tay": [
+      7.2,
+      36.88
+    ],
+    "ung-lang-vong-dong": [
+      12.22,
+      36.88
+    ],
+    "ung-lang-noi-tinh-lo": [
+      13.42,
+      33.96
     ],
     "lang-tam-duong-tinh-25-02": [
       14.8599192,
@@ -248,11 +251,11 @@
       25.6120733
     ],
     "lang-tam-vo-van-kiet-01": [
-      5.6745641,
-      18.8224211
+      5.95,
+      22.94
     ],
     "lang-tam-dai-nam-01": [
-      1.5283057,
+      1.33,
       19.0844943
     ],
     "ho-thuy-tien": [
@@ -323,6 +326,33 @@
       19.1455213,
       10.1896136
     ],
+    "nam-giao-vong": [
+      3.71,
+      22.17
+    ],
+    "dai-nam-bac": [
+      12.72,
+      25.64
+    ],
+    "vo-van-kiet-vong": [12.92,22.48],
+    "dai-nam-dong": [8.9,28.48],
+    "dai-nam-doc": [
+      7.6,
+      29.38
+    ],
+    "nam-giao-tay": [1.88,21.82],
+    "nam-giao-tay-nam": [
+      4.24,
+      22.95
+    ],
+    "thuy-tien-bo-bac": [
+      4.23,
+      25.46
+    ],
+    "thuy-tien-bo-dong": [
+      5.18,
+      27.15
+    ],
     "dan-nam-giao": [
       5.1589935,
       16.5181732
@@ -370,10 +400,6 @@
     "kinh-thanh-dao-duy-anh-02": [
       0.3409304,
       -19.6457067
-    ],
-    "doi-thien-an-hue": [
-      4.9442008,
-      22.1742008
     ],
     "kinh-thanh-tang-bat-ho-02": [
       -20.9307413,
@@ -632,8 +658,8 @@
       15.5904786
     ],
     "vo-van-kiet-tay": [
-      10.7030545,
-      18.8255598
+      10.7,
+      22.92
     ],
     "hung-vuong-nam": [
       22.0501907,
@@ -929,6 +955,8 @@
       "name": "Đại Nam",
       "via": [
         "lang-khai-dinh",
+        "dai-nam-dong",
+        "dai-nam-doc",
         "lang-tam-dai-nam-04"
       ]
     },
@@ -956,6 +984,7 @@
       "name": "Đại Nam",
       "via": [
         "lang-tam-dai-nam-03",
+        "dai-nam-bac",
         "lang-tam-dai-nam-02"
       ]
     },
@@ -1564,6 +1593,9 @@
       "name": "Đường Minh Mạng",
       "via": [
         "lang-tam-dai-nam-01",
+        "nam-giao-tay",
+        "nam-giao-vong",
+        "nam-giao-tay-nam",
         "lang-tam-vo-van-kiet-01"
       ]
     },
@@ -1573,6 +1605,9 @@
       "name": "Đường không tên 36",
       "via": [
         "lang-tam-duong-tinh-25-01",
+        "ung-lang-vong-tay",
+        "ung-lang-vong-dong",
+        "ung-lang-noi-tinh-lo",
         "lang-tam-duong-tinh-25-02"
       ]
     },
@@ -1596,11 +1631,13 @@
     },
     {
       "district": "lang-tam",
-      "profile": "boulevard",
-      "name": "Đường không tên 38",
+      "profile": "lang_tam",
+      "name": "Đường ven hồ Thủy Tiên",
       "via": [
-        "ho-thuy-tien",
-        "doi-thien-an-hue"
+        "nam-giao-tay-nam",
+        "thuy-tien-bo-bac",
+        "thuy-tien-bo-dong",
+        "lang-tam-dai-nam-04"
       ]
     },
     {
@@ -2477,16 +2514,23 @@
       "district": "thuan-hoa",
       "via": [
         "vo-van-kiet-tay",
+        "vo-van-kiet-vong",
         "thuan-hoa-vo-van-kiet"
       ]
+    },
+    {
+      "name": "Lối bờ bắc Thủy Tiên",
+      "profile": "lang_tam",
+      "district": "lang-tam",
+      "via": ["ho-thuy-tien", "nam-giao-tay"]
     },
     {
       "name": "Lối Đàn Nam Giao",
       "profile": "lang_tam",
       "district": "lang-tam",
       "via": [
-        "dan-nam-giao",
-        "lang-tam-vo-van-kiet-01"
+        "lang-tam-le-ngo-cat-03",
+        "lang-tam-dai-nam-01"
       ]
     },
     {
@@ -2553,15 +2597,6 @@
       ]
     },
     {
-      "name": "Lối lên đồi Thiên An",
-      "profile": "lang_tam",
-      "district": "lang-tam",
-      "via": [
-        "chua-quang-minh",
-        "doi-thien-an-hue"
-      ]
-    },
-    {
       "name": "Lối vào lăng Tự Đức",
       "profile": "lang_tam",
       "district": "lang-tam",
@@ -2613,15 +2648,6 @@
       "via": [
         "lang-tam-duong-tinh-25-02",
         "lang-tam-dai-nam-03"
-      ]
-    },
-    {
-      "name": "Lối Đại Nam – đồi Thiên An",
-      "profile": "lang_tam",
-      "district": "lang-tam",
-      "via": [
-        "lang-tam-dai-nam-04",
-        "doi-thien-an-hue"
       ]
     },
     {
@@ -3279,17 +3305,14 @@
     "nhathophucam": {
       "district": "thuan-hoa",
       "arrival": "nha-tho-chinh-toa-phu-cam",
-      "facing": 0,
+      "facing": 200,
       "context": "hue-v0",
-      "kind": "shore",
-      "center": [
-        12.5884437,
-        10.9847592
-      ],
-      "rotation": 285,
-      "scale": 1.0336,
-      "width": 1,
-      "depth": 0.7,
+      "kind": "cathedral",
+      "center": [13.07, 11.39],
+      "rotation": 200,
+      "scale": 0.032,
+      "width": 1.344,
+      "depth": 2.768,
       "apron": 1
     },
     "langducduc": {
@@ -3325,6 +3348,7 @@
       "apron": 1
     },
     "dannamgiao": {
+      "courtCenter": [6.52,19.64],
       "district": "lang-tam",
       "arrival": "dan-nam-giao",
       "facing": 0,
@@ -3357,6 +3381,11 @@
       "apron": 1
     },
     "langdongkhanh": {
+      "courts": {
+        "temple": [-4.03, 19.5, 26],
+        "tomb": [-7.32, 19.36, 82],
+        "unit": 0.04
+      },
       "district": "lang-tam",
       "arrival": "lang-dong-khanh",
       "facing": 0,
@@ -3380,7 +3409,7 @@
       "kind": "court",
       "center": [
         5.0855867,
-        20.4420887
+        24.5420887
       ],
       "rotation": 89.79380535,
       "scale": 1.36,
@@ -3389,6 +3418,7 @@
       "apron": 1
     },
     "langthieutri": {
+      "courtCenter": [-4.55, 27.04],
       "district": "lang-tam",
       "arrival": "lang-thieu-tri",
       "facing": 0,
@@ -3404,22 +3434,6 @@
       "depth": 0.7,
       "apron": 1
     },
-    "doithienan": {
-      "district": "lang-tam",
-      "arrival": "doi-thien-an-hue",
-      "facing": 0,
-      "context": "hue-v0",
-      "kind": "court",
-      "center": [
-        6.1038559,
-        23.3338559
-      ],
-      "rotation": 254.79380535,
-      "scale": 1,
-      "width": 1,
-      "depth": 0.7,
-      "apron": 1
-    },
     "hothuytien": {
       "district": "lang-tam",
       "arrival": "ho-thuy-tien",
@@ -3427,10 +3441,10 @@
       "context": "hue-v0",
       "kind": "shore",
       "center": [
-        0.8173231,
-        20.9410785
+        0.487486,
+        20.6440157
       ],
-      "rotation": 344.79380535,
+      "rotation": 307.70619465,
       "scale": 1.36,
       "width": 1,
       "depth": 0.7,
@@ -3459,8 +3473,8 @@
       "context": "hue-v0",
       "kind": "court",
       "center": [
-        -6.3977865,
-        31.5293294
+        -5.9700434,
+        32.3601561
       ],
       "rotation": 135,
       "scale": 1.36,
@@ -3477,6 +3491,10 @@
       "center": [
         15.796942,
         36.0766162
+      ],
+      "courtCenter": [
+        20,
+        38.65
       ],
       "rotation": 277.70619465,
       "scale": 1.36,
@@ -4771,60 +4789,96 @@
       "id": "Hồ Thủy Tiên",
       "outline": [
         [
-          -1.4257992,
-          22.7942008
+          -2.25,
+          23.54
         ],
         [
-          -1.1557992,
-          22.3742008
+          -1.95,
+          22.94
         ],
         [
-          -0.6857992,
-          22.3442008
+          -1.31,
+          22.48
         ],
         [
-          -0.5657992,
-          22.9142008
+          -0.64,
+          22.34
         ],
         [
-          0.6142008,
-          22.9642008
+          0.23,
+          22.39
         ],
         [
-          0.8642008,
-          22.4142008
+          0.83,
+          22.61
         ],
         [
-          2.2842008,
-          22.5742008
+          1.68,
+          22.43
         ],
         [
-          3.0342008,
-          23.1342008
+          2.65,
+          22.62
         ],
         [
-          3.2542008,
-          24.0242008
+          3.32,
+          22.98
         ],
         [
-          2.4842008,
-          24.8742008
+          3.69,
+          23.52
         ],
         [
-          1.2442008,
-          25.1142008
+          3.53,
+          24.16
         ],
         [
-          0.4142008,
-          24.6742008
+          3.69,
+          24.82
         ],
         [
-          -0.2857992,
-          23.9442008
+          3.52,
+          25.58
         ],
         [
-          -1.0957992,
-          23.5042008
+          2.93,
+          25.8
+        ],
+        [
+          2.33,
+          25.69
+        ],
+        [
+          1.84,
+          26.12
+        ],
+        [
+          1.09,
+          26.45
+        ],
+        [
+          0.36,
+          26.4
+        ],
+        [
+          -0.24,
+          26.03
+        ],
+        [
+          -0.82,
+          25.41
+        ],
+        [
+          -1.57,
+          25.17
+        ],
+        [
+          -1.98,
+          24.78
+        ],
+        [
+          -2.07,
+          24.18
         ]
       ]
     },
