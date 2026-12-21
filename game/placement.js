@@ -50,8 +50,8 @@ export function insideWater(polygons,x,z){
 export function dryPlot(wet,x,z,w,d,r){
  if(wet(x,z))return false
  const c=Math.cos(r),s=Math.sin(r)
- for(const i of [-1,1])for(const j of [-1,1]){
-   if(wet(x+i*w*c+j*d*s,z-i*w*s+j*d*c))return false
+ for(const i of [-1,0,1])for(const j of [-1,0,1]){
+   if((i||j)&&wet(x+i*w*c+j*d*s,z-i*w*s+j*d*c))return false
  }
  return true
 }
@@ -72,7 +72,7 @@ export function placeLandmarks(places,nodes,roads,wet,custom=new Map()){
  for(const p of [...places].sort((a,b)=>priority(a)-priority(b))){
    if(!custom.has(p.id)&&['river','bridge'].includes(p.kind))continue
    const [x,z]=nodes[p.arrival]
-   if(p.kind==='watergate'){
+   if(p.kind==='watergate'||p.kind==='dam'){
      const [a,b]=p.center,w=p.width/2,d=p.depth/2
      const lot={x:a,z:b,w,d,r:p.rotation*Math.PI/180,size:1,radius:Math.hypot(w,d)}
      result.set(p.id,lot)
@@ -83,7 +83,7 @@ export function placeLandmarks(places,nodes,roads,wet,custom=new Map()){
    const passage=p.kind==='gate'&&!custom.has(p.id)
    let [w,d]=custom.has(p.id)?[.5*size,.5*size]:
      passage?[.69*size,.315*size]:
-     p.id==='kydai'?[.502*size,.22*size]:p.id==='chuathienmu'?[.28*size,.28*size]:
+     p.id==='kydai'?[.502*size,.22*size]:
      [.57*size,.31*size]
    if(p.id==='phuvanlau'||p.id==='nghenhluongdinh'){
      w=size/2
@@ -156,6 +156,12 @@ export function placeLandmarks(places,nodes,roads,wet,custom=new Map()){
  return result
 }
 
+// Shared lamp dimensions and daylight emissive colour for Phú Xuân and Đập Đá.
+export const bridgeLamp=[
+ [.181,.019,.312,.019,0x50516a],
+ [.349,.057,.058,.056,0xff394a]
+]
+
 // Each beam is checked using its horizontal projection after tilting.
 export function* bridgeRails({arrival,id},nodes,edges,roads,wet){
  const [x,z]=nodes[arrival]
@@ -218,8 +224,7 @@ export function* bridgeRails({arrival,id},nodes,edges,roads,wet){
          yield* beam(t,.07+dy/2,.008,.008,Math.hypot(step,dy),color,Math.atan2(i%2?dy:-dy,step))
        }
        if(!steel&&!bow&&i%10===4){
-         yield* beam(t,.181,.019,.312,.019,0x50516a)
-         yield* beam(t,.349,.057,.058,.056,0xff394a)
+         for(const part of bridgeLamp)yield* beam(t,...part)
        }
        if(gazebo&&i===n/2){
          for(const s of [-1,1])yield* beam(t+s*.084,.171,.025,.31,.025,0xae4431,0,.433)

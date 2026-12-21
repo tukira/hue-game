@@ -41,9 +41,31 @@ function blur(data:Float32Array,width:number,radius:number) {
 
 export const gameExaggeration = 1.5
 
+interface SiteProjection {
+  (x:number,z:number,base:number,elevation:(lon:number,lat:number)=>number):number
+  approach?:(x:number,z:number,y:number,finish:boolean)=>number
+  fixed?:(x:number,z:number,spacing:number)=>boolean
+}
+
+// Diffuse height differences after the surveyed sites have been inserted.
+// Never diffuse through water or into a fixed foundation. Red/black sweeps
+// let both sides of each road share a single continuous terrain surface.
+function smoothApproaches(grid:Float32Array,width:number,spacing:number,fixed:Uint8Array) {
+  const height=grid.length/width
+  const passes=Math.ceil((.85/spacing)**2)
+  for(let pass=0;pass<passes;pass++){
+    for(let parity=0;parity<2;parity++)for(let j=1;j<height-1;j++){
+      const end=(j+1)*width-1
+      for(let k=j*width+1+((j+parity)&1);k<end;k+=2){
+        if(!fixed[k])grid[k]=(grid[k-1]+grid[k+1]+grid[k-width]+grid[k+width])*.25
+      }
+    }
+  }
+}
+
 export function buildGameRelief(dem:Raster, localPatch:BufferGeometry, plots:ReadonlyMap<string,Plot>,
   waters:Water[], exaggeration=gameExaggeration,
-  projectSite?:(x:number,z:number,base:number,elevation:(lon:number,lat:number)=>number)=>number) {
+  projectSite?:SiteProjection) {
   const {lon,lat,degreesX,degreesY}=dem
   if(lon===undefined || lat===undefined || !degreesX || !degreesY) throw new Error('Missing DEM georeference')
   const source = heightmapSurface(dem.grid,dem.width,dem.height)
@@ -151,6 +173,24 @@ export function buildGameRelief(dem:Raster, localPatch:BufferGeometry, plots:Rea
       if(i>=left&&i<=left+size&&j>=top&&j<=top+size)continue
       const index=j*width+i
       grid[index]=projectSite(x0+i*spacing,z0+j*spacing,grid[index],elevation)
+    }
+  }
+  if(projectSite?.fixed){
+    const fixed=new Uint8Array(grid.length)
+    const pads=[...plots.values()].filter(p=>p.z>=z0)
+    for(let j=0;j<height;j++)for(let i=0;i<width;i++){
+      const k=j*width+i,x=x0+i*spacing,z=z0+j*spacing
+      if(shore[k] || (i>=left&&i<=left+size&&j>=top&&j<=top+size)
+        || projectSite.fixed(x,z,spacing)
+        || pads.some(p=>(x-p.x)**2+(z-p.z)**2<=(p.radius+spacing*Math.SQRT2)**2))fixed[k]=1
+      else if(projectSite.approach)grid[k]=projectSite.approach(x,z,grid[k],false)
+    }
+    smoothApproaches(grid,width,spacing,fixed)
+    // Fit long approach grades last so nearby level pads cannot pull a dip
+    // into the climb. Only free ground may change.
+    if(projectSite.approach)for(let j=1;j<height-1;j++)for(let i=1;i<width-1;i++){
+      const k=j*width+i
+      if(!fixed[k])grid[k]=projectSite.approach(x0+i*spacing,z0+j*spacing,grid[k],true)
     }
   }
   const field=heightmapSurface(grid,width,height,{cellSizeX:spacing,cellSizeZ:spacing,originX:x0,originZ:z0})

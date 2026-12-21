@@ -17,7 +17,7 @@ async function pack(file){
    }
  }
  // The aquarium samples its deck in world space, including glTF's decode transform.
- const tomb=file.includes('/hieu_lang/')||file.includes('/ung_lang/')||file.includes('/thien_tho/')||file.includes('/xuong_lang/')||file.includes('/nam_giao/')||file.includes('/tu_lang/')||file.includes('/phu_cam/')
+ const tomb=file.includes('/hieu_lang/')||file.includes('/ung_lang/')||file.includes('/thien_tho/')||file.includes('/xuong_lang/')||file.includes('/tu_dam/')||file.includes('/thien_mu/')||file.includes('/nam_giao/')||file.includes('/tu_lang/')||file.includes('/phu_cam/')||file.includes('/an_dinh/')||file.includes('/thai_hoa/')||file.includes('/kien_trung/')||file.includes('/hoang_thanh/')
  if(tomb||basename(file)==='hothuytien.glb'){
    await doc.transform(quantize({quantizePosition:14,quantizeNormal:8}))
  }

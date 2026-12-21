@@ -25,9 +25,10 @@
     ],
     "thuan-hoa-duong-tran-phu-02": [11.71, 13.2],
     "nha-tho-chinh-toa-phu-cam": [11.93, 10.75],
+    "le-ngo-cat-truoc-dan": [2.6, 16.53],
     "chua-tu-dam": [
-      4.5569321,
-      13.3540301
+      4.88,
+      13.11
     ],
     "thuan-hoa-ngu-binh-03": [
       10.2693701,
@@ -35,11 +36,11 @@
     ],
     "thuan-hoa-phan-boi-chau-02": [
       6.1820063,
-      12.9718654
+      12.95
     ],
     "thuan-hoa-phan-chu-trinh": [
-      3.1361696,
-      12.5696802
+      2.95,
+      12.68
     ],
     "thuan-hoa-nguyen-hue-03": [
       7.1946642,
@@ -94,8 +95,8 @@
       6.9244078
     ],
     "thuan-hoa-dien-bien-phu-02": [
-      5.2594478,
-      14.8684236
+      5.38,
+      14.87
     ],
     "thuan-hoa-dao-tan": [
       7.4487806,
@@ -306,13 +307,14 @@
       13.049217,
       6.1098205
     ],
+    "le-loi-ben-song": [14.34, 3.47],
     "phu-xuan-le-loi-01": [
-      15.4052008,
-      1.3742008
+      15.5638847,
+      1.49
     ],
     "ga-hue": [
-      2.6731987,
-      11.2610916
+      2.44,
+      11.41
     ],
     "phu-xuan-kim-long-02": [
       -5.8905801,
@@ -328,7 +330,7 @@
     ],
     "nam-giao-vong": [
       3.71,
-      22.17
+      22.4
     ],
     "dai-nam-bac": [
       12.72,
@@ -355,7 +357,7 @@
     ],
     "dan-nam-giao": [
       5.1589935,
-      16.5181732
+      16.6681732
     ],
     "chua-thien-mu": [
       -26.908,
@@ -389,10 +391,27 @@
       -1.4578659,
       14.0984833
     ],
-    "dap-da": [
-      20.4907286,
-      -2.504384
-    ],
+    "dap-da": [17.4775637, -0.2814345],
+    "le-loi-dap-da": [15.7423174, 0.8677309],
+    "loi-ngam-dap-da": [17.28, 1.05],
+    "dap-da-bo-nam": [19.2, 0.87],
+    "ba-trieu-tay": [20.7, -0.09],
+    "ba-trieu-vong": [21.72, -0.31],
+    "ba-trieu-dong": [22.74, -0.148],
+    "le-quy-don-dong": [22.55, 2.68],
+    "dap-da-vi-da": [17.2528101, -4.3999832],
+    "nguyen-sinh-cung-01": [18.055702, -7.2],
+    "nguyen-sinh-cung-02": [18.62, -10.38],
+    "nguyen-sinh-cung-03": [19.03, -13.1],
+    "nguyen-sinh-cung-04": [18.68, -16.1],
+    "nguyen-sinh-cung-05": [18.02, -19.3],
+    "nguyen-sinh-cung-cuoi": [18.09, -23],
+    "han-mac-tu-01": [19.52, -4.34],
+    "han-mac-tu-02": [21.72, -5.38],
+    "han-mac-tu-giua": [24.23, -5.6],
+    "han-mac-tu-ba-trieu": [25.9961577, -5.45],
+    "han-mac-tu-03": [27.6, -5.81],
+    "han-mac-tu-cuoi": [31, -6.92],
     "lang-minh-mang": [
       -5.9004359,
       31.0319788
@@ -605,34 +624,15 @@
       -0.9549747,
       -0.9549747
     ],
-    "dien-thai-hoa": [
-      -2.4752543,
-      -2.4752543
-    ],
-    "cung-dien-tho": [
-      -3.5783409,
-      -1.3721677
-    ],
-    "duyet-thi-duong": [
-      -1.3721677,
-      -3.5783409
-    ],
-    "cung-truong-sanh": [
-      -5.3814632,
-      -3.17529
-    ],
-    "vuon-co-ha": [
-      -3.17529,
-      -5.3814632
-    ],
-    "san-kien-trung": [
-      -4.2783766,
-      -4.2783766
-    ],
-    "dien-kien-trung": [
-      -4.9006306,
-      -4.9006306
-    ],
+    "dien-thai-hoa": [-1.4196146,-1.4196146],
+    "nga-tay-dai-trieu": [-2.9328231,0.0935939],
+    "cung-dien-tho": [-5.261255,-2.234838],
+    "nga-dong-dai-trieu": [0.0935939,-2.9328231],
+    "duyet-thi-duong": [-2.234838,-5.261255],
+    "cung-truong-sanh": [-6.2087781,-3.1823611],
+    "vuon-co-ha": [-3.1823611,-6.2087781],
+    "san-kien-trung": [-4.6955696,-4.6955696],
+    "dien-kien-trung": [-4.8210811,-4.8210811],
     "le-duan-tay": [
       2.2411479,
       3.4715137
@@ -900,7 +900,7 @@
       "name": "Lê Ngô Cát",
       "via": [
         "lang-tam-le-ngo-cat-03",
-        "dan-nam-giao"
+        "le-ngo-cat-truoc-dan"
       ]
     },
     {
@@ -1190,7 +1190,7 @@
     },
     {
       "district": "lang-tam",
-      "profile": "lang_tam",
+      "profile": "boulevard",
       "name": "Điện Biên Phủ",
       "via": [
         "dan-nam-giao",
@@ -1245,18 +1245,9 @@
     {
       "district": "thuan-hoa",
       "profile": "song_huong",
-      "name": "Hàn Mặc Tử",
-      "via": [
-        "thuan-hoa-ba-trieu",
-        "dap-da"
-      ]
-    },
-    {
-      "district": "thuan-hoa",
-      "profile": "song_huong",
       "name": "Lê Quý Đôn",
       "via": [
-        "thuan-hoa-ba-trieu",
+        "le-quy-don-dong",
         "thuan-hoa-bung-binh-hung-vuong"
       ]
     },
@@ -1530,7 +1521,7 @@
       "name": "Lê Lợi",
       "via": [
         "phu-xuan-le-loi-02",
-        "phu-xuan-le-loi-01"
+        "le-loi-ben-song"
       ]
     },
     {
@@ -1665,7 +1656,7 @@
       "name": "Lê Lợi",
       "via": [
         "phu-xuan-le-loi-01",
-        "dap-da"
+        "le-loi-dap-da"
       ]
     },
     {
@@ -2350,7 +2341,7 @@
       "profile": "le_hoi",
       "name": "Sân Đại Triều Nghi",
       "via": [
-        "cung-dien-tho",
+        "nga-tay-dai-trieu",
         "dien-thai-hoa"
       ]
     },
@@ -2360,7 +2351,7 @@
       "name": "Sân Đại Triều Nghi",
       "via": [
         "dien-thai-hoa",
-        "duyet-thi-duong"
+        "nga-dong-dai-trieu"
       ]
     },
     {
@@ -2368,6 +2359,7 @@
       "profile": "le_hoi",
       "name": "Hành lang phía tây",
       "via": [
+        "nga-tay-dai-trieu",
         "cung-dien-tho",
         "cung-truong-sanh"
       ]
@@ -2377,6 +2369,7 @@
       "profile": "le_hoi",
       "name": "Hành lang phía đông",
       "via": [
+        "nga-dong-dai-trieu",
         "duyet-thi-duong",
         "vuon-co-ha"
       ]
@@ -2669,6 +2662,64 @@
         "duong-khiem-lang",
         "vu-khiem-mon"
       ]
+    },
+    {
+      "district": "thuan-hoa",
+      "profile": "song_huong",
+      "name": "Hàn Mặc Tử",
+      "via": [
+        "dap-da-vi-da", "han-mac-tu-01", "han-mac-tu-02",
+        "han-mac-tu-giua", "han-mac-tu-ba-trieu", "han-mac-tu-03", "han-mac-tu-cuoi"
+      ]
+    },
+    {
+      "district": "thuan-hoa",
+      "profile": "boulevard",
+      "name": "Nguyễn Sinh Cung",
+      "via": [
+        "dap-da-vi-da", "nguyen-sinh-cung-01", "nguyen-sinh-cung-02",
+        "nguyen-sinh-cung-03", "nguyen-sinh-cung-04", "nguyen-sinh-cung-05",
+        "nguyen-sinh-cung-cuoi"
+      ]
+    },
+    {
+      "district": "thuan-hoa",
+      "profile": "song_huong",
+      "name": "Đường nối Lê Lợi – Bà Triệu",
+      "via": [
+        "le-loi-dap-da", "loi-ngam-dap-da", "dap-da-bo-nam",
+        "ba-trieu-tay", "ba-trieu-vong", "ba-trieu-dong", "thuan-hoa-ba-trieu"
+      ]
+    },
+    {
+      "district": "thuan-hoa",
+      "profile": "song_huong",
+      "name": "Đường nối Bà Triệu – Hàn Mặc Tử",
+      "via": ["thuan-hoa-ba-trieu", "han-mac-tu-ba-trieu"]
+    },
+    {
+      "district": "thuan-hoa",
+      "profile": "song_huong",
+      "name": "Đập Đá",
+      "via": ["le-loi-dap-da", "dap-da-vi-da"]
+    },
+    {
+      "district": "thuan-hoa",
+      "profile": "song_huong",
+      "name": "Lê Quý Đôn",
+      "via": ["thuan-hoa-ba-trieu", "le-quy-don-dong"]
+    },
+    {
+      "district": "thuan-hoa",
+      "profile": "song_huong",
+      "name": "Lê Lợi",
+      "via": ["le-loi-ben-song", "phu-xuan-le-loi-01"]
+    },
+    {
+      "district": "lang-tam",
+      "profile": "boulevard",
+      "name": "Lê Ngô Cát",
+      "via": ["le-ngo-cat-truoc-dan", "dan-nam-giao"]
     }
   ],
   "sites": {
@@ -2694,14 +2745,11 @@
       "facing": 0,
       "context": "hue-v0",
       "kind": "court",
-      "center": [
-        -2.4045436,
-        -6.1522096
-      ],
+      "center": [-2.6904976,-6.8221226],
       "rotation": 315,
-      "scale": 1.36,
-      "width": 1,
-      "depth": 0.7,
+      "scale": 0.029,
+      "width": 0.261,
+      "depth": 0.261,
       "apron": 1
     },
     "dienkientrung": {
@@ -2710,14 +2758,11 @@
       "facing": 0,
       "context": "hue-v0",
       "kind": "court",
-      "center": [
-        -5.565311,
-        -5.565311
-      ],
+      "center": [-5.466316,-5.466316],
       "rotation": 45,
-      "scale": 1.65,
-      "width": 1,
-      "depth": 0.7,
+      "scale": 0.025,
+      "width": 1.1,
+      "depth": 0.515,
       "apron": 1
     },
     "duyetthiduong": {
@@ -2726,14 +2771,11 @@
       "facing": 0,
       "context": "hue-v0",
       "kind": "court",
-      "center": [
-        -0.8206245,
-        -4.5682904
-      ],
+      "center": [-2.5463893,-4.3278741],
       "rotation": 315,
-      "scale": 1.36,
-      "width": 1,
-      "depth": 0.7,
+      "scale": 0.023,
+      "width": 0.506,
+      "depth": 0.368,
       "apron": 1
     },
     "cungtruongsanh": {
@@ -2742,14 +2784,11 @@
       "facing": 0,
       "context": "hue-v0",
       "kind": "court",
-      "center": [
-        -6.1522096,
-        -2.4045436
-      ],
+      "center": [-7.500238,-3.2717394],
       "rotation": 135,
-      "scale": 1.36,
-      "width": 1,
-      "depth": 0.7,
+      "scale": 0.023,
+      "width": 0.575,
+      "depth": 0.299,
       "apron": 1
     },
     "dienthaihoa": {
@@ -2757,15 +2796,12 @@
       "arrival": "dien-thai-hoa",
       "facing": 0,
       "context": "hue-v0",
-      "kind": "shore",
-      "center": [
-        -3.17529,
-        -3.17529
-      ],
+      "kind": "palace",
+      "center": [-1.9449242,-1.9449242],
       "rotation": 45,
-      "scale": 1.65,
-      "width": 1,
-      "depth": 0.7,
+      "scale": 0.023,
+      "width": 1.012,
+      "depth": 0.7015,
       "apron": 1
     },
     "cungdientho": {
@@ -2774,14 +2810,11 @@
       "facing": 0,
       "context": "hue-v0",
       "kind": "shore",
-      "center": [
-        -4.5682904,
-        -0.8206245
-      ],
+      "center": [-6.4002626,-2.275426],
       "rotation": 135,
-      "scale": 1.36,
-      "width": 1,
-      "depth": 0.7,
+      "scale": 0.023,
+      "width": 0.667,
+      "depth": 0.414,
       "apron": 1
     },
     "tranbinhmon": {
@@ -3186,13 +3219,13 @@
       "context": "hue-v0",
       "kind": "court",
       "center": [
-        -27.388,
-        11.291
+        -27.967612250632772,
+        10.849893123297328
       ],
-      "rotation": 45,
-      "scale": 1.36,
-      "width": 1,
-      "depth": 0.7,
+      "rotation": 49,
+      "scale": 1,
+      "width": 3.276,
+      "depth": 8.736,
       "apron": 1
     },
     "caunguyenhoang": {
@@ -3261,8 +3294,8 @@
       "context": "hue-v0",
       "kind": "court",
       "center": [
-        2.0079102,
-        13.1950846
+        1.8217406,
+        13.3054044
       ],
       "rotation": 119,
       "scale": 1.36,
@@ -3273,17 +3306,14 @@
     "cungandinh": {
       "district": "thuan-hoa",
       "arrival": "cung-an-dinh",
-      "facing": 0,
+      "facing": 12,
       "context": "hue-v0",
-      "kind": "court",
-      "center": [
-        19.0112934,
-        9.1700513
-      ],
-      "rotation": 37.29380535,
-      "scale": 1.36,
-      "width": 1,
-      "depth": 0.7,
+      "kind": "palace",
+      "center": [18.51, 8.76],
+      "rotation": 12,
+      "scale": 0.032,
+      "width": 1.376,
+      "depth": 3.008,
       "apron": 1
     },
     "dapda": {
@@ -3291,16 +3321,16 @@
       "arrival": "dap-da",
       "facing": 0,
       "context": "hue-v0",
-      "kind": "court",
-      "center": [
-        20.8379883,
-        -3.3357756
-      ],
-      "rotation": 307.7061947,
-      "scale": 1.36,
-      "width": 1,
-      "depth": 0.7,
-      "apron": 1
+      "kind": "dam",
+      "crossing": ["le-loi-dap-da", "dap-da-vi-da"],
+      "deckWidth": 0.4,
+      "deckHeight": 0.08,
+      "center": [16.4975637, -1.7661262],
+      "rotation": 74,
+      "width": 3.7,
+      "depth": 0.79,
+      "confidence": "medium",
+      "notes": "Trục và điểm ngắm ước theo nét đen ảnh 19.15.16, lấy hai giao lộ Lê Lợi làm mốc. Trục đường nối Lê Lợi với ngã ba Vĩ Dạ. Điểm ngắm riêng trên bờ."
     },
     "nhathophucam": {
       "district": "thuan-hoa",
@@ -3338,17 +3368,17 @@
       "context": "hue-v0",
       "kind": "court",
       "center": [
-        3.7688258,
-        13.6724457
+        3.2597673,
+        14.437182
       ],
-      "rotation": 147,
-      "scale": 1.0336,
-      "width": 1,
-      "depth": 0.7,
+      "rotation": 128,
+      "scale": 1,
+      "width": 1.2206,
+      "depth": 1.428,
       "apron": 1
     },
     "dannamgiao": {
-      "courtCenter": [6.52,19.64],
+      "courtCenter": [7.14,19.44],
       "district": "lang-tam",
       "arrival": "dan-nam-giao",
       "facing": 0,
@@ -3356,7 +3386,7 @@
       "kind": "court",
       "center": [
         4.3243552,
-        17.3528115
+        17.5028115
       ],
       "rotation": 164.79380535,
       "scale": 1.1968,
@@ -4360,12 +4390,12 @@
           -3.6375226
         ],
         [
-          16.861503,
-          -3.2592205
+          16.795,
+          -3.31
         ],
         [
-          17.1761655,
-          -3.0612306
+          17.27,
+          -3.17
         ],
         [
           17.6746758,
@@ -4416,12 +4446,12 @@
           -0.9171976
         ],
         [
-          16.4715401,
-          -0.5768044
+          16.37,
+          -0.36
         ],
         [
-          15.6477577,
-          -0.1419367
+          15.61,
+          -0.025
         ],
         [
           14.9131904,
@@ -4886,51 +4916,324 @@
       "id": "Hồ Thái Dịch Tây",
       "outline": [
         [
-          -1.2590307,
-          -0.7781981
+          -0.9549747,
+          -0.6084924
         ],
         [
-          -3.1328636,
-          1.0956349
+          -1.3403479,
+          -0.2231192
         ],
         [
-          -4.1723106,
-          0.056188
+          -1.7540054,
+          -0.6367767
         ],
         [
-          -2.2984776,
-          -1.817645
+          -1.3686322,
+          -1.0221499
         ]
       ],
-      "holes": []
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Nội Kim Thủy Tây",
+      "outline": [
+        [
+          -6.300702,
+          -5.2824682
+        ],
+        [
+          -8.3018142,
+          -3.2813561
+        ],
+        [
+          -8.5422305,
+          -3.5217724
+        ],
+        [
+          -6.5411183,
+          -5.5228846
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Ngọc Dịch Tây",
+      "outline": [
+        [
+          -3.5818764,
+          -5.3567145
+        ],
+        [
+          -3.9248232,
+          -5.0137677
+        ],
+        [
+          -4.0803867,
+          -5.1693312
+        ],
+        [
+          -3.7374399,
+          -5.512278
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
     },
     {
       "id": "Hồ Thái Dịch Đông",
       "outline": [
         [
-          -0.7781981,
-          -1.2590307
+          -0.6084924,
+          -0.9549747
         ],
         [
-          1.0956349,
-          -3.1328636
+          -0.2231192,
+          -1.3403479
         ],
         [
-          0.056188,
-          -4.1723106
+          -0.6367767,
+          -1.7540054
         ],
         [
-          -1.817645,
-          -2.2984776
+          -1.0221499,
+          -1.3686322
         ]
       ],
-      "holes": []
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Nội Kim Thủy Đông",
+      "outline": [
+        [
+          -5.2824682,
+          -6.300702
+        ],
+        [
+          -3.2813561,
+          -8.3018142
+        ],
+        [
+          -3.5217724,
+          -8.5422305
+        ],
+        [
+          -5.5228846,
+          -6.5411183
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Ngọc Dịch Đông",
+      "outline": [
+        [
+          -3.4899526,
+          -5.4486383
+        ],
+        [
+          -3.1470058,
+          -5.7915851
+        ],
+        [
+          -3.3025693,
+          -5.9471486
+        ],
+        [
+          -3.645516,
+          -5.6042018
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Nội Kim Thủy giữa",
+      "outline": [
+        [
+          -6.2158492,
+          -5.3673211
+        ],
+        [
+          -5.3673211,
+          -6.2158492
+        ],
+        [
+          -5.6077374,
+          -6.4562655
+        ],
+        [
+          -6.4562655,
+          -5.6077374
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Cơ Hạ",
+      "outline": [
+        [
+          -4.1440263,
+          -7.4250018
+        ],
+        [
+          -3.797544,
+          -7.0785195
+        ],
+        [
+          -3.691478,
+          -7.3684333
+        ],
+        [
+          -3.4934881,
+          -7.6371338
+        ],
+        [
+          -3.2106454,
+          -7.8351237
+        ],
+        [
+          -2.9278027,
+          -7.9482608
+        ],
+        [
+          -3.274285,
+          -8.2947431
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Trường Sanh",
+      "outline": [
+        [
+          -6.8876006,
+          -3.1257926
+        ],
+        [
+          -6.8098189,
+          -3.3732799
+        ],
+        [
+          -7.0573063,
+          -3.7339044
+        ],
+        [
+          -7.4250018,
+          -3.8894679
+        ],
+        [
+          -7.552281,
+          -3.7763308
+        ],
+        [
+          -7.1704434,
+          -3.6490516
+        ],
+        [
+          -6.9724535,
+          -3.3944931
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Diên Thọ",
+      "outline": [
+        [
+          -5.7067323,
+          -1.1388225
+        ],
+        [
+          -5.2683261,
+          -1.5772287
+        ],
+        [
+          -5.2329708,
+          -1.3438835
+        ],
+        [
+          -5.4521739,
+          -1.1246804
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ ngự uyển",
+      "outline": [
+        [
+          -4.2076659,
+          -5.3814632
+        ],
+        [
+          -4.525864,
+          -6.0107882
+        ],
+        [
+          -5.1693312,
+          -6.2017071
+        ],
+        [
+          -4.6177879,
+          -6.2582756
+        ],
+        [
+          -4.313732,
+          -6.930027
+        ],
+        [
+          -4.2288791,
+          -6.5340473
+        ],
+        [
+          -3.486417,
+          -6.1309964
+        ],
+        [
+          -3.5641988,
+          -6.0107882
+        ],
+        [
+          -4.2995898,
+          -6.3926259
+        ],
+        [
+          -4.4410112,
+          -6.1663517
+        ],
+        [
+          -4.0945289,
+          -5.466316
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
     }
   ],
   "openSpaces": [],
   "cues": {},
   "directions": {},
   "footAccess": {
+    "dap-da": "loi-ngam-dap-da",
     "bia-quoc-hoc": "truong-thpt-chuyen-quoc-hoc-hue",
     "chua-thien-mu": "phu-xuan-nguyen-phuc-nguyen",
     "nghinh-luong-dinh": "phu-van-lau",

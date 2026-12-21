@@ -73,13 +73,15 @@ export function daylight(scene,sun){
    return light
  })
  const glow=new T.SpriteMaterial({map:haloTexture(),color:0xff9a39,blending:T.AdditiveBlending,depthWrite:false})
+ const streetGlow=glow.clone()
+ streetGlow.color.setHex(0xffe6af)
  const halos=[]
  const locations=[]
  const lampColors=new Set([0xf53b46,0xff3754,0xff394a])
  const glassColors=new Set([0x285472,0x356171,0x325766])
  const variants=new Map()
  function geometry(g,c){
-   const kind=lampColors.has(c)?'lamp':glassColors.has(c)?'glass':null
+   const kind=c===0xffd18c?'streetLamp':lampColors.has(c)?'lamp':glassColors.has(c)?'glass':null
    if(!kind)return g
    const id=g.id+kind
    if(!variants.has(id)){
@@ -90,7 +92,7 @@ export function daylight(scene,sun){
    return variants.get(id)
  }
  function register(mesh){
-   if(mesh.geometry.userData.light==='lamp')bulbs.push(mesh)
+   if(['lamp','streetLamp'].includes(mesh.geometry.userData.light))bulbs.push(mesh)
    if(mesh.geometry.userData.light==='glass')windows.push(mesh)
    if(['stationSign','neonRim'].includes(mesh.geometry.userData.light))stationSigns.push(mesh)
  }
@@ -99,6 +101,7 @@ export function daylight(scene,sun){
    lantern.position.set(x,groundY+.26,z)
    lantern.intensity=.047*n
    glow.opacity=.78*n
+   streetGlow.opacity=.68*n
    let count=0
    if(n>0)for(const mesh of bulbs){
      const m=mesh.instanceMatrix.array
@@ -107,6 +110,7 @@ export function daylight(scene,sun){
        if(dx*dx+dz*dz>10)continue
        const spot=locations[count]??={point:new T.Vector3()}
        spot.point.fromArray(m,k+12)
+       spot.modern=mesh.geometry.userData.light==='streetLamp'
        spot.distance=dx*dx+dz*dz
        count++
      }
@@ -120,11 +124,20 @@ export function daylight(scene,sun){
        halos.push(sprite);scene.add(sprite)
      }
      halos[i].visible=i<count
-     if(i<count)halos[i].position.copy(locations[i].point)
+     if(i<count){
+       const {point,modern}=locations[i]
+       halos[i].material=modern?streetGlow:glow
+       halos[i].position.copy(point)
+     }
    }
    lights.forEach((light,i)=>{
-     light.intensity=i<count?.115*n:0
-     if(i<count)light.position.copy(locations[i].point)
+     if(i>=count){light.intensity=0;return}
+     const {point,modern}=locations[i]
+     light.position.copy(point)
+     if(modern)light.position.y-=.036
+     light.color.setHex(modern?0xffe6af:0xff9a36)
+     light.distance=modern?1.12:.89
+     light.intensity=(modern?.19:.115)*n
    })
  }
  // Keep phase colours separate so seasonal tints never accumulate.
@@ -189,7 +202,10 @@ export function daylight(scene,sun){
    fill.color.lerp(skyTint,day*(.09*autumn+.19*winter))
    sun.intensity=direct*(1+day*(.12*summer-.32*autumn-.62*winter))
    fill.intensity=ambient*(1+day*(.04*spring+.09*winter))
-   for(const mesh of bulbs)mesh.material.emissive.setHex(0xffce84).multiplyScalar(2.6*night.value)
+   for(const mesh of bulbs){
+     const modern=mesh.geometry.userData.light==='streetLamp'
+     mesh.material.emissive.setHex(modern?0xffeac2:0xffce84).multiplyScalar(2.6*night.value)
+   }
    for(const mesh of stationSigns){
      const rim=mesh.geometry.userData.light==='neonRim'
      mesh.material.emissive.setHex(rim?0xff1520:0xffc7ba).multiplyScalar((rim?1.5:2.5)*night.value)

@@ -2,68 +2,48 @@
   "id": "cung-an-dinh",
   "name": {
     "vi": "Cung An Định",
-    "en": "An Dinh Pavilion",
-    "fr": "Pavillon An Dinh"
+    "en": "An Định Palace",
+    "fr": "Palais An Định"
   },
   "coords": {
-    "lat": 16.4718,
-    "lon": 107.5858,
-    "coordsSource": "https://"
+    "lat": 16.456634,
+    "lon": 107.598309,
+    "coordsSource": "https://www.openstreetmap.org/way/1172897446"
   },
   "tagline": {
-    "vi": "Cung An Định là một trong những cung điện quan trọng trong Đại Nội, từng là nơi ở của Hoàng Thái hậu và các phi tần.",
-    "en": "An Dinh Pavilion is one of the important palaces within the Imperial City, formerly the residence of the Empress Dowager and concubines.",
-    "fr": "Le pavillon An Dinh est l'un des palais importants de la Cité Impériale, autrefois résidence de l'Impératrice Douairière et des concubines."
+    "vi": "Từ cổng khảm sành sứ đến lầu Khải Tường",
+    "en": "From the mosaic gate to Khải Tường Mansion",
+    "fr": "Du portail en mosaïque au pavillon Khải Tường"
   },
   "body": {
-    "vi": "Cung An Định nằm trong khu vực Đại Nội của Hoàng thành Huế. Đây là nơi ở của Hoàng Thái hậu Từ Dũ, mẹ của vua Tự Đức. Cung được xây dựng theo kiến trúc truyền thống Việt Nam với mái ngói âm dương, cột gỗ sơn son thếp vàng. Hiện nay, cung An Định là một trong những điểm tham quan quan trọng trong quần thể di tích Cố đô Huế.",
-    "en": "An Dinh Pavilion is located within the Imperial City of Hue. It was the residence of Empress Dowager Tu Du, mother of Emperor Tu Duc. The pavilion is built in traditional Vietnamese architecture with double-curved tile roofs and lacquered wooden columns. Today, An Dinh Pavilion is one of the important tourist attractions in the Hue Monuments Complex.",
-    "fr": "Le pavillon An Dinh est situé dans la Cité Impériale de Hue. C'était la résidence de l'Impératrice Douairière Tu Du, mère de l'Empereur Tu Duc. Le pavillon est construit selon l'architecture traditionnelle vietnamienne avec des toits en tuiles courbées et des colonnes en bois laquées. Aujourd'hui, le pavillon An Dinh est l'une des attractions touristiques importantes du complexe des monuments de Hue."
+    "vi": "Cung An Định nằm trên đường Phan Đình Phùng, bên sông An Cựu. Qua cổng là đình Trung Lập hình bát giác, rồi đến lầu Khải Tường ba tầng. Phía sau lầu còn dấu tích nhà hát Cửu Tư Đài.",
+    "en": "An Định Palace stands on Phan Đình Phùng Street beside the An Cựu River. Beyond the gate are the octagonal Trung Lập pavilion, the three-storey Khải Tường Mansion and the remains of Cửu Tư Theatre.",
+    "fr": "Le palais An Định se trouve rue Phan Đình Phùng, au bord de la rivière An Cựu. Le portail ouvre sur le pavillon octogonal Trung Lập, puis sur les trois niveaux du palais Khải Tường et les vestiges du théâtre Cửu Tư."
   },
   "wow": {
-    "vi": "Kiến trúc độc đáo với hệ thống cột gỗ sơn son thếp vàng, không gian thanh tịnh và lịch sử gắn liền với Hoàng Thái hậu Từ Dũ.",
-    "en": "Unique architecture with lacquered and gilded wooden columns, serene atmosphere, and history linked to Empress Dowager Tu Du.",
-    "fr": "Architecture unique avec des colonnes en bois laquées et dorées, atmosphère paisible et histoire liée à l'Impératrice Douairière Tu Du."
+    "vi": "Sáu bức tranh phong cảnh trang trí đại sảnh lầu Khải Tường.",
+    "en": "Six landscape murals adorn the entrance hall.",
+    "fr": "Six paysages peints ornent le grand hall."
   },
   "claims": [
     {
-      "id": "cung-an-dinh-1",
-      "text_en": "An Dinh Pavilion was the residence of Empress Dowager Tu Du.",
+      "id": "claim-1",
+      "text_en": "Emperor Khải Định commissioned the remodelling in 1917. Work finished in early 1919.",
       "appearsIn": [
-        "https://www.lemon8-app.com/@q.anhcloset/7525440353932657170?region=vn"
+        "history",
+        "body"
       ],
       "sources": [
         {
-          "publisher": "Lemon8",
-          "title": "Cung An Định - Di sản Huế",
-          "url": "https://",
-          "tier": 3,
-          "accessed": "2026-12-06",
-          "evidence": "Cung An Định là nơi ở của Hoàng Thái hậu Từ Dũ.",
+          "publisher": "Cổng thông tin Huế",
+          "title": "Cung An Định",
+          "url": "https://hue.gov.vn/Du-khach/Thong-tin-du-khach/Kham-pha-Hue/tb/Cung-An-dinh-An-Dinh-Cung-627332",
+          "tier": 1,
+          "evidence": "Vua Khải Định cho cải tạo phủ thành cung từ năm 1917. Công việc hoàn tất đầu năm 1919.",
           "matchTerms": [
-            "Cung An Định",
-            "Hoàng Thái hậu Từ Dũ"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cung-an-dinh-2",
-      "text_en": "An Dinh Pavilion features traditional Vietnamese architecture with double-curved tile roofs.",
-      "appearsIn": [
-        "https://www.lemon8-app.com/@q.anhcloset/7525440353932657170?region=vn"
-      ],
-      "sources": [
-        {
-          "publisher": "Lemon8",
-          "title": "Cung An Định - Di sản Huế",
-          "url": "https://",
-          "tier": 3,
-          "accessed": "2026-12-06",
-          "evidence": "Cung được xây dựng theo kiến trúc truyền thống Việt Nam với mái ngói âm dương.",
-          "matchTerms": [
-            "kiến trúc truyền thống",
-            "mái ngói âm dương"
+            "An Định",
+            "1917",
+            "1919"
           ]
         }
       ]
@@ -71,23 +51,23 @@
   ],
   "reviewed": true,
   "history": {
-    "date": "2026-12-06",
-    "vi": "Cung An Định từng là nơi ở của Hoàng Thái hậu Từ Dũ, mẹ vua Tự Đức.",
-    "en": "An Dinh Pavilion was formerly the residence of Empress Dowager Tu Du, mother of Emperor Tu Duc.",
-    "fr": "Le pavillon An Dinh était autrefois la résidence de l'Impératrice Douairière Tu Du, mère de l'Empereur Tu Duc."
+    "date": "1917",
+    "vi": "Vua Khải Định cho cải tạo phủ thành cung từ năm 1917. Công việc hoàn tất đầu năm 1919.",
+    "en": "Emperor Khải Định commissioned the remodelling in 1917. Work finished in early 1919.",
+    "fr": "Khải Định fit remanier la résidence en 1917. Les travaux furent achevés début 1919."
   },
   "milestones": [
     {
-      "date": "1848",
-      "vi": "Cung An Định được xây dựng dưới thời vua Thiệu Trị.",
-      "en": "An Dinh Pavilion was built during the reign of Emperor Thieu Tri.",
-      "fr": "Le pavillon An Dinh a été construit sous le règne de l'Empereur Thieu Tri.",
-      "claim": "cung-an-dinh-1"
+      "date": "1917",
+      "vi": "Vua Khải Định cho cải tạo phủ thành cung từ năm 1917. Công việc hoàn tất đầu năm 1919.",
+      "en": "Emperor Khải Định commissioned the remodelling in 1917. Work finished in early 1919.",
+      "fr": "Khải Định fit remanier la résidence en 1917. Les travaux furent achevés début 1919.",
+      "claim": "claim-1"
     }
   ],
   "background": {
-    "vi": "Cung An Định nằm trong quần thể di tích Cố đô Huế, được UNESCO công nhận là Di sản Văn hóa Thế giới năm 1993.",
-    "en": "An Dinh Pavilion is part of the Hue Monuments Complex, recognized by UNESCO as a World Cultural Heritage Site in 1993.",
-    "fr": "Le pavillon An Dinh fait partie du complexe des monuments de Hue, reconnu par l'UNESCO comme site du patrimoine culturel mondial en 1993."
+    "vi": "Sáu bức tranh phong cảnh trang trí đại sảnh lầu Khải Tường.",
+    "en": "Six landscape murals adorn the entrance hall.",
+    "fr": "Six paysages peints ornent le grand hall."
   }
 }

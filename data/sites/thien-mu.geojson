@@ -1,0 +1,1749 @@
+{
+  "type": "FeatureCollection",
+  "frame": {
+    "origin": [
+      107.545030429,
+      16.452389829
+    ],
+    "east": 106750,
+    "north": 110650,
+    "axis": -14,
+    "unit": 0.039,
+    "compression": 0.675,
+    "tower": 36
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "asset": "bac_da",
+        "name": "Bậc đá và trụ biểu",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.545114364,
+          16.452065049,
+          5.112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 205795043 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "phuoc_duyen",
+        "name": "Tháp Phước Duyên",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            10,
+            10
+          ]
+        ],
+        "osm": 205795043
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.545030429,
+          16.452389829,
+          14.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 1205452741 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "tam_quan",
+        "name": "Tam Quan",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            -6,
+            0,
+            2,
+            3
+          ],
+          [
+            -2.575,
+            0,
+            1.65,
+            3
+          ],
+          [
+            2.575,
+            0,
+            1.65,
+            3
+          ],
+          [
+            6,
+            0,
+            2,
+            3
+          ]
+        ],
+        "osm": 1205452741
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544976711,
+          16.452597688,
+          15.811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 1494518278 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "dai_hong_chung",
+        "name": "Đại Hồng Chung",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            6.6,
+            6.6
+          ]
+        ],
+        "osm": 1494518278
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544872551,
+          16.452365652,
+          13.235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 1494518277 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "bi_dinh",
+        "name": "Nhà bia",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            6.4,
+            6.4
+          ]
+        ],
+        "osm": 1494518277
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.545181592,
+          16.452439988,
+          15.219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 205794914 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "bi_dinh",
+        "name": "Bia bên sân -1",
+        "yaw": 0,
+        "scale": 0.68,
+        "blocks": [
+          [
+            0,
+            0,
+            6.4,
+            6.4
+          ]
+        ],
+        "osm": 205794914
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544909483,
+          16.452222749,
+          11.261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 205794917 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "tang_xa",
+        "name": "Dãy nhà bên Tam Quan -1",
+        "yaw": 0,
+        "scale": 0.85,
+        "blocks": [
+          [
+            0,
+            0,
+            19,
+            9
+          ]
+        ],
+        "osm": 205794917
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544754224,
+          16.452599366,
+          15.862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 205794921 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "tang_xa",
+        "name": "Tăng xá -1",
+        "yaw": 90,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            19,
+            9
+          ]
+        ],
+        "osm": 205794921
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544571124,
+          16.453121073,
+          14.338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 1494518276 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "bi_dinh",
+        "name": "Bia bên sân 1",
+        "yaw": 0,
+        "scale": 0.68,
+        "blocks": [
+          [
+            0,
+            0,
+            6.4,
+            6.4
+          ]
+        ],
+        "osm": 1494518276
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.545218523,
+          16.452297085,
+          13.397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 1195439754 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "tang_xa",
+        "name": "Dãy nhà bên Tam Quan 1",
+        "yaw": 0,
+        "scale": 0.85,
+        "blocks": [
+          [
+            0,
+            0,
+            19,
+            9
+          ]
+        ],
+        "osm": 1195439754
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.545172338,
+          16.452699939,
+          16.694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 205794916 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "tang_xa",
+        "name": "Tăng xá 1",
+        "yaw": -90,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            19,
+            9
+          ]
+        ],
+        "osm": 205794916
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.545080131,
+          16.45324351,
+          11.765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "asset": "lu_dong",
+        "name": "Lư hương",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            2.8,
+            2.8
+          ]
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.54491292,
+          16.452844521,
+          16.516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 205794919 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "dai_hung",
+        "name": "Điện Đại Hùng",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            30,
+            21
+          ]
+        ],
+        "osm": 205794919
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544845772,
+          16.453104344,
+          14.432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "asset": "austin",
+        "name": "Nhà trưng bày xe Austin",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            7,
+            4
+          ]
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544568584,
+          16.453355042,
+          13.592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 205794918 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "dia_tang",
+        "name": "Điện Địa Tạng",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            15,
+            10
+          ]
+        ],
+        "osm": 205794918
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544734978,
+          16.453533054,
+          13.449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 205794915 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "quan_am",
+        "name": "Điện Quan Âm",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            17,
+            12
+          ]
+        ],
+        "osm": 205794915
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544651042,
+          16.453857833,
+          15.895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Đối chiếu dấu nhà OSM way 206108046 và ảnh. Vị trí, hướng và kích thước mô phỏng.",
+        "asset": "phuoc_hau",
+        "name": "Tháp Phước Hậu",
+        "yaw": 0,
+        "scale": 1,
+        "blocks": [
+          [
+            0,
+            0,
+            5,
+            5
+          ],
+          [
+            -6,
+            0,
+            1.2,
+            10
+          ],
+          [
+            6,
+            0,
+            1.2,
+            10
+          ],
+          [
+            -4.5,
+            5,
+            4,
+            1
+          ],
+          [
+            4.5,
+            5,
+            4,
+            1
+          ],
+          [
+            0,
+            -5,
+            13,
+            1
+          ]
+        ],
+        "osm": 206108046
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544466385,
+          16.454572349,
+          16.346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boundary",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "lift": 0.002
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.544762825,
+              16.451856301,
+              1
+            ],
+            [
+              107.545526336,
+              16.452039956,
+              3.429
+            ],
+            [
+              107.544774278,
+              16.454949983,
+              13.318
+            ],
+            [
+              107.544010767,
+              16.454766327,
+              12.335
+            ],
+            [
+              107.544762825,
+              16.451856301,
+              1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "court",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "color": 11766384,
+        "lift": 0.002
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.544881806,
+              16.452105701,
+              6.393
+            ],
+            [
+              107.545299919,
+              16.452206274,
+              10.731
+            ],
+            [
+              107.545185767,
+              16.452647975,
+              16.497
+            ],
+            [
+              107.544767654,
+              16.452547402,
+              15.356
+            ],
+            [
+              107.544881806,
+              16.452105701,
+              6.393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "court",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "color": 12621944,
+        "lift": 0.002
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.544949442,
+              16.452591129,
+              15.698
+            ],
+            [
+              107.545003979,
+              16.452604247,
+              15.92
+            ],
+            [
+              107.544916686,
+              16.452942018,
+              15.784
+            ],
+            [
+              107.54486215,
+              16.4529289,
+              15.973
+            ],
+            [
+              107.544949442,
+              16.452591129,
+              15.698
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "court",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "color": 11630679,
+        "lift": 0.002
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.544693996,
+              16.452888452,
+              16.673
+            ],
+            [
+              107.545084841,
+              16.452982466,
+              15.012
+            ],
+            [
+              107.544997548,
+              16.453320237,
+              11.366
+            ],
+            [
+              107.544606703,
+              16.453226223,
+              13.726
+            ],
+            [
+              107.544693996,
+              16.452888452,
+              16.673
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "garden",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "lift": 0.005
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.544790786,
+              16.452663356,
+              16.4
+            ],
+            [
+              107.544908949,
+              16.452691779,
+              16.363
+            ],
+            [
+              107.54485523,
+              16.452899638,
+              16.225
+            ],
+            [
+              107.544737068,
+              16.452871215,
+              16.748
+            ],
+            [
+              107.544790786,
+              16.452663356,
+              16.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "garden",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "lift": 0.005
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.544965494,
+              16.452174127,
+              9.449
+            ],
+            [
+              107.545010941,
+              16.452185059,
+              10.038
+            ],
+            [
+              107.544980724,
+              16.45230198,
+              12.938
+            ],
+            [
+              107.544935277,
+              16.452291048,
+              12.647
+            ],
+            [
+              107.544965494,
+              16.452174127,
+              9.449
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "garden",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "lift": 0.005
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.544493778,
+              16.453999389,
+              16.263
+            ],
+            [
+              107.544575583,
+              16.454019067,
+              16.101
+            ],
+            [
+              107.544521865,
+              16.454226926,
+              16.372
+            ],
+            [
+              107.54444006,
+              16.454207248,
+              16.299
+            ],
+            [
+              107.544493778,
+              16.453999389,
+              16.263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "wall",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "heightM": 1.75
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544913085,
+            16.452582383,
+            15.54
+          ],
+          [
+            107.544649491,
+            16.452518979,
+            15.103
+          ],
+          [
+            107.544098877,
+            16.454649534,
+            13.932
+          ],
+          [
+            107.544398828,
+            16.454721684,
+            15.376
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544804012,
+            16.452556147,
+            15.415
+          ],
+          [
+            107.544575708,
+            16.453439548,
+            14.268
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544575708,
+            16.453439548,
+            14.268
+          ],
+          [
+            107.54460142,
+            16.453638916,
+            15.476
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.54460142,
+            16.453638916,
+            15.476
+          ],
+          [
+            107.544430192,
+            16.454301466,
+            16.649
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544430192,
+            16.454301466,
+            16.649
+          ],
+          [
+            107.544496602,
+            16.454455428,
+            16.78
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544771909,
+            16.453390151,
+            12.679
+          ],
+          [
+            107.544571942,
+            16.45334205,
+            13.468
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544694689,
+            16.453688948,
+            14.622
+          ],
+          [
+            107.544594705,
+            16.453664898,
+            15.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544617468,
+            16.453987745,
+            16.051
+          ],
+          [
+            107.544517485,
+            16.453963695,
+            16.284
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.545000212,
+            16.45250675,
+            15.289
+          ],
+          [
+            107.544845692,
+            16.452469581,
+            14.479
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "garden",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "lift": 0.005
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.544990754,
+              16.452711456,
+              16.57
+            ],
+            [
+              107.545108916,
+              16.452739879,
+              16.814
+            ],
+            [
+              107.545055198,
+              16.452947738,
+              15.42
+            ],
+            [
+              107.544937035,
+              16.452919315,
+              15.914
+            ],
+            [
+              107.544990754,
+              16.452711456,
+              16.57
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "garden",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "lift": 0.005
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.545147282,
+              16.452217855,
+              11.884
+            ],
+            [
+              107.545192729,
+              16.452228786,
+              12.423
+            ],
+            [
+              107.545162512,
+              16.452345707,
+              14.099
+            ],
+            [
+              107.545117065,
+              16.452334775,
+              13.809
+            ],
+            [
+              107.545147282,
+              16.452217855,
+              11.884
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "garden",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "lift": 0.005
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.544639209,
+              16.454034371,
+              16.006
+            ],
+            [
+              107.544721014,
+              16.454054049,
+              15.065
+            ],
+            [
+              107.544667295,
+              16.454261908,
+              16.198
+            ],
+            [
+              107.544585491,
+              16.45424223,
+              16.429
+            ],
+            [
+              107.544639209,
+              16.454034371,
+              16.006
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "wall",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "heightM": 1.75
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.545040336,
+            16.452612993,
+            16.057
+          ],
+          [
+            107.54530393,
+            16.452676397,
+            15.892
+          ],
+          [
+            107.544753316,
+            16.454806952,
+            14.254
+          ],
+          [
+            107.544453365,
+            16.454734802,
+            15.23
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.54514941,
+            16.452639229,
+            16.416
+          ],
+          [
+            107.544921106,
+            16.45352263,
+            11.163
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544921106,
+            16.45352263,
+            11.163
+          ],
+          [
+            107.544801387,
+            16.453687016,
+            13.032
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544801387,
+            16.453687016,
+            13.032
+          ],
+          [
+            107.54463016,
+            16.454349566,
+            16.827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.54463016,
+            16.454349566,
+            16.827
+          ],
+          [
+            107.544496602,
+            16.454455428,
+            16.78
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544771909,
+            16.453390151,
+            12.679
+          ],
+          [
+            107.544971876,
+            16.453438251,
+            11.024
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544694689,
+            16.453688948,
+            14.622
+          ],
+          [
+            107.544794672,
+            16.453712998,
+            13.228
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544617468,
+            16.453987745,
+            16.051
+          ],
+          [
+            107.544717452,
+            16.454011795,
+            15.065
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 2.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.545000212,
+            16.45250675,
+            15.289
+          ],
+          [
+            107.545154733,
+            16.452543918,
+            16.036
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 3.6
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544802126,
+            16.45327323,
+            12.844
+          ],
+          [
+            107.544751765,
+            16.453468098,
+            13.045
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 3.6
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.54471819,
+            16.45359801,
+            13.936
+          ],
+          [
+            107.544671187,
+            16.453779886,
+            15.309
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 3.6
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.544630898,
+            16.453935781,
+            16.034
+          ],
+          [
+            107.5444731,
+            16.454546367,
+            16.443
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 3.6
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.545090862,
+            16.452155988,
+            9.016
+          ],
+          [
+            107.545050573,
+            16.452311882,
+            13.307
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "width": 3.6
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.545010285,
+            16.452467776,
+            14.893
+          ],
+          [
+            107.544976711,
+            16.452597688,
+            15.811
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "name": "Tháp Phước Duyên",
+        "look": [
+          107.545030429,
+          16.452389829,
+          14.1
+        ],
+        "body": "Bảy tầng tháp gạch bát giác cao 21 m nhìn ra sông Hương.",
+        "overview": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.545084147,
+          16.45218197,
+          10.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "name": "Đại Hồng Chung",
+        "look": [
+          107.544872551,
+          16.452365652,
+          13.235
+        ],
+        "body": "Đại hồng chung đúc năm 1710 được treo trong lầu lục giác.",
+        "overview": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544919964,
+          16.452294264,
+          12.626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "name": "Bia đá",
+        "look": [
+          107.545181592,
+          16.452439988,
+          15.219
+        ],
+        "body": "Tấm bia dựng trên lưng rùa đá ở phía đối diện lầu chuông.",
+        "overview": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.545165378,
+          16.452353296,
+          14.194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "name": "Tam Quan",
+        "look": [
+          107.544976711,
+          16.452597688,
+          15.811
+        ],
+        "body": "Qua ba lối vòm là khoảng sân dẫn vào chính điện.",
+        "overview": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544952391,
+          16.452467649,
+          14.677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "name": "Điện Đại Hùng",
+        "look": [
+          107.544845772,
+          16.453104344,
+          14.432
+        ],
+        "body": "Từ lư hương giữa sân nhìn về nếp mái kép của chính điện.",
+        "overview": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544918243,
+          16.45274921,
+          16.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "name": "Xe Austin",
+        "look": [
+          107.544568584,
+          16.453355042,
+          13.592
+        ],
+        "body": "Chiếc xe gắn với hành trình của Hòa thượng Thích Quảng Đức năm 1963.",
+        "overview": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544594461,
+          16.453292272,
+          13.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "name": "Điện Địa Tạng",
+        "look": [
+          107.544734978,
+          16.453533054,
+          13.449
+        ],
+        "body": "Nếp điện phía sau điện Đại Hùng.",
+        "overview": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544778624,
+          16.453364168,
+          12.586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "name": "Điện Quan Âm",
+        "look": [
+          107.544651042,
+          16.453857833,
+          15.895
+        ],
+        "body": "Từ đây có thể theo đường vườn về phía tháp Tổ.",
+        "overview": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544698046,
+          16.453675957,
+          14.524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Ước lượng theo ảnh images/chua_thien_mu, điều chỉnh để đi bộ trong game.",
+        "name": "Tháp Phước Hậu",
+        "look": [
+          107.544466385,
+          16.454572349,
+          16.346
+        ],
+        "body": "Tháp nằm trong vườn cây cuối khuôn viên chùa.",
+        "overview": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.544496602,
+          16.454455428,
+          16.78
+        ]
+      }
+    }
+  ]
+}

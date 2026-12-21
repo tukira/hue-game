@@ -358,3 +358,11 @@ dialog:has(.picture) .picture{clear:both}
 .khiem-list button{font-size:16px;padding:11px 6px;border:1px solid #a48b56;border-radius:10px;color:#164a3e;background:#fff8df}
 .khiem-list button:hover{background:#ffdf99}
 @media(max-width:680px){#khiem-tour{bottom:auto;top:143px;font-size:13px;padding:7px 12px}}
+#imperial-plan{display:grid;grid-template-columns:1fr 1.3fr;gap:14px;align-items:center}
+#imperial-plan label{display:flex;align-items:center;gap:6px;padding:5px 0;cursor:pointer;font-size:14px}
+#imperial-plan i{width:11px;height:11px;border-radius:3px;flex-shrink:0}
+#imperial-plan svg{width:100%}
+#imperial-plan input{accent-color:#296451}
+#imperial-key{font-size:14px}
+@media(max-width:480px){#imperial-plan{grid-template-columns:1fr}#imperial-plan svg{height:170px}}
+#imperial-plan+select{width:100%;margin-top:12px;padding:9px;color:#23483f;background:#fff3d4;border:1px solid #bb9565;border-radius:8px;font:inherit}

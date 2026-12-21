@@ -1,0 +1,339 @@
+{
+ "type": "FeatureCollection",
+ "frame": {
+  "origin": [
+   107.578387,
+   16.468744
+  ],
+  "angle": 36
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5784651,
+       16.4689799
+      ],
+      [
+       107.5786459,
+       16.4687485
+      ],
+      [
+       107.5783098,
+       16.468507
+      ],
+      [
+       107.5781275,
+       16.4687404
+      ],
+      [
+       107.5781591,
+       16.4687631
+      ],
+      [
+       107.5781522,
+       16.468772
+      ],
+      [
+       107.5783988,
+       16.4689492
+      ],
+      [
+       107.5784248,
+       16.4689679
+      ],
+      [
+       107.5784333,
+       16.468957
+      ],
+      [
+       107.5784651,
+       16.4689799
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 531031566
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "dien_thai_hoa",
+    "scale": 1,
+    "yaw": 0,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.578387,
+     16.468744,
+     11.159
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "ngai_vang",
+    "scale": 1,
+    "yaw": 0,
+    "offsetM": 2.38
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.578346824,
+     16.468797359,
+     11.034
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "dai_trieu_nghi",
+    "scale": 1,
+    "yaw": 0,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.578387,
+     16.468744,
+     11.159
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hall"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.578136419,
+       16.468738635,
+       9.716
+      ],
+      [
+       107.578469721,
+       16.468972305,
+       10.868
+      ],
+      [
+       107.578637581,
+       16.468749365,
+       11.463
+      ],
+      [
+       107.578304279,
+       16.468515695,
+       10.256
+      ],
+      [
+       107.578136419,
+       16.468738635,
+       9.716
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.578292916,
+       16.468507729,
+       10.172
+      ],
+      [
+       107.578648944,
+       16.468757331,
+       11.349
+      ],
+      [
+       107.578790662,
+       16.468569111,
+       9.769
+      ],
+      [
+       107.578434634,
+       16.468319509,
+       9.665
+      ],
+      [
+       107.578292916,
+       16.468507729,
+       10.172
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Sân Đại Triều Nghi",
+    "look": [
+     107.578387,
+     16.468744,
+     11.159
+    ],
+    "body": "Sân lát đá chia hai tầng. Các bia phẩm sơn đánh dấu vị trí của quan văn và quan võ trong buổi đại triều.",
+    "interior": false,
+    "overview": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.578626957,
+     16.468425305,
+     9.916
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Mặt tiền điện",
+    "look": [
+     107.578387,
+     16.468744,
+     11.159
+    ],
+    "body": "Hai nếp điện chung nền, lợp ngói hoàng lưu ly. Trục giữa nhìn về phía cầu Trung Đạo và Ngọ Môn.",
+    "interior": true,
+    "tilt": 0.14,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.578607144,
+     16.468451619,
+     10.259
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Phẩm sơn",
+    "look": [
+     107.57847914,
+     16.468529398,
+     10.688
+    ],
+    "body": "Phẩm trật từ nhất phẩm đến cửu phẩm, mỗi bậc chia chánh và tòng.",
+    "interior": true,
+    "tilt": -0.09,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.578528626,
+     16.468508251,
+     10.633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Tiền điện",
+    "look": [
+     107.578346824,
+     16.468797359,
+     11.034
+    ],
+    "body": "Tiền điện có bảy gian hai chái. Hệ cột sơn son thếp vàng dẫn vào chính điện.",
+    "interior": true,
+    "tilt": 0.105,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.578442036,
+     16.468670905,
+     11.369
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Trần mai cua",
+    "look": [
+     107.578387,
+     16.468744,
+     11.159
+    ],
+    "body": "Trần cong dưới máng thừa lưu nối không gian hai nếp điện.",
+    "interior": true,
+    "tilt": 0.49,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.578404612,
+     16.46872061,
+     11.232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Ngai vàng",
+    "look": [
+     107.578346824,
+     16.468797359,
+     11.034
+    ],
+    "body": "Ngai đặt trên bệ ba tầng, phía trên là bửu tán. Các họa tiết rồng được giản lược theo phong cách game.",
+    "interior": true,
+    "tilt": 0.087,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.578390082,
+     16.468739907,
+     11.171
+    ]
+   }
+  }
+ ]
+}

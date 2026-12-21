@@ -13,8 +13,9 @@ export const stops=select('visit').map(({geometry:g,properties:p})=>({
 }))
 const boundary=select('boundary')[0].geometry.coordinates[0].map(project)
 const [[left,top],,[right,bottom]]=boundary
-const edge=(x,z)=>Math.max(left-x,x-right,top-z,z-bottom,Math.min(ox-86*k-x,z-oz-78*k,(ox-x-86*k)*.9+(z-oz-105*k)*.433),0)
-export const withinGiao=(x,z)=>edge(x,z)<.06
+const edge=(x,z)=>Math.max(left-x,x-right,top-z,z-bottom,0)
+const onSteps=(x,z)=>Math.abs(x-entrance.x)<8*entrance.u&&Math.abs(z-entrance.z)<3.3*entrance.u
+export const withinGiao=(x,z)=>edge(x,z)<.06||onSteps(x,z)
 export const atGiao=(x,z)=>withinGiao(x,z)||Math.hypot(x-ox,z-top)<.87||Math.hypot(x-layout.nodes['dan-nam-giao'][0],z-layout.nodes['dan-nam-giao'][1])<1.17
 const areas=features.filter(f=>['court','path','garden','wall'].includes(f.properties.kind)).map(({properties:p,geometry:g})=>({
  ...p,points:(g.type==='Polygon'?g.coordinates[0]:g.coordinates).map(project)
@@ -27,15 +28,40 @@ const clamp=t=>Math.max(0,Math.min(t,1))
 const smooth=t=>clamp(t)**2*(3-2*clamp(t))
 const level=h=>(h-5)*1.5/110
 const central=anchors.find(a=>a.asset==='nhan_dan')
+const entrance=anchors.find(a=>a.asset==='cung_mon')
 const palace=anchors.find(a=>a.asset==='trai_cung')
+// The north edge was feathered into the road. Only the inner terrace
+// constrains the regional grade, so the climb can start well before the wall.
+export const giaoFoundation=(x,z)=>onSteps(x,z)||(edge(x,z)===0&&z>=top+.23)
+// Carry the central terrace out to the road, tapering into both side slopes.
+// The temple stays on its own level pad. Its east corner meets the climb
+// slightly later than the open ground along Điện Biên Phủ.
+const [templeX,templeZ]=layout.nodes['chua-tu-dam']
+export function giaoApproach(x,z,y,finish){
+ if(z<=templeZ||z>=top+.23||x<=left||x>=right)return y
+ const start=templeZ+1.24*smooth((templeX+.78-x)/1.05)
+ const along=smooth((z-start)/(top+.23-start))
+ const across=smooth((x-left)/1.78)*smooth((right-x)/1.8)
+ const ramp=level(central.dem)*along
+ // Ease away from the flat temple pad, then meet the level terrace with
+ // a horizontal tangent. Retain the diffused slope on either flank.
+ if(finish){
+   const foot=1-(1-smooth((x-templeX)/.35))*(1-smooth((z-templeZ-1)/1.1))
+   return y+((y*.65+ramp*.35)*foot-y)*across
+ }
+ return y+(ramp-y)*across
+}
 export function giaoRelief(x,z,base,elevation){
- const fade=smooth(edge(x,z)/.14)
+ // Blend inside the north wall so the road layers share the original grade.
+ const apron=smooth((.6-Math.abs(x-palace.x))/.26)*smooth((z-bottom+.2)/.2)
+ const northRamp=smooth((x-layout.nodes['dan-nam-giao'][0])/1.6)
+ const fade=smooth(Math.max(edge(x,z)/(.14+.08*apron),(top+.23-z-.21*northRamp)/.23))
  if(fade>=1)return base
  const u=(x-ox)/k,v=(z-oz)/k
  const natural=level(elevation(lon+u/east,lat-v/north))
  const f=smooth((Math.max(Math.abs(u),Math.abs(v))-91)/14)
  let y=level(central.dem)*(1-f)+natural*f
- const flat=smooth((Math.max(Math.abs(u+129)-30,Math.abs(v-26)-42)-1)/9)
+ const flat=smooth((Math.max(Math.abs(u+129)-30,Math.abs(v-61)-44)-1)/9)
  y=level(palace.dem)*(1-flat)+y*flat
  return y+(base-y)*fade
 }
@@ -74,7 +100,7 @@ export function giaoSite(ground){
      for(const [px,pz,w,h] of a.blocks)
        if(Math.abs(dx-px)<w/2+.46&&Math.abs(dz-pz)<h/2+.46)return null
    }
-   if(Math.abs(x-gateway.x)<8*gateway.u&&Math.abs(z-gateway.z)<3.3*gateway.u)
+   if(onSteps(x,z))
      return gateway.y+.72*gateway.u*clamp(2-Math.abs(z-gateway.z)/(1.65*gateway.u))
    return ground(x,z)
  }
@@ -95,12 +121,12 @@ export function giaoSite(ground){
    }
    for(let i=-11;i<=11;i++){
      if(Math.abs(i)<2)continue
-     if(i!==-11||s<0)tree(i*7.9,s*101)
-     if(s>0&&i!==-7||s<0&&i<-4)tree(s*92,i*8)
+     tree(i*7.9,s*96)
+     if(s>0?i>0:i<-4)tree(s*92,i*8)
    }
  }
- for(let i=0;i<83;i++)tree(-155+rand()*53,-96+rand()*58)
- return {objects,sample,areas,trees:[],pines,lakes:[],ramps:[],cuts:[],folder:'nam_giao',middle:point(-16,0),radius:12}
+ for(let i=0;i<83;i++)tree(-155+rand()*53,-93+rand()*55)
+ return {unit:k,objects,sample,areas,trees:[],pines,lakes:[],ramps:[],cuts:[],folder:'nam_giao',middle:point(-16,0),radius:12}
 }
 export function paintGiao(ctx){
  ctx.save()

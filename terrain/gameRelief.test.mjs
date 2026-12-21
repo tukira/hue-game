@@ -1,3 +1,4 @@
+import {replacements} from '../game/imperial.js'
 import {beforeAll, expect, it} from 'vitest'
 import {readFile} from 'node:fs/promises'
 import {Scene} from 'three'
@@ -14,7 +15,7 @@ import {inMoat} from '../game/moat'
 
 const features = waterFeatures(waters)
 const roads = roadSegments(edges,nodes)
-const lots = placeLandmarks(places.filter(p=>p.id!=='langminhmang'&&p.id!=='nhathophucam'&&p.id!=='langdongkhanh'&&p.id!=='dannamgiao'&&p.id!=='langthieutri'&&p.id!=='langgialong'&&p.id!=='langkhaidinh'),nodes,roads,(x,z)=>inMoat(x,z)||features.some(f=>f.contains(x,z)))
+const lots = placeLandmarks(places.filter(p=>!replacements.has(p.id)&&p.id!=='chuatudam'&&p.id!=='chuathienmu'&&p.id!=='langminhmang'&&p.id!=='dienkientrung'&&p.id!=='dienthaihoa'&&p.id!=='cungandinh'&&p.id!=='nhathophucam'&&p.id!=='langdongkhanh'&&p.id!=='dannamgiao'&&p.id!=='langthieutri'&&p.id!=='langgialong'&&p.id!=='langkhaidinh'),nodes,roads,(x,z)=>inMoat(x,z)||features.some(f=>f.contains(x,z)))
 let survey, relief, dem
 
 beforeAll(async()=>{
@@ -93,4 +94,35 @@ it('keeps paving above hills and the 95th percentile of road gradients below 10%
   expect(p95(grades)).toBeLessThan(.1)
   expect(p95(grades)).toBeLessThan(p95(steeper))
   expect(grades.at(-1)).toBeLessThan(.16)
+},30000)
+
+
+it('retains the original elevation of every site and eases the approach from Từ Đàm',()=>{
+  // Calling only the projector reproduces the terrain before regional smoothing.
+  const baseline=buildGameRelief(dem,survey,lots,features,undefined,(...args)=>siteRelief(...args))
+  try{
+    for(const place of places){
+      for(const point of [place.center??nodes[place.arrival],place.courtCenter].filter(Boolean)){
+        expect(relief.sample(...point),place.id).toBeCloseTo(baseline.sample(...point),6)
+      }
+    }
+    const start=nodes['chua-tu-dam'], bend=nodes['thuan-hoa-dien-bien-phu-02']
+    const gate=nodes['dan-nam-giao'], end=[gate[0],17.5]
+    const summit=relief.sample(...end)
+    expect(summit).toBeCloseTo(baseline.sample(...end),6)
+    expect(relief.sample(...bend)).toBeGreaterThan(summit*.15)
+    expect(relief.sample(...gate)).toBeGreaterThan(summit*.7)
+    const points=[start,bend,gate,end]
+    for(let i=1;i<points.length;i++){
+      const [x,z]=points[i-1],[u,v]=points[i]
+      const length=Math.hypot(u-x,v-z)
+      let last=relief.sample(x,z)
+      for(let j=1;j<=100;j++){
+        const h=relief.sample(x+(u-x)*j/100,z+(v-z)*j/100)
+        expect(h).toBeGreaterThanOrEqual(last-1e-6)
+        expect((h-last)*100/length).toBeLessThan(.16)
+        last=h
+      }
+    }
+  }finally{baseline.geometry.dispose()}
 },30000)

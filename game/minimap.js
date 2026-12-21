@@ -1,5 +1,12 @@
+import {character} from './street-character.js'
+import {paintImperial} from './imperial.js'
+import {paintKien} from './kien-trung.js'
+import {paintThaiHoa} from './thai-hoa.js'
+import {paintPalace} from './an-dinh.js'
 import {paintCam} from './phu-cam.js'
 import {paintTu} from './tu-lang.js'
+import {paintDamTemple} from './tu-dam.js'
+import {paintMu} from './thien-mu.js'
 import {paintGiao} from './nam-giao.js'
 import {paintXuong} from './xuong-lang.js'
 import {paintTho} from './thien-tho.js'
@@ -17,7 +24,7 @@ import {houseScale} from './streets.js'
 import {walls,towerOutline,forecourt,waterGates} from './citadel.js'
 import {paintHieu} from './hieu-plan.js'
 import {paintKhiem} from './khiem-plan.js'
-import {waypoint,nodes,edges,waters,places,pieces} from './map.js'
+import {waypoint,sites,nodes,edges,waters,places,pieces} from './map.js'
 
 export function createMinimap(button,houses,bridgeWalks=[]){
  const atlasCenter=[(bounds.left+bounds.right)/2,(bounds.top+bounds.bottom)/2]
@@ -47,7 +54,30 @@ export function createMinimap(button,houses,bridgeWalks=[]){
    for(const [a,b] of banks){shore.moveTo(...a);shore.lineTo(...b)}
    return {shape,shore}
  })
- for(const {a,b} of edges){
+ const accents=new Map()
+ const colors={market:'#f6b985',rice:'#dece8e',tea:'#efaf93',food:'#ffca85',
+   city:'#d9c9b9',highway:'#beb9ae',campus:'#f9cdad',river:'#cce1cf',
+   concrete:'#c9c7bc',steel:'#b6cbd1',arch:'#f9ce79',lookout:'#dac9a8',crest:'#b9b8af',
+   gate:'#e1b78a',imperialGate:'#ffd99b',pond:'#bfd9cc',court:'#d4d0c0',
+   west:'#e0d6b1',east:'#f3bf98',mosaic:'#f2c4ae',tomb:'#dac49e',brick:'#e59f74',
+   field:'#e0da91',stone:'#c6c5be',canal:'#c0d0bf',junction:'#d3c7b1',park:'#d7e3b6',
+   school:'#ecc6a6',avenue:'#e6d7bf',residential:'#ead3ad',wall:'#ebbf99',
+   garden:'#dce4af',pine:'#c4d1aa',craft:'#ffae78',temple:'#d6dbc0'}
+ for(const edge of edges){
+   const {a,b}=edge
+   if(edge.profile==='le_hoi'&&!['Ngọ Môn','Cầu Trung Đạo'].includes(edge.name)){
+     walks.moveTo(...nodes[a])
+     walks.lineTo(...nodes[b])
+     continue
+   }
+   const kind=character(edge)
+   const color=kind==='residential'&&['Hoài Thanh','Đường Sử Hy Nhan'].includes(edge.name)?null:colors[kind]
+   if(color){
+     if(!accents.has(color))accents.set(color,new Path2D())
+     const path=accents.get(color)
+     path.moveTo(...nodes[a])
+     path.lineTo(...nodes[b])
+   }
    roads.moveTo(...nodes[a])
    roads.lineTo(...nodes[b])
  }
@@ -74,10 +104,16 @@ export function createMinimap(button,houses,bridgeWalks=[]){
    paintUng(ctx)
    paintTho(ctx)
    paintXuong(ctx)
+   paintDamTemple(ctx)
+   paintMu(ctx)
    paintGiao(ctx)
    paintTu(ctx)
    paintCam(ctx)
+   paintPalace(ctx)
+   paintKien(ctx)
+   paintThaiHoa(ctx)
    paintLake(ctx)
+   paintImperial(ctx)
    ctx.fillStyle='#639b94'
    ctx.fill(moat,'evenodd');stroke(ctx,rim,'#456e61',.065)
    ctx.fillStyle='#87513a'
@@ -135,8 +171,28 @@ export function createMinimap(button,houses,bridgeWalks=[]){
    ctx.fillStyle='#e0bb83'
    ctx.fillRect(-landing.width/2,-landing.depth/2,landing.width,landing.depth)
    ctx.restore()
+   const dam=sites.dapda
+   ctx.save()
+   ctx.translate(...dam.center)
+   ctx.rotate(-dam.rotation*Math.PI/180)
+   ctx.fillStyle='#c7aa78'
+   // Follow the stone shoulders down to the normal map stroke at each end.
+   const half=dam.width/2,bank=dam.depth/2
+   ctx.beginPath()
+   ctx.moveTo(-half,-bank)
+   for(const side of [1,-1]){
+     const [x,z]=nodes[dam.crossing[side===1?1:0]]
+     const end=side*Math.hypot(x-dam.center[0],z-dam.center[1])
+     ctx.lineTo(side*half,-side*bank)
+     ctx.bezierCurveTo(end,-side*bank,side*half,-side*.255,end,-side*.255)
+     ctx.lineTo(end,side*.255)
+     ctx.bezierCurveTo(side*half,side*.255,end,side*bank,side*half,side*bank)
+   }
+   ctx.fill()
+   ctx.restore()
    stroke(ctx,roads,'#aa8050',.51)
    stroke(ctx,roads,'#fff3cd',.32)
+   for(const [color,path] of accents)stroke(ctx,path,color,.29)
    stroke(ctx,walks,'#965938',.125)
    stroke(ctx,walks,'#ffd9ad',.078)
    if(bridgeWalks.some(path=>path[0]===aquarium.center)){

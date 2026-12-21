@@ -1,13 +1,30 @@
+import {canalRails} from './canal-bridges.js'
 import haiBaTrungBlocks from './hai-ba-trung-blocks.json' with {type:'json'}
 import campusBlocks from './quoc-hoc-blocks.json' with {type:'json'}
 import {lakeFloor} from './tinh-tam.js'
 import {blockedMoat,inMoat,crossingAt} from './moat.js'
 import {metres,gateModel,openingWidth,gateDepth} from './city-gate.js'
 import {houseScale} from './streets.js'
+import layoutData from '../data/play-layout-hue-v0.json' with {type:'json'}
 import {walls,towerOutline,waterGates,westWaterGate} from './citadel.js'
 import {roadRadius,gateOpening,insideWater} from './placement.js'
 
-export const bounds={left:-35,right:31,top:-23,bottom:51}
+// Include the round ends at Hàn Mặc Tử and Nguyễn Sinh Cung.
+export const bounds={left:-35,right:31.4,top:-23.4,bottom:51}
+
+// Keep the stone slopes and lamp bases solid. The asphalt strip is a through road.
+const dam=layoutData.sites.dapda
+const damAngle=dam.rotation*Math.PI/180
+const damCos=Math.cos(damAngle),damSin=Math.sin(damAngle)
+export function onDam(x,z,pad=0){
+ const dx=x-dam.center[0],dz=z-dam.center[1]
+ return Math.abs(dx*damCos-dz*damSin)<=dam.width/2+pad&&
+   Math.abs(dx*damSin+dz*damCos)<=dam.depth/2+pad
+}
+
+function onDamRoad(x,z,pad){
+ return Math.abs((x-dam.center[0])*damSin+(z-dam.center[1])*damCos)<=dam.deckWidth/2-pad
+}
 
 // Keep the walkable area inside the planted part of the world.
 export function createTerrain(layout,houses,wet,khiem,bridgeFloor){
@@ -29,6 +46,7 @@ export function createTerrain(layout,houses,wet,khiem,bridgeFloor){
    }
  }
  for(const {x,z,w,d,r} of walls)obstacle(x,z,w,d,r)
+ for(const {x,z,r,span} of canalRails)obstacle(x,z,span/2,.017,r)
  // Follow the road over the arch. The two parapets keep walkers on deck.
  for(const gate of waterGates){
    const angle=gate.rotation*Math.PI/180,[x,z]=gate.center
@@ -39,6 +57,7 @@ export function createTerrain(layout,houses,wet,khiem,bridgeFloor){
    if(gate===westWaterGate)obstacle(x-.56*Math.sin(angle),z-.56*Math.cos(angle),.59,.23,angle)
  }
  for(const [id,{x,z,w,d,r,passage,size,model,solid}] of layout){
+   if(id==='dapda')continue
    if(id==='dongthanhthuyquan'||id==='taythanhthuyquan')continue
    if(model==='hothuytien'){
      for(const block of layout.get(id).obstacles)obstacle(...block)
@@ -131,6 +150,7 @@ export function createTerrain(layout,houses,wet,khiem,bridgeFloor){
  for(const [x,z,r] of houses)obstacle(x,z,.265*houseScale,.236*houseScale,r)
  function clear([x,z]){
    if(x<bounds.left||x>bounds.right||z<bounds.top||z>bounds.bottom)return false
+   if(onDam(x,z,body)&&!onDamRoad(x,z,body))return false
    if(blockedMoat(x,z)||khiem?.(x,z)===null)return false
    return !cells.get(Math.floor(x)*256+Math.floor(z))?.some(test=>test(x,z))
  }
@@ -239,6 +259,7 @@ export function createTerrain(layout,houses,wet,khiem,bridgeFloor){
    return []
  }
  function surface([x,z],roadDistance){
+   if(onDam(x,z,body))return onDamRoad(x,z,body)?'road':'blocked'
    if(inMoat(x,z))return blockedMoat(x,z)?'blocked':'road'
    if(roadDistance<=roadRadius)return 'road'
    if(bridgeFloor?.(x,z))return 'land'

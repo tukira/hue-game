@@ -1,5 +1,11 @@
+import {layerPanel} from './imperial.js'
+import {stops as kienStops} from './kien-trung.js'
+import {stops as thaiStops} from './thai-hoa.js'
+import {stops as palaceStops} from './an-dinh.js'
 import {stops as camStops} from './phu-cam.js'
 import {stops as tuStops} from './tu-lang.js'
+import {stops as templeStops} from './tu-dam.js'
+import {stops as muStops} from './thien-mu.js'
 import {stops as giaoStops} from './nam-giao.js'
 import {stops as xuongStops} from './xuong-lang.js'
 import {stops as thoStops} from './thien-tho.js'
@@ -64,7 +70,7 @@ if(saved.layout==='huong-wide'&&Array.isArray(saved.position)&&saved.position.le
 }
 // Legacy shared links arrive at the actual gate, without replacing the saved journey.
 const sharedPlace=new URLSearchParams(location.search).get('place')
-if(['langtuduc','caunguyenhoang','hothuytien','langminhmang','langkhaidinh','langgialong','langthieutri','dannamgiao','langdongkhanh','nhathophucam'].includes(sharedPlace)){
+if(['chuatudam','chuathienmu','dapda','langtuduc','caunguyenhoang','hothuytien','langminhmang','langkhaidinh','langgialong','langthieutri','dannamgiao','langdongkhanh','nhathophucam','cungandinh','dienthaihoa','dienkientrung'].includes(sharedPlace)){
  current=byId[sharedPlace].arrival
  pos=[...nodes[current]]
  checkArrival=true
@@ -272,15 +278,20 @@ explore.textContent='Khám phá Khiêm Lăng'
 explore.hidden=true
 document.body.append(explore)
 explore.onclick=()=>{
+ const kien=scene.atKien?.(...pos)
+ const thai=scene.atThaiHoa?.(...pos)
+ const dinh=scene.atPalace?.(...pos)
  const cam=scene.atCam?.(...pos)
  const tu=scene.atTu?.(...pos)
+ const temple=scene.atDamTemple?.(...pos)
+ const mu=scene.atMu?.(...pos)
  const giao=scene.atGiao?.(...pos)
  const xuong=scene.atXuong?.(...pos)
  const tho=scene.atTho?.(...pos)
  const ung=scene.atUng?.(...pos)
  const hieu=scene.atHieu?.(...pos)
- modal('<small>Huế du ký · Đi bộ</small><h2>'+(cam?'Nhà thờ Phủ Cam':tu?'Tư Lăng':giao?'Đàn Nam Giao':xuong?'Xương Lăng':tho?'Thiên Thọ Lăng':ung?'Ứng Lăng':hieu?'Hiếu Lăng':'Khiêm Lăng')+'</h2><p>Chọn công trình để đi tới trong bản đồ.</p><div class="khiem-list"></div>')
- for(const stop of cam?camStops:tu?tuStops:giao?giaoStops:xuong?xuongStops:tho?thoStops:ung?ungStops:hieu?hieuStops:khiemStops){
+ modal('<small>Huế du ký · Đi bộ</small><h2>'+(kien?'Điện Kiến Trung':thai?'Điện Thái Hòa':dinh?'Cung An Định':cam?'Nhà thờ Phủ Cam':tu?'Tư Lăng':temple?'Chùa Từ Đàm':mu?'Chùa Thiên Mụ':giao?'Đàn Nam Giao':xuong?'Xương Lăng':tho?'Thiên Thọ Lăng':ung?'Ứng Lăng':hieu?'Hiếu Lăng':'Khiêm Lăng')+'</h2><p>Chọn công trình để đi tới trong bản đồ.</p><div class="khiem-list"></div>')
+ for(const stop of kien?kienStops:thai?thaiStops:dinh?palaceStops:cam?camStops:tu?tuStops:temple?templeStops:mu?muStops:giao?giaoStops:xuong?xuongStops:tho?thoStops:ung?ungStops:hieu?hieuStops:khiemStops){
    const b=document.createElement('button')
    b.textContent=stop.name
    b.onclick=()=>{
@@ -295,6 +306,17 @@ explore.onclick=()=>{
    $('.khiem-list').append(b)
  }
 }
+$('#layers').onclick=()=>layerPanel(modal,section,a=>{
+ const dist=a.depth/2+.18
+ const point=scene.terrain.landing([a.x+a.sin*dist,a.z+a.cos*dist])
+ const path=point&&scene.terrain.path(pos,point)
+ if(!path?.length)return false
+ stopRoute()
+ manual=false
+ go(point,0,path)
+ localStop={name:a.name,site:'Hoàng Thành',body:(a.status==='destroyed'?'Khối giả định công trình đã mất. ':'')+a.notes,point,look:[a.x,a.z],overview:true}
+ return true
+})
 const angle=$('#angle')
 let tipTimer
 angle.onclick=()=>{
@@ -478,7 +500,8 @@ function frame(now){
  const travel=distance(start,pos)
  const walking=travel>1e-6
  // Stop a guided walk as soon as its selected site is within reach.
- if(goal&&queue.length&&proximity(goal)<=1){
+ // Continue to the foot of the stairs so the pagoda view and tour open together.
+ if(goal&&goal.id!=='chuatudam'&&goal.id!=='chuathienmu'&&queue.length&&proximity(goal)<=1){
    queue=[]
    scene.route([])
    book(0)
@@ -489,7 +512,10 @@ function frame(now){
    if(localStop){
      const stop=localStop
      clearArrival()
-     if(stop.interior&&scene.cycle)showAngle(scene.cycle(Math.atan2(stop.look[0]-pos[0],stop.look[1]-pos[1])))
+     if((stop.interior||stop.overview)&&scene.cycle){
+       const bearing=Math.atan2(stop.look[0]-pos[0],stop.look[1]-pos[1])
+       showAngle(scene.cycle(bearing,stop.overview,stop.tilt))
+     }
      arrival=stop
      following=true
      focus=stop.look
@@ -508,15 +534,20 @@ function frame(now){
    stride+=travel*16
    if(Math.floor(stride/Math.PI)!==before)footstep(surface==='road')
  }else stride=0
+ const kien=scene.atKien?.(...pos)
+ const thai=scene.atThaiHoa?.(...pos)
+ const dinh=scene.atPalace?.(...pos)
  const cam=scene.atCam?.(...pos)
  const tu=scene.atTu?.(...pos)
+ const temple=scene.atDamTemple?.(...pos)
+ const mu=scene.atMu?.(...pos)
  const giao=scene.atGiao?.(...pos)
  const xuong=scene.atXuong?.(...pos)
  const tho=scene.atTho?.(...pos)
  const ung=scene.atUng?.(...pos)
  const hieu=scene.atHieu?.(...pos)
- explore.hidden=(!cam&&!tu&&!giao&&!xuong&&!tho&&!ung&&!hieu&&!scene.atKhiem?.(...pos))||queue.length>0
- const title=cam?'Khám phá Phủ Cam':tu?'Khám phá Tư Lăng':giao?'Khám phá Đàn Nam Giao':xuong?'Khám phá Xương Lăng':tho?'Khám phá Thiên Thọ Lăng':ung?'Khám phá Ứng Lăng':hieu?'Khám phá Hiếu Lăng':'Khám phá Khiêm Lăng'
+ explore.hidden=(!kien&&!thai&&!dinh&&!cam&&!tu&&!temple&&!mu&&!giao&&!xuong&&!tho&&!ung&&!hieu&&!scene.atKhiem?.(...pos))||queue.length>0
+ const title=kien?'Khám phá Điện Kiến Trung':thai?'Khám phá Điện Thái Hòa':dinh?'Khám phá Cung An Định':cam?'Khám phá Phủ Cam':tu?'Khám phá Tư Lăng':temple?'Khám phá Chùa Từ Đàm':mu?'Khám phá Chùa Thiên Mụ':giao?'Khám phá Đàn Nam Giao':xuong?'Khám phá Xương Lăng':tho?'Khám phá Thiên Thọ Lăng':ung?'Khám phá Ứng Lăng':hieu?'Khám phá Hiếu Lăng':'Khám phá Khiêm Lăng'
  if(explore.textContent!==title)explore.textContent=title
  const cameraChanged=scene.draw(pos,walking,following,dt,manual,following?focus:undefined,ride,stride)
  focus=undefined
@@ -532,7 +563,7 @@ function frame(now){
  for(const item of labels){
    const {p,button}=item
    const at=nodes[p.arrival],d=distance(at,pos)
-   if(d>3.75||cam&&p.id==='nhathophucam'&&arrival?.look||tu&&p.id==='langdongkhanh'&&arrival?.look||giao&&p.id==='dannamgiao'&&arrival?.look||xuong&&p.id==='langthieutri'&&arrival?.look||tho&&p.id==='langgialong'&&arrival?.look||ung&&p.id==='langkhaidinh'&&arrival?.look||hieu&&p.id==='langminhmang'&&arrival?.look||p===arrival||scene.gates[p.id]?.lift<.8){
+   if(d>3.75||(kien||thai)&&arrival?.look||dinh&&p.id==='cungandinh'&&arrival?.look||cam&&p.id==='nhathophucam'&&arrival?.look||tu&&p.id==='langdongkhanh'&&arrival?.look||temple&&p.id==='chuatudam'&&arrival?.look||mu&&p.id==='chuathienmu'&&arrival?.look||giao&&p.id==='dannamgiao'&&arrival?.look||xuong&&p.id==='langthieutri'&&arrival?.look||tho&&p.id==='langgialong'&&arrival?.look||ung&&p.id==='langkhaidinh'&&arrival?.look||hieu&&p.id==='langminhmang'&&arrival?.look||p===arrival||scene.gates[p.id]?.lift<.8){
      if(!button.hidden)button.hidden=true
      continue
    }

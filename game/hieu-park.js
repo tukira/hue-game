@@ -1,8 +1,9 @@
+import {visible,layers,zones} from './imperial.js'
 import * as T from 'three'
 import {areas as defaultAreas,hieuWaters as defaultLakes,within,sitePoint,detailUnit as k} from './hieu-plan.js'
 import {insideWater} from './placement.js'
 
-const urls=import.meta.glob('./models/{hieu_lang,thien_tho,xuong_lang,nam_giao,tu_lang,phu_cam}/*.glb',{query:'?url&packed',import:'default',eager:true})
+const urls=import.meta.glob('./models/{hieu_lang,thien_tho,xuong_lang,thien_mu,tu_dam,nam_giao,tu_lang,phu_cam,an_dinh,thai_hoa,kien_trung,hoang_thanh}/*.glb',{query:'?url&packed',import:'default',eager:true})
 const {hypot,ceil}=Math
 
 // A runtime coverage mask hides the DEM exactly under the two lake polygons.
@@ -55,12 +56,24 @@ export function hieuPark(scene,site,ground,hits,readModel,dirty,cutaway){
  const radius=site.radius??hypot(tomb.x-gate.x,tomb.z-gate.z)/2+7
  const material=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide})
  material.onBeforeCompile=cutaway
+ const zone=park.name==='kien_trung'?'royal':park.name==='thai_hoa'?'court':null
+ const colors=new Map()
+ function shade(id){
+   if(!colors.has(id)){
+     const m=material.clone()
+     m.onBeforeCompile=cutaway
+     m.vertexColors=false
+     m.color.set(zones[id][1])
+     colors.set(id,m)
+   }
+   return colors.get(id)
+ }
  const frames=objects.map(a=>{
    const frame=new T.Group()
    frame.name=a.name
    frame.position.set(a.x,a.y,a.z)
    frame.rotation.y=a.r
-   frame.scale.set(a.u,a.u,a.depthUnit)
+   frame.scale.set(a.u,a.vertical??a.u,a.depthUnit)
    // Shear the deck in its longitudinal direction to keep the piers vertical.
    if(a.grade){
      frame.updateMatrix()
@@ -76,6 +89,7 @@ export function hieuPark(scene,site,ground,hits,readModel,dirty,cutaway){
    const gltf=await readModel(new GLTFLoader(),urls['./models/'+park.name+'/'+asset+'.glb'])
    gltf.scene.traverse(mesh=>{
      if(!mesh.isMesh)return
+     site.prepareMesh?.(mesh)
      mesh.material=material
      mesh.castShadow=mesh.receiveShadow=true
    })
@@ -88,7 +102,7 @@ export function hieuPark(scene,site,ground,hits,readModel,dirty,cutaway){
    cache.get(asset).then(model=>{
      const root=model.clone()
      item.frame.add(root)
-     root.traverse(o=>{if(o.isMesh&&(park.name==='tu_lang'&&['nen_da','thap_cap'].includes(o.name)||o.name==='mat_dan'||o.name==='mat_cau'||o.name==='bay_cap_san_te'))hits.push(o)})
+     root.traverse(o=>{if(o.isMesh&&(park.name==='kien_trung'&&['nen_dien','tien_vien'].includes(o.name)||park.name==='thai_hoa'&&['nen_dien','san_da_thanh'].includes(o.name)||park.name==='tu_lang'&&['nen_da','thap_cap'].includes(o.name)||o.name==='mat_dan'||o.name==='mat_cau'||o.name==='bay_cap_san_te'))hits.push(o)})
      dirty()
    }).catch(error=>{
      console.warn('Không tải được',asset,error)
@@ -108,7 +122,12 @@ export function hieuPark(scene,site,ground,hits,readModel,dirty,cutaway){
    for(const item of frames){
      const d=hypot(x-item.a.x,z-item.a.z)
      if(!item.loading&&d<6.2)load(item)
-     item.frame.visible=d<(item.a.radius?7:5)
+     const group=item.a.zone??zone
+     item.frame.visible=d<(item.a.radius?7:5)&&(!group||(zone?layers[zone]:visible(item.a)))
+     if(group&&item.frame.children.length&&item.tinted!==layers.tint){
+       item.tinted=layers.tint
+       item.frame.traverse(m=>{if(m.isMesh)m.material=layers.tint?shade(group):material})
+     }
    }
  }
  return {update}
@@ -132,6 +151,31 @@ function landscape(parent,site,ground,gate){
      }
      points.push(X,y,Z)
      colors.push(color.r,color.g,color.b)
+   }
+ }
+ // Stepped stone plinth and coping based on Gia Long's Bửu Thành.
+ function giaoWall([x,z],[u,v],height,width){
+   const dx=u-x,dz=v-z,len=hypot(dx,dz),unit=site.unit
+   const rows=ceil(len/.035),half=width/2
+   const base=Math.min(.48,height*.25)
+   const profile=[
+     [half,-1,0x514f49],[half,base,0x766f61],[.39,base,0x928d80],
+     [.39,height,0xbcb39b],[half,height,0xd5c8ab],[half,height+.23,0xe2d6bc],
+     [.425,height+.23,0x706c64],[.425,height+.45,0x888379]
+   ]
+   const section=[...profile,...profile.slice().reverse().map(([w,h],i)=>[-w,h,profile[6-i]?.[2]])]
+   for(let j=0;j<=rows;j++){
+     const t=(j/rows*(len+width*unit)-half*unit)/len
+     const X=x+dx*t,Z=z+dz*t,y=ground(X,Z)
+     for(let i=0;i<section.length-1;i++){
+       color.set(section[i][2])
+       const n=points.length/3,m=n-2*(section.length-1)
+       for(const [w,h] of [section[i],section[i+1]]){
+         points.push(X-dz*w*unit/len,y+h*unit,Z+dx*w*unit/len)
+         colors.push(color.r,color.g,color.b)
+       }
+       if(j)index.push(m,m+1,n,n,m+1,n+1)
+     }
    }
  }
  const hieuWaters=site.lakes??defaultLakes,areas=site.areas??defaultAreas
@@ -160,19 +204,21 @@ function landscape(parent,site,ground,gate){
      }
    })
  }
- for(const {kind,points:p,width,heightM,color:tint} of areas){
+ for(const {kind,points:p,width,heightM,lift=.002,color:tint} of areas){
    if(kind==='court'||kind==='garden'){
      const middle=(a,b)=>a.map((v,i)=>(v+b[i])/2)
      strip(middle(p[0],p[3]),middle(p[1],p[2]),hypot(p[0][0]-p[3][0],p[0][1]-p[3][1]),
-       kind==='court'?(tint??0xb87e59):0x70863d,(x,z)=>ground(x,z)+.002)
+       kind==='court'?(tint??0xb87e59):0x70863d,(x,z)=>ground(x,z)+lift)
      if(kind==='garden')for(let i=1;i<p.length;i++){
        const [a,b]=p[i-1],[u,v]=p[i],n=ceil(hypot(a-u,b-v)/.032)
        for(let j=0;j<n;j++)shrubs.push([a+(u-a)*j/n,b+(v-b)*j/n])
      }
    }else for(let i=1;i<p.length;i++){
-     if(kind==='wall'){
-       strip(p[i-1],p[i],0,0x948170,(x,z,j)=>ground(x,z)+(j?heightM*k:-.012),true)
-       strip(p[i-1],p[i],.023,0x5c5349,(x,z)=>ground(x,z)+heightM*k)
+     if(kind==='wall'&&site.folder==='nam_giao'){
+       giaoWall(p[i-1],p[i],heightM,width)
+     }else if(kind==='wall'){
+       strip(p[i-1],p[i],0,0x948170,(x,z,j)=>ground(x,z)+(j?heightM*(site.unit??k):-.012),true)
+       strip(p[i-1],p[i],.023,0x5c5349,(x,z)=>ground(x,z)+heightM*(site.unit??k))
      }else if(kind==='boundary'){
        const [a,b]=p[i-1],[u,v]=p[i],n=ceil(hypot(a-u,b-v)/.03)
        const point=t=>[a+(u-a)*t,b+(v-b)*t]
@@ -182,7 +228,7 @@ function landscape(parent,site,ground,gate){
          strip(point(j/n),point((j+1)/n),0,0x887661,(x,z,h)=>ground(x,z)+(h?.115:-.035),true)
          strip(point(j/n),point((j+1)/n),.018,0x524b47,(x,z)=>ground(x,z)+.115)
        }
-     }else strip(p[i-1],p[i],width*k,0xd4b68d,(x,z)=>ground(x,z)+.004)
+     }else strip(p[i-1],p[i],width*(site.unit??k),0xd4b68d,(x,z)=>ground(x,z)+.004)
    }
  }
  for(const ramp of site.ramps){

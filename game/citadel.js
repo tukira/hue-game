@@ -1,3 +1,4 @@
+import plan from '../data/sites/hoang-thanh.json' with {type:'json'}
 // Local +v faces the river. Both enclosures use the same frame as Ngọ Môn.
 import layout from '../data/play-layout-hue-v0.json' with {type:'json'}
 const {center:[X,Z],rotation}=layout.sites.ngomon
@@ -19,6 +20,7 @@ export const westWaterGate=layout.sites.taythanhthuyquan
 export const waterGates=[waterGate,westWaterGate]
 const gates=Object.values(layout.sites).filter(p=>p.kind==='gate')
  .map(p=>[...local(...p.center),p===layout.sites.ngomon?.77:.71])
+for(const {u,d} of plan.gates)gates.push([u,-d,.205])
 // The two wings replace the middle stretch of rampart.
 const [axis,front]=local(...layout.sites.kydai.center)
 const unit=layout.sites.kydai.scale*.85/46
@@ -59,7 +61,7 @@ export function nearWall(x,z,pad){
  })
 }
 
-export function buildCitadel({begin,add,box,disk,westVault}){
+export function buildCitadel({begin,add,box,westVault}){
  for(const {x,z,r,w,d,inner,vault} of walls){
    if(vault&&westVault)continue
    const count=Math.ceil(2*w),length=2*w/count,h=inner?.34:.29
@@ -76,19 +78,7 @@ export function buildCitadel({begin,add,box,disk,westVault}){
      }
    }
  }
- // The deck stays flush with the road between the two basins.
- const [x,z]=world(0,-1.525)
- begin(x,z,3.8)
- add(box,0xe6c896,x,.026,z,.68,.01,1.53,angle)
- for(const sign of [-1,1]){
-   const [a,b]=world(sign*.35,-1.525)
-   for(const y of [.054,.138])add(box,0xab5735,a,y,b,.038,.032,1.51,angle)
-   for(let j=0;j<=6;j++){
-     const [u,v]=world(sign*.35,-.79-j*.245)
-     add(box,0xe5cc98,u,.098,v,.052,.17,.052,angle)
-     add(disk,0x946636,u,.186,v,.068,.025,.068)
-   }
- }
+
 }
 
 // Lê Duẩn crosses the northern end of the paved forecourt.

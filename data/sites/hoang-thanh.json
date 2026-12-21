@@ -1,0 +1,3202 @@
+{
+  "confidence": "low",
+  "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+  "frame": "u east, d inward from Ngo Mon, yaw degrees relative to facade",
+  "objects": [
+    {
+      "name": "Cầu Trung Đạo",
+      "asset": "trung_dao",
+      "zone": "water",
+      "u": 0,
+      "d": 0.7475,
+      "scale": 0.035,
+      "w": 14,
+      "h": 18,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.04
+    },
+    {
+      "name": "Đại Cung Môn",
+      "asset": "dai_cung_mon",
+      "zone": "court",
+      "u": 0,
+      "d": 2.61,
+      "scale": 0.021,
+      "w": 21,
+      "h": 8,
+      "yaw": 0,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Điện Cần Chánh",
+      "asset": "can_chanh",
+      "zone": "court",
+      "u": 0,
+      "d": 3.6917,
+      "scale": 0.024,
+      "w": 32,
+      "h": 16,
+      "yaw": 0,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Điện Càn Thành",
+      "asset": "can_thanh",
+      "zone": "royal",
+      "u": 0,
+      "d": 4.7513,
+      "scale": 0.025,
+      "w": 27,
+      "h": 13,
+      "yaw": 0,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.034
+    },
+    {
+      "name": "Cung Khôn Thái",
+      "asset": "khon_thai",
+      "zone": "royal",
+      "u": 0,
+      "d": 5.69,
+      "scale": 0.024,
+      "w": 24,
+      "h": 12,
+      "yaw": 0,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.042
+    },
+    {
+      "name": "Hữu Vu",
+      "asset": "vu",
+      "zone": "court",
+      "u": -0.46,
+      "d": 3.021,
+      "scale": 0.022,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tả Vu",
+      "asset": "vu",
+      "zone": "court",
+      "u": 0.46,
+      "d": 3.021,
+      "scale": 0.022,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Duyệt Thị Đường",
+      "asset": "duyet_thi",
+      "zone": "royal",
+      "u": 1.2597,
+      "d": 4.2103,
+      "scale": 0.023,
+      "w": 22,
+      "h": 16,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "id": "duyetthiduong",
+      "elevation": 0.025
+    },
+    {
+      "name": "Thái Bình Lâu",
+      "asset": "thai_binh",
+      "zone": "royal",
+      "u": 1.4147,
+      "d": 6.6226,
+      "scale": 0.021,
+      "w": 14,
+      "h": 12,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Vườn Cơ Hạ",
+      "asset": "ta",
+      "zone": "royal",
+      "u": 2.9215,
+      "d": 6.0759,
+      "scale": 0.029,
+      "w": 9,
+      "h": 9,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "id": "vuoncoha",
+      "elevation": 0.025
+    },
+    {
+      "name": "Vườn Thiệu Phương",
+      "asset": "ta",
+      "zone": "royal",
+      "u": 1.57,
+      "d": 5.23,
+      "scale": 0.019,
+      "w": 9,
+      "h": 9,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Lầu Tứ Phương Vô Sự",
+      "asset": "tu_phuong",
+      "zone": "royal",
+      "u": 0,
+      "d": 8.15,
+      "scale": 0.027,
+      "w": 24,
+      "h": 12,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.36
+    },
+    {
+      "name": "Cung Diên Thọ",
+      "asset": "dien_tho",
+      "zone": "mothers",
+      "u": -2.9167,
+      "d": 5.4841,
+      "scale": 0.023,
+      "w": 29,
+      "h": 18,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "id": "cungdientho",
+      "elevation": 0.025
+    },
+    {
+      "name": "Cung Trường Sanh",
+      "asset": "truong_sanh",
+      "zone": "mothers",
+      "u": -2.99,
+      "d": 6.9664,
+      "scale": 0.023,
+      "w": 25,
+      "h": 13,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "id": "cungtruongsanh",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tạ ven hồ",
+      "asset": "ta",
+      "zone": "mothers",
+      "u": -2.49,
+      "d": 5.42,
+      "scale": 0.017,
+      "w": 9,
+      "h": 9,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Thái Miếu",
+      "asset": "thai_mieu",
+      "zone": "temple",
+      "u": 2.94,
+      "d": 1.3132,
+      "scale": 0.023,
+      "w": 36,
+      "h": 16,
+      "yaw": 0,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Triệu Miếu",
+      "asset": "trieu_mieu",
+      "zone": "temple",
+      "u": 2.94,
+      "d": 2.1812,
+      "scale": 0.021,
+      "w": 26,
+      "h": 14,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Thế Miếu",
+      "asset": "the_mieu",
+      "zone": "temple",
+      "u": -2.89,
+      "d": 1.3132,
+      "scale": 0.022,
+      "w": 41,
+      "h": 17,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Hưng Miếu",
+      "asset": "hung_mieu",
+      "zone": "temple",
+      "u": -2.89,
+      "d": 2.1812,
+      "scale": 0.023,
+      "w": 24,
+      "h": 13,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Điện Phụng Tiên",
+      "asset": "phung_tien",
+      "zone": "temple",
+      "u": -2.89,
+      "d": 3.4888,
+      "scale": 0.024,
+      "w": 28,
+      "h": 16,
+      "yaw": 0,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Hiển Lâm Các",
+      "asset": "hien_lam",
+      "zone": "temple",
+      "u": -2.89,
+      "d": 0.69,
+      "scale": 0.019,
+      "w": 23,
+      "h": 13,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Huyền Đỉnh",
+      "asset": "dinh",
+      "zone": "temple",
+      "u": -3.1500000000000004,
+      "d": 0.96,
+      "scale": 0.025,
+      "w": 2,
+      "h": 2,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tuyên Đỉnh",
+      "asset": "dinh",
+      "zone": "temple",
+      "u": -3.085,
+      "d": 0.96,
+      "scale": 0.025,
+      "w": 2,
+      "h": 2,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nghị Đỉnh",
+      "asset": "dinh",
+      "zone": "temple",
+      "u": -3.02,
+      "d": 0.96,
+      "scale": 0.025,
+      "w": 2,
+      "h": 2,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Chương Đỉnh",
+      "asset": "dinh",
+      "zone": "temple",
+      "u": -2.955,
+      "d": 0.96,
+      "scale": 0.025,
+      "w": 2,
+      "h": 2,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Cao Đỉnh",
+      "asset": "dinh",
+      "zone": "temple",
+      "u": -2.89,
+      "d": 0.92,
+      "scale": 0.025,
+      "w": 2,
+      "h": 2,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhân Đỉnh",
+      "asset": "dinh",
+      "zone": "temple",
+      "u": -2.825,
+      "d": 0.96,
+      "scale": 0.025,
+      "w": 2,
+      "h": 2,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Anh Đỉnh",
+      "asset": "dinh",
+      "zone": "temple",
+      "u": -2.7600000000000002,
+      "d": 0.96,
+      "scale": 0.025,
+      "w": 2,
+      "h": 2,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Thuần Đỉnh",
+      "asset": "dinh",
+      "zone": "temple",
+      "u": -2.6950000000000003,
+      "d": 0.96,
+      "scale": 0.025,
+      "w": 2,
+      "h": 2,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dụ Đỉnh",
+      "asset": "dinh",
+      "zone": "temple",
+      "u": -2.63,
+      "d": 0.96,
+      "scale": 0.025,
+      "w": 2,
+      "h": 2,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nội Các",
+      "asset": "noi_cac",
+      "zone": "records",
+      "u": 0.82,
+      "d": 3.55,
+      "scale": 0.019,
+      "w": 17,
+      "h": 9,
+      "yaw": 90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Khối giả định cho giai đoạn lịch sử, tình trạng và vị trí cần xác minh.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Phủ Nội Vụ",
+      "asset": "vu",
+      "zone": "records",
+      "u": 2.94,
+      "d": 3.52,
+      "scale": 0.029,
+      "w": 23,
+      "h": 8,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tam Tòa",
+      "asset": "tam_toa",
+      "zone": "records",
+      "u": 5.04,
+      "d": 3.75,
+      "scale": 0.024,
+      "w": 28,
+      "h": 14,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Quốc Sử Quán",
+      "asset": "su_quan",
+      "zone": "records",
+      "u": 5.04,
+      "d": 5.14,
+      "scale": 0.023,
+      "w": 24,
+      "h": 11,
+      "yaw": 0,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Khối giả định cho giai đoạn lịch sử, tình trạng và vị trí cần xác minh.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tàng Thư Lâu",
+      "asset": "tang_thu",
+      "zone": "records",
+      "u": 6.45,
+      "d": 12.21,
+      "scale": 0.014,
+      "w": 23,
+      "h": 11,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Hiển Nhơn",
+      "asset": "cong",
+      "zone": "walls",
+      "u": 3.75,
+      "d": 2.5081,
+      "scale": 0.028,
+      "w": 15,
+      "h": 3,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Chương Đức",
+      "asset": "cong",
+      "zone": "walls",
+      "u": -3.75,
+      "d": 2.4969,
+      "scale": 0.028,
+      "w": 15,
+      "h": 3,
+      "yaw": -90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Hòa Bình",
+      "asset": "cong",
+      "zone": "walls",
+      "u": 0.5814,
+      "d": 8.15,
+      "scale": 0.028,
+      "w": 15,
+      "h": 3,
+      "yaw": 180,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -1.08,
+      "d": 2.61,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.72,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 1.08,
+      "d": 2.61,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.72,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -1.345,
+      "d": 7.46,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.19,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 0,
+      "d": 7.46,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.14,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 1.345,
+      "d": 7.46,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.19,
+      "elevation": 0.025
+    },
+    {
+      "name": "Gia Tường",
+      "asset": "cua_noi",
+      "zone": "walls",
+      "u": -1.94,
+      "d": 4.65,
+      "scale": 0.033,
+      "w": 6,
+      "h": 2,
+      "yaw": -90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tây An",
+      "asset": "cua_noi",
+      "zone": "walls",
+      "u": -1.94,
+      "d": 5.99,
+      "scale": 0.033,
+      "w": 6,
+      "h": 2,
+      "yaw": -90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nghi Phụng",
+      "asset": "cua_noi",
+      "zone": "walls",
+      "u": -0.66,
+      "d": 7.46,
+      "scale": 0.033,
+      "w": 6,
+      "h": 2,
+      "yaw": 180,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -1.94,
+      "d": 3.585,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.9499999999999997,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -1.94,
+      "d": 5.32,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.1600000000000001,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -1.94,
+      "d": 6.77,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.38,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.295,
+      "d": 0.2,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.5250000000000004,
+      "d": 0.2,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.295,
+      "d": 1.64,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.5250000000000004,
+      "d": 1.64,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.295,
+      "d": 2.36,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.5250000000000004,
+      "d": 2.36,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.295,
+      "d": 2.59,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.5250000000000004,
+      "d": 2.59,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.295,
+      "d": 3.78,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.5250000000000004,
+      "d": 3.78,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.295,
+      "d": 6.22,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.5250000000000004,
+      "d": 6.22,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.295,
+      "d": 7.47,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.5250000000000004,
+      "d": 7.47,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.26,
+      "d": 1.2799999999999998,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 2.1599999999999997,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.56,
+      "d": 1.2799999999999998,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 2.1599999999999997,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.26,
+      "d": 3.565,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.9500000000000002,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.56,
+      "d": 3.565,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.9500000000000002,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.26,
+      "d": 5.3100000000000005,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.1000000000000005,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.56,
+      "d": 5.3100000000000005,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.1000000000000005,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -2.26,
+      "d": 6.795,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.3499999999999996,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": -3.56,
+      "d": 6.795,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.3499999999999996,
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": -1.77,
+      "d": 0.68,
+      "scale": 0.018,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": -1.77,
+      "d": 1.99,
+      "scale": 0.022,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": -2.43,
+      "d": 0.5,
+      "scale": 0.012,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": -3.38,
+      "d": 0.5,
+      "scale": 0.012,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": -2.45,
+      "d": 3.24,
+      "scale": 0.024,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": -3.39,
+      "d": 3.24,
+      "scale": 0.023,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": -1.62,
+      "d": 3.17,
+      "scale": 0.023,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": -1.06,
+      "d": 3.18,
+      "scale": 0.018,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": -0.52,
+      "d": 4.21,
+      "scale": 0.014,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": -0.5,
+      "d": 5.51,
+      "scale": 0.014,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": -1.13,
+      "d": 7.04,
+      "scale": 0.022,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": -1.68,
+      "d": 7.04,
+      "scale": 0.022,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Hưng Khánh",
+      "asset": "cua_noi",
+      "zone": "walls",
+      "u": 1.94,
+      "d": 4.65,
+      "scale": 0.033,
+      "w": 6,
+      "h": 2,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Đông An",
+      "asset": "cua_noi",
+      "zone": "walls",
+      "u": 1.94,
+      "d": 5.99,
+      "scale": 0.033,
+      "w": 6,
+      "h": 2,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Loan",
+      "asset": "cua_noi",
+      "zone": "walls",
+      "u": 0.66,
+      "d": 7.46,
+      "scale": 0.033,
+      "w": 6,
+      "h": 2,
+      "yaw": 180,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 1.94,
+      "d": 3.585,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.9499999999999997,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 1.94,
+      "d": 5.32,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.1600000000000001,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường Tử Cấm Thành",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 1.94,
+      "d": 6.77,
+      "scale": 0.028,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.38,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.5250000000000004,
+      "d": 0.2,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.295,
+      "d": 0.2,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.5250000000000004,
+      "d": 1.64,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.295,
+      "d": 1.64,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.5250000000000004,
+      "d": 2.36,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.295,
+      "d": 2.36,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.5250000000000004,
+      "d": 2.59,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.295,
+      "d": 2.59,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.5250000000000004,
+      "d": 3.78,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.295,
+      "d": 3.78,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.5250000000000004,
+      "d": 6.22,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.295,
+      "d": 6.22,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.5250000000000004,
+      "d": 7.47,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.295,
+      "d": 7.47,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.5299999999999998,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.26,
+      "d": 1.2799999999999998,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 2.1599999999999997,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.56,
+      "d": 1.2799999999999998,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 2.1599999999999997,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.26,
+      "d": 3.565,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.9500000000000002,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.56,
+      "d": 3.565,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.9500000000000002,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.26,
+      "d": 5.3100000000000005,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.1000000000000005,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.56,
+      "d": 5.3100000000000005,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.1000000000000005,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 2.26,
+      "d": 6.795,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.3499999999999996,
+      "elevation": 0.025
+    },
+    {
+      "name": "Tường phân khu",
+      "asset": "tuong",
+      "zone": "walls",
+      "u": 3.56,
+      "d": 6.795,
+      "scale": 0.015,
+      "w": 10,
+      "h": 1,
+      "yaw": 90,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.3499999999999996,
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": 1.77,
+      "d": 0.68,
+      "scale": 0.018,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": 1.77,
+      "d": 1.99,
+      "scale": 0.022,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": 2.43,
+      "d": 0.5,
+      "scale": 0.012,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "temple",
+      "u": 3.38,
+      "d": 0.5,
+      "scale": 0.012,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "records",
+      "u": 2.45,
+      "d": 3.24,
+      "scale": 0.024,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "records",
+      "u": 3.39,
+      "d": 3.24,
+      "scale": 0.023,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": 1.62,
+      "d": 3.17,
+      "scale": 0.023,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": 1.06,
+      "d": 3.18,
+      "scale": 0.018,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": 0.52,
+      "d": 4.21,
+      "scale": 0.014,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Dãy nhà phụ",
+      "asset": "vu",
+      "zone": "royal",
+      "u": 0.5,
+      "d": 5.51,
+      "scale": 0.014,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "destroyed",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "royal",
+      "u": -1.82,
+      "d": 5.38,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "royal",
+      "u": -1.11,
+      "d": 5.38,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "royal",
+      "u": -1.48,
+      "d": 4.87,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": 0,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "mothers",
+      "u": -2.91,
+      "d": 4.99,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": 0,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "mothers",
+      "u": -3.4,
+      "d": 5.45,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "royal",
+      "u": 2.49,
+      "d": 5.58,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "royal",
+      "u": 3.35,
+      "d": 5.58,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": -90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "royal",
+      "u": 2.91,
+      "d": 5,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": 0,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "royal",
+      "u": 2.91,
+      "d": 6.53,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": 0,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Nhà vườn",
+      "asset": "vu",
+      "zone": "royal",
+      "u": 1.01,
+      "d": 5.24,
+      "scale": 0.02,
+      "w": 23,
+      "h": 8,
+      "yaw": 90,
+      "status": "estimated",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "elevation": 0.025
+    },
+    {
+      "name": "Cầu Ngọc Dịch",
+      "asset": "cau",
+      "zone": "water",
+      "u": 1.32,
+      "d": 5.78,
+      "scale": 0.023,
+      "w": 6,
+      "h": 16,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "depth": 0.31,
+      "elevation": 0.04
+    },
+    {
+      "name": "Cầu Nội Kim Thủy Tây",
+      "asset": "cau",
+      "zone": "water",
+      "u": -0.66,
+      "d": 7.71,
+      "scale": 0.023,
+      "w": 6,
+      "h": 16,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "depth": 0.46,
+      "elevation": 0.04
+    },
+    {
+      "name": "Cầu Nội Kim Thủy Đông",
+      "asset": "cau",
+      "zone": "water",
+      "u": 0.66,
+      "d": 7.71,
+      "scale": 0.023,
+      "w": 6,
+      "h": 16,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "depth": 0.46,
+      "elevation": 0.04
+    },
+    {
+      "name": "Cầu Tàng Thư",
+      "asset": "cau",
+      "zone": "water",
+      "u": 6.45,
+      "d": 12.49,
+      "scale": 0.023,
+      "w": 6,
+      "h": 16,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "depth": 0.36,
+      "elevation": 0.04
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "court",
+      "u": 0,
+      "d": 3.32,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.29,
+      "depth": 1.32,
+      "elevation": 0.025
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "royal",
+      "u": 0,
+      "d": 4.63,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.88,
+      "depth": 1.29,
+      "elevation": 0.033
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "royal",
+      "u": 0,
+      "d": 5.61,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.8,
+      "depth": 0.61,
+      "elevation": 0.041
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "temple",
+      "u": -2.89,
+      "d": 1.08,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.04,
+      "depth": 1.05,
+      "elevation": 0.019
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "temple",
+      "u": 2.94,
+      "d": 1.08,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 1.02,
+      "depth": 1.05,
+      "elevation": 0.019
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "temple",
+      "u": -2.89,
+      "d": 3.21,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.72,
+      "depth": 0.92,
+      "elevation": 0.019
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "mothers",
+      "u": -2.91,
+      "d": 5.32,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.96,
+      "depth": 1.13,
+      "elevation": 0.021
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "mothers",
+      "u": -2.99,
+      "d": 6.96,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.79,
+      "depth": 0.87,
+      "elevation": 0.019
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "royal",
+      "u": 1.26,
+      "d": 4.16,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.71,
+      "depth": 0.64,
+      "elevation": 0.017
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "royal",
+      "u": 1.39,
+      "d": 6.56,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.39,
+      "depth": 0.62,
+      "elevation": 0.018
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "royal",
+      "u": 2.92,
+      "d": 5.72,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.59,
+      "depth": 0.65,
+      "elevation": 0.019
+    },
+    {
+      "name": "Sân lát",
+      "asset": "san_gach",
+      "zone": "records",
+      "u": 2.94,
+      "d": 3.21,
+      "scale": 0.02,
+      "w": 20,
+      "h": 20,
+      "yaw": 0,
+      "status": "existing",
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng.",
+      "length": 0.69,
+      "depth": 0.99,
+      "elevation": 0.019
+    }
+  ],
+  "gates": [
+    {
+      "name": "Hiển Nhơn",
+      "u": 3.75,
+      "d": 2.5081,
+      "yaw": 90,
+      "confidence": "medium",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "name": "Chương Đức",
+      "u": -3.75,
+      "d": 2.4969,
+      "yaw": -90,
+      "confidence": "medium",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "name": "Hòa Bình",
+      "u": 0.5814,
+      "d": 8.15,
+      "yaw": 180,
+      "confidence": "medium",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    }
+  ],
+  "ponds": [
+    {
+      "id": "Hồ Thái Dịch Tây",
+      "outline": [
+        [
+          -0.9549747,
+          -0.6084924
+        ],
+        [
+          -1.3403479,
+          -0.2231192
+        ],
+        [
+          -1.7540054,
+          -0.6367767
+        ],
+        [
+          -1.3686322,
+          -1.0221499
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Nội Kim Thủy Tây",
+      "outline": [
+        [
+          -6.300702,
+          -5.2824682
+        ],
+        [
+          -8.3018142,
+          -3.2813561
+        ],
+        [
+          -8.5422305,
+          -3.5217724
+        ],
+        [
+          -6.5411183,
+          -5.5228846
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Ngọc Dịch Tây",
+      "outline": [
+        [
+          -3.5818764,
+          -5.3567145
+        ],
+        [
+          -3.9248232,
+          -5.0137677
+        ],
+        [
+          -4.0803867,
+          -5.1693312
+        ],
+        [
+          -3.7374399,
+          -5.512278
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Thái Dịch Đông",
+      "outline": [
+        [
+          -0.6084924,
+          -0.9549747
+        ],
+        [
+          -0.2231192,
+          -1.3403479
+        ],
+        [
+          -0.6367767,
+          -1.7540054
+        ],
+        [
+          -1.0221499,
+          -1.3686322
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Nội Kim Thủy Đông",
+      "outline": [
+        [
+          -5.2824682,
+          -6.300702
+        ],
+        [
+          -3.2813561,
+          -8.3018142
+        ],
+        [
+          -3.5217724,
+          -8.5422305
+        ],
+        [
+          -5.5228846,
+          -6.5411183
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Ngọc Dịch Đông",
+      "outline": [
+        [
+          -3.4899526,
+          -5.4486383
+        ],
+        [
+          -3.1470058,
+          -5.7915851
+        ],
+        [
+          -3.3025693,
+          -5.9471486
+        ],
+        [
+          -3.645516,
+          -5.6042018
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Nội Kim Thủy giữa",
+      "outline": [
+        [
+          -6.2158492,
+          -5.3673211
+        ],
+        [
+          -5.3673211,
+          -6.2158492
+        ],
+        [
+          -5.6077374,
+          -6.4562655
+        ],
+        [
+          -6.4562655,
+          -5.6077374
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Cơ Hạ",
+      "outline": [
+        [
+          -4.1440263,
+          -7.4250018
+        ],
+        [
+          -3.797544,
+          -7.0785195
+        ],
+        [
+          -3.691478,
+          -7.3684333
+        ],
+        [
+          -3.4934881,
+          -7.6371338
+        ],
+        [
+          -3.2106454,
+          -7.8351237
+        ],
+        [
+          -2.9278027,
+          -7.9482608
+        ],
+        [
+          -3.274285,
+          -8.2947431
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Trường Sanh",
+      "outline": [
+        [
+          -6.8876006,
+          -3.1257926
+        ],
+        [
+          -6.8098189,
+          -3.3732799
+        ],
+        [
+          -7.0573063,
+          -3.7339044
+        ],
+        [
+          -7.4250018,
+          -3.8894679
+        ],
+        [
+          -7.552281,
+          -3.7763308
+        ],
+        [
+          -7.1704434,
+          -3.6490516
+        ],
+        [
+          -6.9724535,
+          -3.3944931
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ Diên Thọ",
+      "outline": [
+        [
+          -5.7067323,
+          -1.1388225
+        ],
+        [
+          -5.2683261,
+          -1.5772287
+        ],
+        [
+          -5.2329708,
+          -1.3438835
+        ],
+        [
+          -5.4521739,
+          -1.1246804
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "Hồ ngự uyển",
+      "outline": [
+        [
+          -4.2076659,
+          -5.3814632
+        ],
+        [
+          -4.525864,
+          -6.0107882
+        ],
+        [
+          -5.1693312,
+          -6.2017071
+        ],
+        [
+          -4.6177879,
+          -6.2582756
+        ],
+        [
+          -4.313732,
+          -6.930027
+        ],
+        [
+          -4.2288791,
+          -6.5340473
+        ],
+        [
+          -3.486417,
+          -6.1309964
+        ],
+        [
+          -3.5641988,
+          -6.0107882
+        ],
+        [
+          -4.2995898,
+          -6.3926259
+        ],
+        [
+          -4.4410112,
+          -6.1663517
+        ],
+        [
+          -4.0945289,
+          -5.466316
+        ]
+      ],
+      "holes": [],
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    }
+  ],
+  "paths": [
+    {
+      "points": [
+        [
+          -3.75,
+          2.49
+        ],
+        [
+          -0.68,
+          2.49
+        ],
+        [
+          -0.68,
+          1.36
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "points": [
+        [
+          -2.9,
+          4.65
+        ],
+        [
+          -0.56,
+          4.65
+        ],
+        [
+          -0.56,
+          5.99
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "points": [
+        [
+          -0.66,
+          5.99
+        ],
+        [
+          -0.66,
+          8
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "points": [
+        [
+          -1.54,
+          0.23
+        ],
+        [
+          -1.54,
+          2.47
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "points": [
+        [
+          3.75,
+          2.49
+        ],
+        [
+          0.68,
+          2.49
+        ],
+        [
+          0.68,
+          1.36
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "points": [
+        [
+          2.9,
+          4.65
+        ],
+        [
+          0.56,
+          4.65
+        ],
+        [
+          0.56,
+          5.99
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "points": [
+        [
+          0.66,
+          5.99
+        ],
+        [
+          0.66,
+          8
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "points": [
+        [
+          1.54,
+          0.23
+        ],
+        [
+          1.54,
+          2.47
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "points": [
+        [
+          -3.54,
+          8
+        ],
+        [
+          3.54,
+          8
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "points": [
+        [
+          1.32,
+          5.49
+        ],
+        [
+          1.32,
+          6.53
+        ]
+      ],
+      "width": 0.085,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    }
+  ],
+  "groves": [
+    {
+      "u": -0.89,
+      "d": 0.32,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -0.89,
+      "d": 0.6000000000000001,
+      "height": 0.24,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -0.89,
+      "d": 0.8800000000000001,
+      "height": 0.27,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -0.89,
+      "d": 1.1600000000000001,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -0.89,
+      "d": 1.7200000000000002,
+      "height": 0.27,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -0.89,
+      "d": 2,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -0.89,
+      "d": 2.2800000000000002,
+      "height": 0.24,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.35,
+      "d": 0.32,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.35,
+      "d": 0.6000000000000001,
+      "height": 0.24,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.35,
+      "d": 0.8800000000000001,
+      "height": 0.27,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.35,
+      "d": 1.1600000000000001,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.35,
+      "d": 1.7200000000000002,
+      "height": 0.27,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.35,
+      "d": 2,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.35,
+      "d": 2.2800000000000002,
+      "height": 0.24,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 0.89,
+      "d": 0.32,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 0.89,
+      "d": 0.6000000000000001,
+      "height": 0.24,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 0.89,
+      "d": 0.8800000000000001,
+      "height": 0.27,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 0.89,
+      "d": 1.1600000000000001,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 0.89,
+      "d": 1.7200000000000002,
+      "height": 0.27,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 0.89,
+      "d": 2,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 0.89,
+      "d": 2.2800000000000002,
+      "height": 0.24,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.35,
+      "d": 0.32,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.35,
+      "d": 0.6000000000000001,
+      "height": 0.24,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.35,
+      "d": 0.8800000000000001,
+      "height": 0.27,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.35,
+      "d": 1.1600000000000001,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.35,
+      "d": 1.7200000000000002,
+      "height": 0.27,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.35,
+      "d": 2,
+      "height": 0.21,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.35,
+      "d": 2.2800000000000002,
+      "height": 0.24,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 2.42,
+      "d": 6.83,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 2.74,
+      "d": 6.9,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 3.44,
+      "d": 6.88,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 2.63,
+      "d": 6.27,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 3.22,
+      "d": 6.26,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.59,
+      "d": 5.47,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.75,
+      "d": 5.1,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": 1.44,
+      "d": 5.06,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -3.39,
+      "d": 6.2,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -2.46,
+      "d": 6.19,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -3.42,
+      "d": 4.27,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -2.4,
+      "d": 4.32,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.37,
+      "d": 5.36,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.55,
+      "d": 5.61,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -0.89,
+      "d": 6.46,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.38,
+      "d": 6.53,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "u": -1.78,
+      "d": 6.4,
+      "height": 0.3,
+      "confidence": "low",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    }
+  ],
+  "existing": [
+    {
+      "id": "dienthaihoa",
+      "u": 0,
+      "d": 2.1,
+      "scale": 0.023,
+      "w": 44,
+      "h": 30.5,
+      "confidence": "medium",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    },
+    {
+      "id": "dienkientrung",
+      "u": 0,
+      "d": 7.08,
+      "scale": 0.025,
+      "w": 44,
+      "h": 20.6,
+      "confidence": "medium",
+      "notes": "Sơ đồ tổng thể ảnh 2, đối chiếu phối cảnh ảnh 1. Nắn theo tường và trục Ngọ Môn, nới lối đi. Kích thước và cao độ ước lượng."
+    }
+  ],
+  "references": [
+    {
+      "name": "Ngọ Môn",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    },
+    {
+      "name": "Lầu Ngũ Phụng",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    },
+    {
+      "name": "Kỳ Đài",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    },
+    {
+      "name": "Phu Văn Lâu",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    },
+    {
+      "name": "Điện Thái Hòa",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    },
+    {
+      "name": "Điện Kiến Trung",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    },
+    {
+      "name": "Hồ Thái Dịch",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    },
+    {
+      "name": "Cầu Trung Đạo",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    },
+    {
+      "name": "Ngự Hà",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    },
+    {
+      "name": "Minh Khiêm Đường",
+      "confidence": "medium",
+      "notes": "Kế thừa bản đồ Huế du ký, phạm vi và tỷ lệ đã nén."
+    }
+  ]
+}

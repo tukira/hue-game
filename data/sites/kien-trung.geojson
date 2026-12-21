@@ -1,0 +1,357 @@
+{
+ "type": "FeatureCollection",
+ "frame": {
+  "origin": [
+   107.576522,
+   16.471095
+  ],
+  "angle": 36
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.5766114,
+       16.471276
+      ],
+      [
+       107.5767275,
+       16.4711269
+      ],
+      [
+       107.5765913,
+       16.4710293
+      ],
+      [
+       107.5764309,
+       16.4709144
+      ],
+      [
+       107.5763157,
+       16.4710623
+      ],
+      [
+       107.5763891,
+       16.4711148
+      ],
+      [
+       107.5763674,
+       16.4711427
+      ],
+      [
+       107.5765269,
+       16.4712569
+      ],
+      [
+       107.5765476,
+       16.4712303
+      ],
+      [
+       107.5766114,
+       16.471276
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey",
+    "osm": 285990348
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "dien_kien_trung",
+    "scale": 1,
+    "yaw": 0,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576522,
+     16.471095,
+     7.062
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "tien_vien",
+    "scale": 1,
+    "yaw": 0,
+    "offsetM": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576522,
+     16.471095,
+     7.062
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "ta_bat_giac",
+    "scale": 1,
+    "yaw": 0,
+    "offsetM": 0.13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576550201,
+     16.470768564,
+     8.704
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "anchor",
+    "asset": "ta_bat_giac",
+    "scale": 1,
+    "yaw": 0,
+    "offsetM": 0.13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576835023,
+     16.470968246,
+     7.279
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hall"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.576298661,
+       16.471053453,
+       7.716
+      ],
+      [
+       107.576631964,
+       16.471287123,
+       7.471
+      ],
+      [
+       107.576745339,
+       16.471136547,
+       7.118
+      ],
+      [
+       107.576412036,
+       16.470902877,
+       8.439
+      ],
+      [
+       107.576298661,
+       16.471053453,
+       7.716
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "court"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       107.576400738,
+       16.470887139,
+       8.516
+      ],
+      [
+       107.576764341,
+       16.471142051,
+       7.138
+      ],
+      [
+       107.576934953,
+       16.470915457,
+       7.126
+      ],
+      [
+       107.57657135,
+       16.470660544,
+       8.834
+      ],
+      [
+       107.576400738,
+       16.470887139,
+       8.516
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Tiền viên",
+    "look": [
+     107.576522,
+     16.471095,
+     7.062
+    ],
+    "body": "Ba cầu thang dẫn lên thềm điện. Hai nhà bát giác nằm đối xứng trong vườn.",
+    "interior": false,
+    "overview": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576742144,
+     16.470802619,
+     8.003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Mặt tiền điện",
+    "look": [
+     107.576522,
+     16.471095,
+     7.062
+    ],
+    "body": "Mười ba cửa hiên tầng chính chia thành năm nhóm. Giữa các ô cửa đỏ là những mảng khảm sành sứ.",
+    "interior": true,
+    "tilt": 0.14,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576725301,
+     16.470779643,
+     8.155
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Đài phun nước",
+    "look": [
+     107.576692612,
+     16.470868405,
+     7.946
+    ],
+    "body": "Đài phun nước nằm trên trục giữa tiền viên.",
+    "interior": true,
+    "tilt": -0.16,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576714626,
+     16.470839167,
+     7.983
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Nhà bát giác",
+    "look": [
+     107.576835023,
+     16.470968246,
+     7.279
+    ],
+    "body": "Từ lối bên vườn có thể quan sát các lớp mái của nhà bát giác.",
+    "interior": true,
+    "tilt": 0.09,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576768316,
+     16.470966151,
+     7.41
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Mái đón",
+    "look": [
+     107.576577036,
+     16.471021905,
+     7.464
+    ],
+    "body": "Ba mái đón nhô ra phía trước, ứng với ba lối lên thềm.",
+    "interior": true,
+    "tilt": 0.32,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576660721,
+     16.470972245,
+     7.589
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "visit",
+    "name": "Sảnh điện",
+    "look": [
+     107.576516496,
+     16.47110231,
+     7.016
+    ],
+    "body": "Sảnh mô phỏng với cửa đỏ, đèn treo và hoa văn cách điệu. Điện từng là nơi sinh hoạt của vua Khải Định và vua Bảo Đại.",
+    "interior": true,
+    "tilt": 0.07,
+    "overview": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.576569331,
+     16.471032138,
+     7.414
+    ]
+   }
+  }
+ ]
+}

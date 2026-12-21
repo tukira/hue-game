@@ -1,3 +1,4 @@
+import {palaceLakes} from './an-dinh.js'
 import {tuWaters} from './tu-lang.js'
 import {xuongWaters} from './xuong-lang.js'
 import {thoWaters} from './thien-tho.js'
@@ -10,7 +11,7 @@ import layout from '../data/play-layout-hue-v0.json' with {type:'json'}
 import tour from '../data/tour.json'
 const files = import.meta.glob(['../data/facts/*.json','!../data/facts/doithienan*.json'], {eager:true, import:'default'})
 export const {nodes,ways,spawn,sites,profiles,footAccess} = layout
-export const waters=[...layout.waters,...khiemWaters,...hieuWaters,...thoWaters,...xuongWaters,...tuWaters]
+export const waters=[...layout.waters,...khiemWaters,...hieuWaters,...thoWaters,...xuongWaters,...tuWaters,...palaceLakes]
 export const places = Object.entries(sites).map(([id,s])=>{
   const f = files[`../data/facts/${id}.json`]
   return {...s,id,name:f.name.vi,body:f.body.vi,tag:f.tagline.vi,coords:f.coords}
@@ -72,7 +73,7 @@ export function street([px,pz],limit=.146){
      if(d<nearest&&inPalace(p)===inside){nearest=d;anchor=id}
    }
  }
- const k=offset===0?1:Math.min(1,Math.min(limit,laneLimit(cx,cz))/offset)
+ const k=offset===0?1:Math.min(1,Math.min(limit,inPalace([cx,cz])?.025:laneLimit(cx,cz))/offset)
  return {point:[cx+(px-cx)*k,cz+(pz-cz)*k],anchor,offset}
 }
 

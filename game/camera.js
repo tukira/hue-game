@@ -1,6 +1,6 @@
 import * as T from 'three'
 
-export function createCamera(renderer,{cathedralShot,ngomon,kydai,cautruongtien,bridgeHeading,caunguyenhoang,craneHeading,craneProximity,hothuytien,aquariumStop,lakeStop,waterGateStop,westGateStop}){
+export function createCamera(renderer,{damStop,damHeading,dapda,tdCourt,muCourt,thaiCourt,kienCourt,cathedralShot,ngomon,kydai,cautruongtien,bridgeHeading,caunguyenhoang,craneHeading,craneProximity,hothuytien,aquariumStop,lakeStop,waterGateStop,westGateStop}){
  const front=Math.atan2(ngomon[0]-kydai[0],ngomon[1]-kydai[1])
  const eyesMode=2
  // Keep a slight three-quarter angle while leaving forward close to screen up.
@@ -97,8 +97,9 @@ export function createCamera(renderer,{cathedralShot,ngomon,kydai,cautruongtien,
    dirty=true
  }
  let afloat=false,towerView=0,bridgeView=0,lakeView=0
- let facadeView=0,lastRise=0,aquariumView=0
- function update(pos,following,dt,manual=false,focus,boat=false,tower,stride=0,rise=0,inTheatre=false,terrainY=0){
+ let activeCourt=thaiCourt
+ let damView=0,courtView=0,facadeView=0,lastRise=0,aquariumView=0
+ function update(pos,following,dt,manual=false,focus,boat=false,tower,stride=0,rise=0,inTheatre=false,terrainY=0,eyeHeight){
    const [x,z]=pos
    if(Math.abs(rise-lastRise)>.0005){dirty=true;lastRise=rise}
    const lift=mode===0?0:Math.abs(Math.sin(stride))*.009*bob
@@ -153,6 +154,26 @@ export function createCamera(renderer,{cathedralShot,ngomon,kydai,cautruongtien,
    // Keep the spires below the title plaque at the street and forecourt stops.
    const church=cathedralShot
    const nearStop=p=>Math.hypot(x-p[0],z-p[1])<.055
+   const frameDam=damStop&&autoTurn&&mode===0&&following&&!manual&&Math.hypot(x-damStop[0],z-damStop[1])<.7
+   if(frameDam){
+     boardGoal=damHeading
+     if(!initialized||reduce.matches){boardYaw=boardGoal;boardSpeed=0}
+   }
+   const damGoal=frameDam?1:0
+   if(damGoal!==damView){
+     damView+=(damGoal-damView)*(!initialized||reduce.matches?1:1-Math.exp(-dt*4))
+     if(Math.abs(damGoal-damView)<.001)damView=damGoal
+     dirty=true
+   }
+   const nearby=[kienCourt,thaiCourt,muCourt,tdCourt].find(p=>p&&(nearStop(p.entry)||nearStop(p.court)))
+   const frameCourt=nearby&&mode===0&&following&&autoTurn&&!manual
+   if(frameCourt)activeCourt=nearby
+   const courtGoal=frameCourt?1:0
+   if(Math.abs(courtGoal-courtView)>.001){
+     courtView+=(courtGoal-courtView)*(!initialized||reduce.matches?1:1-Math.exp(-dt*4))
+     if(Math.abs(courtGoal-courtView)<.001)courtView=courtGoal
+     dirty=true
+   }
    const frameChurch=church&&mode===0&&following&&autoTurn&&!manual&&
      (nearStop(church.entry)||nearStop(church.court))
    if(frameChurch){
@@ -243,15 +264,26 @@ export function createCamera(renderer,{cathedralShot,ngomon,kydai,cautruongtien,
      const landscapeSpan=T.MathUtils.lerp(normalSpan,panoramaSpan*scale,panoramaView)
      const baseSpan=T.MathUtils.lerp(landscapeSpan,Math.min(6.6,Math.max(3.42,4.7/camera.aspect))*scale,lakeView)
      const sceneSpan=T.MathUtils.lerp(baseSpan,Math.min(6.6,Math.max(3.54,2.72/camera.aspect))*scale,aquariumView)
-     const span=T.MathUtils.lerp(sceneSpan,Math.max(2.56,1.9/camera.aspect)*scale,facadeView)
+     const churchSpan=T.MathUtils.lerp(sceneSpan,Math.max(2.56,1.9/camera.aspect)*scale,facadeView)
+     const span=T.MathUtils.lerp(T.MathUtils.lerp(churchSpan,Math.max(3,2.5/camera.aspect)*scale,courtView),Math.max(2.42,5.95/camera.aspect)*scale,damView)
      const range=span/(2*Math.tan(T.MathUtils.degToRad(13.5)))
-     const tilt=T.MathUtils.degToRad(34-13*panoramaView+20*lakeView-10*aquariumView-17*facadeView)
+     const tilt=T.MathUtils.degToRad(34-13*panoramaView+20*lakeView-10*aquariumView-17*facadeView-5*courtView-12*damView)
      const ahead=T.MathUtils.lerp(span*.212*(1-panoramaView)*Math.max(.5,1-2.2*(rise-terrainY)),.46,lakeView)
      // Keep the walker in frame at the abutments while showing both arches.
      let tx=x+sx*ahead+(craneView?(caunguyenhoang[0]-x)*.86*craneView:0)
      let tz=z+sz*ahead+(craneView?(caunguyenhoang[1]-z)*.86*craneView:0)
      const back=range*Math.cos(tilt)
      let h=T.MathUtils.lerp(.236+.87*towerView+terrainY+(rise-terrainY)*.65,.36,craneView)
+     if(damView){
+       tx=T.MathUtils.lerp(tx,dapda[0],damView)
+       tz=T.MathUtils.lerp(tz,dapda[1],damView)
+       h=T.MathUtils.lerp(h,.21,damView)
+     }
+     if(courtView){
+       tx=T.MathUtils.lerp(tx,activeCourt.target[0]*.63+x*.37,courtView)
+       tz=T.MathUtils.lerp(tz,activeCourt.target[1]*.63+z*.37,courtView)
+       h=T.MathUtils.lerp(h,activeCourt.height??.31,courtView)
+     }
      if(facadeView){
        tx=T.MathUtils.lerp(tx,church.target[0],facadeView)
        tz=T.MathUtils.lerp(tz,church.target[1],facadeView)
@@ -269,7 +301,7 @@ export function createCamera(renderer,{cathedralShot,ngomon,kydai,cautruongtien,
    }else{
      const eyes=mode===eyesMode
      const arm=eyes?0:(boat?.67:.46)*scale
-     const height=(eyes?(inTheatre?.131:.187):.265+.068*scale)+bounce+rise
+     const height=(eyes?(eyeHeight??(inTheatre?.131:.187)):.265+.068*scale)+bounce+rise
      const tilt=eyes?pitch-.285:pitch+(boat?.108:0)
      camera.fov=eyes?T.MathUtils.clamp(fov*scale,40,100):60
      camera.near=eyes?.014:arm*(boat?.52:.69)
@@ -308,14 +340,14 @@ export function createCamera(renderer,{cathedralShot,ngomon,kydai,cautruongtien,
    if(p.z>1||p.z< -1)return [-1e6,-1e6]
    return [(1+p.x)*innerWidth/2,(1-p.y)*innerHeight/2]
  }
- function cycle(interiorHeading){
+ function cycle(interiorHeading,overview=false,tilt=.079){
    const interior=Number.isFinite(interiorHeading)
-   mode=interior?eyesMode:(mode+1)%(eyesMode+1)
+   mode=overview?0:interior?eyesMode:(mode+1)%(eyesMode+1)
    if(interior)heading=desired=yaw=interiorHeading
-   pitch=interior?.206:.285
+   pitch=interior?.285-tilt:.285
    dirty=true
    boardSpeed=steeringTime=0
-   if(mode===0)boardYaw=boardGoal=yaw+offset
+   if(mode===0)boardYaw=boardGoal=overview?yaw:yaw+offset
    return ['Sa bàn','Sau vai','Góc nhìn thứ nhất'][mode]
  }
  return {configure,camera,center,screen,groundPoint,pan,steer,update,cycle,zoom,reset,get viewYaw(){return viewYaw()},get yaw(){return yaw},get eyes(){return mode===eyesMode},get diorama(){return mode===0}}

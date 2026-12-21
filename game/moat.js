@@ -1,3 +1,4 @@
+import plan from '../data/sites/hoang-thanh.json' with {type:'json'}
 import {roundBank} from './water.js'
 import layout from '../data/play-layout-hue-v0.json' with {type:'json'}
 import {city,palace,local,world} from './citadel.js'
@@ -9,6 +10,8 @@ const {half,front,back}=city
 function bank(outer){
  const west=-half-(outer?.74:.29),east=half+(outer?1.08:.43)
  const north=back-(outer?1.04:.33),south=front+(outer?.76:.27)
+ // Leave a dry verge along the oblique Lê Duẩn kerb after the Dã Viên turn.
+ const westBend=outer?south-.11:south+.14
  const points=[[west,north+.51],[west+.51,north]]
  for(const u of [-7.55,-3.3,0,3.3,7.55]){
    points.push([u-.86,north],[u-.44,north-.24],[u+.44,north-.24],[u+.86,north])
@@ -20,8 +23,8 @@ function bank(outer){
  points.push([east,south-.58],[east-.58,south],
    [7.6,south],[7.25,south+.14],[6.88,south+.14],[6.55,south],
    [1.55,south],[1.22,south+(outer?.15:.25)],[0,front+(outer?1.12:.615)],
-   [-1.22,south+(outer?.15:.25)],[-1.55,south],[-6.55,south],[-6.88,south+.14],
-   [-7.25,south+.14],[-7.6,south],[west+.48,south],[west,south-.48])
+   [-1.22,south+(outer?.15:.25)],[-1.55,south],[-5.35,south],[-5.98,outer?westBend:south],[-6.88,westBend],
+   [-7.25,westBend],[-7.6,outer?westBend:south],[west+.48,south],[west,south-.48])
  for(const v of [-4.3,-8.6,-12.7,-17.5]){
    points.push([west,v+.69],[west-.1,v+.38],[west-.1,v-.38],[west,v-.69])
  }
@@ -34,7 +37,7 @@ function palaceBank(outer){
  const side=palace.half+(outer?.65:.2)
  const rear=palace.back-(outer?.62:.18)
  const fore=outer?.35:.155
- const apron=outer?1.09:.63
+ const apron=outer?1.01:.63
  const bay=outer?1.46:1.19
  const points=[]
  for(const sign of [-1,1]){
@@ -85,7 +88,11 @@ export const palaceBridges=[-1,0,1].map(side=>{
  return {id:'ngoai-kim-thuy-'+side,x,z,r,c:Math.cos(r),s:Math.sin(r),
    start:.61,end:1.11,width:side?.43:.67,footOnly:side!==0}
 })
-export const allBridges=[...crossings,...palaceBridges]
+const sideDecks=plan.gates.map(({u,d,yaw,name})=>{
+ const [x,z]=world(u,-d),r=landing.r+yaw*Math.PI/180
+ return {id:name,x,z,r,c:Math.cos(r),s:Math.sin(r),start:.105,end:.98,width:.32,footOnly:true}
+})
+export const allBridges=[...crossings,...palaceBridges,...sideDecks]
 
 export function crossingAt(x,z){
  return allBridges.find(b=>{

@@ -4,8 +4,6 @@ import {thanhLong} from './thanh-long.js'
 import {gateOpening} from './placement.js'
 
 const ball=new T.SphereGeometry(.5,12,8)
-const oct=new T.CylinderGeometry(.5,.5,1,8,1,false,Math.PI/8)
-const eave=new T.CylinderGeometry(.32,.5,1,8,1,false,Math.PI/8)
 const arch=new T.Shape()
 arch.moveTo(-.5,0)
 arch.absellipse(0,0,.5,.92,Math.PI,0,true)
@@ -87,17 +85,6 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
      if(i%3===0)part(ball,0xeda688,x,.054,z,.04,.045,.04)
    }
  }
- function tower(x,z,y,w,h,n){
-   for(let i=0;i<n;i++){
-     const a=w*(1-.07*i),b=y+h*i
-     part(oct,0xc17c59,x,b+h*.4,z,a*.8,h*.8,a*.8)
-     opening(x,b+.02,z+a*.37,a*.24,h*.53)
-     part(oct,cream,x,b+h*.73,z,a,.017,a)
-     part(eave,slate,x,b+h*.88,z,a,h*.24,a)
-   }
-   part(cone,gold,x,y+h*n+.059,z,.048,.125,.048)
- }
-
    if(id==='kydai'){
      // Keep the fallback on the same broad, low footprint as the Blender model.
      const emit=part
@@ -169,16 +156,6 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    }
    return
  }
- if(id==='chuathienmu'){
-   part(oct,stone,0,.046,0,.54,.092,.54)
-   tower(0,-.035,.092,.45,.178,7)
-   steps(.092,.268,.185,5)
-   for(const s of sides){
-     part(disk,stone,s*.186,.18,.18,.038,.36,.038)
-     part(ball,cream,s*.186,.369,.18,.049,.049,.049)
-   }
-   return
- }
  if(id==='hothuytien'){
    part(disk,stone,0,.026,0,.71,.052,.485)
    part(ball,0x527a81,0,.167,0,.555,.443,.48)
@@ -211,24 +188,6 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    part(ball,cream,0,y,z,.114,.114,.018)
    block(wood,0,y+.016,z+.012,.007,.039,.005)
    block(wood,.013,y,z+.012,.03,.007,.005)
- }
- if(id==='dienkientrung'||id==='cungandinh'){
-   const imperial=id==='dienkientrung',h=imperial?.436:.625
-   block(stone,0,.043,0,1.08,.086,.413)
-   facade(0,.086,-.054,1,h,imperial?2:3,11,0xe9a64d)
-   for(const i of [-1,0,1]){
-     const x=i*.38,w=i?.203:.304
-     facade(x,.086,.014,w,h+.069,imperial?2:3,i?2:3,0xf6c776)
-     steps(.086,.286,w*.85,5,x)
-     if(imperial)cap(x,h+.162,.014,w+.038,.352,i?jade:gold,.068)
-     else{
-       part(ball,cream,x,h+.161,.016,w,.146,.299)
-       part(cone,gold,x,h+.255,.016,.037,.103,.037)
-     }
-   }
-   for(let i=-16;i<=16;i++)block(cream,i*.031,h+.119,.089,.012,.06,.018)
-   block(cream,0,h+.15,.089,1.014,.016,.028)
-   return
  }
  if(['quochoc','haibatrung','gahue'].includes(id)){
    const school=id==='quochoc',station=id==='gahue'
@@ -285,16 +244,6 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    }
    return
  }
- if(id==='dapda'){
-   block(water,0,.023,0,1.1,.046,.56)
-   block(stone,0,.077,0,1.1,.087,.194)
-   for(let i=-8;i<=8;i++){
-     block(cream,i*.063,.17,.082,.021,.096,.022)
-     part(ball,0xacebdf,i*.063,.054,.135,.074,.068,.142)
-   }
-   block(cream,0,.219,.082,1.062,.019,.02)
-   return
- }
  if(id==='thuongbac'){
    for(const side of sides){
      tree(side*.45,-.17,.43)
@@ -319,24 +268,19 @@ export function pavilion(part,{box,disk,cone,roof},{id}){
    for(const a of [0,.16,.89,1])block(cream,x,y+h*a,z,.081,.027,.081)
    part(cone,stone,x,y+h+.053,z,.069,.086,.069)
  }
- if(id==='chuatudam'||id==='chuaquangminh'){
-   const dam=id==='chuatudam'
+ if(id==='chuaquangminh'){
    hall(.101,.043,-.055,.759,.446,.238,clay)
    cap(.101,.388,-.055,.552,.319,clay)
    steps(.064,.27,.325,5,.101)
-   if(dam)tower(-.399,0,0,.225,.124,7)
-   else{
-     tree(-.392,-.099,.461)
-     for(let i=-1;i<=1;i++)cap(.104+i*.188,i?.161:.238,.225,.191,.144,jade)
-     for(let i=-2;i<=1;i++)block(cream,.198+i*.188,.112,.225,.033,.224,.042)
-   }
+   tree(-.392,-.099,.461)
+   for(let i=-1;i<=1;i++)cap(.104+i*.188,i?.161:.238,.225,.191,.144,jade)
+   for(let i=-2;i<=1;i++)block(cream,.198+i*.188,.112,.225,.033,.224,.042)
    return
  }
  // Main roof width, column height, tile, bays, open colonnade, upper width.
  const halls={
    duyetthiduong:[.885,.303,clay,5,false,.733],
    cungtruongsanh:[.816,.181,jade,5,false,0],
-   dienthaihoa:[1.103,.249,gold,9,false,.91],
    cungdientho:[.948,.207,clay,7,false,.69],
    phuvanlau:[.666,.272,gold,3,true,.488],
    nghenhluongdinh:[.775,.203,gold,5,true,0],

@@ -103,6 +103,9 @@ function parasolLight(crowns,color){
  return points
 }
 export function fitNguyenHoang(model,nodes){
+ // The two rows of palms are separate meshes in this GLB. Keep the park,
+ // benches, arch lighting and all walkable surfaces intact.
+ for(const name of ['Trunk','Leaf'])model.getObjectByName(name)?.removeFromParent()
  batch(model)
  const frame=bridgeFrame(nodes)
  model.position.set(frame.a,.029,frame.b)

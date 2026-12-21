@@ -1,0 +1,161 @@
+{
+  "type": "FeatureCollection",
+  "frame": {
+    "origin": [
+      107.58159351666666,
+      16.451631725
+    ],
+    "axis": -22,
+    "east": 106750,
+    "north": 110650,
+    "unit": 0.034
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58159351666666,
+          16.451631725,
+          20.893033190912035
+        ]
+      },
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Nhận diện theo dấu nhà OSM 631871505. Kích thước chánh điện và chiều cao tháp theo https://cdt.gov.vn/data/chua-tu-dam. Các chi tiết và góc xoay ước lượng.",
+        "asset": "chanh_dien",
+        "name": "Chánh điện",
+        "osm": 631871505,
+        "width": 35.9,
+        "depth": 42,
+        "scale": 1,
+        "yaw": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.581511375,
+          16.45128725,
+          20.125803065955466
+        ]
+      },
+      "properties": {
+        "kind": "anchor",
+        "confidence": "medium",
+        "notes": "Nhận diện theo dấu nhà OSM 967195652. Kích thước chánh điện và chiều cao tháp theo https://cdt.gov.vn/data/chua-tu-dam. Các chi tiết và góc xoay ước lượng.",
+        "asset": "an_ton",
+        "name": "Tháp Ấn Tôn",
+        "osm": 967195652,
+        "width": 12,
+        "depth": 12,
+        "scale": 1,
+        "yaw": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.58160877739901,
+              16.451257530127556
+            ],
+            [
+              107.58185197316415,
+              16.451352324385265
+            ],
+            [
+              107.58178880764957,
+              16.451503154113077
+            ],
+            [
+              107.58154561188444,
+              16.451408359855364
+            ],
+            [
+              107.58160877739901,
+              16.451257530127556
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "court",
+        "confidence": "low",
+        "notes": "Khoảng lùi và lối đi ước lượng cho bản đồ game.",
+        "color": 11895905
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.58175844884362,
+            16.451237891821826
+          ],
+          [
+            107.58173037528158,
+            16.45130492725641
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "path",
+        "confidence": "low",
+        "notes": "Khoảng lùi và lối đi ước lượng cho bản đồ game.",
+        "width": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58166273279998,
+          16.451249319385607
+        ]
+      },
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Khoảng lùi và lối đi ước lượng cho bản đồ game.",
+        "name": "Tháp Ấn Tôn",
+        "look": [
+          107.581511375,
+          16.45128725
+        ],
+        "body": "Tháp có mặt bằng bát giác, bảy tầng thu nhỏ dần lên đỉnh."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58173037528158,
+          16.45130492725641
+        ]
+      },
+      "properties": {
+        "kind": "visit",
+        "confidence": "low",
+        "notes": "Khoảng lùi và lối đi ước lượng cho bản đồ game.",
+        "name": "Chánh điện",
+        "look": [
+          107.58159351666666,
+          16.451631725
+        ],
+        "body": "Từ sân nhìn lên mái kép, hai bên tiền đường là lầu chuông và lầu trống."
+      }
+    }
+  ]
+}
