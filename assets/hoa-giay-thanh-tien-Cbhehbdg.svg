@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<defs>
+ <pattern id="lattice" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M0 25L25 0L50 25L25 50z" fill="none" stroke="#a8342a" stroke-width="3"/><circle cx="25" cy="25" r="4" fill="#c4553a"/></pattern>
+ <!-- eight folded petals take the colour of the flower -->
+ <g id="petals"><path id="p" d="M0-8Q-17-24-11-42L-5-36L0-46L5-36L11-42Q17-24 0-8z"/><use href="#p" transform="rotate(45)"/><use href="#p" transform="rotate(90)"/><use href="#p" transform="rotate(135)"/><use href="#p" transform="rotate(180)"/><use href="#p" transform="rotate(225)"/><use href="#p" transform="rotate(270)"/><use href="#p" transform="rotate(315)"/></g>
+ <g id="fold" stroke="#5e1a1533" stroke-width="2"><path id="l" d="M0-10V-36"/><use href="#l" transform="rotate(45)"/><use href="#l" transform="rotate(90)"/><use href="#l" transform="rotate(135)"/><use href="#l" transform="rotate(180)"/><use href="#l" transform="rotate(225)"/><use href="#l" transform="rotate(270)"/><use href="#l" transform="rotate(315)"/></g>
+ <g id="heart"><circle r="12" fill="#faebc9" stroke="#943e29" stroke-width="2"/><circle r="6" fill="#e9b64d"/></g>
+ <g id="leaf"><path d="M0 0Q10-22 44-20Q40 8 0 0z" fill="#3f8f6d" stroke="#174c3f" stroke-width="2"/><path d="M3-1Q20-10 38-17M14-6l3-9M22-10l8 5" fill="none" stroke="#cfe0a0" stroke-width="1.8"/></g>
+</defs>
+<path fill="#8c231f" d="M0 0h400v400H0z"/><path fill="url(#lattice)" d="M0 0h400v400H0z"/>
+<path d="M200 22Q372 34 376 206Q372 330 300 366H100Q28 330 24 206Q28 34 200 22z" fill="#f3d79b" stroke="#e9b64d" stroke-width="7"/><path d="M200 36Q358 48 362 206Q358 316 292 354H108Q42 316 38 206Q42 48 200 36z" fill="none" stroke="#c4553a" stroke-width="2.5"/>
+<!-- window light and paper scraps -->
+<g fill="#ecc57c"><circle cx="90" cy="250" r="26"/><circle cx="326" cy="254" r="20"/><circle cx="260" cy="64" r="16"/></g>
+<!-- bamboo stems -->
+<g fill="none" stroke="#7a9b4c" stroke-width="7" stroke-linecap="round"><path d="M200 306V80M200 270Q130 236 92 178M200 270Q272 236 310 178M200 240Q142 180 122 108M200 240Q262 178 282 106M200 286Q152 278 124 258M200 286Q250 280 284 262"/></g>
+<g stroke="#4e6b2c" stroke-width="3"><path d="M195 226h10M195 160h10M195 120h10M146 246l5-8M250 246l-5-8"/></g>
+<g><use href="#leaf" transform="translate(200 206) rotate(-8) scale(.9)"/><use href="#leaf" transform="translate(200 216) rotate(196) scale(.9 -.9)"/><use href="#leaf" transform="translate(110 206) rotate(140) scale(1 -1)"/><use href="#leaf" transform="translate(292 208) rotate(30)"/><use href="#leaf" transform="translate(140 144) rotate(12) scale(.8)"/><use href="#leaf" transform="translate(264 144) rotate(190) scale(.8 -.8)"/><use href="#leaf" transform="translate(150 262) rotate(160) scale(1.1 -1.1)"/><use href="#leaf" transform="translate(240 268) rotate(26) scale(1.1)"/><use href="#leaf" transform="translate(206 92) rotate(-30) scale(.8)"/></g>
+<!-- eight flowers: three in the middle, five around -->
+<g transform="translate(200 76)"><use href="#petals" fill="#e6a52f"/><use href="#fold"/><use href="#heart"/></g>
+<g transform="translate(112 102) rotate(14) scale(.95)"><use href="#petals" fill="#d8597a"/><use href="#fold"/><use href="#heart"/></g>
+<g transform="translate(290 100) rotate(-10) scale(.95)"><use href="#petals" fill="#2f7a86"/><use href="#fold"/><use href="#heart"/></g>
+<g transform="translate(82 184) rotate(8)"><use href="#petals" fill="#7a4d8e"/><use href="#fold"/><use href="#heart"/></g>
+<g transform="translate(318 184) rotate(20)"><use href="#petals" fill="#e2783a"/><use href="#fold"/><use href="#heart"/></g>
+<g transform="translate(200 158) rotate(22) scale(1.22)"><use href="#petals" fill="#c9332a"/><use href="#fold"/><g fill="#f2c25b"><use href="#petals" transform="scale(.48)"/></g><circle r="6" fill="#8c231f"/></g>
+<g transform="translate(152 224) scale(.92)"><use href="#petals" fill="#fff3d8" stroke="#d29a3f" stroke-width="1.5"/><use href="#fold"/><circle r="12" fill="#d8597a"/><circle r="6" fill="#e9b64d"/></g>
+<g transform="translate(250 226) rotate(12) scale(.92)"><use href="#petals" fill="#3f8f6d"/><use href="#fold"/><use href="#heart"/></g>
+<!-- enamelled vase -->
+<path d="M176 286h48l-5 14Q254 316 246 346Q240 374 200 376Q160 374 154 346Q146 316 181 300z" fill="#27586a" stroke="#e9b64d" stroke-width="4"/><path d="M176 286h48" stroke="#f2c25b" stroke-width="8" stroke-linecap="round"/>
+<path d="M156 330q11-12 22 0t22 0t22 0t22 0M158 356q11-10 21 0t21 0t21 0t21 0" fill="none" stroke="#faebc9" stroke-width="3"/><circle cx="200" cy="344" r="9" fill="#c9332a" stroke="#f2c25b" stroke-width="2.5"/>
+<!-- table, incense on the left and fruit on the right -->
+<path d="M0 370h400v30H0z" fill="#511c1a"/><path d="M0 370h400" stroke="#e9b64d" stroke-width="5"/>
+<g fill="none" stroke="#c4553a" stroke-width="3"><path d="M20 390v-9h16v9M60 390v-9h16v9M100 390v-9h16v9M140 390v-9h16v9M244 390v-9h16v9M284 390v-9h16v9M324 390v-9h16v9M364 390v-9h16v9"/></g>
+<path d="M60 334h56l-8 32H68z" fill="#d29a3f" stroke="#5e3a1c" stroke-width="3"/><path d="M66 346h44" stroke="#8c231f" stroke-width="4"/><path d="M78 334l-6-46M88 334v-54M98 334l7-44" stroke="#8c231f" stroke-width="3.5"/><g fill="#e2783a"><circle cx="72" cy="287" r="4"/><circle cx="88" cy="279" r="4"/><circle cx="105" cy="289" r="4"/></g>
+<path d="M280 348h80q-8 20-22 20h-36q-16 0-22-20z" fill="#faebc9" stroke="#27586a" stroke-width="3"/><circle cx="302" cy="338" r="14" fill="#e2783a"/><circle cx="338" cy="338" r="14" fill="#c9332a"/><circle cx="320" cy="322" r="14" fill="#e9b64d"/><path d="M320 309q8-12 18-8q-6 10-18 8z" fill="#2f7a62"/>
+<!-- folded paper in the corners -->
+<g transform="translate(36 40)"><path d="M-12-12h38L-12 28z" fill="#d8597a"/><path d="M-12-12h22L-12 12z" fill="#f2a9ae"/></g><g transform="translate(362 40)"><path d="M14-12h-38l38 40z" fill="#2f7a86"/><path d="M14-12H-8l22 24z" fill="#8cbdb4"/></g>
+<path d="M5 5h390v390H5z" fill="none" stroke="#943e29" stroke-width="10"/><path d="M13 13h374v374H13z" fill="none" stroke="#e9b64d" stroke-width="3"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<defs>
+ <g id="face"><path d="M-5 12h10v12h-10z" fill="#eebf94"/><ellipse rx="14" ry="17" fill="#f8d3aa"/><path d="M-10-2q4-3 7 0M3-2q4-3 7 0M-8 2q2 2 4 0M4 2q2 2 4 0" fill="none" stroke="#2b1a16" stroke-width="1.7"/><path d="M-4 9q4 4 8 0q-4-1-8 0z" fill="#b9291f"/><circle cx="-9" cy="6" r="2.5" fill="#ec9c82"/><circle cx="9" cy="6" r="2.5" fill="#ec9c82"/></g>
+ <g id="lady"><path d="M-17-4Q-20 14-11 19H11Q20 14 17-4z" fill="#2b1a16"/><use href="#face"/><path d="M-15 0Q-15-18 0-18T15 0Q10-10 0-12Q-10-10-15 0z" fill="#2b1a16"/><path d="M-21-13Q-20-25 0-25T21-13Q10-20 0-19T-21-13z"/><path d="M-18-17Q0-28 18-17" fill="none" stroke="#fbe3a0" stroke-width="2"/></g>
+ <g id="hall"><path d="M-26 0h52v24h-52z" fill="#f0c878"/><path d="M-20 0v24M20 0v24" stroke="#c9332a" stroke-width="5"/><path d="M-7 24V8h14v16z" fill="#7d1c1a"/><path d="M-38 2Q-26-2-20-16H20Q26-2 38 2z" fill="#c9332a" stroke="#f2c25b" stroke-width="2.5"/><path d="M-22-17h44" stroke="#f2c25b" stroke-width="4"/></g>
+ <g id="flower"><g fill="#fff3d8"><circle cy="-5" r="4"/><circle cx="4.8" cy="-1.5" r="4"/><circle cx="3" cy="4" r="4"/><circle cx="-3" cy="4" r="4"/><circle cx="-4.8" cy="-1.5" r="4"/></g><circle r="2.6" fill="#e2783a"/></g>
+</defs>
+<path fill="#f7dfa9" d="M0 0h400v400H0z"/><circle cx="330" cy="58" r="33" fill="#e9b64d"/><circle cx="330" cy="58" r="25" fill="#efc76b"/>
+<path d="M234 52q-10-2-6-12t16-6q4-14 20-10q14-10 24 4q14 0 10 12q8 4 4 12zM346 98q-8-2-4-10t12-4q6-10 16-4h30v18z" fill="#fff6df" stroke="#d29a3f" stroke-width="2"/>
+<!-- hills and the Ngoc Tran slope with its shrine -->
+<path d="M170 176Q230 120 280 150Q340 108 400 142V200H170z" fill="#86a878"/>
+<path d="M0 26Q46 14 84 34Q130 46 156 86Q196 108 210 152L226 200H0z" fill="#2f7a62"/><path d="M0 92Q40 74 78 104Q130 112 154 150L176 200H0z" fill="#4f8a6b"/>
+<path d="M170 122q-12-4-6-14t18-2q12 4 6 14zM192 168q-14-4-6-16t20 0q12 6 4 16z" fill="#86a878"/><path d="M22 58l10-26l10 26zM40 66l9-22l10 22z" fill="#1f5a4a"/>
+<path d="M98 90L112 126L96 152L112 200H138L118 152L128 126L112 90z" fill="#f3d694"/><path d="M103 100h12M107 110h14M110 120h16M108 132h16M102 143h16M100 156h18M103 168h20M107 180h22M110 191h24" stroke="#943e29" stroke-width="2"/>
+<use href="#hall" transform="translate(104 68)"/><use href="#hall" transform="translate(54 122) scale(.9)"/><use href="#hall" transform="translate(154 142) scale(.62)"/>
+<g fill="#cf3324"><circle cx="24" cy="164" r="6"/><circle cx="36" cy="172" r="6"/><circle cx="18" cy="177" r="6"/></g><path d="M26 200v-24" stroke="#5e3a1c" stroke-width="4"/>
+<!-- river and following boat -->
+<path d="M0 198h400v202H0z" fill="#2b7f7c"/><path d="M0 330Q100 316 200 332T400 326V400H0z" fill="#1f6467"/><path d="M302 210h60M310 220h40" stroke="#f2c25b" stroke-width="4" stroke-linecap="round"/>
+<path d="M248 186q38 16 84-2l-10 20h-62z" fill="#943e29" stroke="#f2c25b" stroke-width="2"/><path d="M266 188v-28h42v28z" fill="#e9b64d"/><path d="M258 162q12-4 14-14h30q4 10 14 14z" fill="#2f8f78"/><path d="M320 186v-56" stroke="#5e3a1c" stroke-width="3"/><path d="M320 130l26 10l-26 12z" fill="#6c4f86"/><circle cx="280" cy="176" r="5" fill="#f8d3aa"/><circle cx="295" cy="176" r="5" fill="#f8d3aa"/><path d="M275 188v-6h10v6zM290 188v-6h10v6z" fill="#c9332a"/>
+<!-- parasols and banners on the raft -->
+<path d="M30 310V206M368 310V208M118 310V200M286 310V212" stroke="#5e3a1c" stroke-width="4"/>
+<path d="M30 206L74 216L52 230L68 244L30 250z" fill="#c9332a" stroke="#f2c25b" stroke-width="2.5"/><circle cx="43" cy="228" r="6" fill="#f2c25b"/>
+<path d="M368 206h-34v44l17-10l17 10z" fill="#1f6a86" stroke="#f2c25b" stroke-width="2.5"/><path d="M342 218q8-6 16 0M342 228q8-6 16 0" fill="none" stroke="#fbe3a0" stroke-width="3"/>
+<path d="M90 216Q92 194 118 192T146 216q-7 7-14 0q-7 7-14 0q-7 7-14 0q-7 7-14 0z" fill="#e2783a" stroke="#f2c25b" stroke-width="2.5"/>
+<path d="M260 230Q262 208 286 206T312 230q-6 7-13 0q-6 7-13 0q-7 7-13 0q-7 7-13 0z" fill="#8a69a8" stroke="#f2c25b" stroke-width="2.5"/>
+<!-- shrine palanquin with the Mother Goddess -->
+<path d="M152 200h96v116h-96z" fill="#8c231f"/><path d="M138 202Q156 194 162 172H238Q244 194 262 202z" fill="#f2c25b" stroke="#7d1c1a" stroke-width="3"/><path d="M174 176l-8 22M190 176l-3 22M210 176l3 22M226 176l8 22" stroke="#943e29" stroke-width="2.5"/><path d="M200 172q-14-6-12-20q6 8 12 2q6 6 12-2q2 14-12 20z" fill="#c9332a"/>
+<path d="M156 202v112M244 202v112" stroke="#f2c25b" stroke-width="7"/><circle cx="200" cy="244" r="32" fill="#e9b64d"/><circle cx="200" cy="244" r="26" fill="#f7dfa9"/>
+<path d="M162 314Q160 286 180 276L186 264H214L220 276Q240 286 238 314z" fill="#1f6a86"/><path d="M186 266Q200 278 214 266M200 274V312M168 300Q200 284 232 300" fill="none" stroke="#f2c25b" stroke-width="3"/><circle cx="194" cy="292" r="5" fill="#f8d3aa"/><circle cx="206" cy="292" r="5" fill="#f8d3aa"/>
+<use href="#face" x="200" y="246"/><path d="M182 240Q176 222 188 220Q192 208 200 206Q208 208 212 220Q224 222 218 240Q200 228 182 240z" fill="#c9332a" stroke="#f2c25b" stroke-width="2.5"/><circle cx="200" cy="221" r="4" fill="#f2c25b"/><path d="M183 238v18M217 238v18" stroke="#f2c25b" stroke-width="3" stroke-dasharray="3 2"/>
+<!-- spirit dancer with fan and scarf -->
+<path d="M72 270Q88 262 104 270L108 292L122 320H52L68 292z" fill="#c9332a"/><path d="M56 312H118" stroke="#f2c25b" stroke-width="5"/><path d="M68 288h40v8H68z" fill="#2f8f78"/><use href="#lady" x="88" y="246" fill="#c9332a"/>
+<path d="M74 276Q48 284 42 264M102 276Q124 284 132 262" fill="none" stroke="#d8483a" stroke-width="14" stroke-linecap="round"/><path d="M42 262L16 254Q18 234 38 228L48 230z" fill="#fbe3a0" stroke="#943e29" stroke-width="2"/><path d="M42 260L24 242M42 260L34 232" stroke="#c9332a" stroke-width="2"/><circle cx="42" cy="260" r="6" fill="#f8d3aa"/><path d="M134 256q14 14 4 28t4 26" fill="none" stroke="#7fd0b0" stroke-width="6" stroke-linecap="round"/><circle cx="133" cy="257" r="6" fill="#f8d3aa"/>
+<!-- offering bearer -->
+<path d="M302 278Q318 270 334 278L348 320H288z" fill="#e9b64d"/><path d="M318 276V320" stroke="#c9332a" stroke-width="3"/><g fill="#c9332a"><circle cx="304" cy="308" r="4"/><circle cx="332" cy="308" r="4"/></g><use href="#lady" x="318" y="256" fill="#2f8f78"/><path d="M304 284Q292 304 310 302M332 284Q344 304 326 302" fill="none" stroke="#efc76b" stroke-width="12" stroke-linecap="round"/><path d="M296 298h44l-6 9h-32z" fill="#7d1c1a" stroke="#f2c25b" stroke-width="2"/><use href="#flower" x="306" y="292"/><use href="#flower" x="318" y="288"/><use href="#flower" x="330" y="292"/>
+<!-- drummer's drum -->
+<path d="M352 288h30v26h-30z" fill="#c9332a" stroke="#7d1c1a" stroke-width="2"/><ellipse cx="367" cy="288" rx="15" ry="5" fill="#fbe9c0" stroke="#943e29" stroke-width="2"/>
+<!-- twin-hulled raft -->
+<path d="M14 312H386V326H14z" fill="#f2c25b" stroke="#7d1c1a" stroke-width="2.5"/><path d="M26 326v8M60 326v8M94 326v8M128 326v8M162 326v8M196 326v8M230 326v8M264 326v8M298 326v8M332 326v8M366 326v8" stroke="#c9332a" stroke-width="5"/>
+<path d="M12 330Q100 342 186 330Q182 362 150 364H56Q22 360 12 330z" fill="#7a3a22" stroke="#3b2214" stroke-width="3"/><path d="M214 330Q300 342 390 330Q380 362 344 364H250Q218 360 214 330z" fill="#2f7a62" stroke="#143f3a" stroke-width="3"/>
+<circle cx="42" cy="347" r="8" fill="#fff6df"/><circle cx="43" cy="347" r="4" fill="#2b1a16"/><path d="M66 350q14-10 28 0t28 0t28-2" fill="none" stroke="#e9b64d" stroke-width="4"/><circle cx="358" cy="347" r="8" fill="#f2c25b"/><circle cx="357" cy="347" r="4" fill="#2b1a16"/><path d="M236 348l12-6l12 6l-12 6zM270 348l12-6l12 6l-12 6zM304 348l12-6l12 6l-12 6z" fill="#e2783a"/>
+<!-- offerings afloat -->
+<g fill="none" stroke="#7fb39a" stroke-width="3" stroke-linecap="round"><path d="M24 380q12-9 24 0t24 0M214 380q12-9 24 0t24 0M356 378q10-8 20 0"/></g>
+<path d="M98 372h46l-8 14h-30z" fill="#4aa184"/><use href="#flower" transform="translate(110 370) scale(1.1)"/><use href="#flower" transform="translate(130 370) scale(1.1)"/><path d="M288 384Q286 366 300 370Q302 358 312 354Q322 358 324 370Q338 366 336 384Q312 392 288 384z" fill="#e9907f" stroke="#fbd2bd" stroke-width="2"/><path d="M312 354Q302 372 312 389Q322 372 312 354z" fill="#fbd2bd"/><path d="M288 384Q300 374 312 389Q324 374 336 384" fill="none" stroke="#fbd2bd" stroke-width="2"/><g fill="#cf3324"><path d="M176 378q8-10 16 0q-8 8-16 0zM194 370q6-8 12 0q-6 6-12 0z"/></g>
+<path d="M5 5h390v390H5z" fill="none" stroke="#943e29" stroke-width="10"/><path d="M13 13h374v374H13z" fill="none" stroke="#e9b64d" stroke-width="3"/>
+</svg>

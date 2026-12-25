@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<defs>
+ <g id="cloud"><path d="M0 24q-10-2-6-12t16-6q4-14 20-10q14-10 24 4q16-2 14 12q10 2 6 12z" fill="#fff6df" stroke="#d29a3f" stroke-width="2"/><path d="M12 18q-2-8 6-8t6 7M36 18q-3-11 7-11t7 9" fill="none" stroke="#d29a3f" stroke-width="2"/></g>
+ <!-- plain urn for the row behind -->
+ <g id="urn" stroke="#2b1a16" stroke-width="2.5"><path d="M-20 26l-6 34h11l6-30zM20 26l6 34H15L9 30zM-5 32v30H5V32z" fill="#4a3a26"/><path d="M-22-28v-20q0-6 6-6h6q5 0 5 6v20h-6v-18h-5v18zM22-28v-20q0-6-6-6h-6q-5 0-5 6v20h6v-18h5v18z" fill="#6f5a34"/><path d="M-26-22Q-40 0-28 22Q-14 38 0 38T28 22Q40 0 26-22z" fill="#7d6638"/><path d="M-31-31h62v9h-62z" fill="#a98a48"/><path d="M-34 2Q0 10 34 2" fill="none" stroke="#c9a85c"/><path d="M-20-10h8M-4-10h8M12-10h8M-16 18h8M8 18h8" stroke="#c9a85c" stroke-width="4"/></g>
+</defs>
+<path fill="#f7dfa9" d="M0 0h400v400H0z"/><circle cx="66" cy="60" r="30" fill="#e2783a"/><circle cx="66" cy="60" r="40" fill="none" stroke="#efc76b" stroke-width="6"/>
+<use href="#cloud" x="84" y="66"/><use href="#cloud" transform="translate(12 100) scale(.7)"/>
+<!-- pavilion with three roofs -->
+<path d="M196 116h176v68H196z" fill="#b9291f"/><g fill="#e2943a" stroke="#943e29" stroke-width="3"><path d="M250 24h66q8 14 26 18l-6 8H230l-6-8q18-4 26-18z"/><path d="M234 66h98q8 14 28 20l-6 9H212l-6-9q20-6 28-20z"/><path d="M212 112h142q10 16 36 24l-8 9H184l-8-9q26-8 36-24z"/></g><path d="M240 50h86v16h-86zM226 95h114v17H226z" fill="#b9291f"/><path d="M252 50v16M270 50v16M296 50v16M314 50v16M240 95v17M262 95v17M304 95v17M326 95v17" stroke="#f2c25b" stroke-width="4"/><path d="M246 24q-8-2-8-12q8 6 16 6h58q8 0 16-6q0 10-8 12z" fill="#2f8f78"/>
+<path d="M204 145v40M232 145v40M332 145v40M362 145v40" stroke="#f2c25b" stroke-width="6"/><path d="M196 150h176" stroke="#2f8f78" stroke-width="6"/>
+<!-- pine tree -->
+<path d="M52 246Q46 190 62 150M54 200Q80 190 92 176M52 214Q30 200 20 190" fill="none" stroke="#5e3a1c" stroke-width="9" stroke-linecap="round"/><g fill="#2f7a62" stroke="#1f5a49" stroke-width="2"><path d="M28 162q4-20 24-20q12-12 28 0q18 2 18 18q-34 12-70 2z"/><path d="M68 186q4-16 22-14q18-2 22 14q-20 10-44 0z"/><path d="M0 198q2-16 18-14q18-2 22 12q-18 10-40 2z"/></g><path d="M42 156l6-9M58 156l2-10M76 156l6-8M12 194l5-7M84 184l6-8" stroke="#bcd19a" stroke-width="2.5"/>
+<!-- yard -->
+<path d="M0 232Q60 214 120 226L184 184H400V260H0z" fill="#86a878"/><path d="M0 248h400v152H0z" fill="#d49a55"/><path d="M0 282h400M0 322h400M0 366h400M60 248L0 304M140 248L70 400M260 248L330 400M340 248L400 304" stroke="#b9763a" stroke-width="2.5"/>
+<!-- the other eight urns -->
+<use href="#urn" transform="translate(28 232) scale(0.5)"/><use href="#urn" transform="translate(64 234) scale(0.48)"/><use href="#urn" transform="translate(342 222) scale(0.5)"/><use href="#urn" transform="translate(377 220) scale(0.5)"/><use href="#urn" transform="translate(50 280) scale(0.66)"/><use href="#urn" transform="translate(354 266) scale(0.68)"/><use href="#urn" transform="translate(36 338) scale(0.92)"/><use href="#urn" transform="translate(352 322) scale(0.88)"/>
+<!-- plinth -->
+<path d="M86 356h228l22 34H64z" fill="#b8ab8c" stroke="#6b5c40" stroke-width="3"/><path d="M78 370h244" stroke="#6b5c40" stroke-width="2.5"/><path d="M104 380q8-8 16 0t16 0M170 380h60M262 380q8-8 16 0t16 0" stroke="#6b5c40" stroke-width="2.5" fill="none"/>
+<!-- main urn: legs -->
+<g stroke="#2b1a16" stroke-width="3"><path d="M180 288h40l-6 44q8 14 6 30h-40q-2-16 6-30z" fill="#4a3a26"/><path d="M106 262Q92 300 104 326Q98 344 92 362H134Q132 344 130 330Q138 304 150 292z" fill="#6f5a34"/><path d="M294 262Q308 300 296 326Q302 344 308 362H266Q268 344 270 330Q262 304 250 292z" fill="#5d4a2b"/></g>
+<path d="M112 290q8 10 20 6M110 304q8 8 18 4M98 354h30M288 290q-8 10-20 6M290 304q-8 8-18 4M272 354h30" fill="none" stroke="#c9a85c" stroke-width="3"/><circle cx="118" cy="278" r="5" fill="#c9a85c"/><circle cx="282" cy="278" r="5" fill="#c9a85c"/>
+<!-- handles -->
+<g fill="#8a713f" stroke="#2b1a16" stroke-width="3"><path d="M112 112Q104 84 108 62Q110 48 124 48H144Q158 48 158 62V112H143V70Q143 63 136 63H130Q123 63 123 72Q121 92 127 112z"/><path d="M288 112Q296 84 292 62Q290 48 276 48H256Q242 48 242 62V112H257V70Q257 63 264 63H270Q277 63 277 72Q279 92 273 112z"/></g><path d="M116 98Q112 78 116 62Q118 55 126 55H142Q151 55 151 64V106M284 98Q288 78 284 62Q282 55 274 55H258Q249 55 249 64V106" fill="none" stroke="#d9bb70" stroke-width="2.5" stroke-dasharray="5 4"/>
+<!-- body -->
+<path d="M112 130Q118 146 104 160Q74 190 82 232Q98 306 200 310Q302 306 318 232Q326 190 296 160Q282 146 288 130z" fill="#8a713f" stroke="#2b1a16" stroke-width="3"/>
+<path d="M250 132q12 30 26 60q14 60-46 112q82-12 88-72q8-42-22-72q-14-14-8-30z" fill="#6f5a34"/><path d="M98 180Q84 214 100 250" fill="none" stroke="#d9bb70" stroke-width="5" stroke-linecap="round"/>
+<path d="M96 108h208q8 0 8 8v8q0 8-8 8H96q-8 0-8-8v-8q0-8 8-8z" fill="#a98a48" stroke="#2b1a16" stroke-width="3"/><path d="M100 120h200" stroke="#e8cf8c" stroke-width="4" stroke-dasharray="10 5"/><path d="M116 140h168" stroke="#d9bb70" stroke-width="2.5"/>
+<g fill="none" stroke="#d9bb70" stroke-width="3"><path d="M98 170Q200 186 302 170M80 218Q200 240 320 218M96 262Q200 288 304 262"/></g>
+<!-- cast reliefs: top band -->
+<g stroke="#d9bb70" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="138" cy="158" r="8" fill="#d9bb70"/><path d="M121 158h4M151 158h4M138 145v2"/><path d="M174 164q-5-10 6-11q6-10 16-2q12-2 10 11z"/><path d="M226 150l6 12l12-9M244 153l8 10l12-10"/><path d="M262 148h1M222 148h1"/></g>
+<!-- middle band -->
+<g stroke="#e8cf8c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M96 208l14-22l9 12l10-18l16 28z" fill="#c9a85c"/><path d="M98 214q8-5 16 0t16 0t16 0"/>
+<path d="M166 212Q154 194 170 190Q184 190 184 204Q188 220 202 212Q210 204 206 194L204 184L216 186L226 192L216 196Q220 210 210 220M170 190l-2-8M186 214l-4 10M200 214l6 9M206 184l-4-8" stroke-width="4.5"/><circle cx="233" cy="200" r="3.5" fill="#e8cf8c"/>
+<path d="M252 206h52q-5 12-14 12h-26q-8 0-12-12zM276 206v-24M278 184q18 6 16 18h-16zM274 186q-14 6-14 16h14z" fill="#a98a48"/></g>
+<!-- lower band -->
+<g stroke="#d9bb70" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M122 260V240M122 240q-12-8-20 2M122 240q-8-14-18-12M122 240q4-14 16-10M122 240q12-6 18 4"/><path d="M160 262q-2-14 12-16q16-4 22 6q8-8 12-2q2 8-10 10l-2 8M168 264v8M186 264v8"/><path d="M226 268l-4-10q12-14 28-10l14-10l-6 14q6 10-8 14z"/><path d="M288 236q-14 4-12 18M288 236q8 8 0 18M276 254q8 4 14 0" /><path d="M150 290q10-10 20 0t20 0t20 0t20 0t20 0"/></g>
+<!-- front urn details, fallen flowers, incense -->
+<path d="M350 350h36l-5 12v18h-26v-18z" fill="#1f6a86" stroke="#fff3d8" stroke-width="2.5"/><path d="M356 350q-4-22-16-30M368 350v-34M378 350q2-18 10-26" fill="none" stroke="#2f7a62" stroke-width="4"/><g fill="#cf3324" stroke="#f2c25b" stroke-width="1.5"><circle cx="340" cy="320" r="7"/><circle cx="368" cy="314" r="8"/><circle cx="386" cy="324" r="6"/></g>
+<path d="M5 5h390v390H5z" fill="none" stroke="#943e29" stroke-width="10"/><path d="M13 13h374v374H13z" fill="none" stroke="#e9b64d" stroke-width="3"/>
+</svg>
